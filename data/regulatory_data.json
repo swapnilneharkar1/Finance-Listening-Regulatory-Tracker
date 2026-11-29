@@ -1169,7 +1169,9 @@
           "title": "Crypto | ZKsync (ZK): Rollup Proofs, Governance, Bridges, Custody and Indian VDA Tax",
           "desc": "Verified ZKsync and ZK guide covering Era validity proofs, governance delegation, token supply, bridges, custody, records and Indian VDA tax and TDS.The post ZKsync (ZK): Rollup Proofs, Governance, Br",
           "link": "https://taxguru.in/finance/zksync-zk-rollup-proofs-governance-bridges-custody-indian-vda-tax.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document is a compliance-oriented overview of ZKsync (ZK) and is not itself a rulemaking notice, but it identifies several operational and regulatory points that matter for teams handling the token or the network. It explains that ZKsync Era uses validity proofs for rollup settlement, meaning transactions are intended to be finalized through cryptographic proofs rather than optimistic challenge windows, so any controls around settlement, reconciliation, and chain-finality should be based on proof confirmation rather than ordinary delayed-finality assumptions. It also notes governance delegation, implying that token holders may delegate voting power and that governance participation records, voting authority, and delegation status should be monitored if the organization holds or represents ZK tokens.\n\nThe document further points to token supply and bridge mechanics, which means compliance teams should track whether ZK exposure comes through the native network, bridged assets, or custody arrangements, because bridge activity can create distinct operational, sanctions, and recordkeeping risks. It flags custody and records as relevant topics, so entities safeguarding ZK or facilitating transfers should maintain transaction records, wallet/control documentation, and audit trails sufficient to evidence ownership, authority, and transaction history. In addition, the title specifically calls out Indian VDA tax and TDS, so if the organization has India-facing users, counterparties, or activity involving ZK that qualifies as a virtual digital asset under Indian tax rules, it should review withholding obligations under the applicable tax deduction-at-source regime and ensure reporting/withholding processes are in place.\n\nBecause the source text provided is only a high-level title/description and not a full regulatory text, it does not specify a formal effective date, deadline, rate, or threshold in the excerpt itself. The practical compliance takeaway is that this material is relevant to firms dealing with ZKsync governance participation, custody, bridge operations, and India-related VDA tax handling, and those teams should confirm the exact tax withholding and reporting requirements from the full underlying document before treating it as an operational requirement.",
+          "summarySource": "desc"
         },
         {
           "sr": 33,
@@ -1179,7 +1181,9 @@
           "title": "Business | DBS Bank India Outward Remittance: LRS Scope, KYC, Costs, Settlement, Grievance and TCS",
           "desc": "Verified DBS Bank India outward-remittance guide covering bank identity, permitted purposes, A2/LRS documents, pricing, settlement, complaints, GST and TCS.The post DBS Bank India Outward Remittance: ",
           "link": "https://taxguru.in/finance/dbs-bank-india-outward-remittance-lrs-scope-kyc-costs-settlement-grievance-tcs.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document is a verified outward-remittance guide for **DBS Bank India** that explains how the bank processes remittances under India’s **Liberalised Remittance Scheme (LRS)** and what customers must provide to complete a transaction. It makes clear that outward remittances are permitted only for **approved LRS purposes** and that customers must submit the required **A2/LRS documentation** and complete **KYC** checks before the bank will process the payment.\n\nIt also states that the customer should expect **bank charges/pricing**, and that remittances may involve applicable **GST** and **tax collected at source (TCS)** depending on the nature and amount of the remittance under prevailing rules. The guide covers **settlement** mechanics, meaning how and when the remittance is executed after documentation and compliance review, and it notes that customers can use the bank’s **grievance/complaints process** if there is an issue with the transaction or service.\n\nFor compliance purposes, the key point is that the document is not announcing a new rule change so much as confirming the operational requirements for outward remittances through DBS Bank India: only eligible LRS transactions are allowed, the prescribed forms and KYC evidence must be in place, charges and tax implications apply, and unresolved service issues follow the bank’s complaint escalation process. If a corporate or individual customer is initiating outward remittances through DBS Bank India, they should verify that the remittance purpose is within LRS scope, that supporting declarations are complete, and that the transaction is reviewed for any applicable GST/TCS consequences before execution.",
+          "summarySource": "desc"
         },
         {
           "sr": 34,
@@ -1189,7 +1193,9 @@
           "title": "Mutual Funds | ICICI Prudential Multi Asset Allocation Fund: Renamed Scheme, Mandate, Exit Load, Risk and Tax",
           "desc": "Current guide to ICICI Prudential Multi Asset Allocation Fund covering its August 2026 rename, multi-asset mandate, benchmark, exit load, risks and tax.The post ICICI Prudential Multi Asset Allocation",
           "link": "https://taxguru.in/finance/mutual-funds/icici-prudential-multi-asset-allocation-fund-renamed-scheme-mandate-exit-load-risk-tax.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is a current guide to the ICICI Prudential Multi Asset Allocation Fund and highlights that the scheme has been renamed effective August 2026. It confirms the fund’s investment mandate is multi-asset in nature, meaning the scheme is designed to allocate across multiple asset classes rather than staying concentrated in a single category, and it identifies the benchmark and core scheme features that investors and distributors should use for ongoing reference.\n\nFrom a compliance perspective, the key operational points covered are the scheme name change, the applicable exit load terms, the risk profile, and the tax treatment. The document indicates that users should rely on the updated name when dealing with transaction records, disclosures, and customer communications from the effective rename period onward, and that any application of exit load must follow the scheme’s stated load structure. It also emphasizes that the fund carries the risks associated with multi-asset investing, so suitability and product disclosure should reflect that broader risk profile rather than treating it like a single-asset fund.\n\nThe tax section is included as part of the scheme’s investor information, meaning compliance teams should ensure tax disclosures presented to clients are consistent with the fund’s current classification and rules. Overall, the document functions as a scheme-update reference: it does not describe a regulatory enforcement action, but it does require that the updated scheme name, mandate, benchmark, exit load, risk description, and tax information be used accurately in investor-facing materials and internal compliance review.",
+          "summarySource": "desc"
         },
         {
           "sr": 35,
@@ -1199,7 +1205,9 @@
           "title": "Income Tax | CBDT Notifies Income-tax (Ninth Amendment) Rules, 2026 – Form 180A for New Development Bank",
           "desc": "CBDT inserts Rule 288A and Form 180A for annual reporting by New Development Bank to claim exemption under Schedule VII of the Income-tax Act, 2025.The post CBDT Notifies Income-tax (Ninth Amendment) ",
           "link": "https://taxguru.in/income-tax/cbdt-notifies-income-tax-ninth-amendment-rules-2026-form-180a-development-bank.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The CBDT has notified the Income-tax (Ninth Amendment) Rules, 2026, which insert new Rule 288A and a new Form 180A specifically for the New Development Bank. The amendment creates an annual reporting requirement for the Bank so that it can continue to claim the exemption available to it under Schedule VII of the Income-tax Act, 2025. In practical terms, the New Development Bank must now file the prescribed Form 180A each year in the manner required by the new rule, rather than relying solely on the underlying exemption status.\n\nFor compliance purposes, the key point is that this is a targeted reporting obligation affecting only the New Development Bank, not a general change to all taxpayers or financial institutions. The document does not provide any rate changes, monetary thresholds, or substantive tax-liability changes; instead, it imposes a procedural compliance step tied to maintaining the exemption. No specific filing deadline is stated in the provided text beyond the fact that the reporting is annual, so the operative requirement is to monitor the rule and form for the exact annual filing timeline and submission mechanics.",
+          "summarySource": "desc"
         },
         {
           "sr": 36,
@@ -1209,7 +1217,9 @@
           "title": "Fema / RBI | RBI (Payment Banks – KYC) Amendment Directions, 2026: Debit Hold SOP",
           "desc": "RBI introduces a time-bound debit hold SOP for highly suspicious transactions and accounts in Payment Banks from 1 July 2027.The post RBI (Payment Banks – KYC) Amendment Directions, 2026: Debit Hold S",
           "link": "https://taxguru.in/rbi/rbi-payment-banks-kyc-amendment-directions-2026-debit-hold-sop.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The RBI’s “Payment Banks – KYC) Amendment Directions, 2026: Debit Hold SOP” introduces a new time-bound standard operating procedure for Payment Banks to place debit holds on highly suspicious transactions and accounts. The document applies specifically to Payment Banks and is intended for situations involving heightened suspicion, rather than ordinary transaction monitoring. The key compliance change is that banks must implement a formal debit-hold process when such suspicious activity is identified, rather than relying on ad hoc internal handling.\n\nThe requirement becomes effective from 1 July 2027, so Payment Banks should have systems, controls, and escalation procedures in place by that date. Because the document characterizes the hold as “time-bound,” compliance teams should expect that any debit restriction must be applied and managed within a defined period under the SOP, with clear documentation of the basis for the suspicion and the action taken. The summary available here does not provide the detailed duration of the hold, reporting steps, or thresholds for triggering the SOP, so those details would need to be confirmed from the full text before implementation planning.",
+          "summarySource": "desc"
         },
         {
           "sr": 37,
@@ -1219,7 +1229,9 @@
           "title": "Fema / RBI | RBI (Urban Co-operative Banks – Know Your Customer) Second Amendment Directions, 2026",
           "desc": "RBI mandates a time-bound SOP for suspicious accounts, debit holds, police reporting and grievance redressal in Urban Co-operative Banks from July 1, 2027.The post RBI (Urban Co-operative Banks – Know",
           "link": "https://taxguru.in/rbi/rbi-urban-operative-banks-customer-amendment-directions-2026.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document announces a new RBI requirement for Urban Co-operative Banks (UCBs): beginning **July 1, 2027**, they must follow a **time-bound standard operating procedure (SOP)** for handling **suspicious accounts**, including placing **debit holds/restrictions**, **reporting matters to the police**, and maintaining a defined **grievance redressal process**. The change is aimed at strengthening customer-due-diligence and fraud-risk controls, so compliance teams at UCBs will need to ensure their account-monitoring, escalation, and case-handling workflows are formalized and executable within the mandated timelines.  \n\nIn practical terms, the direction means UCBs can no longer manage suspicious-account situations informally or case-by-case without a structured process; they must be able to identify such accounts, impose debit restrictions when required, escalate to law-enforcement where applicable, and provide a process for customers to raise and resolve complaints. The document does not provide the detailed mechanics in the excerpt shown, but the compliance impact is clear: affected banks should prepare policies, system controls, staff training, and customer-facing procedures before the **July 1, 2027** effective date.",
+          "summarySource": "desc"
         },
         {
           "sr": 38,
@@ -1229,7 +1241,9 @@
           "title": "Corporate Law | IBBI Not Obliged to Obtain Resolution Professional’s Records Under RTI Act",
           "desc": "IBBI upholds CPIO reply, holding that RTI does not require it to obtain corporate debtor records from a resolution professional.The post IBBI Not Obliged to Obtain Resolution Professional’s Records Un",
           "link": "https://taxguru.in/corporate-law/ibbi-not-obliged-obtain-resolution-professionals-records-rti-act.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document states that the Insolvency and Bankruptcy Board of India (IBBI) upheld its Central Public Information Officer’s response that, under the Right to Information Act, IBBI is not required to obtain records from a resolution professional on behalf of an applicant. In substance, the ruling means that if the requested information is not already held by IBBI, the regulator is not obligated to collect it from the resolution professional or otherwise create a new process to retrieve third-party corporate debtor records just to satisfy an RTI request.\n\nFor compliance teams, the key point is that the decision confirms the limits of an information-access request directed to IBBI: the agency’s RTI obligations extend to information within its possession or control, not to actively sourcing records held by a resolution professional. This does not impose a new filing deadline, monetary threshold, or reporting requirement on companies, but it does clarify that parties seeking corporate debtor or insolvency-related records may need to approach the relevant resolution professional or other record holder directly rather than expecting IBBI to act as an intermediary.",
+          "summarySource": "desc"
         },
         {
           "sr": 39,
@@ -1239,7 +1253,9 @@
           "title": "Fema / RBI | RBI (Regional Rural Banks – KYC) Second Amendment Directions, 2026: Debit Hold SOP",
           "desc": "RBI introduces a time-bound debit hold SOP for highly suspicious transactions and accounts in Regional Rural Banks from 1 July 2027.The post RBI (Regional Rural Banks – KYC) Second Amendment Direction",
           "link": "https://taxguru.in/rbi/rbi-regional-rural-banks-kyc-amendment-directions-2026-debit-hold-sop.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The RBI’s “Regional Rural Banks – KYC) Second Amendment Directions, 2026: Debit Hold SOP” introduces a new, time-bound debit-hold process for Regional Rural Banks (RRBs) when transactions or accounts are assessed as highly suspicious. From 1 July 2027, RRBs will be required to apply this standard operating procedure in cases involving heightened suspicion, meaning the bank must be able to restrict debits for a defined period rather than allowing unrestricted account activity while concerns are unresolved.\n\nFor compliance purposes, the key change is that the direction creates an explicit operational requirement for RRBs to have a structured debit-hold mechanism tied to suspicious activity management. The document indicates the SOP is meant to govern how debit restrictions are imposed and managed in highly suspicious cases, so affected institutions will need to align internal KYC/AML controls, escalation workflows, and case handling procedures to the new RBI mandate before the effective date.\n\nThe requirement applies specifically to Regional Rural Banks, not to all financial institutions generally, and is triggered by transactions or accounts that meet the “highly suspicious” threshold. No numerical thresholds, exceptions, or release timelines beyond the stated time-bound debit-hold concept are provided in the text supplied, so the compliance takeaway is that RRBs should treat this as a mandatory policy/process change effective 1 July 2027 and ensure their systems, staff procedures, and suspicious-account controls are updated in advance.",
+          "summarySource": "desc"
         },
         {
           "sr": 40,
@@ -1249,7 +1265,9 @@
           "title": "Corporate Law | IBBI Flags Late RTI Reply but Disposes of Appeal After Response",
           "desc": "IBBI urges its CPIO to comply with RTI deadlines but disposes of Nikhil Tandon’s appeal after a delayed reply was furnished on 23 November 2026.The post IBBI Flags Late RTI Reply but Disposes of Appea",
           "link": "https://taxguru.in/corporate-law/ibbi-flags-late-rti-reply-disposes-appeal-response.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document reports on an RTI compliance issue before the Insolvency and Bankruptcy Board of India (IBBI). A requester, Nikhil Tandon, had filed an RTI application, and the IBBI’s Central Public Information Officer (CPIO) responded only on 23 November 2026, which the document indicates was delayed. Although the appeal was filed because of that lateness, the matter was ultimately disposed of after the response was furnished, meaning the appeal was not kept open for further enforcement once the reply had been issued.\n\nFor compliance purposes, the key point is that IBBI explicitly reminded its CPIO to adhere to the statutory RTI timelines going forward. The document does not describe any new substantive policy, penalty, or change to the RTI framework; rather, it reflects an administrative directive to meet existing disclosure deadlines under the RTI regime. The affected entity is the IBBI’s public information function, and the practical obligation is to ensure future RTI replies are issued within the prescribed deadline to avoid similar appeals or adverse observations.",
+          "summarySource": "desc"
         },
         {
           "sr": 41,
@@ -1259,7 +1277,9 @@
           "title": "Fema / RBI | RBI (Local Area Banks – Know Your Customer) Second Amendment Directions, 2026",
           "desc": "RBI mandates a time-bound SOP for suspicious accounts, debit holds, police reporting and customer grievances in Local Area Banks from July 1, 2027.The post RBI (Local Area Banks – Know Your Customer) ",
           "link": "https://taxguru.in/rbi/rbi-local-area-banks-customer-amendment-directions-2026.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The Reserve Bank of India has issued the **RBI (Local Area Banks – Know Your Customer) Second Amendment Directions, 2026**, which impose a **time-bound standard operating procedure (SOP)** for how **Local Area Banks** must handle **suspicious accounts, debit holds, police reporting, and customer grievances**. The key operational change is that banks are no longer just expected to identify and monitor suspicious activity; they must follow a prescribed process within set timelines whenever an account is flagged or restricted.\n\nThe document states that these requirements become effective **from July 1, 2027**. From that date, affected Local Area Banks must ensure they have procedures in place to place and manage **debit holds** on suspicious accounts, escalate matters to **police authorities** where required, and process related **customer complaints or grievances** through the specified SOP rather than ad hoc handling. Although the provided text is brief, the compliance significance is that the amendment creates a **mandatory, time-bound workflow** for KYC/AML-related account restrictions and downstream reporting, which means banks should prepare their operations, customer communication, escalation, and grievance-handling processes ahead of the effective date to avoid non-compliance.",
+          "summarySource": "desc"
         },
         {
           "sr": 42,
@@ -1269,7 +1289,9 @@
           "title": "Fema / RBI | RBI (Small Finance Banks – KYC) Second Amendment Directions, 2026: Debit Hold SOP",
           "desc": "RBI mandates a time-bound SOP for highly suspicious transactions and accounts at small finance banks from 1 July 2027, or earlier if adopted.The post RBI (Small Finance Banks – KYC) Second Amendment D",
           "link": "https://taxguru.in/rbi/rbi-small-finance-banks-kyc-amendment-directions-2026-debit-hold-sop.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document announces that the Reserve Bank of India (RBI) is mandating a new, time-bound standard operating procedure (SOP) for handling highly suspicious transactions and accounts at Small Finance Banks, under the RBI (Small Finance Banks – KYC) Second Amendment Directions, 2026. The requirement applies specifically to small finance banks and is intended to govern how they place and manage a debit hold on accounts/transactions that are flagged as highly suspicious.\n\nThe SOP is set to take effect on 1 July 2027, although banks may adopt it earlier if they choose. Compliance teams at affected banks should treat this as a formal operational and KYC-control requirement, meaning internal policies, account-monitoring workflows, and escalation procedures will need to be aligned to the new standard before the effective date if the institution opts for early implementation, or no later than 1 July 2027 if not.\n\nThe document indicates the change is focused on creating a time-bound process, so the key compliance implication is that suspicious activity cannot be handled ad hoc: banks will need documented steps, timelines, and controls for identifying, reviewing, and acting on highly suspicious transactions and accounts. Based on the wording provided, the core operational obligation is to implement a debit-hold SOP for these cases, with the bank expected to ensure that the procedure is available, documented, and used consistently once the effective date is reached.",
+          "summarySource": "desc"
         },
         {
           "sr": 43,
@@ -1279,7 +1301,9 @@
           "title": "Fema / RBI | RBI (Commercial Banks – Know Your Customer) Second Amendment Directions, 2026",
           "desc": "RBI sets a time-bound SOP for suspicious bank accounts, debit holds, customer notices, police reporting and grievance redressal from July 1, 2027.The post RBI (Commercial Banks – Know Your Customer) S",
           "link": "https://taxguru.in/rbi/rbi-commercial-banks-customer-amendment-directions-2026.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document announces a time-bound standard operating procedure for commercial banks under RBI’s Know Your Customer framework, focused on suspicious bank accounts and the handling of related customer restrictions. From 1 July 2027, affected banks must follow prescribed steps for placing and managing debit holds on accounts flagged as suspicious, issuing customer notices, making police reports where required, and handling grievance redressal in a defined manner. The change appears aimed at ensuring that account restrictions are not imposed ad hoc, but are instead supported by a formal process with notice and escalation requirements.\n\nFor compliance teams at commercial banks, the key impact is operational and procedural: internal systems, staff workflows, and escalation protocols will need to be aligned to the new SOP before the effective date. Banks should expect obligations to document the basis for suspicious-account action, communicate with the customer, coordinate with law enforcement when necessary, and provide a grievance mechanism for affected customers. No specific thresholds, monetary limits, or percentages are stated in the provided text, but the effective date of 1 July 2027 is explicit and should be treated as the deadline for implementation readiness.",
+          "summarySource": "desc"
         },
         {
           "sr": 44,
@@ -1289,7 +1313,9 @@
           "title": "Income Tax | CBDT Notifies Form 180A for New Development Bank’s Income Tax Exemption",
           "desc": "CBDT Notification 155/2026 inserts Rule 288A and Form 180A for annual exemption-related reporting by the New Development Bank.The post CBDT Notifies Form 180A for New Development Bank’s Income Tax Exe",
           "link": "https://taxguru.in/income-tax/cbdt-notifies-form-180a-development-banks-income-tax-exemption.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The CBDT has issued Notification 155/2026 to implement a new annual reporting mechanism tied to the New Development Bank’s income-tax exemption. The notification inserts **Rule 288A** and creates **Form 180A**, which must be used for exemption-related reporting by the **New Development Bank (NDB)** under the Income-tax framework. In practical terms, this means the NDB now has a formal compliance filing obligation to support its claimed income-tax exemption, rather than relying only on the exemption provision itself.\n\nFor a compliance team, the key change is the introduction of a **prescribed annual form and rule-based reporting process** specifically for the NDB. The document does not indicate any percentage rate, monetary threshold, or change to the substantive tax exemption amount; instead, it establishes the **procedural requirement** for annual exemption reporting. The affected entity is the **New Development Bank**, and the obligation appears to be focused on maintaining the exemption through annual compliance submission in **Form 180A** under **Rule 288A**.",
+          "summarySource": "desc"
         },
         {
           "sr": 45,
@@ -1299,7 +1325,9 @@
           "title": "Company Law | Missed FY 2025-26 AGM? MGT-7/MGT-7A Filing, Reasons Statement and Penalty Controls",
           "desc": "Practical guide to section 92 annual-return filing after a missed AGM, MGT-7/MGT-7A selection, reasons statement, MCA Circular 05/2026 and penalties.The post Missed FY 2025-26 AGM? MGT-7/MGT-7A Filing",
           "link": "https://taxguru.in/company-law/missed-fy-2025-26-agm-mgt-7-mgt-7a-filing-reasons-statement-penalty-controls.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document is a practical compliance guide for companies that have **missed their FY 2025–26 Annual General Meeting (AGM)** and therefore need to complete the **Section 92 annual return filing** with the Ministry of Corporate Affairs (MCA). It explains that the annual return must be filed in **Form MGT-7 or MGT-7A**, with the correct form depending on the company’s filing category, and emphasizes that the filing should not be treated as a routine annual return if the AGM was not held on time. The guide specifically highlights the need to include a **“reasons statement”** explaining why the AGM was missed, which is part of the compliance response to the delayed meeting.\n\nIt also references **MCA Circular 05/2026**, indicating that there is updated regulatory guidance tied to this situation, and it discusses the associated **penalty controls** for non-compliance. The compliance risk is not just the late annual-return filing itself, but also the failure to properly document the reason for missing the AGM and to follow the MCA’s procedural expectations when submitting the return. For a corporate compliance team, the key takeaway is that affected entities must promptly assess whether they are required to file **MGT-7 versus MGT-7A**, ensure the annual return is prepared with the required explanatory statement about the missed AGM, and account for any penalties or enforcement exposure arising from the delay.",
+          "summarySource": "desc"
         },
         {
           "sr": 46,
@@ -1309,7 +1337,9 @@
           "title": "Income Tax | Non-Resident India-Source Income Under Sections 5 and 9: A 2026 Classification Guide",
           "desc": "Practical Income-tax Act 2025 guide to classifying non-resident receipts under sections 5 and 9 before treaty relief, Form 41 and withholding decisions.The post Non-Resident India-Source Income Under ",
           "link": "https://taxguru.in/income-tax/non-resident-india-source-income-sections-5-9-2026-classification-guide.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document is a practical guide under the Income-tax Act 2025 for classifying receipts of non-residents as India-source income under Sections 5 and 9 before applying any treaty relief, and before making withholding-tax decisions or filing Form 41. Its core compliance purpose is to help identify whether a payment to a non-resident should be treated as taxable in India at the domestic-law stage, because that classification drives both the taxability analysis and the withholding obligation. Although the excerpt does not provide the underlying statutory tests in detail, it makes clear that the relevant decision point is the India-source characterization under Sections 5 and 9, not treaty override at the initial stage.\n\nFor compliance teams, the document signals that payers and tax teams must first determine whether a non-resident receipt falls within the India-source rules, then use that determination to decide whether withholding is required and whether Form 41 reporting/filing obligations are triggered. The affected parties are non-resident recipients of India-linked income and the Indian entities or other withholding agents responsible for classifying and remitting tax on those payments. No specific effective date, rate, monetary threshold, or filing deadline is included in the excerpt, so the immediate compliance requirement is the classification process itself rather than a newly stated numeric rule.",
+          "summarySource": "desc"
         },
         {
           "sr": 47,
@@ -1319,7 +1349,9 @@
           "title": "Finance | Federal Bank Tax Savings Deposit: 5-Year Rates, Lock-In, Tax and DICGC Rules",
           "desc": "Verified guide to Federal Bank Tax Savings Deposit, five-year 6.60% and 7.20% rates from 12 November 2026, lock-in, section 123, TDS and DICGC.The post Federal Bank Tax Savings Deposit: 5-Year Rates, ",
           "link": "https://taxguru.in/finance/federal-bank-tax-savings-deposit-5-year-rates-lock-tax-dicgc-rules.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is a product/rules update for **Federal Bank’s Tax Savings Deposit**, stating that the bank offers **5-year tax-saving deposit rates of 6.60% and 7.20% effective from 12 November 2026**. For a compliance team, the key points are that this is a **fixed-term, tax-advantaged deposit product** with a **mandatory five-year lock-in**, meaning customers cannot freely withdraw before maturity, so account opening and disclosures must clearly reflect the illiquidity restriction.\n\nIt also references **Section 123**, indicating the deposit is intended to qualify under the relevant tax-saving framework, so compliance should ensure the product is sold and documented only in a manner consistent with the applicable tax deduction/eligibility rules. The document mentions **TDS** (tax deducted at source), so the bank must apply standard tax withholding treatment where required and make sure customers understand that tax benefits on the deposit do not eliminate TDS obligations. It also notes **DICGC** protection, meaning eligible deposits are covered by deposit insurance under DICGC limits, and disclosures should accurately state that coverage.\n\nIn practical terms, the document requires that Federal Bank’s marketing, onboarding, and customer-facing disclosures reflect the **new rates from 12 November 2026**, the **five-year lock-in**, the **tax treatment under Section 123**, the possibility of **TDS**, and the fact that the product is subject to **DICGC insurance**. A compliance officer should verify that any rate cards, term sheets, and branch/digital sales materials are updated on the effective date and that staff are not representing the deposit as liquid or tax-free without the required caveats.",
+          "summarySource": "desc"
         },
         {
           "sr": 48,
@@ -2540,7 +2572,9 @@
           "title": "Ogaki Kyoritsu Bank (TSE:8361) Stock Could Be 32% Overvalued, Not A Bargain",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2RQazVKRUF3bW5jZVhJRUJ0NjZud3FSVUVnUHRGVDhVWnE5VHh1aG5TVzAwMzVhLTlPWENkSkFjRkQ4Z1R1OWpseElHc3VUNWtadk5aaU96RHM5M1VIMlIxcXFaSkluZDJ3WjFRSzF3Z0VUazFZTzFZU2xSaHFLQUN3WEFxZE5vXzdEejZleXZ1TGNxQXBFYQ?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided “document” is not a regulatory or financial filing; it is a fragment of webpage JavaScript/HTML boilerplate from a news/article page. It does not contain any substantive disclosure, rule change, filing obligation, deadline, threshold, rate, enforcement action, or company-specific compliance requirement. There are no regulatory instructions directed to Ogaki Kyoritsu Bank or any other entity, and nothing in the text imposes a new duty, reporting requirement, transaction limit, or effective date.\n\nThe visible content consists of browser performance and image-loading code such as `window.wiz_progress`, `initAft()`, and functions tracking whether images are above the fold. It references image elements, visibility checks, and lazy-loading behavior, but those are purely technical webpage functions and have no compliance significance for a corporate compliance team. The title suggests the article is about Ogaki Kyoritsu Bank stock valuation, but the actual content supplied does not include the article’s financial analysis or any regulatory text.\n\nIf you intended to provide the underlying article or filing text, please resend the actual content and I can produce a full compliance-oriented summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 51,
@@ -2562,7 +2596,9 @@
           "title": "Bank of England to cut capital requirements for UK-focused lenders",
           "desc": "Bank of England to cut capital requirements for UK-focused lenders&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSFgyVHJtYzgxNk11WWF6RDBsOENaWF80amxwR0ItUkVKWlVNY1daVUZMNlk2VG9wOHpSQVAyaHRSSFdMSXdYbFlmbVpyV3BXQVNqbV9RYzR1d1ZVZTBOdkxjYXl3ZWhTTzJRZEhwNzZPcXdZc196U1VuUktGcUtoMjExNW9ab2lWbmMwVFNzQnVzMHE0MzlJdVJiZEdKeUV6MmtqYQ?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document reports that the Bank of England plans to reduce capital requirements for UK-focused lenders. The only substantive information provided is the headline itself; no further details are included in the document content about the size of the capital reduction, which prudential buffers or regulatory ratios would be adjusted, when the change would take effect, or which specific classes of lenders would qualify beyond being “UK-focused.” \n\nFor compliance purposes, the key takeaway is that this indicates a forthcoming regulatory easing for lenders with a primary UK business focus, which could affect capital planning, risk-weighted asset management, dividend policy, and internal capital buffers once the Bank of England publishes the underlying proposal or final rule. However, based on the text provided, there are no stated deadlines, thresholds, implementation steps, or reporting obligations that can be confirmed from the document itself.",
+          "summarySource": "desc"
         },
         {
           "sr": 53,
@@ -2572,7 +2608,9 @@
           "title": "Ripple Lands Major Turkish Bank Deal – So Why is XRP/Lira Trading Down 70%?",
           "desc": "Ripple Lands Major Turkish Bank Deal – So Why is XRP/Lira Trading Down 70%?&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnhkeWUtVVJkRjR5ZGpWTjZXWjRHeVJqRW5wWjR2T183NVBnb3VCRm5QREF4RzVFeUd3VUdPdXJXQlphTkticjJ6eldfY0lyamdTa3U4NUcxV2FqOFQzUWhrUHRTaG14NjdvWnVqNWF1Ukh0Z0xDUHJNZXVibllVTFMwSC14MkVSSkctbzRPWnh2cVB1anR3bDFHTlo?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document provided is not a regulatory or financial filing with compliance obligations; it is a Yahoo Finance article titled “Ripple Lands Major Turkish Bank Deal – So Why is XRP/Lira Trading Down 70%?” and the only content shown is the headline/source line. Because no article text, terms, dates, thresholds, contractual details, regulatory requirements, or operational instructions are included, there are no specific compliance changes to summarize from the provided material.  \n\nFrom the title alone, the piece appears to discuss a Ripple business development involving a major Turkish bank and a decline in XRP/TRY trading, but the excerpt does not state what the deal is, whether it is final or pending, any affected entities, any regulatory approvals, or any compliance actions required. If you want, I can summarize the article accurately if you provide the full text or a longer excerpt.",
+          "summarySource": "desc"
         },
         {
           "sr": 54,
@@ -2582,7 +2620,9 @@
           "title": "Bank of America (BAC) Renews Long Term Card Tie Up With a Travel Partner",
           "desc": "Bank of America (BAC) Renews Long Term Card Tie Up With a Travel Partner&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFpPbFVDMVBFc1haVWJKTnRDd09uQlZRWkNwM2Z4dzFmNVNTeDZibWFkMnMzZTAtZUtCNDdRLWNqX01WcGFtY1hJLVgtNlV3Y3hQaGI5UGpXNVdZSnRPcjhycFhmbUFKSWV0TjlRSFdpZ2tWR2UxMng5dFNYTm9qS0stYnBiWUZESlJEaXFFOHdjbkFkcmxjNg?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This item is a brief business/news headline, not a regulatory filing or compliance directive. It states only that Bank of America (BAC) has renewed a long-term card partnership with a travel partner, as reported by Yahoo Finance. The text provided does not identify any regulatory change, legal obligation, filing requirement, deadline, effective date, threshold, rate, or new compliance procedure. It also does not specify the travel partner, the scope of the renewed arrangement, whether any products, customers, or jurisdictions are affected, or whether the renewal changes any contractual, consumer disclosure, data-sharing, or payment-network obligations.\n\nFor a corporate compliance team, the only defensible conclusion from the provided content is that there may be a continued commercial relationship between BAC and an unnamed travel-related partner, but no compliance action can be derived from the document as given. If you want, I can also help assess what compliance issues would typically arise in a bank-travel card partnership renewal, but based on this text alone there is no material regulatory content to summarize.",
+          "summarySource": "desc"
         },
         {
           "sr": 55,
@@ -2592,7 +2632,9 @@
           "title": "Bank Of Montreal (BMO) Stock Forecasts - Yahoo! Finance Canada",
           "desc": "Bank Of Montreal (BMO) Stock Forecasts&nbsp;&nbsp;Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVNRX0lJQ0IwT1JjdVFKbFk3SUJ0dmlDQ0d6SWFrR3RxeVgyRWFacVM1dTdBeVBPcDAtcGw2N2tkSnNXSzFPTzEwcjlWcW14cHlBUkNIaHl2OGJ2TU1UNEk3VzQyRHl2S1A5S09BVjI1UkpHTm9OY3BUYzA1Mk1CN2NFTWZPZDZvWHM0SVhNYUZMSGM?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is not a regulatory or financial compliance notice; it is simply a Yahoo! Finance Canada page title for “Bank Of Montreal (BMO) Stock Forecasts.” The only substantive information present is that it relates to stock forecasts for Bank of Montreal (BMO) and is hosted on Yahoo! Finance Canada. No actual forecast figures, analyst recommendations, price targets, filing requirements, deadlines, thresholds, or compliance obligations are provided in the content shown.  \n\nFor a corporate compliance team, there is no actionable regulatory change or procedural requirement to track from this text alone. If you intended to summarize a specific BMO filing, earnings release, analyst report, or regulatory notice, please provide the full document text or link content.",
+          "summarySource": "desc"
         },
         {
           "sr": 56,
@@ -2602,7 +2644,9 @@
           "title": "Tiff Macklem clears the way for Bank of Canada rate hike next month - Yahoo! Finance Canada",
           "desc": "Tiff Macklem clears the way for Bank of Canada rate hike next month&nbsp;&nbsp;Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzVpelNjNHZVU01vUHNfN28wZU1adEF1dVAtU085RThiN1A1QTVZUUhOeUQwd2dzR3FjU2JfNmtSQ3B2anZhZ2tQZEFXMkhYQ1ZJdkZvekdFTTg4LXNmYUJhR1V2MGNJREtvQkJPQkFTcVd4cHp1dlJOSW1Ec1hheVc5OA?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The provided “document” does not contain the actual article text or any regulatory/financial details beyond the headline, so there is no substantive content to summarize for compliance purposes. The only information available is the title: **“Tiff Macklem clears the way for Bank of Canada rate hike next month”** from **Yahoo! Finance Canada**, which suggests the article may discuss potential Bank of Canada monetary policy action, but it does not specify any rate change, effective date, thresholds, affected entities, or compliance obligations.\n\nBecause the body is missing, I cannot reliably state what changed, what is being required, or whether any regulated entities have new duties. If you provide the full article or text, I can produce the detailed compliance-focused summary you requested.",
+          "summarySource": "desc"
         },
         {
           "sr": 57,
@@ -2612,7 +2656,9 @@
           "title": "Deutsche Bank (DB) Down 5.9% Since Last Earnings Report: Can It Rebound?",
           "desc": "Deutsche Bank (DB) Down 5.9% Since Last Earnings Report: Can It Rebound?&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFlKZTM4UWhEWW5MaUk0YmVOR1V2VDFsdGl0SURBaWN5a1lkY2NycF9JZDlpOUQ4Q1pLaTRCOGMwbm1oZ0k1MzNUSDUxaG9JMnc2Tjd1MkZiUlVieUpRU0RDNmJKbTVRdnpCR0xTS0JObE1adzhaN1dVUm5mT055TUFQd3J1WlZialNia3dqY3N1UQ?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This item is not a regulatory or financial compliance document; it is a Yahoo Finance article titled “Deutsche Bank (DB) Down 5.9% Since Last Earnings Report: Can It Rebound?” and appears to be a market/news commentary piece about Deutsche Bank’s stock performance after earnings. Based on the provided content, it does not set out any legal, regulatory, or internal compliance requirements, does not announce any filing obligation, deadline, threshold, or rate change, and does not impose any new procedures on any entity. The only identifiable substance is that Deutsche Bank’s stock was down 5.9% since its last earnings report and the article discusses whether the share price might recover. For a compliance team, there is no actionable compliance requirement in the text as provided; it is informational market commentary rather than a rule, notice, or directive.",
+          "summarySource": "desc"
         },
         {
           "sr": 58,
@@ -2622,7 +2668,9 @@
           "title": "United Fidelity is shut in biggest US bank collapse in two years - Yahoo Finance Singapore",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOemVxQTdOSWQ0elNhTGE5YWtXT2NSUmZtamRkRDNsSjRBRXh3LUNncGlzaTAzTGVQN0JMY3BRRG9DbVFpTW1RVjZQZFNLbkhuRHo3Z3hNOUo4Nm9xbm5KN2FURGh5NFN6d3pzdFp6VUhhaGdaV1VIS1NBR1RQNHllT1BGNXdfVG8?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided “document” does not contain the underlying regulatory or financial article text; instead, it is just page-scripting/HTML boilerplate from a Yahoo Finance page (“United Fidelity is shut in biggest US bank collapse in two years”) with no substantive article content, facts, or requirements to summarize. Because the actual reporting body is absent, there are no compliance obligations, deadlines, thresholds, rule changes, or affected entities that can be reliably extracted from this input.\n\nFor a corporate compliance briefing, the only accurate conclusion is that this source is unusable as-is for substantive analysis. If you provide the actual article text or a clean excerpt of the regulatory/financial content, I can summarize it in the detailed compliance-focused format you requested, including specific actions, dates, entities affected, and any numeric requirements.",
+          "summarySource": "desc"
         },
         {
           "sr": 59,
@@ -2632,7 +2680,9 @@
           "title": "Posthaste: Canadian dollar gets a boost back above 70 cents U.S. from Bank of Canada, but can the momentum last? - Yahoo! Finance Canada",
           "desc": "Posthaste: Canadian dollar gets a boost back above 70 cents U.S. from Bank of Canada, but can the momentum last?&nbsp;&nbsp;Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLXBsNU5NbmZUQV8tQUoxWWJBOC1BY0MybEc1YnozV3B2TWt2UXZ6ejRjQl8xMXVQWlNzVDEydEF6N3c1bnB2WDdVSXFBaE1HRV8tb0dYZzJFWDljcGF0anNnTEVST0dUQTRxRWQxcF9CUVB0emlVdWI0UGQ4WTg0SXJINkloUnIzMXB3ZVhB?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This item is not a regulatory or compliance directive; it is a Yahoo! Finance Canada market-news headline about the Canadian dollar rising back above US$0.70 after action or commentary from the Bank of Canada, with the article questioning whether the move can continue. The provided content does not include any substantive policy change, rule, filing requirement, deadline, enforcement action, or operational obligation for companies, and it does not identify any regulated entities, activities, thresholds, or compliance procedures that would need to be implemented.  \n\nFor a corporate compliance team, the only potentially relevant takeaway is market context: foreign-exchange movements involving the Canadian dollar and the Bank of Canada may affect treasury, hedging, pricing, or cross-border exposure decisions, but this excerpt itself imposes no new compliance requirements. Because the full article text is not included, there are no specific numbers, dates, or obligations to summarize beyond the headline’s reference to the Canadian dollar moving above 70 U.S. cents.",
+          "summarySource": "desc"
         },
         {
           "sr": 60,
@@ -2642,7 +2692,9 @@
           "title": "3 Eurozone Bank Stocks Retail Investors Are Watching As ECB Policy Shifts",
           "desc": "3 Eurozone Bank Stocks Retail Investors Are Watching As ECB Policy Shifts&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWlpzdTcydDBPSVVUYXJmdzBsZWNaT2tUUmpZRS1iOHFrY1pRUlRFZmQ5RFdYQW50ampCTTRFdzhKUHBieXh2QzEwQXpyWXI0ZHNncTZEMVROdG5mWWo3TjRoMmhlblBXcldScnVOOWRvSGFQU3FydkYtUUhIWkZGNGxvcGJVQXpJMjdTc1NERkdXTXBxd0FKWFR3?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This item is not a regulatory or financial rulemaking document; it is a Yahoo Finance article titled **“3 Eurozone Bank Stocks Retail Investors Are Watching As ECB Policy Shifts.”** The only substantive content provided is the headline itself, which indicates the article discusses **three eurozone bank stocks** that retail investors are monitoring in light of **European Central Bank (ECB) policy changes**. No regulatory requirements, compliance obligations, deadlines, thresholds, or mandated procedures are included in the provided text.\n\nBecause the body of the article is not included, there is **no basis to identify any specific banks, policy actions, effective dates, rate changes, or compliance impacts**. For a corporate compliance team, the correct takeaway from the supplied content is simply that this is **market commentary/investor news**, not a document imposing new legal or regulatory duties.",
+          "summarySource": "desc"
         },
         {
           "sr": 61,
@@ -2652,7 +2704,9 @@
           "title": "Ripple Price Prediction: $0.93 Becomes Key Support on Turkish Bank News",
           "desc": "Ripple Price Prediction: $0.93 Becomes Key Support on Turkish Bank News&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLXVJNVN6TU1qV2liUVFaQld5RlcxUlMtZzVoRHpBM2FXN20yNGFhTUEzUFhoRXJqSFo2TkFla3pwRHJ2WC0zdXJSYnJTMkN3NUozQXpuRXcwcGEwVXRrTElyM2FEYlBhMmN1WlBLbGNEV00zcjhyZURCQnoyb09pOUFUVjNZYWtNT0dlSWZ4QlJJUGI2NzlMXw?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document is not a regulatory or financial rulemaking notice; it is a Yahoo Finance news/article headline about market commentary on Ripple (XRP). Its substantive point is that a reported development involving Turkish banks is being discussed as a market catalyst, and that the $0.93 price level is being treated as an important support zone for Ripple. No formal compliance obligations, deadlines, effective dates, filing requirements, or legal/regulatory changes are stated in the provided content.\n\nFor a corporate compliance team, the only relevant takeaway is that this is market-news content, not a binding requirement. There are no affected entities identified in the text beyond the general reference to Ripple/XRP market participants, and no thresholds, procedural changes, or mandated actions are described.",
+          "summarySource": "desc"
         },
         {
           "sr": 62,
@@ -2662,7 +2716,9 @@
           "title": "Bank of England issues economic warning – what it means for mortgages, savings and bills - Yahoo Finance UK",
           "desc": "Bank of England issues economic warning – what it means for mortgages, savings and bills&nbsp;&nbsp;Yahoo Finance UK",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMF95NTN1Zm1wVzl2d0xaVkp3aTlzYUg3VFhmWXJmUFhnMWJTY244VlZXaGJWTmdlZ2xWTV9oVTlfWHRnT0ozcGZOWndPeHZnNkJMSWtaQ2R6a3RwaEhCbnNJYm5lS0pRV0NJejZmaGs2bnpZaDhaMTZndWh6NlhpRnh6MUJmX1M0SXlmUlpB?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The provided document content appears to be only a headline and source line, not the underlying article or any regulatory text. It states: “Bank of England issues economic warning – what it means for mortgages, savings and bills” from Yahoo Finance UK, but it does not include the substance of the warning, any policy change, effective date, numerical thresholds, rates, or specific compliance requirements. As a result, there is no actual regulatory or financial content in the supplied text that a compliance team could rely on or summarize in detail.\n\nFrom a compliance perspective, this means no actionable obligations can be identified from the document as provided. If you share the full article text or the underlying Bank of England statement, I can produce a complete compliance-focused summary covering what changed, who is affected, key dates, and any operational implications.",
+          "summarySource": "desc"
         },
         {
           "sr": 63,
@@ -2672,7 +2728,9 @@
           "title": "Lenders may pass on Labour’s bank tax hike to customers, cautions Andrew Bailey - Yahoo Finance UK",
           "desc": "Lenders may pass on Labour’s bank tax hike to customers, cautions Andrew Bailey&nbsp;&nbsp;Yahoo Finance UK",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUVRBRE9CMl9PSENsbEVkR2Zlc1RGOWw5U2JhZmlpVV9OdWJFOHAzdHFzRkVUX3hScEFzYnVmdXEwV0xGM2RqYWF1c1B1ekZzNFdQclZKUmYtZGZMSUpCSW8zTzZRNVA1RURNbWRFMkc3UC1jRVM2b0lsakh1a3BYcHc4OA?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The provided “document” contains only a headline and no substantive article text, so there are no concrete regulatory requirements, numerical thresholds, effective dates, or compliance obligations to summarize. The headline indicates that Andrew Bailey cautioned that lenders may pass Labour’s proposed bank tax hike on to customers, which suggests a potential economic or policy impact on lending pricing or fees, but the underlying document does not state what the tax change is, who would be affected, when it would take effect, or whether any compliance action is required. For a compliance team, this means there is currently no actionable legal or regulatory instruction in the supplied content itself; any assessment would require the full article or the underlying tax proposal details.",
+          "summarySource": "desc"
         },
         {
           "sr": 64,
@@ -2682,7 +2740,9 @@
           "title": "Bank investors search for what will drive profits in 2027 as year-end results loom - Yahoo! Finance Canada",
           "desc": "Bank investors search for what will drive profits in 2027 as year-end results loom&nbsp;&nbsp;Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXp6emFIRWlSenpOV3pqTjRnZERpS2lpU2plLV9NWjVjWW0wbGU0Qml2NkpocE1qWlpheVJQU3dnTFN0bGJ2UzhJSTZtNmdGRlNlRnMwMVp4ZXVmUW9pVXFrczY0SE1ULVZHZllIVTJ1NlFuYUNiMWE5Ums5eTBCdVF0bEI0WElILWZYYw?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is not a regulatory or financial disclosure in the usual compliance sense; it is a Yahoo! Finance Canada news headline about bank investors looking ahead to what will drive profits in 2027 as year-end results approach. The provided content does not include any substantive article text, regulatory requirements, policy changes, deadlines, thresholds, or compliance obligations. Based on the material supplied, there is nothing for a corporate compliance team to implement, monitor, or file. If you can provide the full article text or a regulatory filing, I can produce a substantive compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 65,
@@ -2704,7 +2764,9 @@
           "title": "Suruga Bank (TSE:8358) Stock Looks Fairly Valued As Equity Returns Stay Modest",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdkFzdkZDZHZJSmZlbGVCRXg0WUlZWHoteTZBR0dsbGpjWE9JdWM3LXE2Rng5ZWpDcVplX2VUM1Z0VnF2elVNaDNIQVc4ZTdYTHpGQ2FSNDRUSmQ1TTliYVBVSDNEeUItY3V3ci1yY1U2VDZDU1VfcnQtSVBRVjY3RlRnLVlIaVFLbkVVWGxIOVVEb3lCX0E?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document does **not** contain a regulatory filing or compliance requirement. It is a **market commentary/headline** about Suruga Bank (TSE:8358) stating that the stock “looks fairly valued” because equity returns remain modest. The visible content is largely website code and tracking/script text, with **no substantive financial disclosure, rule change, enforcement action, filing obligation, deadline, or required procedure** for a corporate compliance team.\n\nFor compliance purposes, there is **nothing to implement or monitor** from this text alone. There are **no affected entities beyond the general reference to Suruga Bank**, and **no thresholds, rates, dates, reporting requirements, or control changes** are stated in the material provided.",
+          "summarySource": "desc"
         },
         {
           "sr": 67,
@@ -2714,7 +2776,9 @@
           "title": "Dad Will Keep Mom’s $410,000 Nursing Home Fund at One Bank in His Name Alone. When the Bank Fails, FDIC Insurance Will Cover $250,000 of It",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDQ2WnRXNUNvcEJVRUhlSzBBNkpuamxzUnVNckQ5NE91UVpGNXpzMjl2Zkp4cE11RmdId2sxcWx4TmpnbXlHQ0gzLS1vSGNMbkNqeDd0N2tGUVV5NjdPa1JHOUF0d2tiTUFsQ0V2VFloNWhnTllXYkdZTFBTNmhueVZNd2hNaTgy?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided “document” does not contain any actual regulatory or financial content to summarize. It appears to be webpage/script code and tracking snippets (for example, JavaScript such as `window.wiz_progress`, `initAft()`, and image-fold detection logic), rather than a policy, rule, filing, consent order, or financial disclosure with substantive requirements.\n\nBecause there is no operative text in the content, there are no compliance obligations, effective dates, deadlines, affected entities, thresholds, rates, or procedural requirements to extract. The title suggests a story about FDIC insurance coverage for a $410,000 nursing home fund held at one bank in a father’s name, with $250,000 covered if the bank fails, but that information is not supported by the document body you provided. If you want, paste the actual regulatory or financial text and I can produce a complete compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 68,
@@ -2724,7 +2788,9 @@
           "title": "Bank of Japan maps stablecoin links to central bank money",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUNSYlNPV19pMUcxQWpva0lpNmNlYW56cmdEMWlkNThkWURRaFNHNFlubGN6VF91NnI3Rm1MU2tMaXhSZjJWajVESEowX2RtQy1LWVVnaGVDNGtudlVtWVAyUkVYMGsyX05ybHFtUmpwMThfcHYzVUNVdHRkYS1oaGxRNzV3Ml9WdDlXZzYxTFhnSEtEcHloREV6WFdxZw?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided content does not include the underlying article or regulatory text itself; it only contains webpage/JavaScript loader code and the title “Bank of Japan maps stablecoin links to central bank money.” Because the substantive document text is missing, there are no actual rule changes, requirements, effective dates, thresholds, affected entities, or compliance obligations to summarize from the body.\n\nFor a compliance briefing, the only reliable information available is that the topic appears to concern how Bank of Japan policy or analysis relates stablecoins to central bank money, which may indicate a supervisory, policy, or market-structure discussion involving payment instruments and their connection to central bank liabilities. However, without the article text, it is not possible to state whether this is merely an explanatory report, a proposed framework, or a binding requirement, nor to identify any deadlines or operational changes.\n\nIf you can provide the full article text or the actual regulatory document, I can produce a complete compliance summary covering the precise obligations, impacted entities, dates, and any numerical thresholds or exceptions.",
+          "summarySource": "desc"
         },
         {
           "sr": 69,
@@ -2734,7 +2800,9 @@
           "title": "Peter Schiff Warns Housing Crash Could Trigger Banking Crisis Worse Than 2008: ‘Prices Will Fall Through the Floor’",
           "desc": "Peter Schiff Warns Housing Crash Could Trigger Banking Crisis Worse Than 2008: ‘Prices Will Fall Through the Floor’&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVlLRzVZb1BqbmI2OXVISVpwak00R0NsMHduSEMtb0tOWXdXOHlmd1JRREVBUHhNVWtWWmFyQUZmcS1pVmt2aElhV0RhN2pXMV9hZjYyRWplWExqZEVxN0daYll5RVdGUHZwTEJZejR2bFVpR21GRkl0aTd1d1Y2X0R3ZjgzUXBMdWNxek9TYVF3eDkyOG4zVlVR?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is not a regulatory or financial filing; it is a news headline/article title from Yahoo Finance about Peter Schiff’s opinion that a housing crash could trigger a banking crisis worse than 2008. It does not contain any actual rulemaking, legal requirements, deadlines, thresholds, reporting obligations, or compliance procedures. The only substantive point conveyed is a forecast that housing prices could “fall through the floor” and that such a decline could stress the banking system, but this is presented as commentary rather than a required action or official guidance. For a corporate compliance team, there are no identifiable new obligations, affected entities, or effective dates in the provided content.",
+          "summarySource": "desc"
         },
         {
           "sr": 70,
@@ -2744,7 +2812,9 @@
           "title": "Hachijuni Nagano Bank (TSE:8359) Stock Looks Above Fair Value Despite Its Huge Five Year Run",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORFVWOUt5UzdHaVEyUnUtTWUzZmN5TU4wc1VYb2ZwV25EVHVPYTZ1akFpWjBYUncyWFZmODJtaHJhSkJXTVBjQk1fMC1yNllLcE5aUWZRaVR1d0szc2c5dzZTVkNWNDI5cHIxV2xILXp3ZWpUTF9PMk00TzAxenEzd3dmWktlV0xhSUQwZ0NLcWp4cVJiWGUzZFo4Zw?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided content does **not** contain a regulatory, legal, or compliance document. Instead, it appears to be mostly **webpage JavaScript/analytics code** from a page titled **“Hachijuni Nagano Bank (TSE:8359) Stock Looks Above Fair Value Despite Its Huge Five Year Run.”** There are **no actual regulatory requirements, filing instructions, deadlines, thresholds, obligations, or entity-specific compliance changes** described in the text you supplied.\n\nFrom a compliance perspective, the only substantive information visible is the **title of what appears to be an investment/article page** concerning **Hachijuni Nagano Bank (Tokyo Stock Exchange ticker 8359)** and its stock valuation. The remainder is script for image loading/visibility tracking and page performance functions, including calls such as `wiz_progress`, `wiz_tick`, `initAft()`, and `stopScanForCss`, which are **technical webpage operations**, not compliance obligations.\n\nBecause the content does not include any regulatory notice, financial rule update, or policy requirement, there is **nothing to summarize in terms of effective dates, required actions, impacted entities, reporting thresholds, or procedural changes**. If you intended to provide a different document, please resend the regulatory/financial text and I can produce a full compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 71,
@@ -2754,7 +2824,9 @@
           "title": "Bank Of Canada Maintains 2% Inflation Target - Yahoo! Finance Canada",
           "desc": "Bank Of Canada Maintains 2% Inflation Target&nbsp;&nbsp;Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWENzZmxXODlucm5FODFta3RKQ1VWUFdTZXRCNHdsUGsyTDV5bEdLVWJMVGhIR0djb0Exa2N3dHp6a3F6ekNoQ0ZrM0J6QkpPbEVUUjhkRkRwcUFwc1hsUHNyb0pVaUU0N1FzWlBOMDZscXRfcGE2VHVQdEJCSmM0VVNSUDJaTkU4RVE?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document states that the Bank of Canada is maintaining its 2% inflation target. No further details are provided in the text about any change to policy, implementation timetable, affected entities, reporting requirements, thresholds beyond the 2% target, or any new compliance obligations. For a corporate compliance team, the practical takeaway from the document as provided is simply that Canada’s central bank has reaffirmed its existing inflation objective rather than announcing a new target or procedural requirement.",
+          "summarySource": "desc"
         }
       ],
       "ts": 1795939535821,
