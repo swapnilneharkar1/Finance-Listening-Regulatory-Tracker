@@ -66,11 +66,25 @@ jobs:
             echo "data/full-content does NOT exist after scraper run"
           fi
           git status
-          git diff --staged --quiet || git commit -m "Update regulatory data ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
-          # other workflows / the VM may have pushed during this run: rebase and retry
-          for i in 1 2 3; do
-            git pull --rebase --autostash && git push && exit 0
-            echo "Push failed, retrying in 10s..."; sleep 10
+          git diff --staged --quiet && { echo "No changes."; exit 0; }
+          MSG="Update regulatory data ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+          git commit -m "$MSG"
+          # The VM (AI summaries) and other workflows also push to main. Never rebase the big JSON
+          # (that is what conflicted): if GitHub moved on, take its latest commit, put this run's
+          # scraped files on top, copy in any summaries added meanwhile, and push again.
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "GitHub changed during this run - merging and retrying ($i/5)..."
+            git fetch origin main
+            git reset --mixed origin/main          # files on disk stay as this run produced them
+            git show origin/main:data/regulatory_data.json > /tmp/theirs.json || echo '{}' > /tmp/theirs.json
+            node scraper/merge-summaries.js data/regulatory_data.json /tmp/theirs.json
+            git add data/regulatory_data.json
+            [ -d data/debug ] && git add data/debug
+            [ -d data/full-content ] && git add data/full-content
+            git diff --staged --quiet && { echo "Nothing left to push."; exit 0; }
+            git commit -m "$MSG"
+            sleep $((i * 5))
           done
           exit 1
       - name: Purge jsDelivr CDN cache
