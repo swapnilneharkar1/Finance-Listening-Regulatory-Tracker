@@ -2440,7 +2440,9 @@
           "title": "What Is IBM (IBM) Proving With A Major Bank’s Quantum Utility Milestone?",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV3M3TVlHVExrTE51S1ZVcm1CbjR5OHlodnB4aVFwem1JUXA0Y2tVZ1ZMeVlUbVIyZ25fa0JnVjhtUHlRNUQwbHNJTExyUFRKd3pIZUdQQUtLV3ZxYklvcS1wZ0RPcURCdU96Vlk5Yk1jTjhMR3pkR1pOeThMYnRUbi1sWEVQLUZCN1FUb1B2UW9IYkxn?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The provided “document” does not contain any regulatory or financial content to summarize. It appears to be webpage scripting/telemetry code (JavaScript for image loading, visibility tracking, and performance hooks such as `wiz_progress`, `wiz_tick`, `initAft`, and `stopScanForCss`) embedded under a title about IBM and a bank’s quantum utility milestone, but there are no actual statements about laws, rules, filings, deadlines, thresholds, reporting obligations, entities covered, or compliance requirements.\n\nFor a compliance team, the key takeaway is that there is **no substantive regulatory obligation or financial requirement stated in the content provided**. No effective dates, no deadlines, no numeric thresholds, no required procedures, and no affected regulated entities are described in the text you supplied. If you intended to summarize the underlying article rather than the page code, please provide the article text and I can produce a full compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 7,
@@ -2582,7 +2584,9 @@
           "title": "Canadian Imperial Bank of Commerce (CM) Q4 2026 Earnings Call Highlights: Record $10 Billion ...",
           "desc": "Canadian Imperial Bank of Commerce (CM) Q4 2026 Earnings Call Highlights: Record $10 Billion ...&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWWpnVjExa3MyYUN6YUFONnpiOGNmVTBmV1Q4c04taGk4N3FiZFhySy1DVlRhTkVKWFNobnprWVRucXBzUTlMWHpXd2VINjJyM0VhcEtRQzFVODFDQVBCZlNHQzdsT0pKXzVLcUREY1J1VXhzalEyMVlubDJ3OV9BNEpYTG9KbldhTDA2UzJ0aHY0N003cmI0aGY2ZG8yODlF?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document provided is not a regulatory filing or policy text; it is a Yahoo Finance earnings-call headline for Canadian Imperial Bank of Commerce (CM) describing Q4 2026 results, with the visible title indicating a “Record $10 Billion ...” performance figure. Because no underlying article text, filing language, or disclosure details are included, there are no specific compliance obligations, deadlines, thresholds, or procedural requirements to summarize from the content shown.  \n\nFor a corporate compliance team, the only substantive takeaway available from the provided material is that the item appears to concern CM’s fourth-quarter 2026 earnings and an apparent record financial metric, but the actual metric, context, and any related disclosures are not visible in the supplied text. If you want a true compliance-oriented summary, I would need the full article, transcript, or filing text rather than the headline alone.",
+          "summarySource": "desc"
         },
         {
           "sr": 19,
@@ -2592,7 +2596,9 @@
           "title": "Warren Buffett’s Daughter Asked Him for a $41,000 Loan to Fix Her Kitchen. He Sent Her to the Bank, and Now She Helps Decide Where His $157 Billion Goes",
           "desc": "Warren Buffett’s Daughter Asked Him for a $41,000 Loan to Fix Her Kitchen. He Sent Her to the Bank, and Now She Helps Decide Where His $157 Billion Goes&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkhZTFZBbEZrQ2JGX2NCMUxYbE0xSkoxRXg3UUlzSjBkSGN3Wk5iRlpTcTVBYTdPOVpVd1ZjRlZJX05udEhiM0tFM2x5c3RrZ1E4UkFKQ2NnTWFiWWZVRlNCaXM5UUxYZXUzTjlaVUdydWdRTnhLei1wU1o2bVVQaG41MHpMeGI2eUozbl9aQnRKU0EyQk9lSFdvZFRRbWM?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is not a regulatory or financial document with compliance requirements; it is a news/article headline about Warren Buffett and his daughter. The only substantive facts conveyed are that his daughter once asked him for a $41,000 loan to remodel her kitchen, he directed her to seek financing from a bank instead of lending the money himself, and she later became involved in helping decide how Buffett’s roughly $157 billion fortune is allocated. No rules, deadlines, thresholds, reporting duties, affected entities, or compliance obligations are stated in the provided text.",
+          "summarySource": "desc"
         },
         {
           "sr": 20,
@@ -2806,7 +2812,9 @@
           "title": "Bank of Nova Scotia: Fiscal Q4 Earnings Snapshot",
           "desc": "Bank of Nova Scotia: Fiscal Q4 Earnings Snapshot&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1RfUnpoT29oTWhNZGlPU3VQWGpjTWpMNEFVN2w3UEJ6Y1RZRVBWTW4zOXBVdUp4TGhCd2VxakNoZkxXVFVTdzRKMEdja3NYOEoyRnV5QXdyeTNRbV9ybWY4QnQzaGRpQkdsbkVDYW1CcW1XRXgtYVRCbHZiUl96VTNoT2NfbktwZXJkN0EyQlczbzJGYkE?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is not a regulatory requirement or policy change; it is a financial headline indicating that Yahoo Finance published a “Fiscal Q4 Earnings Snapshot” for Bank of Nova Scotia. Based on the provided content, no compliance obligations, deadlines, thresholds, procedural changes, or required actions are stated.\n\nFor a corporate compliance team, the only material takeaway is that this appears to be an earnings-related market disclosure or news item about Bank of Nova Scotia’s fiscal fourth-quarter performance. However, the actual earnings figures, guidance, filing references, or any regulatory implications are not included in the text provided, so there is nothing substantive here to summarize as a compliance requirement.",
+          "summarySource": "desc"
         },
         {
           "sr": 38,
@@ -2888,7 +2896,9 @@
           "title": "16 best new bank account promotions and bonuses for December 2026: Earn up to $3,000",
           "desc": "16 best new bank account promotions and bonuses for December 2026: Earn up to $3,000&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR3BMd09Ja29oeEJSWk9tc3piYjZ4QmtNWnplRlZma1VIMG1FdmVyZjB2ZVFhdS1IeldwckdzUUVoT1B3MGYyUFZnUlI2WklXY3BBZkpacVdOU3FqREdQSmNxVElaS2RncWFNVmZiWlFzeG90RmM3UC1nbXdpajQwUmN3Nl95Sjloa1lwcmtNU3MzNTJUdlI5Y2pNM243UGM?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document provided does not contain any regulatory or financial policy text to summarize; it consists only of a headline from Yahoo Finance: “16 best new bank account promotions and bonuses for December 2026: Earn up to $3,000.” No specific banks, account types, eligibility criteria, bonus requirements, deadlines, interest rates, fees, or compliance obligations are included in the content you supplied.\n\nBecause the underlying article text is missing, there is nothing substantive to extract about required actions, affected entities, or effective dates. If you can provide the full article or the promotional terms and conditions, I can summarize the actual requirements and compliance-relevant details for your team.",
+          "summarySource": "desc"
         },
         {
           "sr": 45,
@@ -2910,7 +2920,9 @@
           "title": "Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFM1eThMTXZoTHZFdWcyZnVyTkhLQnBtcFM5UmNQeVA2Mk1KVTQtd09TeHF5cXQ5Mmp5aHVaanR1Zkc0M2MtZHBmWF9rUHBGUnlSVHBOQVBXX1JQSERuSnpBVlIwQ1RMbHdMcXlNQmpaWXdEWXpxOXJwTkRudzQ1bndjTHFiUXVJRnJSbFpkQkh0a2tGR0tUZEVlNkxoTTRZQzhRNw?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This “document” does not contain any substantive regulatory, legal, or financial requirements to summarize. The visible content is mostly webpage JavaScript/analytics code and page-instrumentation calls (for example, functions related to image loading and performance tracking), rather than an actual notice, rule, filing, or compliance directive.\n\nFor a corporate compliance team, the practical takeaway is that there are no identifiable obligations, effective dates, deadlines, thresholds, rates, affected entities, or required procedures contained in the provided text. The title references “Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound,” but the body supplied does not include the article text or any actionable regulatory content tied to that headline.\n\nIf you intended to provide a financial news article or regulatory release, please resend the actual content, and I can produce a full compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 47,
@@ -2956,7 +2968,9 @@
           "title": "Fed interest rate outlook set to test US stocks' fragile rebound",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXkwTzhNWFJHTk0yYzdfbGxndHFoUVlrQkFhZVlzRXQzcTFINVp4c19DM1VtRVNzOFFOYUktbmN6Rk1Ea0trM3N1eWZqNTRsN2kxcmNkdko1R2E4V1RKRVFfTzJZbTEtc1VNdktfMkx6amUxUGRTTm4yQmZsTEtMWjlwcWJPakoydG1yWklubUNCamoyemFLeGlB?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document does **not** contain a regulatory or financial rule, filing, or compliance directive. It is only an article title — **“Fed interest rate outlook set to test US stocks' fragile rebound”** — followed by webpage scripting/code, with no substantive policy text, no agency action, no required compliance steps, and no deadlines, thresholds, or affected entities described.\n\nFor a corporate compliance team, the only material takeaway is that this appears to be a **market commentary/news page** about expectations for U.S. interest rates and stock-market reaction, not a source of binding obligations. There are **no changes being implemented**, **no effective dates**, **no numeric requirements or rates stated in the provided content**, and **no procedures, reporting duties, or enforcement obligations** for any company to follow.\n\nIf you intended to provide the actual article text or a regulatory document, send that content and I can produce a full compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 51,
@@ -3122,7 +3136,9 @@
           "title": "Do you need a back-up bank account? Why millions of people already have one - Yahoo Finance New Zealand",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWtCc3Q3Zll5Mm01UHFnWjYzd2p1anZkZG8zb2FPZlJydlAwbmNnRWM1ZHNwcVdUT0pGY1lod0s3Y2xYNE1zeDlrLUNjX2xUNGMyYnJDMnBYSFVMU1Z3czNzT1VTQnBsSEJjZEhXZXFuczAySEY3QVVWX0thUldSZWpPWmJMQQ?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided “document” does not contain a regulatory or financial requirement to summarize. It is just webpage/JavaScript boilerplate from a Yahoo Finance New Zealand page load sequence (e.g., `window.wiz_progress`, image-loading/AFT tracking, and related script calls), not substantive article text, legal language, policy guidance, or financial disclosure content.\n\nBecause there is no actual article body or regulatory filing text included, there are no changes, obligations, thresholds, deadlines, affected entities, or compliance procedures to extract. From a compliance perspective, this content is not actionable; it appears to be browser-rendering code and performance instrumentation rather than the underlying news/article that the title references.\n\nIf you want, paste the actual article text or filing content and I can produce a detailed compliance-focused summary with all material dates, amounts, requirements, and impacted parties.",
+          "summarySource": "desc"
         },
         {
           "sr": 65,
@@ -22046,7 +22062,9 @@
           "title": "Revised Norms for appointment of an independent third-party reviewer/ certifier for green debt security",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260310-1",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to announce **revised norms for appointing an independent third-party reviewer or certifier for green debt securities**, but no substantive text was provided beyond the title. Based on the title alone, the likely compliance implication is that issuers, arrangers, or other parties involved in **green debt security issuance** may now be subject to updated requirements governing **who can serve as an external reviewer/certifier, how they are appointed, and what independence criteria they must meet**. A corporate compliance team should treat this as a signal to check for changes to any existing policies on **green bond/green debt verification, external assurance providers, and disclosures tied to environmental financing claims**.\n\nBecause the underlying document text is missing, I cannot identify the actual revised standards, affected entities, effective date, deadlines, thresholds, or procedural steps. No specific numbers, fees, registration requirements, renewal periods, or reporting obligations are stated in the material provided. For compliance purposes, the document should be reviewed in full before relying on or changing any current appointment process for reviewers or certifiers of green debt securities.\n\nThis is therefore only a **general summary based on the title**, not a complete regulatory interpretation.",
+          "summarySource": "title"
         },
         {
           "sr": 2,
@@ -22056,7 +22074,9 @@
           "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260306-25",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general update, based on the title only, regarding the rollout of a single filing system enabled through API-based integration between stock exchanges. Because no body text was provided, there are no stated rule changes, deadlines, thresholds, procedural steps, or affected entities that can be confirmed from the document itself.\n\nAt a high level, the title suggests that the filing process for listed companies, market participants, or other exchange-bound filers may be moving toward a centralized or harmonized mechanism in which data submitted to one exchange can be transmitted electronically via API to other connected exchanges. For a compliance team, the practical implication would be to monitor whether this integration changes how and where regulatory filings, corporate announcements, disclosures, or periodic submissions must be made, and whether existing exchange-specific filing workflows, authorization controls, and validation checks need to be updated.\n\nBecause the underlying text is absent, no compliance deadline, effective date, technical specification, reporting obligation, or exemption can be reliably summarized. A corporate compliance officer should treat this as a placeholder summary only and review the actual circular, notice, or implementation guidance before making any process changes.",
+          "summarySource": "title"
         },
         {
           "sr": 3,
@@ -22066,7 +22086,9 @@
           "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260220-44",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general update, based on the title only, on the implementation of a single filing system through API-based integration between stock exchanges. In substance, it indicates a move toward a consolidated filing process in which market participants would submit required information once through an application programming interface (API), and that filing would then be integrated across participating exchanges rather than being separately duplicated.\n\nBecause no body text is provided, there are no specific rule changes, deadlines, numeric thresholds, technical specifications, or compliance obligations that can be confirmed from the document itself. A corporate compliance team should therefore treat this as a high-level notice of an interoperability or process-improvement initiative affecting exchange-level reporting or filing workflows, and should expect that later guidance may specify which listed entities, intermediaries, or filing categories will be covered, along with implementation dates and technical requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 4,
@@ -22076,7 +22098,9 @@
           "title": "Master Circular for compliance with the provisions of the SEBI (LODR) Regulations, 2015 by listed entities",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260203-14",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a **general master circular** issued for compliance with the **SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (LODR)** by **listed entities**. Based on the title alone and with no document text provided, the circular likely serves as a consolidated compliance reference for issuers whose securities are listed and therefore subject to SEBI’s ongoing disclosure, governance, and reporting requirements under the LODR framework.\n\nBecause the actual circular content is not provided, I cannot identify any **specific amendments, new obligations, deadlines, thresholds, rates, procedures, or effective dates** that were introduced or changed in this particular document. A compliance team should treat this as a signal that the document is intended to guide adherence to the SEBI LODR regime generally, but the exact compliance actions depend on the circular’s operative text, which is missing here.\n\nIn practical terms, if your organization is a listed entity, the document would be relevant to your continuing obligations under the LODR Regulations, but no document-specific requirements can be confirmed from the title alone. If you share the body of the circular, I can produce a full compliance-focused summary with the exact obligations, timelines, and impacted entities.",
+          "summarySource": "title"
         },
         {
           "sr": 5,
@@ -22086,7 +22110,9 @@
           "title": "SEBI (Issue and Listing of Non-Convertible Securities)(Amendment) Regulations, 2026",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260203-13",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **SEBI (Issue and Listing of Non-Convertible Securities)(Amendment) Regulations, 2026**, but **no text or amendment provisions were provided**, so only a very limited, title-based summary is possible. Based on the title alone, it appears to be an amendment to the existing SEBI framework governing the **issuance and listing of non-convertible securities** in India, which would typically cover instruments such as non-convertible debentures and similar debt or structured securities listed on recognized exchanges. Because the actual regulatory text is missing, I cannot identify **what specific rule changes were made, which thresholds, filing requirements, disclosure obligations, timelines, or compliance procedures were altered, or which classes of issuers/intermediaries are newly affected**. There are also **no effective dates, transition periods, deadlines, or numerical thresholds** available in the provided content.\n\nFor a corporate compliance team, the only reliable conclusion is that this is a **regulatory amendment under SEBI’s non-convertible securities listing regime**, so any business involved in **issuing, listing, structuring, advising on, or otherwise servicing non-convertible securities in India** should treat it as potentially relevant and review the actual published amendment text before taking action. Since the substance is absent, this should be treated as a **placeholder/general summary only**, not as a basis for compliance decisions.",
+          "summarySource": "title"
         },
         {
           "sr": 6,
@@ -22096,7 +22122,9 @@
           "title": "SEBI (Listing Obligations and Disclosure Requirements) (Amendment) Regulations, 2026",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260203-12",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be the **SEBI (Listing Obligations and Disclosure Requirements) (Amendment) Regulations, 2026**, but **no substantive text was provided**, so only a **general, title-based summary** is possible. Based on the title alone, it would be an amendment to SEBI’s **Listing Obligations and Disclosure Requirements (LODR)** framework, which governs compliance obligations for **listed entities** in India, including their ongoing disclosure, corporate governance, and reporting duties to stock exchanges and other stakeholders.\n\nBecause the actual amendment text is missing, I cannot identify **what specific provisions changed**, **which entities or activities are newly covered**, **whether any thresholds, timelines, filing requirements, or governance standards were modified**, or **what effective date(s) or transition period(s) apply**. A compliance team should therefore treat this as a placeholder notice only and review the final published amendment text, SEBI circular, or notification to determine the precise obligations, implementation dates, and any new disclosure or procedural requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 7,
@@ -22106,7 +22134,9 @@
           "title": "Ease of Doing Investment -Special Window for Transfer and Dematerialisation of Physical Securities",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260202-37",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general policy initiative titled **“Ease of Doing Investment - Special Window for Transfer and Dematerialisation of Physical Securities.”** Based on the title alone, it indicates a special mechanism or temporary/windowed process intended to simplify the **transfer and dematerialisation of physical securities**—that is, converting paper-form securities into electronic/demat form and facilitating transfers associated with such holdings. The title suggests the measure is aimed at easing investment-related procedures, likely by providing a dedicated route for handling legacy physical securities that may otherwise face administrative or procedural hurdles.\n\nBecause no document text was provided, **no specific operative requirements, deadlines, thresholds, forms, procedural steps, or affected dates can be confirmed** from the source content. A compliance team should therefore treat this as a **general summary only** and not infer any mandatory obligations beyond the likely subject matter: entities that maintain, process, or service physical securities transfers or dematerialisation requests may be affected, but the exact scope, compliance steps, and implementation timeline cannot be determined without the underlying circular, notice, or regulatory text.",
+          "summarySource": "title"
         },
         {
           "sr": 8,
@@ -22116,7 +22146,9 @@
           "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260102-23",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a general update, but no body text was provided beyond the title, so the summary can only be based on the document heading. The document concerns an update to the “single filing system” implemented through API-based integration between stock exchanges, which suggests a move toward centralized or harmonized submission of information across exchanges via application programming interfaces rather than separate filings to each exchange.\n\nBecause no substantive text is available, I cannot confirm the exact scope of the change, the entities affected, implementation timeline, technical specifications, thresholds, or any new compliance procedures. A compliance team should treat this as a notice that exchange-to-exchange filing infrastructure may be changing and should review any accompanying circular, implementation guide, or API specifications to determine whether listed entities, brokers, intermediaries, or other market participants must alter reporting workflows, data feeds, authentication methods, or deadlines.\n\nNo effective date, deadline, penalty, or quantitative requirement is stated in the provided content.",
+          "summarySource": "title"
         },
         {
           "sr": 9,
@@ -22126,7 +22158,9 @@
           "title": "Modification in the conditions specified for reduction in denomination of debt securities",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251222-26",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general notice or rule change concerning the conditions under which the denomination of debt securities may be reduced. Based on the title alone, the substantive change is that the existing requirements for lowering the face value or denomination of certain debt instruments have been modified, which may affect issuers, trustees, listing venues, intermediaries, and compliance teams responsible for debt program documentation and issuance procedures.\n\nBecause no text of the document was provided, the exact conditions, thresholds, procedural steps, approval requirements, or any effective date cannot be confirmed. A compliance team should treat this as a potential change to issuance or restructuring controls and review whether any internal policies, offering documents, listing/clearing arrangements, or investor notice processes rely on denomination reduction rules. If the change applies to outstanding or future debt securities, the relevant teams should verify whether amendments, consents, regulatory filings, or updated transaction terms are required before implementing any denomination reduction.",
+          "summarySource": "title"
         },
         {
           "sr": 10,
@@ -22136,7 +22170,9 @@
           "title": "Mandating periodic disclosure requirements- Securitised Debt  Instruments (SDIs).",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251222-25",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a **general topic/title only summary**, because no document text was provided. Based on the title, **“Mandating periodic disclosure requirements – Securitised Debt Instruments (SDIs),”** the document likely concerns a regulatory requirement for issuers, trustees, or other responsible parties involved in **securitised debt instruments** to provide **ongoing periodic disclosures** rather than only initial offering information. For a compliance team, the key implication is that there may be a new or reinforced obligation to prepare and submit recurring reports or disclosures on a scheduled basis, covering the performance, status, or risk characteristics of the SDI program or underlying assets.  \n\nBecause the actual text is missing, I cannot confirm the **specific entities covered, exact reporting frequency, filing deadlines, content fields, thresholds, effective date, or penalties**. If this is a live regulatory item, compliance should treat it as a potential requirement affecting SDI issuers and related intermediaries and should verify whether there are mandated periodic reporting formats, investor-facing disclosure obligations, and any regulator filing deadlines in the full document.",
+          "summarySource": "title"
         },
         {
           "sr": 11,
@@ -22146,7 +22182,9 @@
           "title": "Reclassification of Real Estate Investment Trusts (REITs) as equity related instruments for facilitating enhanced participation by Mutual Funds and Specialized Investment Funds (SIFs).",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251218-23",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a policy or regulatory reclassification that treats Real Estate Investment Trusts (REITs) as “equity related instruments” for the purpose of allowing greater participation by Mutual Funds and Specialized Investment Funds (SIFs). Based on the title alone, the practical effect is likely to be that REITs are no longer treated as a separate or more restricted investment category in this context, and instead are brought within the equity-related bucket for portfolio allocation, investment eligibility, or exposure-limit calculations.\n\nFor a compliance team, the main takeaway is that investment policies, fund constitutions, internal eligibility screens, and regulatory limit-monitoring logic may need to be updated so REIT holdings are counted and managed under the rules applicable to equity related instruments rather than under any prior non-equity classification. The change is specifically aimed at facilitating enhanced participation by Mutual Funds and SIFs, so affected entities are likely collective investment vehicles and the managers, trustees, or compliance officers responsible for their asset allocation and regulatory reporting.\n\nNo effective date, transition period, numerical threshold, cap, or filing obligation is provided in the title alone, so those details cannot be confirmed from the supplied text. Because the full document content was not provided, this should be treated as a general summary only, and the underlying regulatory text would need to be reviewed to determine the exact scope, implementation date, and any reporting or operational requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 12,
@@ -22156,7 +22194,9 @@
           "title": "SEBI (Substantial Acquisition of Shares and Takeovers) (Amendment) Regulations, 2025",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251209-53",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is the **SEBI (Substantial Acquisition of Shares and Takeovers) (Amendment) Regulations, 2025**, which indicates that SEBI has issued an amendment to the existing takeover/substantial acquisition framework under the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011. Because **no body text or amendment clauses were provided**, the exact regulatory changes, numerical thresholds, filing deadlines, exemptions, trigger points, procedural updates, and affected classes of transactions cannot be identified from the available content. \n\nFor a corporate compliance team, the only reliable takeaway from the title alone is that this is a **formal amendment to India’s takeover code** and therefore may affect any compliance program covering **open offer triggers, acquisition disclosures, creeping acquisition limits, control-related transactions, and takeover-related reporting obligations** for listed Indian companies and their acquirers/promoters. A compliance review should therefore check the published amendment text or notification to determine whether SEBI changed any **shareholding thresholds, timelines for disclosures/open offers, pricing rules, exemptions, or procedural filing requirements**, and whether any of those changes apply immediately or from a specified effective date. \n\nAt present, this should be treated as a **general summary only**, not a substitute for the actual amendment language.",
+          "summarySource": "title"
         },
         {
           "sr": 13,
@@ -22166,7 +22206,9 @@
           "title": "Modifications to Chapter IV of the Master Circular for Debenture Trustees dated August 13, 2025.",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-66",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a regulatory update titled **“Modifications to Chapter IV of the Master Circular for Debenture Trustees dated August 13, 2025.”** Based on the title alone, it indicates that **Chapter IV of the Master Circular applicable to debenture trustees has been revised or supplemented** as of **August 13, 2025**. Because no substantive text was provided, the exact nature of the modifications, any amended obligations, thresholds, reporting steps, timelines, or enforcement consequences cannot be identified from the source material.\n\nFor a corporate compliance team, the key takeaway is that **entities acting as debenture trustees, issuers using debenture trustee arrangements, and any compliance, legal, or trustee operations teams supporting debt securities programs should treat this as a potentially binding regulatory change** and review the updated Chapter IV text directly to determine whether existing trustee appointment, monitoring, reporting, disclosure, investor protection, or procedural requirements have changed. In the absence of the underlying provisions, **no specific deadlines, effective dates beyond the document date, numerical limits, or new filing/verification procedures can be confirmed**.\n\n**General summary only:** this is a notice of modifications to an existing regulatory chapter governing debenture trustees, dated **August 13, 2025**, and should be checked against current compliance frameworks to identify any affected processes or obligations.",
+          "summarySource": "title"
         },
         {
           "sr": 14,
@@ -22176,7 +22218,9 @@
           "title": "Specification of the terms and conditions for Debenture Trustees for carrying out activities outside the purview of SEBI.",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-65",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a SEBI specification setting out the terms and conditions under which debenture trustees may carry out activities outside SEBI’s regulatory purview. Based on the title alone, the likely compliance significance is that it defines when a debenture trustee can perform non-SEBI-regulated activities, and the conditions or safeguards that must be met to do so without creating conflicts, misuse of confidential information, or regulatory overlap. Because no substantive text was provided, I cannot identify the exact permissions, prohibitions, thresholds, procedural steps, reporting obligations, or effective dates, and I cannot confirm whether the specification applies to all debenture trustees or only certain categories of activities or entities.\n\nFor a compliance team, the safe takeaway from the title is that any debenture trustee considering ancillary or external services should assume those activities may be constrained by SEBI-prescribed conditions and should verify the final instrument before launch. If you provide the actual text, I can produce a detailed compliance summary with the specific conditions, applicability, deadlines, and operational requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 15,
@@ -22186,7 +22230,9 @@
           "title": "Timeline for submission of information by the Issuer to the Debenture Trustee(s)",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-64",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a **procedural timeline notice** governing **when an issuer must submit information to its debenture trustee(s)**, but **no actual body text was provided**, so the summary can only be based on the title and should be treated as **general/non-specific**. At a minimum, it indicates there is a required **submission schedule** for the issuer’s communications or reporting to the debenture trustee(s), which would typically affect any issuer with outstanding debentures administered by a trustee. Because the content is missing, **no effective date, deadline, reporting frequency, document list, threshold, or penalty is stated**, and there is **no way to confirm what specific information must be submitted or whether any new obligation was introduced or amended**. For compliance purposes, the key takeaway is simply that the issuer should expect a formal timetable for trustee submissions and should verify the underlying filing calendar or governing trust/debenture documentation before relying on this title alone.",
+          "summarySource": "title"
         },
         {
           "sr": 16,
@@ -22196,7 +22242,9 @@
           "title": "SEBI (Listing obligations and disclosure requirements) (Fifth amendment) regulations, 2025",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-63",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“SEBI (Listing Obligations and Disclosure Requirements) (Fifth Amendment) Regulations, 2025”**, which indicates it is a **2025 amendment to SEBI’s Listing Obligations and Disclosure Requirements (LODR) regulations** for listed entities in India. Because **no document text was provided**, I cannot identify the exact regulatory changes, thresholds, filing requirements, timelines, or affected categories of listed entities; the title alone only confirms that the amendment is part of SEBI’s continuing updates to the listed-company compliance framework.  \n\nFor a corporate compliance team, the practical takeaway is that this instrument likely affects **companies already subject to SEBI LODR obligations**—typically listed companies and, depending on the amendment’s scope, possibly specific classes of listed entities, their board/committee governance, disclosure processes, or reporting mechanics. However, **no substantive requirements, effective date, transitional period, or numerical thresholds can be reliably summarized from the title alone**.  \n\nIn other words, this is only a **general placeholder summary based on the title**: compliance should assume the amendment may alter existing disclosure, governance, or periodic compliance duties under the LODR regime and should review the full text of the Fifth Amendment Regulations, 2025 before taking action.",
+          "summarySource": "title"
         },
         {
           "sr": 17,
@@ -22206,7 +22254,9 @@
           "title": "Master Circular for issue and listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities and Commercial Paper.",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251121-73",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is a **Master Circular governing the issue and listing of non-convertible securities, securitised debt instruments, security receipts, municipal debt securities, and commercial paper**. Based on the title alone, it appears to be a **consolidated regulatory framework** rather than a single transactional rule change, meaning it likely brings together the current requirements for issuance, listing, disclosure, and ongoing compliance for these categories of debt and related securities in one place.\n\nFor a corporate compliance team, the practical significance is that any entity involved in **issuing, listing, intermediating, or otherwise handling these instruments** would need to follow the requirements set out in the circular for **offer process, listing eligibility, documentation, continuing obligations, and any investor-protection or disclosure standards** that apply to each instrument type. The circular likely affects **issuers of non-convertible debt, securitization structures, municipal issuers, and commercial paper programs**, as well as market participants such as lead managers, arrangers, debenture trustees, stock exchanges, and depositories where those instruments are listed or otherwise regulated.\n\nBecause the document content was not provided, I cannot identify any specific **amendments, thresholds, rates, deadlines, or newly imposed procedures** beyond the fact that this is a master circular in this regulatory area. If you share the actual text or sections, I can produce a detailed compliance summary with the exact obligations, dates, monetary thresholds, filing requirements, and affected entities.",
+          "summarySource": "title"
         },
         {
           "sr": 18,
@@ -22216,7 +22266,9 @@
           "title": "XBRL based filing of Regulation 50 for Entities which has listed its non-convertible securities",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251121-72",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a regulatory filing requirement related to **XBRL-based submission of Regulation 50 filings** for **entities that have listed non-convertible securities**. Based on the title alone, the document is indicating that affected issuers must file their Regulation 50 information in **XBRL format**, rather than only in a non-structured or manual format, as part of their compliance obligations. The scope is limited to **entities with listed non-convertible securities**, so the requirement would not necessarily apply to all listed companies—only those falling within that category.\n\nBecause no substantive document text was provided, I cannot confirm the **exact effective date, filing deadline, reporting frequency, specific data fields, thresholds, exemptions, or procedural steps** beyond the fact that the filing must be done using XBRL. A compliance team should therefore treat this as a likely **format-and-process change** affecting regulatory reporting under Regulation 50 and verify the applicable filing rules, due dates, and technical specifications with the underlying regulation, exchange circular, or filing instructions. Since the title suggests a formal compliance requirement rather than a general guidance note, the key practical point is that impacted entities should ensure their reporting systems, internal review process, and filing workflow are capable of producing and submitting Regulation 50 data in XBRL-compatible form.",
+          "summarySource": "title"
         },
         {
           "sr": 19,
@@ -22226,7 +22278,9 @@
           "title": "Frequently Asked Questions (FAQ) for submission of financial results as required under Regulation 33 of SEBI (LODR) Regulations, 2015 & Master circular for compliance with the provisions of the SEBI (LODR) Regulations, 2015.",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251117-20",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is a **Frequently Asked Questions (FAQ)** resource concerning the **submission of financial results** under **Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015** and the related **SEBI Master Circular for compliance with the LODR Regulations**. Based on the title alone, it appears to be a **guidance/interpretive document rather than a rule-amending circular**, intended to help listed entities understand how to comply with the financial-results submission requirements already imposed by Regulation 33 and the Master Circular.\n\nFrom the title, the likely compliance focus is on **listed entities** that are required to prepare and submit periodic financial results to stock exchanges under SEBI’s disclosure framework. The document would be relevant to compliance, finance, and investor relations teams responsible for ensuring timely filing of quarterly/annual financial results and any related disclosures required by the LODR regime. However, **no specific changes, deadlines, thresholds, rates, procedural updates, or new obligations can be confirmed from the provided content**, because the body of the FAQ is not included.\n\nAccordingly, this should be treated as a **general summary only**: it signals that the document explains practical compliance expectations for financial-results submission under Regulation 33, but it does **not** provide enough text to identify any new requirement, amendment, effective date, filing timeline, format requirement, or affected-category exception. If you share the actual FAQ text, I can produce a detailed compliance-grade summary of the specific obligations and any changes.",
+          "summarySource": "title"
         },
         {
           "sr": 20,
@@ -22236,7 +22290,9 @@
           "title": "SEBI Circular on “Minimum information to be provided to the Audit Committee and Shareholders for approval of Related Party Transactions.”",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251014-34",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a **general summary based only on the title**, since no document text was provided. The circular appears to require listed entities to provide a **minimum standardized set of information** to their **Audit Committee** and to **shareholders** when seeking approval for **related party transactions (RPTs)**. The compliance implication is that companies can no longer rely on vague or incomplete RPT approval materials; they must prepare sufficiently detailed disclosures so the Audit Committee and shareholders can evaluate the nature, purpose, and terms of the transaction before granting approval.\n\nFrom the title, the circular likely affects **entities subject to SEBI’s related party transaction approval framework**, especially **listed companies** that must route certain RPTs through the Audit Committee and, where required, shareholder approval. The key operational change is the introduction or reinforcement of a **minimum disclosure standard** for approval papers and explanatory statements, which would mean compliance, legal, finance, and company secretarial teams must coordinate to ensure RPT proposals contain all required particulars before being circulated for approval.\n\nBecause the content is not provided, I cannot state the exact disclosure fields, thresholds, effective date, or procedural deadlines contained in the circular. A compliance team should treat the title as indicating a tightening of RPT governance and should verify the actual circular for the precise list of information required, the classes of transactions covered, and any transition or effective-date provisions before updating internal RPT approval templates and controls.",
+          "summarySource": "title"
         },
         {
           "sr": 21,
@@ -22246,7 +22302,9 @@
           "title": "Filing of Financial Results by REITs & InvITs in XBRL Mode",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251009-62",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a **general summary based only on the title**, since no document text was provided. The title indicates a filing requirement for **REITs (Real Estate Investment Trusts) and InvITs (Infrastructure Investment Trusts)** to submit their **financial results in XBRL (eXtensible Business Reporting Language) format**. For a corporate compliance team, the key implication is that affected REIT and InvIT entities likely must prepare and file periodic financial results using a structured digital reporting format rather than only narrative or PDF-based submissions, which usually means updated internal reporting processes, finance-system readiness, and validation controls are needed to ensure the XBRL filing is complete and accurate.\n\nBecause the underlying text is unavailable, I cannot confirm the **effective date, filing deadlines, technical specifications, thresholds, or whether the requirement applies to all REITs/InvITs or only certain classes of entities or reporting periods**. In practice, compliance should treat this as a potential regulatory reporting change requiring coordination among finance, legal, secretarial, and IT teams to confirm the exact filing template, sign-off process, exchange/portal submission method, and any consequences for non-compliance once the full instrument or circular is reviewed.",
+          "summarySource": "title"
         },
         {
           "sr": 22,
@@ -22256,7 +22314,9 @@
           "title": "Framework on Social Stock Exchange (“SSE”)",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250926-67",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“Framework on Social Stock Exchange (SSE)”**, but **no text or substantive provisions were provided**, so a compliance-grade summary of specific requirements, thresholds, deadlines, affected entities, or procedures cannot be extracted from the document itself. Based on the title alone, it appears to concern the regulatory or policy framework governing a **Social Stock Exchange**, which typically refers to a market or platform designed to facilitate fundraising for social enterprises, nonprofit entities, or other impact-oriented organizations.  \n\nBecause the underlying content is absent, **there are no identifiable changes, obligations, effective dates, reporting requirements, eligibility criteria, or compliance steps to summarize**. A corporate compliance team should treat this as a **placeholder/general reference only** until the actual framework text, circular, rulebook, or guidance is available for review. If you share the full document text, I can produce a detailed summary of the operative requirements and compliance impacts.",
+          "summarySource": "title"
         },
         {
           "sr": 23,
@@ -22266,7 +22326,9 @@
           "title": "Listing of further securities issued by the companies under ESOP/ESOS",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250924-42",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a general notice or filing category rather than a substantive rule change, and no document text was provided beyond the title, so the summary can only be based on that title. “Listing of further securities issued by the companies under ESOP/ESOS” indicates that certain companies are issuing additional securities—typically equity shares or similar instruments—under their employee stock option plan/employee stock ownership scheme and are having those newly issued securities listed, likely on a stock exchange, so they can trade or be recognized as part of the company’s listed capital. For a compliance team, the practical takeaway is that this kind of filing usually concerns post-issuance listing formalities for employee compensation securities and may affect a company’s issued share capital, dilution calculations, cap table maintenance, disclosure records, and exchange reporting obligations. Because no operative text is available, there are no stated effective dates, deadlines, thresholds, procedural steps, or special conditions to extract from the document itself. If you share the actual filing text, I can produce a full compliance-focused summary with the exact requirements, dates, quantities, and affected entities.",
+          "summarySource": "title"
         },
         {
           "sr": 24,
@@ -22276,7 +22338,9 @@
           "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250912-89",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general update, based only on its title, and no body text was provided. From the title, the subject is an update to a “single filing system” that will operate through API-based integration between stock exchanges, which suggests a technical change to how regulated entities submit filings or disclosures so that information entered once can be shared across participating exchanges through connected systems. The likely compliance relevance is that listed entities, issuers, or other filing parties may be able to submit required information through one integrated interface rather than separately filing the same information with multiple exchanges, reducing duplicate reporting and potentially changing internal filing workflows, system access, validation, and submission procedures.\n\nBecause no actual document text was provided, I cannot identify any specific rule changes, implementation dates, thresholds, filing types, affected jurisdictions, exchange names, or deadlines. A compliance team should treat this as a notice to monitor for operational instructions, technical specifications, cutover dates, authentication requirements, and any revised obligations regarding which filings remain exchange-specific versus those covered by the single filing/API integration.",
+          "summarySource": "title"
         },
         {
           "sr": 25,
@@ -22286,7 +22350,9 @@
           "title": "SEBI (LODR) (Third Amendment) Regulations, 2025",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250911-86",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a **general summary based on the title only**, because no document text was provided. The title indicates that the Securities and Exchange Board of India (SEBI) has issued the **Third Amendment to the Listing Obligations and Disclosure Requirements (LODR) Regulations, 2025**, which likely updates the compliance framework applicable to listed entities in India and may modify disclosure, governance, or reporting obligations under the SEBI LODR regime. However, **no specific amendments, thresholds, deadlines, effective dates, affected entities, or procedural changes can be identified from the title alone**, so a compliance team should not assume any particular operational requirement without reviewing the actual amendment text. \n\nFrom a compliance perspective, the only safe conclusion is that this is a **regulatory change within the SEBI LODR framework** and should be treated as potentially relevant to **listed companies and any entities subject to LODR-based obligations**. A corporate compliance team should obtain the full text of the Third Amendment, compare it against the current LODR requirements, and determine whether it introduces new filing, disclosure, board composition, governance, or timeline requirements.",
+          "summarySource": "title"
         }
       ],
       "ts": 1796522963641,
@@ -27723,7 +27789,9 @@
           "title": "Staff Guidance – Insights for Auditors",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdnh2WmxGdDBES0JzczBXQzFVZWtCNE1RTm95bVhHd1VJOWxYNUFMMjlBRmtBT3J5TThmbkV0cmpLSTdqYXZWdUxmYWJkODNKOUVCYlI0Z09mZDhJc01sd0M1VW5McGN5YzFlWnhiWDYwTFM1NHNTM01xdndnekFCVktkT0hkU0JmX3BBX204My1aTHo2R3B3cXZJazF5Sms?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The provided “document content” does not contain any actual regulatory or financial guidance, requirements, deadlines, thresholds, or compliance obligations. Instead, it is raw webpage/script code (JavaScript related to image loading/performance tracking, with calls such as `initAft()`, `wiz_progress`, and `stopScanForCss`) and appears unrelated to the title “Staff Guidance – Insights for Auditors.” Because there is no substantive policy text, rule change, filing requirement, effective date, or regulated activity described, there are no compliance actions to summarize from the material provided.\n\nFor a corporate compliance team, the key takeaway is that this content is not a usable regulatory notice and should be treated as a technical page artifact or extraction error. If you intended to provide the actual guidance document, please resend the text or a clean PDF/image of the content, and I can produce a detailed compliance summary with dates, affected entities, and obligations.",
+          "summarySource": "desc"
         },
         {
           "sr": 27,
