@@ -1145,7 +1145,9 @@
           "title": "Fema / RBI | No Registration, No Limit: RBI Opens Corporate Bonds to NRIs and OCIs",
           "desc": "RBI permits NRIs, OCIs and other non-resident individuals to invest in eligible corporate bonds without investment limits or FPI registration.The post No Registration, No Limit: RBI Opens Corporate Bo",
           "link": "https://taxguru.in/rbi/no-registration-no-limit-rbi-opens-corporate-bonds-nris-ocis.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document reports a change by the Reserve Bank of India (RBI) that opens the corporate bond market to non-resident individuals, specifically NRIs and OCIs, without requiring Foreign Portfolio Investor (FPI) registration and without imposing an investment cap. This means eligible corporate bonds can now be purchased directly by these non-resident individuals under the RBI’s updated framework, removing a major structural barrier that previously limited access through FPI routes.  \n\nFrom a compliance perspective, the key change is that the prior requirement to come in through FPI registration no longer applies for these investors in the eligible bond segment, and there is no stated limit on the amount they may invest. The document does not provide additional operational detail in the excerpt about ticket size restrictions, onboarding steps, reporting obligations, or settlement mechanics, so a compliance team would need to verify the exact “eligible corporate bond” criteria and any accompanying procedural conditions in the underlying RBI circular or market implementation guidance before updating internal controls.",
+          "summarySource": "desc"
         },
         {
           "sr": 31,
@@ -1167,7 +1169,9 @@
           "title": "Income Tax | Section 270A Penalty Quashed for Unspecified Misreporting Charge: ITAT Delhi",
           "desc": "The post Section 270A Penalty Quashed for Unspecified Misreporting Charge: ITAT Delhi appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/section-270a-penalty-quashed-unspecified-misreporting-charge-itat-delhi.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document appears to be only a headline and does not contain the underlying regulatory or financial analysis. It states that an ITAT Delhi decision quashed a Section 270A income tax penalty because the misreporting charge was unspecified, which suggests the penalty was invalidated due to lack of clarity in the assessment or penalty notice. However, no facts are provided about the taxpayer, the tax year, the amount of penalty, the specific nature of the alleged misreporting, or the procedural defects beyond the “unspecified misreporting charge” description. \n\nFor a compliance team, the only reliable takeaway from the text provided is that Section 270A penalties may be vulnerable where the tax authority does not clearly identify whether it is alleging under-reporting or misreporting and does not specify the exact charge. Because the full document is not included, there are no stated effective dates, thresholds, rates, or new filing or reporting obligations to summarize.",
+          "summarySource": "desc"
         },
         {
           "sr": 33,
@@ -1177,7 +1181,9 @@
           "title": "Income Tax | Post-Dated Cheques Satisfy Section 50C Agreement Date Condition: ITAT Delhi",
           "desc": "The post Post-Dated Cheques Satisfy Section 50C Agreement Date Condition: ITAT Delhi appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/post-dated-cheques-satisfy-section-50c-agreement-date-condition-itat-delhi.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is not a substantive regulatory update itself; it is only a headline indicating a tax-law ruling. It states that, in an Income Tax matter before the ITAT Delhi, post-dated cheques were held to satisfy the “agreement date” condition under Section 50C. From the limited content provided, the key point is that the tribunal apparently accepted post-dated cheques as sufficient evidence of an agreement date for Section 50C purposes, which would matter for transactions involving transfer of immovable property where stamp-duty value considerations under Section 50C are relevant.\n\nNo additional facts are provided in the text about the underlying transaction, the parties affected, the exact legal test applied, the date of the ruling, or any implementation deadline. Because the actual decision summary is not included, a compliance team should treat this as a notice of a potentially relevant tax interpretation rather than a full rule change and review the underlying ITAT Delhi order before relying on it for documentation or transaction structuring.",
+          "summarySource": "desc"
         },
         {
           "sr": 34,
@@ -1199,7 +1205,9 @@
           "title": "Corporate Law | WhatsApp outage: The Morning the Ticks Stopped Turning Blue",
           "desc": "WhatsApp outage exposes business risks from platform dependency. Learn seven practical habits for business continuity, digital records and fraud prevention.The post WhatsApp outage: The Morning the Ti",
           "link": "https://taxguru.in/corporate-law/whatsapp-outage-morning-ticks-stopped-turning-blue.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is a brief business-risk article responding to a WhatsApp outage and does not appear to contain a formal regulatory rule, legal requirement, deadline, or filing obligation. Its core point is that companies relying on WhatsApp for customer communication, internal coordination, or transaction-related messaging can face operational disruption when the platform is unavailable, and that this creates continuity, recordkeeping, and fraud risks.\n\nFor a corporate compliance team, the practical takeaway is that the outage should be treated as a reminder to reduce dependence on a single messaging platform and to ensure there are backup communication channels and documented continuity procedures for business-critical communications. The document also indicates that businesses should pay attention to digital records preservation and fraud prevention practices when messages are routed through consumer messaging apps, because those channels may not provide the same auditability, retention, or control as enterprise systems.\n\nThe title and summary do not disclose any numeric thresholds, dates, regulatory deadlines, jurisdiction-specific obligations, or entity-specific compliance mandates. In other words, this is not a rule change notice; it is a risk-awareness article urging operational resilience and controls around platform dependency.",
+          "summarySource": "desc"
         },
         {
           "sr": 36,
@@ -1221,7 +1229,9 @@
           "title": "Income Tax | Recorded Sales Cannot Be Taxed Again Under Section 69A: ITAT Jodhpur",
           "desc": "The post Recorded Sales Cannot Be Taxed Again Under Section 69A: ITAT Jodhpur appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/recorded-sales-cannot-taxed-section-69a-itat-jodhpur.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document appears to be only a headline and source note, not the underlying legal decision or full article. Based on the title alone, it signals that the ITAT Jodhpur held that sales already recorded in the books of account cannot be treated as “unexplained money” or taxed again under Section 69A of the Income-tax Act merely because the revenue questions the source or characterization of those recorded sales. In practical compliance terms, this suggests that where sales are duly recorded and accounted for, the tax authority should not additionally invoke Section 69A to make a separate addition on the same amount; the issue would instead need to be examined under the proper income-tax provisions applicable to the facts.\n\nHowever, because the provided content does not include the facts, reasoning, taxpayer type, assessment year, amount involved, or the exact holding and limitations of the ruling, no reliable summary of deadlines, thresholds, procedures, or broader compliance obligations can be given from this text alone. If you share the full article or the tribunal order, I can produce a complete compliance-focused summary with the actual facts, holding, and any practical takeaways.",
+          "summarySource": "desc"
         },
         {
           "sr": 38,
@@ -1231,7 +1241,9 @@
           "title": "Income Tax | Stock Valuation Report Alone Cannot Justify Addition When Books Are Accepted: ITAT Ranchi",
           "desc": "The post Stock Valuation Report Alone Cannot Justify Addition When Books Are Accepted: ITAT Ranchi appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/stock-valuation-report-cannot-justify-addition-books-accepted-itat-ranchi.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This item is not a substantive regulatory text or rule change; it is a news/article title reporting an Income Tax Appellate Tribunal (ITAT), Ranchi decision. Based on the provided content, the reported holding is that a stock valuation report by itself cannot be used to justify an income-tax addition when the taxpayer’s books of account have been accepted. In other words, if the revenue has not rejected the books and there is no other supporting evidence of suppression or understatement, a standalone valuation report is not sufficient basis for making an adjustment to income.\n\nFor compliance purposes, the practical takeaway is evidentiary rather than procedural: tax authorities must have more than an external stock valuation to sustain an addition, especially where audited books and inventory records are otherwise accepted. The document does not provide the underlying facts, tax year, monetary amount involved, statutory provisions cited, or any filing deadline, rate, or threshold, so no new compliance deadline or numeric requirement can be extracted from the text provided.",
+          "summarySource": "desc"
         },
         {
           "sr": 39,
@@ -1253,7 +1265,9 @@
           "title": "Income Tax | Estimated Profit Taxable at Normal Rates, Not Under Section 115BBE: ITAT Rajkot",
           "desc": "The post Estimated Profit Taxable at Normal Rates, Not Under Section 115BBE: ITAT Rajkot appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/estimated-profit-taxable-normal-rates-not-section-115bbe-itat-rajkot.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document is not a regulatory text or a substantive compliance directive; it is only the title of a TaxGuru article reporting a tax case outcome: “Estimated Profit Taxable at Normal Rates, Not Under Section 115BBE: ITAT Rajkot.” The only material point that can be inferred from the title is that, in the cited ITAT Rajkot matter, the tribunal appears to have held that an amount characterized as “estimated profit” should be taxed at the normal income-tax rates rather than under Section 115BBE, which generally applies harsher taxation to certain unexplained income. However, the provided content does not include the facts of the case, the taxpayer category, the assessment year, the quantum involved, the tribunal’s reasoning, whether the ruling was favorable or adverse to the revenue, or any deadlines, filing obligations, or procedural changes. For compliance purposes, this snippet does not impose a new filing requirement or rule by itself; at most, it signals a judicial interpretation that may be relevant when evaluating how estimated profits or additions are taxed in similar cases.",
+          "summarySource": "desc"
         },
         {
           "sr": 41,
@@ -1263,7 +1277,9 @@
           "title": "Business | Efforts underway to restore ventilation at Chinakuri No. 3 Mine; rescue operations continue",
           "desc": "Rescue operations continue at Chinakuri No. 3 Colliery near Asansol after an explosion, with around 50 workers believed trapped and rescue teams mobilised.The post Efforts underway to restore ventilat",
           "link": "https://taxguru.in/finance/business/efforts-underway-to-restore-ventilation-at-chinakuri-no-3-mine-rescue-operations-continue.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is a short incident update, not a rulemaking or formal regulatory notice. It reports that an explosion at Chinakuri No. 3 Colliery near Asansol has triggered ongoing rescue operations, with around 50 workers believed to be trapped underground. Response teams have been mobilized, and efforts are focused on restoring ventilation at the mine to support the rescue effort and address the immediate hazard.\n\nFor a compliance team, the key takeaway is that this is an active mine emergency involving a significant number of potentially trapped workers and a critical need to restore ventilation. The document does not announce any new legal requirements, deadlines, thresholds, reporting obligations, or regulatory changes. It also does not specify any enforcement action, suspension order, or compliance directive beyond the operational emergency response now underway.",
+          "summarySource": "desc"
         },
         {
           "sr": 42,
@@ -1273,7 +1289,9 @@
           "title": "Business | Marico achieves 77.3% renewable energy share, declares two facilities carbon neutral",
           "desc": "Marico achieves 77.3% renewable energy share in FY 2025-26 and carbon neutrality at its Jalgaon and Perundurai facilities, advancing its ESG 2030 goals.The post Marico achieves 77.3% renewable energy ",
           "link": "https://taxguru.in/finance/business/marico-achieves-77-3-renewable-energy-share-declares-two-facilities-carbon-neutral.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is a brief business/ESG announcement about Marico’s sustainability progress, not a regulatory filing or rule change. It states that Marico achieved a 77.3% renewable energy share in FY 2025-26 and declared two of its facilities—Jalgaon and Perundurai—carbon neutral. The announcement frames these outcomes as progress toward the company’s ESG 2030 goals, indicating an internal sustainability milestone rather than a new compliance obligation imposed by law or regulator.\n\nFor a compliance team, the only concrete takeaways are the reported performance metrics and facility-specific status: 77.3% of energy use came from renewable sources in FY 2025-26, and the Jalgaon and Perundurai sites have been designated carbon neutral. No deadlines, thresholds to meet, reporting mechanics, or new procedural requirements are stated in the text beyond this milestone announcement. If the team tracks ESG disclosures, claims verification, or sustainability reporting accuracy, this item would matter mainly as a public representation of performance that should be supportable by underlying data and any assurance or certification records.",
+          "summarySource": "desc"
         },
         {
           "sr": 43,
@@ -1283,7 +1301,9 @@
           "title": "Income Tax | Architect’s Completion Certificate Supports Nil Annual Value Under Section 23(5): ITAT Jodhpur",
           "desc": "The post Architect’s Completion Certificate Supports Nil Annual Value Under Section 23(5): ITAT Jodhpur appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/architects-completion-certificate-supports-nil-annual-section-23-5-itat-jodhpur.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is not a regulatory text or rule change itself; it is a brief reference to a TaxGuru post reporting an ITAT Jodhpur decision titled **“Architect’s Completion Certificate Supports Nil Annual Value Under Section 23(5)”**. Based on the title alone, the substantive issue appears to be that, for income-tax purposes, a property owner may claim **nil annual value under Section 23(5)** when supported by an **architect’s completion certificate**, likely because the property is treated as completed or otherwise qualifying for the statutory relief. The affected parties would be taxpayers and property owners reporting income from house property, and the practical compliance implication is that documentation of completion status can be important support when claiming nil annual value rather than a notional rental value.\n\nNo effective date, filing deadline, monetary threshold, rate change, or procedural instruction is provided in the supplied content, and the excerpt does not reproduce the tribunal’s reasoning or any operative directions. For compliance purposes, the only defensible takeaway from the provided text is that an architect’s completion certificate may serve as evidentiary support in asserting the Section 23(5) position on annual value, but the exact scope of the ruling, conditions, and applicability would need to be confirmed from the full decision or underlying article.",
+          "summarySource": "desc"
         },
         {
           "sr": 44,
@@ -1293,7 +1313,9 @@
           "title": "Income Tax | Penalty u/s 271(1)(c) cannot stand when the notice fails to identify the specific charge: ITAT Ranchi",
           "desc": "The post Penalty u/s 271(1)(c) cannot stand when the notice fails to identify the specific charge: ITAT Ranchi appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/penalty-271-1-cannot-stand-notice-fails-identify-specific-charge-itat-ranchi.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This item is a tax-law update reporting an Income Tax Appellate Tribunal (ITAT), Ranchi ruling on penalty proceedings under section 271(1)(c) of the Income-tax Act. The key holding is that a penalty cannot be sustained where the notice issued to the taxpayer does not clearly specify the exact charge—i.e., whether the department is alleging “concealment of income” or “furnishing inaccurate particulars of income.” The compliance significance is that penalty notices must be precise and unambiguous; if the notice is vague or leaves both possible charges open, the resulting penalty order is vulnerable to being struck down.\n\nFor corporate taxpayers and compliance teams, this means any section 271(1)(c) notice should be reviewed immediately to confirm that the alleged default is clearly identified and that the notice matches the eventual penalty basis. If a notice is defective in this way, the taxpayer may have grounds to challenge the penalty on procedural validity, even if the underlying assessment dispute exists. The document does not announce a new statutory threshold, rate, or deadline; instead, it highlights a procedural safeguard in penalty enforcement and reinforces the need for careful notice-drafting and response review in income tax controversy management.",
+          "summarySource": "desc"
         },
         {
           "sr": 45,
@@ -2572,7 +2594,9 @@
           "title": "China Citic Bank Corp Ltd (D7C.HA) valuation measures and financial statistics - Yahoo Finance Australia",
           "desc": "China Citic Bank Corp Ltd (D7C.HA) valuation measures and financial statistics&nbsp;&nbsp;Yahoo Finance Australia",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yT2tnX0thSXRhd2I4MXdDS0xYR195RFRtV0NaNU5MR1RRMVhHR1U0SjBxX2NKQ1Zvb1V5SUlKMGJUeHJLVmlRemgwR29xXzhxc2FvSTc0V0ZscHdKQ1FsWVNtZEVnVHcy?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document appears to be only a Yahoo Finance Australia page title for “China Citic Bank Corp Ltd (D7C.HA) valuation measures and financial statistics,” and it does not contain any substantive regulatory, legal, or financial disclosure text beyond that heading. No specific change, requirement, effective date, deadline, threshold, rate, filing obligation, affected entity scope, or compliance procedure is stated in the provided content. Based on the text available, there is nothing for a corporate compliance team to operationalize other than noting that the page is a valuation/statistics reference for China Citic Bank Corp Ltd on Yahoo Finance Australia. If you intended to summarize the underlying financial data or a regulatory filing, please provide the full document text or a screenshot of the relevant content.",
+          "summarySource": "desc"
         }
       ],
       "ts": 1797303540724,
