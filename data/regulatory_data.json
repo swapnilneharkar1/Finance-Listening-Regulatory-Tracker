@@ -23690,7 +23690,9 @@
           "cat": "Circular",
           "title": "Circular for Seeking comments on XBRL for Corporate Insolvency Resolution Process",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20seeking%20comments%20on%20XBRL%20for%20Corporate%20Insolvency%20Resolution%20Process_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20seeking%20comments%20on%20XBRL%20for%20Corporate%20Insolvency%20Resolution%20Process_0.pdf",
+          "summary": "This appears to be a **consultation/call for comments** rather than a final binding rule, based on the title alone: **“Circular for Seeking comments on XBRL for Corporate Insolvency Resolution Process.”** No document text was provided, so I can only give a **general summary** and cannot confirm any specific procedural changes, deadlines, thresholds, or obligations beyond what the title indicates.\n\nThe subject matter suggests the authority is inviting stakeholder feedback on the possible use of **XBRL (eXtensible Business Reporting Language)** in the **Corporate Insolvency Resolution Process (CIRP)**. For a compliance team, the practical implication is that this could affect how insolvency-related information is prepared, structured, filed, or reported if XBRL-based reporting is adopted for CIRP filings or disclosures. The likely affected parties would be entities and professionals involved in CIRP, such as corporate debtors undergoing insolvency, resolution professionals, and potentially creditors or other filing parties, but the exact scope cannot be confirmed without the full text.\n\nBecause no substantive content is available, I cannot identify any effective date, comment deadline, technical filing requirement, or mandatory compliance step. If you share the full circular, I can produce a precise compliance-focused summary covering the actual proposed requirements, timelines, affected entities, and any implementation obligations.",
+          "summarySource": "title"
         },
         {
           "sr": 162,
@@ -23699,7 +23701,9 @@
           "cat": "Circular",
           "title": "Circular for Seeking of comments, feedback on the XBRL for Loss of Share Certificate/Issue of Duplicate Share Certificate and Closure of Trading Window",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20seeking%20comments%2C%20feedback%20on%20XBRL%20being%20introduce%20for%20Loss%20of%20Share%20Certificate%2C%20Issue%20of%20Duplicate%20Share%20Certificate%20and%20Closure%20of%20Trading%20Window.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20seeking%20comments%2C%20feedback%20on%20XBRL%20being%20introduce%20for%20Loss%20of%20Share%20Certificate%2C%20Issue%20of%20Duplicate%20Share%20Certificate%20and%20Closure%20of%20Trading%20Window.pdf",
+          "summary": "This circular is a request for comments and feedback on two related compliance/process topics: the use of XBRL for reporting loss of share certificates and the issue of duplicate share certificates, and the closure of the trading window. Because no body text was provided, the document cannot be summarized for specific operative changes, deadlines, thresholds, or filing mechanics beyond what the title indicates; this should be treated as a general summary only. The likely audience is listed companies, issuers, and other market participants involved in share certificate administration and insider-trading compliance, but the exact entities affected, required procedures, and effective dates are not stated in the provided content. For compliance purposes, the key takeaway is that the circular is consultative in nature and appears to solicit market feedback on whether/how these processes should be handled in XBRL format and in relation to trading-window restrictions, rather than announcing a finalized rule change in the text provided.",
+          "summarySource": "title"
         },
         {
           "sr": 163,
@@ -23708,7 +23712,9 @@
           "cat": "Circular",
           "title": "Filing of Annual Secretarial Compliance Report (ASCR) in XBRL format on NSE Electronic Application Processing System (NEAPS) platform",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_14062023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_14062023.pdf",
+          "summary": "This appears to be a filing requirement notice concerning the **Annual Secretarial Compliance Report (ASCR)** for listed entities on the **National Stock Exchange (NSE)**. Based on the title alone, the substantive requirement is that companies subject to this obligation must **file the ASCR in XBRL format** through the **NSE Electronic Application Processing System (NEAPS)** rather than submitting it only in another format or through a different channel. The instruction is directed at the entities that are required to prepare and submit the ASCR under applicable securities/listing compliance rules, so the practical impact is on **listed companies that have periodic secretarial compliance filing obligations**.\n\nBecause no body text was provided, the document-specific details such as the **effective date, filing deadline, any exemption thresholds, late-filing consequences, or procedural steps beyond the NEAPS/XBRL submission requirement** cannot be confirmed from the source text. A compliance team should therefore treat this as a general notice to ensure that the ASCR is **converted/submitted in the required XBRL format** and uploaded via **NEAPS** in accordance with the NSE’s current filing process, and verify the exact due date and technical filing instructions from the full circular or NSE portal guidance before filing.",
+          "summarySource": "title"
         },
         {
           "sr": 164,
@@ -23717,7 +23723,9 @@
           "cat": "Circular",
           "title": "Online processing of investor service requests and complaints by RTAs",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_08062023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_08062023.pdf",
+          "summary": "This document appears to be a general, title-only item rather than a substantive regulatory text, so there are no specific operative provisions, deadlines, thresholds, or procedural changes to summarize from the content provided. Based on the title, it concerns the online processing of investor service requests and complaints by RTAs, meaning Registrar and Transfer Agents would be the affected entities and the subject matter would likely be how investor queries, service requests, and grievance complaints are received, tracked, processed, and resolved through an online channel. However, because no body text was supplied, it is not possible to state what exactly changed, whether any new mandatory workflow, reporting requirement, turnaround time, authentication step, or escalation procedure was introduced, or whether any effective date or implementation timeline applies. For compliance purposes, this should be treated only as an indication of topic area, not as a basis for implementing requirements until the underlying circular, notice, or regulation is reviewed.",
+          "summarySource": "title"
         },
         {
           "sr": 165,
@@ -23726,7 +23734,9 @@
           "cat": "Circular",
           "title": "Model Tripartite Agreement between the Issuer Company, Existing Share Transfer Agent and New Share Transfer Agent as per Regulation 7(4) of SEBI (Listing Obligation and Disclosure Requirements) Regulation, 2015",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_26052023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_26052023.pdf",
+          "summary": "This appears to be a **model tripartite agreement** template required under **Regulation 7(4) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015**, to be entered into among the **issuer company**, the **existing share transfer agent (STA)**, and the **new share transfer agent** when an issuer changes its share transfer agent. Because no document text was provided, this can only be summarized at a high level based on the title, and it should be treated as a **general summary rather than a document-specific legal analysis**.\n\nFor a compliance team, the key implication is that the arrangement is intended to formalize the **handover/transition of share transfer services** from one registered transfer agent to another in a listed company context, with the issuer participating in the agreement to ensure continuity and accountability during the transition. The agreement would typically govern the transfer of records, responsibilities, and operational control relating to share transfer and related investor services, so that the new STA can assume functions without disruption and the old STA can exit in an orderly manner. Since this is tied to SEBI’s LODR framework, the parties should expect obligations around proper documentation, coordination, and seamless migration of shareholder records and service processes.\n\nNo effective date, deadline, threshold, or rate can be identified from the title alone. Also, no specific procedural steps, filings, or timing requirements can be confirmed without the actual text of the model agreement. If you have the body of the agreement, I can produce a precise compliance summary of the exact covenants, transition mechanics, representations, liabilities, and any SEBI-mandated timelines or obligations it contains.",
+          "summarySource": "title"
         },
         {
           "sr": 166,
@@ -23735,7 +23745,9 @@
           "cat": "Circular",
           "title": "Dematerialization of securities of Hold Cos and SPVs held by Infrastructure Investment Trusts (InvITs)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_23052023_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_23052023_0.pdf",
+          "summary": "This document appears to be a general summary topic, not a substantive rule text, so the only information available is the subject indicated by the title: the dematerialization of securities of holding companies (“Hold Cos”) and special purpose vehicles (“SPVs”) held by Infrastructure Investment Trusts (“InvITs”). Based on the title alone, the likely compliance focus is that securities issued by Hold Cos and SPVs connected to InvIT structures are being moved into dematerialized form, meaning they must be maintained electronically rather than in physical certificate form.\n\nFor a corporate compliance team, the key takeaway is that any Hold Co or SPV whose securities are held by an InvIT may be affected, and the relevant compliance question is whether those securities must now be dematerialized, and if so, by what process and within what timeline. Because no document text was provided, I cannot identify the exact effective date, deadline, threshold, filing requirement, procedural steps, or whether the requirement applies to all securities or only specified categories; those details would need the underlying regulatory text. In practice, you should treat this as a potential mandate affecting issuance, transfer, recordkeeping, and custodial arrangements for InvIT-linked Hold Cos and SPVs, and verify whether any existing physical securities need conversion to demat and whether any depository, issuer, or trustee actions are required.\n\nIf you share the actual circular, amendment, or notice text, I can produce a precise compliance summary with the operative requirements, dates, and obligations.",
+          "summarySource": "title"
         },
         {
           "sr": 167,
@@ -23744,7 +23756,9 @@
           "cat": "Circular",
           "title": "Dematerialization of securities of Hold Cos and SPVs held by Real Estate Investment Trusts (REITs)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_23052023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_23052023.pdf",
+          "summary": "This document appears to be a general summary or guidance item, since no body text was provided beyond the title. Based on the title alone, it concerns the dematerialization of securities issued by holding companies and special purpose vehicles (SPVs) that are owned by Real Estate Investment Trusts (REITs). In practical compliance terms, this likely means any securities of Hold Cos and SPVs held through a REIT structure may need to be converted from physical or other non-demat form into electronic/dematerialized form, affecting the REIT itself as well as any relevant subsidiary or investment entities in the ownership chain.\n\nBecause the underlying text is not available, I cannot identify the specific legal change, implementation date, deadlines, thresholds, procedures, or filing obligations. A compliance team should treat the title as indicating a potential rule or guidance focused on custody, recordkeeping, transferability, and proof-of-ownership requirements for REIT-related investments in Hold Cos and SPVs, and should verify whether any demat conversion, registrar updates, depository onboarding, or reporting actions are required.",
+          "summarySource": "title"
         },
         {
           "sr": 168,
@@ -23753,7 +23767,9 @@
           "cat": "Circular",
           "title": "FAQ’s on filing of announcements in XBRL format on NSE Electronic Application Processing System (NEAPS) platform.",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20XBRL%20FAQs%2024042023_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20XBRL%20FAQs%2024042023_0.pdf",
+          "summary": "This document is a general FAQ on how to file announcements in XBRL format through the NSE Electronic Application Processing System (NEAPS) platform. Based on the title alone, it appears to address the filing mechanics and procedural requirements for listed entities or other parties required to submit announcements to the National Stock Exchange of India via NEAPS, specifically in XBRL-formatted disclosures. Because no body text was provided, there are no identifiable substantive rule changes, thresholds, deadlines, effective dates, or penalty provisions to report from the document itself.\n\nFor compliance purposes, the key point is that this is likely an operational guidance document rather than a new regulation, and its practical relevance would be to teams responsible for exchange filings, disclosure management, and XBRL preparation. A corporate compliance team should treat it as a reference for submission workflow, format requirements, and any portal-specific steps associated with announcement filing on NEAPS, but any actual obligations, timing rules, or content requirements would need to be confirmed from the full FAQ text.",
+          "summarySource": "title"
         },
         {
           "sr": 169,
@@ -23762,7 +23778,9 @@
           "cat": "Circular",
           "title": "Introduction of Issue Summary Document (ISD) – Buy-back",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20Introduction%20of%20Issue%20Summary%20Document%20%28ISD%29%20%E2%80%93%20Buyback.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20Introduction%20of%20Issue%20Summary%20Document%20%28ISD%29%20%E2%80%93%20Buyback.pdf",
+          "summary": "This document is a general notice introducing an **Issue Summary Document (ISD) for buy-back transactions**. Based on the title alone, it appears to signal a new or formalized disclosure/summary document associated with buy-backs, but **no operative text, requirements, dates, thresholds, or affected entity details were provided**, so a compliance team cannot determine from the document content alone what exact obligations have changed or when they take effect.\n\nFrom a compliance perspective, the key point is that the organization should treat this as a **placeholder or high-level announcement** until the underlying document is available. At minimum, the compliance team should verify whether the ISD is intended to apply to the firm’s buy-back activity, whether it creates new disclosure, approval, recordkeeping, or customer communication requirements, and whether any implementation deadline or effective date accompanies it in the full version. Since no substantive text is included, **no specific regulatory burden, rate, threshold, or procedural change can be confirmed** from the provided material.\n\nIf you want, I can also help draft a **compliance-action checklist** for buy-back programs based on this title, or summarize the full document if you provide the text.",
+          "summarySource": "title"
         },
         {
           "sr": 170,
@@ -23771,7 +23789,9 @@
           "cat": "Circular",
           "title": "Introduction of Issue Summary Document (ISD) – Further Issues.",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/circular/2026-04/NSE_Circular_10042023_1.zip"
+          "link": "https://nsearchives.nseindia.in//web/circular/2026-04/NSE_Circular_10042023_1.zip",
+          "summary": "This appears to be a notice announcing the **introduction of an Issue Summary Document (ISD)**, specifically addressing **“Further Issues.”** Because no body text is provided, the document’s substantive requirements, deadlines, thresholds, affected entities, and any new compliance procedures **cannot be determined from the content available**. Based on the title alone, the only reliable takeaway is that the issuer is expanding or clarifying the ISD framework by adding additional issues for consideration, which may affect how relevant matters are documented, reviewed, or disclosed.  \n\nFor a compliance team, this should be treated as a **general summary notice rather than a complete rule or instruction set**. No effective date, filing deadline, implementation timeline, numerical requirement, or specific regulated activity is stated in the provided material, so any operational impact remains unknown until the underlying text or full circular is reviewed.",
+          "summarySource": "title"
         },
         {
           "sr": 171,
@@ -23780,7 +23800,9 @@
           "cat": "Circular",
           "title": "FAQs on the submission of the quarterly Corporate Governance Report.",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_10042023_2_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_10042023_2_0.pdf",
+          "summary": "This document appears to be a general FAQ resource about how to submit the quarterly Corporate Governance Report. Based on the title alone, it likely explains the filing process, submission mechanics, timing, and any technical or procedural requirements associated with the report, but no substantive regulatory change, threshold, deadline, or new obligation can be confirmed because the actual content is not provided.\n\nFor a compliance team, the key takeaway is that this is probably guidance on completing and submitting an existing recurring quarterly governance filing rather than a rulemaking or amendment. Since the text is unavailable, it is not possible to identify which entities are subject to the report, what exact information must be included, whether there are penalties for late or incorrect submission, or whether any procedures have changed. If you can provide the actual FAQ text, I can produce a complete compliance-focused summary with the specific requirements, deadlines, and affected parties.",
+          "summarySource": "title"
         },
         {
           "sr": 172,
@@ -23789,7 +23811,9 @@
           "cat": "Circular",
           "title": "Additional affirmations by Practicing Company Secretaries (PCS) in Annual Secretarial Compliance Report (ASCR)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_10042023_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_10042023_0.pdf",
+          "summary": "This document appears to be a **general compliance notice/topic heading rather than a substantive circular, rule text, or amendment**, because no body content was provided beyond the title: **“Additional affirmations by Practicing Company Secretaries (PCS) in Annual Secretarial Compliance Report (ASCR).”** Based on the title alone, the matter concerns the **Annual Secretarial Compliance Report (ASCR)** and indicates that **Practicing Company Secretaries (PCS)** are expected to provide **extra affirmations/declarations** as part of that report.\n\nFor a corporate compliance team, the practical takeaway is that this likely affects **listed entities and the PCS engaged to certify or report on annual secretarial compliance**, since ASCR is typically tied to secretarial compliance reporting obligations. The title suggests a **change in the reporting content or assurance level**, meaning the PCS may need to make **additional confirmations beyond the existing ASCR requirements** when completing or signing the report. However, because no operative text is available, there are **no specific effective dates, filing deadlines, thresholds, procedural steps, or detailed compliance requirements** that can be reliably extracted from the document provided.\n\nAccordingly, this should be treated as a **flag for potential expansion of PCS attestations in ASCR filings**, but the exact obligations, applicability, and timeline **cannot be confirmed from the material supplied**. If you can provide the full circular, amendment, or reporting format, I can produce a precise compliance summary with the exact affirmations, who must provide them, and from when they apply.",
+          "summarySource": "title"
         },
         {
           "sr": 173,
@@ -23798,7 +23822,9 @@
           "cat": "Circular",
           "title": "Comprehensive FAQs on SEBI (Prohibition of Insider Trading) Regulations, 2015",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_05042023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_05042023.pdf",
+          "summary": "This document appears to be a general FAQ-style guide on the SEBI (Prohibition of Insider Trading) Regulations, 2015, rather than a specific amendment, circular, or enforcement order, and no substantive text was provided beyond the title. Based on the title alone, its subject is India’s insider-trading compliance framework under SEBI’s 2015 regulations, which generally governs trading in securities by insiders and related persons who may have access to unpublished price-sensitive information (UPSI). A corporate compliance team would typically use a document of this kind to understand who qualifies as an insider or connected person, what counts as UPSI, what trading restrictions apply, when trading is prohibited, and what internal controls, disclosures, and pre-clearance procedures are expected.\n\nBecause no document content was supplied, I cannot identify any specific new requirement, amendment, deadline, threshold, reporting form, or date-driven obligation from this particular item. The title suggests the document is explanatory/compliance-oriented rather than a rule change, so the operative requirements would remain those contained in the SEBI (Prohibition of Insider Trading) Regulations, 2015 themselves and any later amendments or SEBI guidance. If you provide the actual FAQ text, I can produce a precise compliance summary with the exact obligations, affected entities, timelines, and procedural steps.",
+          "summarySource": "title"
         },
         {
           "sr": 174,
@@ -23807,7 +23833,9 @@
           "cat": "Circular",
           "title": "Filing of equity announcements in XBRL format on NSE Electronic Application Processing System (NEAPS) platform.",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20draft%20XBRL%20release%2031032023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20draft%20XBRL%20release%2031032023.pdf",
+          "summary": "This is a general compliance notice about the **submission format for equity announcements** on the **NSE Electronic Application Processing System (NEAPS)** platform. Based on the title alone, the requirement appears to be that equity-related announcements must be **filed in XBRL format**, rather than only in a non-structured or free-text format, when submitted through NEAPS. The notice likely affects **listed entities that use NSE’s NEAPS platform for equity announcement filings**, and it is relevant to teams responsible for **disclosure, company secretarial, compliance, and investor relations** functions.\n\nBecause no document text was provided, **no specific effective date, deadline, technical specification, threshold, or exception can be confirmed from the source text available here**. A compliance team should therefore treat this as a **format-compliance requirement** and verify the exact filing workflow, any mandatory fields, validation rules, and cutover date directly from the full circular/notice before relying on it for implementation. In practice, the key operational implication is that announcements submitted on NEAPS may need to be prepared and uploaded in the required **XBRL structured data format** to avoid rejection or non-compliant filing.",
+          "summarySource": "title"
         },
         {
           "sr": 175,
@@ -23816,7 +23844,9 @@
           "cat": "Circular",
           "title": "Extension of compliance period – Fund raising by large corporates through issuance of debt securities to the extent of 25% of their incremental borrowings in a financial year",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31032023_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31032023_0.pdf",
+          "summary": "This document announces an **extension of the compliance period** for the rule governing **fundraising by large corporates through issuance of debt securities**. The underlying requirement remains that large corporates must raise funds through debt securities **to the extent of 25% of their incremental borrowings in a financial year**, and the change appears to be a timing relief rather than a change to that substantive funding threshold.\n\nBecause no body text was provided, the exact **new compliance deadline, revised implementation date, or any procedural modifications** cannot be confirmed from the document itself. Based on the title alone, a compliance team should treat this as a notice that the existing obligation for covered large corporates continues, but the period allowed to meet the 25% debt-securities funding expectation has been **extended**. Any entity that qualifies as a **large corporate** under the applicable regulatory framework should review its borrowing plan and debt issuance program to ensure it can meet the required percentage within the updated compliance timeline once the detailed circular or amendment is reviewed.\n\nThis is a **general summary based only on the title**, and it does not include any specific dates, thresholds beyond the stated **25%**, or additional reporting/filing obligations because those details were not provided.",
+          "summarySource": "title"
         },
         {
           "sr": 176,
@@ -23825,7 +23855,9 @@
           "cat": "Circular",
           "title": "Introduction of Issue Summary Document (ISD) – Further Issues",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31032023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31032023.pdf",
+          "summary": "This document is titled “Introduction of Issue Summary Document (ISD) – Further Issues,” but no underlying content was provided, so there are no specific regulatory changes, deadlines, thresholds, affected entities, or new compliance procedures to summarize from the document itself. Based on the title alone, it appears to concern additional matters related to the introduction or refinement of an Issue Summary Document (ISD), but the actual requirements, scope, and implementation details are not stated.  \n\nFor a compliance team, the only defensible summary is that this is a general placeholder or heading indicating that further issues exist in connection with the ISD initiative, and that a substantive review would require the full text or supporting materials. No action, filing obligation, effective date, or operational change can be confirmed from the information provided.",
+          "summarySource": "title"
         },
         {
           "sr": 177,
@@ -23834,7 +23866,9 @@
           "cat": "Circular",
           "title": "Standard Operating Process under SEBI(PIT) Regulations, 2015 for ensuring compliance with Structured Digital Database (“SDD”)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_29032023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_29032023.pdf",
+          "summary": "This document appears to be a general policy/process framework, not a specific rule change or dated regulatory update, because no substantive content was provided beyond the title. Based on the title alone, it concerns a Standard Operating Process under SEBI’s Prohibition of Insider Trading Regulations, 2015 (SEBI PIT) for ensuring compliance with the requirement to maintain a Structured Digital Database (SDD). In practical compliance terms, the document would be intended to set out how the organization records and controls access to information about unpublished price sensitive information (UPSI), likely including who is responsible for entering data, what information must be logged, and how the company ensures the database is secure, tamper-evident, and audit-ready.\n\nBecause no body text was provided, there are no specific effective dates, thresholds, or amendments that can be summarized, and no particular entity, transaction type, or deadline can be confirmed from the document itself. A compliance officer should treat this as an indication that the organization is documenting an internal SOP to support SEBI PIT compliance, especially around maintaining an SDD and likely preserving records of UPSI-related communications and access. If you share the full text, I can produce a precise summary of the exact procedural requirements, responsible persons, timelines, and any penalties or exceptions mentioned.",
+          "summarySource": "title"
         },
         {
           "sr": 178,
@@ -23843,7 +23877,9 @@
           "cat": "Circular",
           "title": "Review of Securities available for trading under “permitted to trade” category",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20review%20of%20Securities%20available%20for%20trading%20under%20%E2%80%9Cpermitted%20to%20trade%E2%80%9D%20category.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20review%20of%20Securities%20available%20for%20trading%20under%20%E2%80%9Cpermitted%20to%20trade%E2%80%9D%20category.pdf",
+          "summary": "This document appears to be a **general review of securities that are available for trading under the “permitted to trade” category**, but **no substantive body text was provided**, so there are **no specific rule changes, deadlines, thresholds, fees, affected entities, or procedural requirements to summarize** from the document itself. Based on the title alone, the subject matter is likely an assessment of which securities qualify for trading eligibility under a “permitted to trade” designation, potentially for compliance, listing, or trading-approval purposes.\n\nFor a corporate compliance team, the only defensible takeaway is that this is a **categorization/review document rather than a clearly stated new requirement**. Because the underlying content is missing, it is not possible to determine whether the review resulted in any additions or removals from the permitted-to-trade list, whether any issuer, broker, exchange, or trading participant obligations changed, or whether any effective date applies. If you can provide the actual text, I can produce a detailed compliance summary that identifies the exact securities affected, the criteria used, and any resulting obligations or timing requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 179,
@@ -23852,7 +23888,9 @@
           "cat": "Circular",
           "title": "Common and simplified norms for processing investor’s service requests by RTAs and norms for furnishing PAN, KYC details and Nomination",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_22032023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_22032023.pdf",
+          "summary": "The document appears to be a general regulatory framework setting common, simplified standards for how registrars and transfer agents (RTAs) must process investor service requests, together with norms governing the furnishing of PAN, KYC details, and nomination information. Based on the title alone, the compliance impact is likely on RTAs and on market participants that interact with them on behalf of investors, with the practical effect of standardizing service-request handling and tightening investor identity/KYC/nomination requirements. A corporate compliance team should expect obligations around submission and verification of PAN and KYC data, as well as nomination-related records, as part of account maintenance or service processing.\n\nBecause no document text was provided, I cannot confirm the exact procedures, thresholds, deadlines, or any specific changes from prior rules. I also cannot identify whether the document introduces new mandatory forms, timelines for processing requests, exemptions, or penalties for non-compliance. If you share the underlying text or circular, I can produce a precise compliance summary with the operative requirements, effective date, affected entities, and any action items.",
+          "summarySource": "title"
         },
         {
           "sr": 180,
@@ -23861,7 +23899,9 @@
           "cat": "Circular",
           "title": "Path of filing of disclosures related to Corporate Action on NEAPS Portal",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_21032023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_21032023.pdf",
+          "summary": "This document appears to be a general procedural notice about how to file disclosures related to corporate actions through the NEAPS portal, rather than a substantive rule change with specific financial thresholds, deadlines, or enforcement penalties. Based on the title alone, the key compliance point is that issuers or listed entities that undertake corporate actions are expected to submit the related disclosures through the National Exchange for Automated Listing of Public Securities (NEAPS) portal, following the prescribed filing path/workflow on that platform. The document likely concerns the correct digital route or module to use for submitting such information, which would matter to compliance, secretarial, and listing teams responsible for exchange filings. Because no body text was provided, there are no confirmable effective dates, required forms, deadlines, or numerical thresholds to summarize, and no additional substantive obligations can be verified beyond the filing mechanism itself.",
+          "summarySource": "title"
         },
         {
           "sr": 181,
@@ -23870,7 +23910,9 @@
           "cat": "Circular",
           "title": "Additional affirmations by Practicing Company Secretaries (PCS) in Annual Secretarial Compliance Report (ASCR)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_16032023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_16032023.pdf",
+          "summary": "This document appears to be a **general compliance note based only on the title**: **“Additional affirmations by Practicing Company Secretaries (PCS) in Annual Secretarial Compliance Report (ASCR).”** With no underlying text provided, the only reliable takeaway is that the Annual Secretarial Compliance Report format or filing expectations have been **expanded to require extra confirmations from a Practicing Company Secretary**, rather than merely the standard ASCR disclosures. The affected party is therefore the **PCS preparing or certifying the ASCR**, and indirectly the **listed company or other entity required to file the report**, because the certification content they rely on may now need to address additional compliance points.\n\nFrom the title, the practical compliance implication is that companies should expect the ASCR to include **new or enhanced affirmative statements** from the PCS regarding the company’s secretarial and related regulatory compliance status, beyond the earlier baseline assertions. A compliance team should verify the current ASCR template or applicable stock exchange / regulatory guidance to determine **exactly which additional affirmations** are now required, whether these relate to compliance under securities laws, company law, listing obligations, or procedural filings, and whether supporting evidence must be retained for each affirmation. Because no text, effective date, or quantified requirement is provided, **no specific deadline, threshold, or effective date can be confirmed from the material supplied**; this should be treated as a placeholder summary until the full circular, rule amendment, or guidance note is reviewed.",
+          "summarySource": "title"
         },
         {
           "sr": 182,
@@ -23879,7 +23921,9 @@
           "cat": "Circular",
           "title": "Manner of filing financial results as required under regulation 33 of SEBI (LODR) Regulations, 2015",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_15032023_3.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_15032023_3.pdf",
+          "summary": "This is a general, title-only summary because no document text was provided. The item concerns the **manner of filing financial results under Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015**, which governs how listed entities must submit their financial results to the stock exchange(s) in the prescribed format and manner. For a compliance team, the key takeaway is that this topic relates to the **procedural filing requirements for periodic financial results** of entities covered by SEBI LODR, rather than a substantive change to accounting outcomes or financial performance itself.\n\nBecause the body of the document is unavailable, I cannot identify any **specific amendment, effective date, deadline, threshold, form, or changed obligation** beyond the general regulatory requirement to file financial results under Regulation 33. In practice, the affected parties would typically be **listed companies** subject to SEBI LODR obligations, and the compliance focus would be on ensuring results are prepared, approved, and filed in the **required manner and within the applicable timelines** set by Regulation 33 and any related SEBI circulars or exchange instructions. If you can provide the actual text or circular, I can give a precise compliance summary with exact filing deadlines, procedural steps, and any updated requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 183,
@@ -23888,7 +23932,9 @@
           "cat": "Circular",
           "title": "Operational Guidance - Amendment to Securities and Exchange Board of India (Buy-back of Securities) Regulations, 2018 (“Buy-back Regulations”)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_09032023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_09032023.pdf",
+          "summary": "This appears to be an **operational guidance note** on an **amendment to the Securities and Exchange Board of India (Buy-back of Securities) Regulations, 2018**, but **no document text was provided**, so this summary can only be a **high-level/general summary based on the title alone** and should not be treated as a substitute for the actual amendment text or guidance. Based on the title, the document likely concerns changes to the regulatory framework governing **buy-backs of securities by Indian issuers**, which would be relevant to companies considering or executing share buy-back programs, their boards and promoters, and any compliance, legal, finance, and secretarial teams involved in approvals, disclosures, execution, and reporting.\n\nBecause the content is unavailable, I cannot reliably identify **what changed**, **effective dates**, **deadlines**, **thresholds**, **pricing limits**, **mode of buy-back requirements**, **escrow or extinguishment obligations**, **disclosure forms**, or any other specific procedural requirements. A compliance team should therefore treat this as a prompt to obtain and review the full amendment text and accompanying circular/guidance, then assess whether any pending or planned buy-back program must be updated for new filing, shareholder approval, method, timing, or post-completion reporting obligations.\n\nIf you share the actual text or PDF, I can produce a proper compliance-focused summary that includes the exact rule changes, dates, numeric limits, affected entities, and required actions.",
+          "summarySource": "title"
         },
         {
           "sr": 184,
@@ -23897,7 +23943,9 @@
           "cat": "Circular",
           "title": "Filing of Related Party Transactions (RPT) and Business Responsibility and Sustainability Report (BRSR) to be made available on the NEAPS (NSE Electronic Application Processing System) platform",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_24022023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_24022023.pdf",
+          "summary": "Based on the title alone, this appears to announce a procedural compliance requirement for listed entities on the NSE platform: filings relating to Related Party Transactions (RPT) and the Business Responsibility and Sustainability Report (BRSR) must be made available through NEAPS (the NSE Electronic Application Processing System). In practical terms, the document likely requires companies that are subject to NSE filing obligations to use NEAPS as the designated platform for submitting or uploading these disclosures, rather than relying on other channels. Because no body text was provided, I cannot confirm the exact scope, effective date, transition deadline, or whether this is a new requirement versus a clarification or operational change.\n\nFor a compliance team, the key takeaway from the title is that both RPT-related disclosures and BRSR filings may need to be ensured as available on NEAPS for regulatory review and recordkeeping. Since no specific thresholds, rates, dates, or entity carve-outs are included in the provided content, the summary cannot identify whether the requirement applies to all listed entities, only certain categories, or only particular reporting periods. This should therefore be treated as a general, title-based summary only, and the underlying circular/notice should be checked before taking action or revising internal filing procedures.",
+          "summarySource": "title"
         },
         {
           "sr": 185,
@@ -23906,7 +23954,9 @@
           "cat": "Circular",
           "title": "Resolution of Company complaints through NEAPS",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_17022023_E.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_17022023_E.pdf",
+          "summary": "This document appears to be a general, title-only reference rather than a substantive regulatory filing or policy text, so there are no specific operative requirements, deadlines, thresholds, or numeric compliance obligations provided to summarize. Based on the title, “Resolution of Company complaints through NEAPS,” the subject matter is the process for handling and resolving complaints relating to the company through NEAPS, which typically refers to an online grievance/complaint redressal platform used for investor or stakeholder complaints. A compliance team would infer that this concerns the company’s complaint-management workflow, likely including submission, tracking, and resolution of complaints through the designated portal or system, but the document content does not specify what complaints are covered, who must use the platform, any time limits for resolution, or any procedural changes.\n\nBecause no body text was provided, there are no stated effective dates, reporting deadlines, escalation steps, or amendments to existing obligations that can be identified. If this title corresponds to a regulatory notice or internal policy, the key compliance question would be whether the company is required to route complaints through NEAPS, monitor complaint status there, and ensure timely resolution and recordkeeping, but those requirements are not explicitly set out in the material available here.",
+          "summarySource": "title"
         },
         {
           "sr": 186,
@@ -23915,7 +23965,9 @@
           "cat": "Circular",
           "title": "Introduction of Issue Summary Document (ISD) and dissemination of issue advertisements.",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_16022023_F.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_16022023_F.pdf",
+          "summary": "This document appears to announce the introduction of an Issue Summary Document (ISD) and new requirements around the dissemination of issue advertisements. Based on the title alone, the key change is that an ISD is being added as a formal document in the issue/offer process, likely to provide a standardized summary of key information for investors or other recipients, and there are accompanying rules governing how issue advertisements may be distributed or published. Because no body text was provided, the specific scope, filing obligations, content requirements, approval process, timing, and any exceptions cannot be confirmed from the source material.\n\nFor a compliance team, the practical takeaway is that any entity involved in issuing securities or promoting an issue should treat this as a new or updated disclosure and marketing framework and verify whether an ISD must be prepared, reviewed, and disseminated before advertisements are used. The title suggests that issue advertisements are being regulated in connection with the ISD, so marketing, distribution, and public communications tied to an offering may now require alignment with the summary document and any prescribed disclosure standards. No effective date, deadlines, thresholds, or numerical limits are provided in the supplied content, so those details would need to be checked in the full regulation or circular before implementation.",
+          "summarySource": "title"
         },
         {
           "sr": 187,
@@ -23924,7 +23976,9 @@
           "cat": "Circular",
           "title": "FAQ’s on filing of announcements in XBRL format on NSE Electronic Application Processing System (NEAPS) platform",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/FAQ%E2%80%99s%20on%20filing%20of%20announcements%20in%20XBRL%20format%20on%20NEAPS%20platform.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/FAQ%E2%80%99s%20on%20filing%20of%20announcements%20in%20XBRL%20format%20on%20NEAPS%20platform.pdf",
+          "summary": "This document appears to be a general FAQ guidance note from the National Stock Exchange (NSE) on how listed entities should file announcements in XBRL format through the NSE Electronic Application Processing System (NEAPS) platform. Because no document text was provided, the substance cannot be confirmed beyond the title, but the likely compliance focus is the mechanics and filing expectations for announcements that must be submitted in XBRL, rather than a substantive change in disclosure content itself.\n\nFor a corporate compliance team, the key takeaway is that entities making announcements to NSE that are required in XBRL format should use the NEAPS platform for filing, and the FAQ is intended to explain the filing process, format, and related procedural requirements. In practice, this likely affects listed companies and their compliance/disclosure teams responsible for stock exchange announcements, especially where the exchange has mandated structured data submission instead of, or in addition to, narrative PDF filings.\n\nNo effective date, deadline, threshold, fee, or quantitative requirement can be extracted from the title alone, and there is no indication of a change in law or a new substantive reporting obligation beyond the filing format/process. If you share the full FAQ text, I can produce a precise compliance summary that identifies the exact announcements covered, filing timelines, any exemptions, and any technical validation or submission steps required.",
+          "summarySource": "title"
         },
         {
           "sr": 188,
@@ -23933,7 +23987,9 @@
           "cat": "Circular",
           "title": "Manner of achieving minimum public shareholding",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_06022023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_06022023.pdf",
+          "summary": "This document appears to be a general regulatory topic rather than a specific rule text, and no substantive content was provided beyond the title, “Manner of achieving minimum public shareholding.” Based on the title alone, it likely concerns the methods by which a listed company must increase or maintain its public float to satisfy the applicable minimum public shareholding requirement under the relevant market/listing regulations. A compliance team would typically need to assess whether the issuer currently meets the prescribed public shareholding percentage, determine any shortfall, and then follow the approved mechanisms for achieving compliance, which may include a public offer, issuance to the public, or other regulator-permitted routes depending on the jurisdiction’s rules. \n\nBecause no body text was supplied, there are no specific thresholds, deadlines, procedural steps, affected entities, or effective dates that can be stated with confidence from the document itself. For compliance purposes, the key point is that the title indicates a rule framework governing how listed entities may reach the required minimum level of publicly held shares, so the company should confirm the exact percentage requirement and the permitted methods from the underlying regulation or exchange rulebook before taking action.",
+          "summarySource": "title"
         },
         {
           "sr": 189,
@@ -23942,7 +23998,9 @@
           "cat": "Circular",
           "title": "Generating Awareness on Availability of Dispute Resolution Mechanism at Stock Exchanges against Listed Companies/Registrar to an Issue and Share Transfer Agents (RTAs)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_02022023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_02022023.pdf",
+          "summary": "This appears to be a **general awareness notice** rather than a rule change or a document with detailed operative requirements, since no body text was provided beyond the title. Based on the title, the document is intended to inform market participants that a **dispute resolution mechanism is available at stock exchanges** for complaints or disputes against **listed companies** and against **Registrar to an Issue and Share Transfer Agents (RTAs)**. The likely compliance significance is that investors, intermediaries, and listed entities should be aware that unresolved disputes may be escalated through the exchange-level mechanism rather than handled only through informal complaint channels.\n\nBecause no substantive text was provided, I cannot identify any **effective date, deadline, thresholds, penalty amounts, procedural steps, or specific filing requirements**. I also cannot confirm whether the notice imposes new obligations on listed companies, RTAs, or exchanges, or whether it simply restates an existing investor grievance/redressal process. For compliance purposes, the safest reading is that the document is an **awareness communication** reminding relevant parties that stock exchanges serve as a formal dispute-resolution forum for issues involving listed companies and RTAs.",
+          "summarySource": "title"
         },
         {
           "sr": 190,
@@ -23951,7 +24009,9 @@
           "cat": "Circular",
           "title": "Attention is drawn to rule 19A (5) of the Securities Contracts (Regulation) Rules, 1957 (SCRR) pursuant to Notification dated June 18, 2021 issued Ministry of Finance (MOF)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31012023_0_1.zip"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31012023_0_1.zip",
+          "summary": "This notice is a general compliance reminder pointing readers to Rule 19A(5) of the Securities Contracts (Regulation) Rules, 1957, as amended by a Ministry of Finance notification dated June 18, 2021. Based on the title alone, it does not describe a new standalone rule in the document itself, but rather flags that the requirements in Rule 19A(5) should be reviewed and complied with. The notice does not provide any further operative details, thresholds, deadlines, filing obligations, or affected entities beyond the reference to the SCRR and the June 18, 2021 MOF notification. For a compliance team, the practical action is to verify the current text of Rule 19A(5) and the cited notification to determine whether any issuer, listed company, shareholder, or other regulated party has obligations triggered by that provision.",
+          "summarySource": "title"
         },
         {
           "sr": 191,
@@ -23960,7 +24020,9 @@
           "cat": "Circular",
           "title": "Filing of announcements in XBRL format on NSE Electronic Application Processing System (NEAPS) platform",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20Filing%20of%20announcements%20in%20XBRL%20format%20on%20NSE%20Electronic%20Application%20Processing%20System%20%28NEAPS%29%20platform._0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20Filing%20of%20announcements%20in%20XBRL%20format%20on%20NSE%20Electronic%20Application%20Processing%20System%20%28NEAPS%29%20platform._0.pdf",
+          "summary": "This appears to be a **general procedural announcement** rather than a substantive rule change, and the only information available is the title: **“Filing of announcements in XBRL format on NSE Electronic Application Processing System (NEAPS) platform.”** Based on the title alone, the document is indicating that announcements that are required to be filed with the NSE through the **NEAPS platform** must now be submitted in **XBRL (eXtensible Business Reporting Language) format**, rather than only in a non-tagged text or PDF-style format.\n\nFor a corporate compliance team, the practical implication is that any entity subject to NSE announcement-filing obligations on NEAPS should verify that its disclosure process can generate and upload filings in the required XBRL structure, and that internal ownership for such filings includes both legal/compliance review and finance/technical validation of the XBRL output. The announcement likely affects **listed entities and other filers using NEAPS for exchange submissions**, but because no body text is provided, the exact scope, implementation date, transition period, and any exceptions cannot be confirmed from the source provided. There are **no specific deadlines, thresholds, fees, or numeric requirements available** in the content supplied, so those would need to be checked in the full circular/announcement before implementation.\n\nIn short, the document title suggests a **formatting/compliance requirement for exchange filings**, not a change to the underlying disclosure obligation itself: the key action item is to ensure announcements are prepared and filed in **XBRL format on NEAPS** once the requirement applies. Since the actual document text is missing, this should be treated as a **high-level summary only**, and the full announcement should be reviewed to confirm the effective date, filing categories covered, and any technical instructions or grace period.",
+          "summarySource": "title"
         },
         {
           "sr": 192,
@@ -23969,7 +24031,9 @@
           "cat": "Circular",
           "title": "Standard Operating Process under SEBI(PIT) Regulations, 2015 for ensuring compliance with Structured Digital Database (“SDD”)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25012023_01.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25012023_01.pdf",
+          "summary": "This document appears to be a **standard operating process (SOP)** issued under the **SEBI (Prohibition of Insider Trading) Regulations, 2015** for ensuring compliance with the requirement to maintain a **Structured Digital Database (SDD)**. Based on the title alone, it is intended to provide internal compliance procedures for handling and recording information relating to **unpublished price sensitive information (UPSI)** and other insider-trading compliance obligations, so that the organization can demonstrate proper access control, traceability, and recordkeeping.\n\nThe likely compliance focus is that the company must keep an SDD that captures details of persons and transactions involving UPSI, in a structured and digital format, with controls to ensure the database is updated contemporaneously and remains capable of audit or regulatory review. Because the title specifically refers to a “standard operating process,” the document likely sets out who is responsible for entries, approvals, verification, retention, and access rights, as well as the process for documenting sharing of UPSI with employees, directors, promoters, advisers, consultants, or any other persons who may receive such information under a legitimate purpose.\n\nNo specific amendments, dates, thresholds, rates, or quantitative filing deadlines are provided in the title alone, and no particular affected entity beyond those subject to SEBI PIT regulations can be confirmed from the content provided. Accordingly, this should be treated as a **general compliance-process document** rather than a document that, from the available text, announces a new numeric threshold or a new regulatory deadline. A compliance team should review the underlying SOP itself to confirm the exact data fields to be maintained in the SDD, the timing of entries, retention period, approval workflow, and any company-specific responsibilities or escalation requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 193,
@@ -23978,7 +24042,9 @@
           "cat": "Circular",
           "title": "Standard Operating Process under SEBI(PIT) Regulations, 2015 for ensuring compliance with Structured Digital Database (“SDD”)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25012023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25012023.pdf",
+          "summary": "This appears to be a general internal compliance process document, not a substantive rulemaking or amendment, and no document text was provided beyond the title. Based on the title alone, it concerns a Standard Operating Process under the SEBI (Prohibition of Insider Trading) Regulations, 2015 for maintaining and complying with a Structured Digital Database (SDD). The apparent compliance focus is on establishing a controlled process to ensure that insider-trading-sensitive unpublished price sensitive information (UPSI), or related records of persons who have access to it, are captured in a structured electronic database in a manner that supports SEBI PIT compliance.\n\nFrom the title, the likely affected entities are companies and their compliance teams, particularly those subject to the SEBI PIT Regulations, 2015 and required to maintain an SDD. The title suggests the document is intended to set out how the organization should operationalize SDD compliance—typically meaning who can enter data, what information must be recorded, how access is controlled, and how the company ensures the database remains complete, secure, and audit-ready. However, because no actual body text was provided, there are no specific changes, dates, thresholds, deadlines, or detailed obligations that can be confirmed from the document itself.",
+          "summarySource": "title"
         },
         {
           "sr": 194,
@@ -23987,7 +24053,9 @@
           "cat": "Circular",
           "title": "Facility of conducting meetings of unit holders of REITs through Video Conferencing or Other Audio-Visual means",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_13012023_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_13012023_0.pdf",
+          "summary": "This appears to be a **general procedural title only**, with no substantive document text provided, so a full regulatory summary cannot be verified from the source content alone. Based on the title, the document is about allowing **meetings of REIT unit holders** to be conducted through **video conferencing or other audio-visual means**, rather than requiring only physical in-person meetings. The likely compliance significance is that REITs and their managers/trustees may be permitted or required to use virtual meeting formats for unit-holder meetings, which would typically involve ensuring proper notice, access, authentication, participation, and recordkeeping procedures for attendees.\n\nBecause no underlying text is provided, I cannot confirm any **effective date, deadlines, thresholds, vote requirements, procedural safeguards, or exceptions**. A compliance team should treat this as a **general indication of a virtual-meeting facility for REIT unit holders** and review the actual regulation/circular/order to determine the precise conditions for holding such meetings, the entities covered, and any filing or disclosure obligations.",
+          "summarySource": "title"
         },
         {
           "sr": 195,
@@ -23996,7 +24064,9 @@
           "cat": "Circular",
           "title": "Facility of conducting meetings of unit holders of InvITs through Video Conferencing or Other Audio-Visual means",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_13012023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_13012023.pdf",
+          "summary": "This is a general regulatory topic summary based only on the title, since no document text was provided. The subject appears to address whether and how meetings of unit holders of Infrastructure Investment Trusts (InvITs) may be conducted through video conferencing or other audio-visual means instead of purely physical meetings. For a compliance team, the key implication is that any InvIT or its manager/trustee that convenes unit-holder meetings should verify the procedural rules, technology, notice requirements, quorum/participation standards, voting process, and recordkeeping obligations applicable to virtual or hybrid meetings, and ensure those procedures are followed consistently.\n\nBecause no underlying text is available, I cannot identify the exact regulatory changes, effective date, thresholds, or any specific filing, notice, or disclosure deadlines. The title suggests a facility or permission rather than a restriction, so the practical compliance question is likely whether the entity may lawfully use VC/OAVM for unit-holder meetings and, if so, under what conditions and safeguards. A compliance officer should confirm the governing circular, regulation, or framework before relying on virtual meeting procedures, especially where unit-holder approvals are required for material matters.",
+          "summarySource": "title"
         },
         {
           "sr": 196,
@@ -24005,7 +24075,9 @@
           "cat": "Circular",
           "title": "Circular for seeking of comments / feedback on the XBRL being introduced for submission of Announcements pertaining to Corporate Debt Restructuring",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Consultation%20Paper_draft%20circular%20for%20XBRL%20of%20Corporate%20Debt%20Restructuring_2.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Consultation%20Paper_draft%20circular%20for%20XBRL%20of%20Corporate%20Debt%20Restructuring_2.pdf",
+          "summary": "This circular is a request for comments and feedback on a proposed new XBRL-based filing process for submitting announcements related to Corporate Debt Restructuring (CDR). Based on the title alone, the document appears to be introducing or considering an electronic, standardized reporting format for these announcements, which would likely affect entities involved in CDR-related disclosures and the parties responsible for making such submissions. The key compliance implication is that stakeholders may need to prepare to submit CDR announcements in XBRL format rather than, or in addition to, the current submission method, subject to the final implementation requirements.\n\nBecause no body text was provided, no specific effective date, deadline for comments, technical taxonomy details, filing thresholds, or procedural changes can be confirmed from the document content itself. For a compliance team, the immediate action is to monitor for the final circular or implementation guidance, since the title indicates this is a consultation/feedback stage rather than a final rule. This should be treated as a preparatory notice only, with the exact filing obligations, affected entities, and transition timeline still to be confirmed from the full text.",
+          "summarySource": "title"
         },
         {
           "sr": 197,
@@ -24014,7 +24086,9 @@
           "cat": "Circular",
           "title": "Comprehensive Framework on Offer for Sale (OFS) of Shares through Stock Exchange Mechanism",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_11012023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_11012023.pdf",
+          "summary": "This document appears to be a general framework governing the **Offer for Sale (OFS) of shares through the stock exchange mechanism**. Based on the title alone, it likely sets out the rules for how certain shareholders or promoters can sell equity shares via the exchange platform rather than through a private placement or open market trade, with the exchange acting as the execution venue and the process being subject to prescribed eligibility, pricing, bidding, and disclosure requirements. A compliance team would typically need to determine whether the company, its promoters, or other large shareholders are permitted to use this route, and then ensure that any such sale follows the applicable exchange procedures and regulatory conditions.\n\nBecause no substantive text was provided, I cannot identify the specific changes, thresholds, timelines, percentages, or filing obligations that this framework may impose, nor can I confirm the effective date, deadline, or the exact entities covered beyond the general OFS context. There is also no content available here to specify whether the framework introduces new reporting steps, minimum offer sizes, pricing rules, allocation methodology, lock-in conditions, or disclosures to be made before or during the sale process.\n\nIn short, the title indicates a **regulatory framework for conducting share sales through an exchange-based OFS mechanism**, but the operative requirements are not available in the provided material. If you share the text of the document, I can produce a full compliance-oriented summary with the exact obligations, dates, thresholds, and affected parties.",
+          "summarySource": "title"
         },
         {
           "sr": 198,
@@ -24023,7 +24097,9 @@
           "cat": "Circular",
           "title": "Circular for seeking comments, feedback from Listed Entities for XBRL being introduce for  submission of Announcements pertaining to all Notices of Shareholders Meeting in phase manner",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20seeking%20comments%20from%20Listed%20Entities%20for%20XBRL%20being%20introduce%20for%20Notice%20of%20Shareholders%20Meeting_1.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20seeking%20comments%20from%20Listed%20Entities%20for%20XBRL%20being%20introduce%20for%20Notice%20of%20Shareholders%20Meeting_1.pdf",
+          "summary": "This circular is a request for comments and feedback from listed entities regarding a planned phased introduction of XBRL-based submission for announcements related to all notices of shareholders’ meetings. Based on the title alone, the key change appears to be that listed entities will eventually be required to file these shareholder-meeting notice announcements in XBRL format rather than, or in addition to, the current submission method. The circular is explicitly framed as part of a phased implementation, which suggests the requirement will not apply all at once to every issuer, but will be rolled out in stages.\n\nFor a compliance team, the immediate action implied by the circular is to review the proposed XBRL submission approach and provide feedback during the consultation period, since the document is seeking input from listed entities before finalizing the requirement. The title does not provide the consultation deadline, implementation dates, technical taxonomy details, or any entity-specific thresholds or exemptions, so those must be confirmed from the full circular before operational planning. At a minimum, the document signals an upcoming compliance change affecting listed entities that issue shareholder-meeting notices, and teams responsible for exchange filings, disclosure controls, and financial reporting systems should prepare for possible XBRL process changes.",
+          "summarySource": "title"
         },
         {
           "sr": 199,
@@ -24032,7 +24108,9 @@
           "cat": "Circular",
           "title": "Filing of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 disclosure to Exchange",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_06012023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_06012023.pdf",
+          "summary": "This appears to be a filing notice under the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, submitted to the stock exchange to disclose a transaction or holding change that may trigger takeover-law reporting requirements. Because no document content was provided, the only substantive point that can be confirmed is that the filing relates to compliance with SEBI’s disclosure regime for substantial acquisitions of shares, voting rights, or control, and is intended to inform the exchange and market participants of a reportable event. \n\nFor a corporate compliance team, this title indicates that the company or a connected party may have had to make an open offer-related or threshold-based disclosure under the 2011 SEBI takeover regulations, which typically cover acquisitions that cross statutory shareholding or voting-right thresholds or otherwise affect control. However, the specific transaction, thresholds crossed, parties involved, dates, percentages, and any filing deadline cannot be identified from the provided text alone. \n\nAccordingly, the document should be treated as a general SEBI takeover-disclosure filing, but no further action items, numerical thresholds, or deadline obligations can be confirmed without the underlying filing details.",
+          "summarySource": "title"
         },
         {
           "sr": 200,
@@ -24041,7 +24119,9 @@
           "cat": "Circular",
           "title": "Relaxation from compliance with certain provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 –Reg.",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_06012023.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_06012023.pdf",
+          "summary": "This appears to be a regulatory notice from SEBI concerning a **relaxation/exemption from compliance with certain provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI LODR)**. Based on the title alone, the document indicates that SEBI is granting relief from some LODR compliance requirements, but the specific provisions covered, the scope of the relaxation, the conditions attached, and any dates or deadlines are **not available** because no document text was provided. For a corporate compliance team, the key takeaway is that this is potentially relevant to **listed entities and their compliance obligations under SEBI LODR**, but the exact impact cannot be determined from the title alone.\n\nBecause the underlying content is missing, there is **no information here on effective dates, compliance timelines, thresholds, filing requirements, or procedural changes**. A compliance officer should treat this as a notice that may alter ordinary LODR obligations, but should not assume any relief applies without reviewing the actual circular/order text. If you can provide the document body, I can produce a full substance-based summary with all affected entities, requirements, dates, and compliance actions.",
+          "summarySource": "title"
         },
         {
           "sr": 201,
@@ -24050,7 +24130,9 @@
           "cat": "Circular",
           "title": "Circular for seeking comments, feedback from Listed Entities for XBRL being introduce for issuance of securities, alteration of capital, action which will result in alteration of the terms or structure of any existing securities, any restriction on transferability of securities or forfeiture of securities, alteration, any restriction on transferability of securities.",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20seeking%20comments%20from%20Listed%20Entities%20for%20XBRL%20being%20introduce%20for%20issuance%20or%20forfeiture%20of%20securities%2C%20alteration%2C%20any%20restriction%20on%20transferability%20of%20securities_1.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20seeking%20comments%20from%20Listed%20Entities%20for%20XBRL%20being%20introduce%20for%20issuance%20or%20forfeiture%20of%20securities%2C%20alteration%2C%20any%20restriction%20on%20transferability%20of%20securities_1.pdf",
+          "summary": "This circular is a request for comments and feedback from listed entities regarding the introduction of XBRL-based reporting for certain corporate actions and securities-related filings. Based on the title alone, it appears to concern future reporting requirements for issuance of securities, alterations of capital, any action that changes the terms or structure of existing securities, restrictions on transferability of securities, forfeiture of securities, and related alterations or restrictions affecting securities. Because no body text was provided, there are no stated effective dates, filing deadlines, thresholds, form identifiers, or procedural details available to summarize beyond the proposal to seek stakeholder input.\n\nFor compliance purposes, the main point is that this is not yet a substantive operational rule in the provided material; it is a consultation step. Listed entities should treat it as an early warning that XBRL may become mandatory for the specified corporate-action events, which would likely require changes to internal reporting workflows, disclosure controls, and coordination between legal, company secretarial, finance, and compliance teams. Since the title repeats references to “alteration of capital” and restrictions/forfeiture matters, the expected scope seems broad and aimed at standardizing machine-readable submissions for securities and capital structure changes.\n\nNo explicit obligations, compliance dates, penalties, or transition arrangements are stated in the content provided, so a compliance officer would need to review the full circular or accompanying consultation materials to determine whether feedback is requested by a deadline and whether any entities beyond listed companies are implicated.",
+          "summarySource": "title"
         },
         {
           "sr": 202,
@@ -24059,7 +24141,9 @@
           "cat": "Circular",
           "title": "Revised Standard Operating Procedure (SOP) on application filed under Regulation 37 and 59A of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015 w.r.t. Scheme of Arrangements.",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/SOP_20122022_EQ.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/SOP_20122022_EQ.pdf",
+          "summary": "This document is a revised Standard Operating Procedure (SOP) for processing applications filed under Regulation 37 and Regulation 59A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 in connection with schemes of arrangement. Based on the title alone, it appears to govern the procedural and compliance requirements that listed entities must follow when seeking SEBI/listing-related approval or review for restructuring transactions such as mergers, demergers, amalgamations, compromise/arrangements, or similar court/NCLT-sanctioned schemes. The revised SOP likely standardizes how such applications are to be submitted, reviewed, and cleared, and would be relevant to listed companies, their advisors, and any stock-exchange/regulatory processing teams handling scheme filings.\n\nBecause the underlying text is not provided, no specific changes, thresholds, timelines, filing formats, fees, or deadlines can be stated with confidence. A compliance officer should treat this as a notice that the operating procedure for scheme-of-arrangement applications under Regulations 37 and 59A has been updated and should verify the latest SOP for any new submission requirements, approval steps, documentary checklists, or timing obligations before filing or advising on a transaction.",
+          "summarySource": "title"
         },
         {
           "sr": 203,
@@ -24068,7 +24152,9 @@
           "cat": "Circular",
           "title": "Circular pertaining to submission of the Aadhar details in the Announcement/Offer Documents submitted to the Exchange.",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20pertaining%20to%20submission%20of%20the%20Aadhar%20details%20in%20the%20Announcements%20or%20Offer%20Documents%20submitted%20to%20the%20Exchange.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20pertaining%20to%20submission%20of%20the%20Aadhar%20details%20in%20the%20Announcements%20or%20Offer%20Documents%20submitted%20to%20the%20Exchange.pdf",
+          "summary": "This circular requires issuers and other parties submitting Announcement/Offer Documents to the Exchange to include Aadhaar details in those filings. Because no document body was provided, the exact scope, format, timing, and any exceptions cannot be confirmed from the source text, but the title indicates a compliance requirement tied specifically to documentation submitted to the Exchange rather than a broader market rule. A compliance team should treat this as a filing-content obligation affecting announcement and offer materials and verify whether Aadhaar information must be inserted in a prescribed field, annexure, or identification section before submission. Since no effective date, deadline, thresholds, or procedural specifics are available in the provided content, those details would need to be checked in the full circular before implementing any internal controls or template changes.",
+          "summarySource": "title"
         },
         {
           "sr": 204,
@@ -24077,7 +24163,9 @@
           "cat": "Circular",
           "title": "Clarifications with respect to SEBI Circular no. SEBI/HO/DDHS/DDHS\u0002RACPOD1/P/CIR/2022/156 dated November 17, 2022 (“SEBI Circular”), on Scheme(s) of Arrangement by entities who have listed their Non-convertible Debt securities (NCDs)/ Non-convertible Redeemable Preference shares (NCRPS)’",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_19122022_Equity.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_19122022_Equity.pdf",
+          "summary": "This document is a **clarification circular** from SEBI concerning its earlier circular dated **November 17, 2022** on **schemes of arrangement** involving entities that have listed **non-convertible debt securities (NCDs)** and/or **non-convertible redeemable preference shares (NCRPS)**. Based on the title alone, it appears to **refine or explain the compliance requirements** applicable when such listed entities undertake mergers, demergers, amalgamations, reorganizations, or other arrangements that are structured as a scheme of arrangement. The clarification likely affects **issuers with listed NCDs/NCRPS** and, by extension, their compliance teams, legal teams, and any transaction advisers involved in preparing and filing scheme documents with regulators, stock exchanges, and adjudicating authorities.\n\nBecause no body text is provided, the specific substantive changes, procedural steps, thresholds, or filing deadlines cannot be identified from the source available. What can be stated with confidence is that this is not a standalone new framework, but a **clarificatory update to the 2022 SEBI circular**, so any compliance obligation would need to be read together with the original circular and any subsequent amendments, with this document potentially impacting **how arrangements are approved, disclosed, or processed** for entities with listed NCDs/NCRPS. A compliance officer should therefore treat it as potentially affecting **transaction planning, investor protection disclosures, exchange filings, and timing of approvals**, but should review the full circular text to determine the exact requirement.",
+          "summarySource": "title"
         },
         {
           "sr": 205,
@@ -24086,7 +24174,9 @@
           "cat": "Circular",
           "title": "Circular for filing of Equity announcements and Financial Results to be made available on the NEAPS (NSE Electronic Application Processing System) platform",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20filing%20of%20Equity%20announcements%20and%20Financial%20Results%20on%20NEAPS_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20filing%20of%20Equity%20announcements%20and%20Financial%20Results%20on%20NEAPS_0.pdf",
+          "summary": "This circular concerns the process for submitting equity-related announcements and financial results through the NSE Electronic Application Processing System (NEAPS). Based on the title alone, the document appears to require listed companies or other applicable NSE-registered entities to make their equity announcements and financial results available on the NEAPS platform, rather than through some other filing route. The compliance focus is likely on ensuring that market disclosures are uploaded correctly to NEAPS for exchange visibility and regulatory recordkeeping.\n\nBecause no body text was provided, I cannot identify any specific rule changes, effective dates, filing deadlines, thresholds, penalties, or detailed procedural requirements. I also cannot confirm whether the circular applies only to certain categories of listed entities, specific types of equity announcements, quarterly/annual financial results, or whether it introduces any new format, approval, or certification requirements. For a compliance team, the safe takeaway is only that NEAPS is the relevant submission channel for these disclosures, and the exact operational obligations would need to be confirmed from the full circular text.",
+          "summarySource": "title"
         },
         {
           "sr": 206,
@@ -24095,7 +24185,9 @@
           "cat": "Circular",
           "title": "FAQ’s - Disclosure of holding of specified securities and Holding of specified securities in dematerialized form",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_14122022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_14122022.pdf",
+          "summary": "This document appears to be an FAQ on two related securities-law disclosure topics: the obligation to disclose holdings of “specified securities” and the requirement to hold specified securities in dematerialized form. Based on the title alone, it is likely intended to explain who must make these disclosures, what counts as specified securities, how holdings must be reported, and when dematerialization is required or recommended, but the actual procedural details, thresholds, timelines, and any exceptions are not provided in the source text.\n\nFor a corporate compliance team, the key takeaway is that the document concerns compliance expectations around ownership disclosure and demat conversion for securities that fall within the regulator’s “specified securities” category. In practice, this type of guidance typically affects listed companies, significant shareholders/promoters, and any person or entity required to report holdings or maintain securities in electronic form, but the exact affected parties cannot be confirmed from the title alone.\n\nBecause no body text was provided, I cannot reliably state any effective dates, filing deadlines, percentage thresholds, reporting formats, penalties, or step-by-step obligations. If you share the full FAQ text, I can produce a precise compliance summary covering all concrete requirements and dates.",
+          "summarySource": "title"
         },
         {
           "sr": 207,
@@ -24104,7 +24196,9 @@
           "cat": "Circular",
           "title": "Guidance note on inclusion of \"object of the issue\" in case of preferential issue and in Qualified institutions placement.",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_13122022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_13122022.pdf",
+          "summary": "This guidance note appears to address how issuers should describe the “object of the issue” when undertaking two specific capital-raising methods: a preferential issue and a Qualified Institutions Placement (QIP). Because no document text was provided, this can only be summarized at a high level from the title, and it should be treated as a general guidance summary rather than a statement of detailed legal requirements.\n\nFor a corporate compliance team, the practical relevance is that any company using a preferential issue or QIP would need to ensure the issue documentation clearly states the purpose for which the funds are being raised, using the specific “object of the issue” disclosure expected under the applicable securities framework. In compliance terms, this typically means verifying that the stated use of proceeds is accurate, sufficiently specific, and consistent across the offer document, board/shareholder approvals, and any regulatory filings, so that investors and regulators are not misled about how the capital will be deployed.\n\nNo effective date, deadline, numerical threshold, rate, or amended procedural requirement can be extracted from the title alone, and no specific affected entity beyond issuers conducting preferential issues or QIPs is identifiable. If you want a more operational compliance summary, the underlying circular, guidance note text, or regulator reference would be needed.",
+          "summarySource": "title"
         },
         {
           "sr": 208,
@@ -24113,7 +24207,9 @@
           "cat": "Circular",
           "title": "Circular for Seeking of comments, feedback on the XBRL for Regulation 30- OTS, ICA, Agreements, Fraud and Default",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20Seeking%20of%20comments%2C%20feedback%20on%20the%20XBRL%20for%20Regulation%2030-%20OTS%2CICA%2C%20Agreements%2C%20Fraud%20and%20Default.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20Seeking%20of%20comments%2C%20feedback%20on%20the%20XBRL%20for%20Regulation%2030-%20OTS%2CICA%2C%20Agreements%2C%20Fraud%20and%20Default.pdf",
+          "summary": "This circular is a consultation request rather than a substantive rule change. Based on the title alone, it appears to seek comments and feedback on implementing or revising the XBRL filing format for disclosures under Regulation 30, specifically for items relating to OTS, ICA, agreements, fraud, and default. For a compliance team, the key point is that the regulator is signaling possible changes to the reporting taxonomy or filing process for these Regulation 30 disclosures, but no binding obligation, threshold, deadline, or effective date is provided in the title itself.\n\nThe entities likely affected would be those subject to Regulation 30 disclosure requirements, and the topics mentioned suggest the focus is on event-based disclosures involving one-time settlement (OTS), inter-creditor arrangements (ICA), contractual agreements, fraud events, and defaults. Since no document text is provided, there is no basis to identify the exact scope of the proposed XBRL fields, reporting timelines, or whether the change applies to all listed entities or only a subset. Compliance teams should treat this as an early-stage consultation notice and review any accompanying draft taxonomy or feedback request materials if available, because the only clearly stated action from the title is to submit comments/feedback on the proposed XBRL framework.",
+          "summarySource": "title"
         },
         {
           "sr": 209,
@@ -24122,7 +24218,9 @@
           "cat": "Circular",
           "title": ": Master Circular on issuance of No Objection Certificate (NOC) for release of 1% of Issue Amount",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_09112022_4.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_09112022_4.pdf",
+          "summary": "This document appears to be a **Master Circular governing the issuance of a No Objection Certificate (NOC) for the release of 1% of the issue amount**, but **no substantive text was provided**, so this can only be summarized at a high level based on the title alone. The apparent subject is a regulatory procedure under which an issuer or other regulated entity must obtain an NOC before **1% of the issue amount can be released**, suggesting a formal precondition or clearance step tied to securities issuance or related fundraising activity.\n\nFor compliance purposes, the key takeaway from the title is that the circular likely consolidates or restates the rules, process, and documentation needed to secure this NOC, but the **specific eligibility criteria, filing requirements, authority responsible for granting the NOC, applicable timelines, and any exceptions or thresholds are not available from the provided content**. No effective date, deadline, penalty, or numerical condition beyond the **1% of issue amount** reference can be confirmed from the material supplied. Because the document text is absent, a corporate compliance team should treat this as a **general placeholder summary only** and review the full circular before relying on it for operational decisions or disclosures.",
+          "summarySource": "title"
         },
         {
           "sr": 210,
@@ -24131,7 +24229,9 @@
           "cat": "Circular",
           "title": "Addendum to SEBI Circular on Development of Passive Funds",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/09-11-2022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/09-11-2022.pdf",
+          "summary": "This document is titled **“Addendum to SEBI Circular on Development of Passive Funds”** and, because no substantive text was provided, it can only be summarized at a high level as a **general addendum related to SEBI’s framework for passive funds in India**. Based on the title alone, the document appears to modify, clarify, or supplement an earlier SEBI circular concerning the development, operation, or regulatory treatment of passive funds, which would typically include products such as index funds, exchange-traded funds, and other passively managed investment schemes.\n\nHowever, **no specific rule changes, obligations, thresholds, timelines, effective dates, reporting requirements, or affected entities are included in the content provided**, so a compliance team cannot determine from this record what exactly changed or what actions are required. There is also **no information on implementation deadlines, transitional arrangements, compliance procedures, or any numerical limits or rates**. As a result, this should be treated only as a placeholder summary of an unspecified SEBI addendum, and the underlying addendum text or referenced circular would be needed to assess actual compliance impact.",
+          "summarySource": "title"
         },
         {
           "sr": 211,
@@ -24140,7 +24240,9 @@
           "cat": "Circular",
           "title": "Corrigendum on Standard Operating Process under SEBI (PIT) Regulations, 2015 for ensuring compliance with Structured Digital Database (SDD)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_04112022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_04112022.pdf",
+          "summary": "This is a corrigendum to the Standard Operating Process issued under the SEBI (Prohibition of Insider Trading) Regulations, 2015, specifically focused on ensuring compliance with the Structured Digital Database (SDD) requirement. Based on the title alone and with no document text provided, the only defensible conclusion is that this update is intended to correct, clarify, or revise the existing SOP governing how covered entities maintain and use an SDD for insider-trading compliance.\n\nFor a corporate compliance team, the practical relevance is that the SDD obligations under the SEBI PIT framework remain the operative subject, and the corrigendum may affect how unpublished price sensitive information (UPSI) is tracked, recorded, and controlled in practice. Typically, such a process document would apply to entities already subject to SEBI PIT compliance requirements—most importantly listed companies and other covered persons/entities under the regulations—but the exact scope, procedural changes, and any revised timelines cannot be confirmed without the actual corrigendum text.\n\nNo specific effective date, deadline, numerical threshold, reporting frequency, or procedural change can be reliably extracted from the title alone. A compliance team should therefore treat this as a potentially important interpretive or implementation update to the SDD process and review the underlying corrigendum carefully before assuming that existing insider-trading controls, access logs, or recordkeeping procedures remain unchanged.",
+          "summarySource": "title"
         },
         {
           "sr": 212,
@@ -24149,7 +24251,9 @@
           "cat": "Circular",
           "title": "Standard Operating Process under SEBI (PIT) Regulations, 2015 for ensuring compliance with Structured Digital Database (SDD)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_28102022.zip"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_28102022.zip",
+          "summary": "This appears to be a **general process document** rather than a substantive rule change notice, and **no underlying text was provided**, so the summary can only be based on the title. The document is about a **standard operating process** under the **SEBI (Prohibition of Insider Trading) Regulations, 2015** for ensuring compliance with the requirement to maintain a **Structured Digital Database (SDD)**. In practical terms, it likely sets out internal procedures for how a company should record and manage information relating to unpublished price sensitive information (UPSI) and the persons with whom it is shared, so that the company can demonstrate compliance with SEBI’s insider-trading controls.\n\nFor a compliance team, the key takeaway from the title is that this SOP is meant to operationalize the SDD obligation by defining how entries are to be made, monitored, and preserved in a digital format. It would typically affect entities covered by SEBI PIT compliance requirements, especially listed companies and their connected persons/processes involving UPSI access, but **the specific scope, deadlines, retention period, access controls, or reporting obligations cannot be confirmed from the content provided**. Because no text is available, I cannot state any exact effective date, thresholds, timelines, or procedural steps beyond the general subject matter indicated by the title. If you share the document text, I can produce a full compliance-focused summary with all actual requirements and dates.",
+          "summarySource": "title"
         },
         {
           "sr": 213,
@@ -24158,7 +24262,9 @@
           "cat": "Circular",
           "title": "Seeking of comments / feedback on the XBRL being introduced for submission of Announcements pertaining to Outcome of Board Meeting (Dividend, Buyback, Bonus shares and Voluntary Delisting)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20seeking%20comments%20from%20Listed%20Entities-%20Outcome%20of%20BM%20XBRL_0.zip"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20for%20seeking%20comments%20from%20Listed%20Entities-%20Outcome%20of%20BM%20XBRL_0.zip",
+          "summary": "This is a general notice seeking comments and feedback on a proposed XBRL-based reporting format for stock exchange submissions of board meeting outcomes specifically relating to dividend declarations, share buybacks, bonus issues, and voluntary delisting. The document signals a change in the filing process rather than a substantive change in the underlying corporate actions themselves: companies that announce these outcomes would be required, once implemented, to submit the announcement in XBRL format instead of or in addition to the existing narrative/intimation format. Because the text provided does not include the body of the notice, no effective date, comment deadline, technical filing specifications, or implementation timeline can be confirmed from the source supplied. For compliance purposes, the key point is that listed entities should expect a new structured-data filing obligation for board outcome announcements on these specified actions and should monitor the final circular/implementation instructions for exact timing, schema requirements, and filing procedures.",
+          "summarySource": "title"
         },
         {
           "sr": 214,
@@ -24167,7 +24273,9 @@
           "cat": "Circular",
           "title": "Amendments to guidelines for preferential issue and institutional placement of units by a listed REIT",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30092022_1.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30092022_1.pdf",
+          "summary": "This document appears to be a general regulatory update titled **“Amendments to guidelines for preferential issue and institutional placement of units by a listed REIT.”** Based on the title alone, it indicates that the applicable rules or guidance for **listed Real Estate Investment Trusts (REITs)** have been revised in relation to two specific methods of issuing units: **preferential issue** and **institutional placement**. A corporate compliance team should treat this as a change to the framework governing how a listed REIT can raise capital or allot units to selected investors, and should review whether any planned or existing unit issuance activity falls within these revised guidelines.\n\nBecause the underlying text is not provided, the **specific amendments, numeric thresholds, procedural steps, approval requirements, eligibility criteria, timelines, and effective dates cannot be identified from the title alone**. There is no basis here to say whether the changes relate to pricing, investor qualification, lock-in periods, disclosure obligations, board/trustee approvals, unitholder approvals, allocation methodology, or reporting requirements. The safest compliance takeaway is that any listed REIT or its manager involved in a preferential issue or institutional placement should verify the updated guideline text before proceeding with any transaction, to ensure the issuance structure, documentation, approvals, and disclosures are all aligned with the amended rules.\n\n**General summary only:** this is a regulatory amendment affecting **listed REIT capital-raising transactions**, specifically the preferential issue and institutional placement routes, and it may alter how such issuances are conducted or approved. Without the full document, no further substantive compliance requirements can be confirmed.",
+          "summarySource": "title"
         },
         {
           "sr": 215,
@@ -24176,7 +24284,9 @@
           "cat": "Circular",
           "title": "XBRL based filing of Shareholding Pattern Report for Listed Companies at NSE",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30092022_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30092022_0.pdf",
+          "summary": "This is a general, title-only summary because no document text was provided. The item appears to concern NSE’s XBRL-based filing requirement for the Shareholding Pattern Report for listed companies, meaning affected listed entities would be required to submit their shareholding pattern information in XBRL format rather than, or in addition to, a non-XBRL filing format. For a compliance team, the key implication is that the reporting process likely has a technology/form-prescribed submission requirement, so the company would need to ensure its shareholding data is mapped correctly into the XBRL taxonomy, validated before filing, and submitted through NSE’s designated filing system.\n\nBased on the title alone, the affected entities are listed companies on NSE that are required to file shareholding pattern disclosures. No effective date, cutoff date, thresholds, penalties, or specific procedural details can be confirmed from the provided content, so those items should be verified from the underlying circular, rules, or filing instructions before implementation. Compliance should treat this as a reporting-format obligation and confirm whether it applies to all listed companies or only to certain categories, and whether it changes the timing, certification, or review steps associated with shareholding pattern submissions.",
+          "summarySource": "title"
         },
         {
           "sr": 216,
@@ -24185,7 +24295,9 @@
           "cat": "Circular",
           "title": "Amendments to guidelines for preferential issue and institutional placement of units by a listed InvIT",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30092022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30092022.pdf",
+          "summary": "This document appears to be a general regulatory update, based on the title only, concerning amendments to the guidelines governing preferential issues and institutional placements of units by a listed Infrastructure Investment Trust (InvIT). Because no body text was provided, the exact rule changes, thresholds, timing, procedural steps, or compliance deadlines cannot be identified from the source material, and no specific numerical requirements can be confirmed.\n\nAt a high level, the document likely affects listed InvITs and the market participants involved in issuing or placing InvIT units through preferential allotment or institutional placement mechanisms, including the issuer, sponsor, investment manager, trustees, and eligible investors. A compliance team should treat this as a signal to review whether the amended guidelines change approval requirements, investor eligibility conditions, pricing/valuation rules, minimum subscription or holding requirements, disclosure obligations, lock-in periods, or filing/recordkeeping procedures for such transactions.\n\nSince the underlying text is not available, a prudent next step would be to obtain the full amendment text and map it against current internal issuance/placement procedures to identify any required policy updates, board/trustee approvals, exchange filings, offer documentation changes, or transaction-timing constraints. As provided, this is only a title-based general summary and does not establish any concrete obligations beyond the need to verify the final amended framework before undertaking a preferential issue or institutional placement of InvIT units.",
+          "summarySource": "title"
         },
         {
           "sr": 217,
@@ -24194,7 +24306,9 @@
           "cat": "Circular",
           "title": "Revised Standard Operating Procedure (SOP) on application filed under Regulation 37 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015 w.r.t. Scheme of Arrangements",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_28092022_6.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_28092022_6.pdf",
+          "summary": "This appears to be a revised Standard Operating Procedure governing how applications filed under Regulation 37 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 are to be handled when they relate to schemes of arrangement. Based on the title alone, the document likely sets out the procedural requirements, review steps, and filing/processing expectations that listed entities must follow when seeking SEBI no-objection or other regulatory review for a scheme of arrangement, such as mergers, demergers, amalgamations, or restructurings that require disclosure and exchange-level compliance.\n\nFor a corporate compliance team, the key takeaway is that any listed company undertaking a scheme of arrangement should expect a prescribed SOP under Regulation 37 to govern the application process, including the sequence of approvals and submissions, the documentation needed, and any obligations tied to stock exchange and SEBI review. Because the content was not provided, I cannot state the specific amendments, thresholds, timelines, or deadlines introduced by the revision; however, the title indicates this is a revised procedure, so compliance teams should verify whether the update changes filing mechanics, vetting criteria, or the treatment of schemes already in process.\n\nIn practical terms, the document is relevant to listed entities and their advisors involved in corporate restructuring transactions that fall under Regulation 37, and it likely affects internal legal, secretarial, and disclosure workflows. Since no substantive text was supplied, this is only a general summary based on the title and should be supplemented by the full SOP before taking any compliance action.",
+          "summarySource": "title"
         },
         {
           "sr": 218,
@@ -24203,7 +24317,9 @@
           "cat": "Circular",
           "title": "Framework on Social Stock Exchange",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_22092022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_22092022.pdf",
+          "summary": "This is a **general summary only based on the title**, because no document text was provided. A “Framework on Social Stock Exchange” would typically refer to a regulatory or policy structure governing a dedicated exchange or trading platform for securities and instruments issued by social enterprises, nonprofits, or other entities pursuing social impact objectives. Such a framework would usually define which entities are eligible to list or register, what disclosures they must provide about social purpose, governance, and use of proceeds, and what ongoing reporting is required to demonstrate continued social impact and compliance with exchange rules.\n\nFor a corporate compliance team, the practical takeaway is that the framework likely creates **new admission, disclosure, and monitoring obligations** for organizations seeking to raise capital through a social stock exchange, and may impose specific rules on how funds are deployed, how impact is measured, and how investors are informed of risks and outcomes. It may also establish oversight procedures, verification or certification requirements, and consequences for misstatements, noncompliance, or failure to meet social-performance standards.\n\nBecause the actual text is not available, I cannot identify the specific thresholds, deadlines, effective dates, filing requirements, or affected jurisdictions/entities. If you provide the document text, I can produce a precise compliance summary with all material requirements and dates.",
+          "summarySource": "title"
         },
         {
           "sr": 219,
@@ -24212,7 +24328,9 @@
           "cat": "Circular",
           "title": "Guidance note on use of digital signature certificate for announcements submitted by listed companies",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Guidance%20note%20on%20Digital%20Signature%20Certificate_Final_1.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Guidance%20note%20on%20Digital%20Signature%20Certificate_Final_1.pdf",
+          "summary": "This is a general guidance note for listed companies on how to use a digital signature certificate when submitting announcements. Based on the title alone, the document appears to address the authentication method required for company disclosures, likely explaining when and how a digitally signed submission is acceptable or expected, and which person or system must hold the certificate for valid filing. Because no text was provided, I cannot confirm any specific effective date, threshold, filing platform, procedural steps, or exceptions, and I cannot identify any new or changed obligations beyond the general requirement implied by the title.\n\nFor a compliance team, the key takeaway is that this guidance likely affects listed companies and their disclosure/secretarial or compliance personnel responsible for submitting market announcements. The company should verify whether announcements must be signed with a recognized digital signature certificate, whether the certificate must belong to an authorized signatory, and whether there are technical or identity-verification requirements before submission. If this guidance accompanies a filing rule or exchange notice, the team should check the actual text for implementation timing, any transitional period, and any consequences for non-compliant submissions.",
+          "summarySource": "title"
         },
         {
           "sr": 220,
@@ -24221,7 +24339,9 @@
           "cat": "Circular",
           "title": "Amendments to guidelines for preferential issue and institutional placement of units by a listed REIT",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30082022_1.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30082022_1.pdf",
+          "summary": "This appears to be a **general summary based only on the title**, because no document text was provided. The title indicates that the regulator has **amended the guidelines governing preferential issues and institutional placements of units by listed REITs**. In practical terms, this means the rules for how a **listed Real Estate Investment Trust (REIT)** can raise capital through these two types of unit issuances have been updated, and compliance teams at REITs, their managers, and any advisers/intermediaries involved in such issuances should review the revised conditions before proceeding with transactions.\n\nBecause the underlying text is not available, I cannot identify the **specific changes**, such as revised eligibility criteria, pricing rules, allotment requirements, lock-in periods, disclosure obligations, investor category restrictions, or any altered procedural steps, deadlines, or numerical thresholds. I also cannot confirm whether the amendments apply immediately or from a stated effective date. For compliance purposes, the key takeaway from the title alone is that **any preferential issue or institutional placement of REIT units should be checked against the amended framework before launch, documentation, approval, and allotment**, since the governing requirements for these capital-raising routes have been revised.",
+          "summarySource": "title"
         },
         {
           "sr": 221,
@@ -24230,7 +24350,9 @@
           "cat": "Circular",
           "title": "Amendments to guidelines for preferential issue and institutional placement of units by a listed InvIT",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30082022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30082022.pdf",
+          "summary": "This document appears to be a **general summary request based only on the title**, because no substantive text was provided. Based on the title, it concerns **amendments to the rules/guidelines governing preferential issuance and institutional placement of units by a listed Infrastructure Investment Trust (InvIT)**. The compliance significance is that it likely changes the conditions, process, or eligibility requirements for how a **listed InvIT** can issue units on a preferential basis or place units with institutional investors, which would directly affect the InvIT, its manager/sponsor, and any intermediaries involved in the issuance or placement process.\n\nBecause no underlying text is available, I cannot state the specific amended requirements, thresholds, timelines, pricing rules, lock-in periods, investor eligibility criteria, disclosure obligations, or filing/procedural changes without risking inaccuracy. A compliance team should treat this as a notice to review the actual amendment text once available and verify whether existing issuance controls, board/trustee approvals, exchange filings, valuation/pricing mechanics, and investor allocation procedures need to be updated for any future preferential issue or institutional placement of InvIT units.",
+          "summarySource": "title"
         },
         {
           "sr": 222,
@@ -24239,7 +24361,9 @@
           "cat": "Circular",
           "title": "Addendum to SEBI Circular on Development of Passive Funds",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_23082022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_23082022.pdf",
+          "summary": "This is a general summary based on the title only, because no document text was provided. The addendum appears to relate to SEBI’s framework for the development of passive funds, so a compliance team should expect it to modify, clarify, or supplement existing SEBI requirements applicable to passive investment products such as index funds, ETFs, and other passively managed schemes. Because the actual circular text is unavailable, I cannot identify the specific rule changes, deadlines, thresholds, disclosure obligations, operational steps, or affected entities with certainty.\n\nFrom a compliance perspective, the relevant action is to confirm whether the addendum introduces new product-structuring requirements, portfolio construction rules, benchmark/index eligibility standards, disclosure language, or investor communication obligations for passive funds. The team should also check whether SEBI has set any implementation date, transition period, or grandfathering treatment for existing schemes, since addenda often require immediate alignment or phased compliance. If your organization manages or distributes passive funds, it would be prudent to review the underlying SEBI circular and any related subsequent communications to determine the exact obligations and whether amendments to fund documentation, internal controls, or reporting processes are required.",
+          "summarySource": "title"
         },
         {
           "sr": 223,
@@ -24248,7 +24372,9 @@
           "cat": "Circular",
           "title": "Trading Window closure period under Clause 4 of Schedule B read with Regulation 9 of SEBI (Prohibition of Insider Trading) Regulations, 2015 (“PIT Regulations”) – Framework for restricting trading by Designated Persons (“DPs”) by freezing PAN at security level",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_05082022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_05082022.pdf",
+          "summary": "This appears to be a general compliance notice or framework announcement, but no body text was provided beyond the title, so the summary below is necessarily limited to what can be inferred from the title alone. The document concerns the **trading window closure period** required under **Clause 4 of Schedule B read with Regulation 9 of the SEBI (Prohibition of Insider Trading) Regulations, 2015 (“PIT Regulations”)**, and it indicates a **framework for restricting trading by Designated Persons (“DPs”) by freezing PAN at the security level**. In practical terms, this suggests that during trading-window closure periods, entities will implement a mechanism that prevents designated persons from trading in affected securities by **blocking or freezing their PAN-linked transactions at the security level**, rather than relying only on policy reminders or manual monitoring.\n\nBased on the title alone, the affected population is **Designated Persons** under the PIT Regulations, and the restriction appears to apply **during closure periods of the trading window** as defined in the company’s insider-trading compliance framework. The key compliance implication is that trades by DPs may be mechanically prevented if their PAN is frozen against specific securities, so compliance teams would need to ensure the restriction is implemented and maintained correctly in the trading controls system, and that DPs understand they may be unable to trade during the closure period. No specific effective date, deadline, quantitative threshold, or procedural timeline is provided in the supplied content, so those details cannot be stated from the document text available.",
+          "summarySource": "title"
         },
         {
           "sr": 224,
@@ -24257,7 +24383,9 @@
           "cat": "Circular",
           "title": "Circular on use of digital signature certificate for announcements submitted by listed companies",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20on%20use%20of%20digital%20signature%20certificate.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Circular%20on%20use%20of%20digital%20signature%20certificate.pdf",
+          "summary": "This circular appears to address the use of digital signature certificates for announcements submitted by listed companies, so the key compliance implication is that listed companies may be required or expected to use a digital signature certificate when filing or submitting market announcements. Because no document text was provided, the exact operative requirements, implementation timeline, technical standards, exemptions, and enforcement consequences cannot be confirmed from the source material, and this should be treated as a general title-based summary only.\n\nFor a compliance team, the likely relevance is that the company’s disclosure/filings process may need to incorporate a validated digital signature workflow for announcements submitted to the relevant exchange or regulator, with responsibility assigned to ensure the certificate is obtained, maintained, and used correctly by authorized personnel. You would want to verify whether the circular applies to all listed companies or only to certain categories of issuers or submission channels, and whether it changes the formal submission method for all announcements or only specific types of disclosures.\n\nNo effective date, deadline, fee, threshold, or specific procedural requirement can be extracted from the provided content. Before making any compliance change, the full circular should be reviewed to confirm the exact filing obligations, any transition period, who must hold the certificate, and whether there are penalties or rejection risks for announcements submitted without the required digital signature.",
+          "summarySource": "title"
         },
         {
           "sr": 225,
@@ -24266,7 +24394,9 @@
           "cat": "Circular",
           "title": "Guidance note on disclosures pertaining to analysts / institutional investors meet and best practices",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Guidance%20note%20on%20disclosures%20pertaining%20to%20analysts%2C%20institutional%20investors%20meet%20and%20best%20practices.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/Guidance%20note%20on%20disclosures%20pertaining%20to%20analysts%2C%20institutional%20investors%20meet%20and%20best%20practices.pdf",
+          "summary": "This appears to be a **general guidance note** on how companies should handle **disclosures related to analyst and institutional investor meetings**, together with recommended **best practices**. Because no body text was provided, I cannot identify any specific new rule, amendment, threshold, filing deadline, effective date, or mandatory procedure; the title suggests the document is intended to help issuers manage communications in these settings in a compliant and consistent way rather than to announce a specific numeric requirement or statutory change.\n\nFor a corporate compliance team, the likely focus is on ensuring that any information shared with analysts or institutional investors is handled in a way that does not create selective disclosure, market abuse, or uneven access to material information. In practice, this kind of guidance typically addresses how to prepare for meetings, what information can be discussed, how to document disclosures, and when wider public disclosure may be needed if material information is communicated. It may also set expectations around maintaining records of meetings, using approved spokespersons, and coordinating with legal/compliance before and after investor interactions.\n\nSince the content itself was not provided, this should be treated as a **placeholder summary only**: no definitive obligations can be extracted beyond the general subject matter indicated by the title. If you share the full text, I can produce a precise compliance summary with any actual requirements, dates, thresholds, and affected parties.",
+          "summarySource": "title"
         },
         {
           "sr": 226,
@@ -24275,7 +24405,9 @@
           "cat": "Circular",
           "title": "Levy of Goods and Services Tax (GST) on the fees payable to SEBI",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_20072022_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_20072022_0.pdf",
+          "summary": "This document appears to concern the levy of Goods and Services Tax (GST) on fees payable to the Securities and Exchange Board of India (SEBI). Based on the title alone, the likely compliance issue is that fees charged by SEBI are subject to GST treatment, meaning affected market participants or regulated entities paying SEBI fees may need to account for GST in addition to the underlying SEBI fee amount.\n\nBecause no body text was provided, I cannot confirm the exact legal basis, effective date, GST rate, exemptions, or whether the change applies to all SEBI fees or only specific fee categories. A compliance team should therefore treat this as a general notice that SEBI-related payments may have a GST component and verify invoice formatting, tax chargeability, input tax credit eligibility, and any reporting or payment procedures with current SEBI and GST guidance before remitting fees.",
+          "summarySource": "title"
         },
         {
           "sr": 227,
@@ -24284,7 +24416,9 @@
           "cat": "Circular",
           "title": "Extension of time for filing of information required under Regulation 46 and 62 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 in NEAPS (NSE Electronic Application Processing System).",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_15072022_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_15072022_0.pdf",
+          "summary": "This appears to be a general filing-extension notice from the National Stock Exchange/SEBI compliance framework, extending the time available for listed entities to submit information required under Regulation 46 and Regulation 62 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 through NEAPS (NSE Electronic Application Processing System). Based on the title alone, the document indicates that certain disclosures or filings that ordinarily must be made under these two LODR provisions can now be filed within an extended timeframe, rather than the prior deadline, but the exact length of the extension is not provided in the supplied content. It affects listed entities subject to SEBI LODR compliance and specifically those that use NEAPS to submit the information covered by Regulations 46 and 62, which generally relate to website/information disclosure and related listed-entity disclosure obligations.\n\nBecause no body text was provided, the precise compliance change, start date, end date, filing window, applicability conditions, and any procedural steps or exemptions cannot be confirmed from the available material. A compliance officer should treat this as a notice to check the full circular/notice for the exact extended deadline, the effective date from which the extension applies, and whether the extension is temporary, event-specific, or applicable to all relevant filings under those regulations. In practice, the key action item would be to verify whether any pending or upcoming Regulation 46/62 submissions through NEAPS qualify for the extended filing period and to continue monitoring NSE/SEBI instructions for any documentation or system-submission requirements tied to the extension.",
+          "summarySource": "title"
         },
         {
           "sr": 228,
@@ -24293,7 +24427,9 @@
           "cat": "Circular",
           "title": "Release of new module for filing of information required under Regulation 46 and 62 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 on NEAPS (NSE Electronic Application Processing System)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_11072022_1.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_11072022_1.pdf",
+          "summary": "This notice announces the release of a new module on NEAPS (NSE Electronic Application Processing System) for filing information required under Regulation 46 and Regulation 62 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. Based on the title alone, the practical change is that listed entities that are subject to these LODR disclosure requirements will now have a new electronic filing path on NSE’s NEAPS platform for submitting the relevant information, rather than relying solely on prior submission methods.\n\nFor a compliance team, the key point is that the notice appears to concern ongoing disclosure/reporting obligations under Regulations 46 and 62, so affected companies should ensure that the personnel responsible for secretarial/compliance filings can access and use the new NEAPS module and understand any workflow changes for uploading or updating required information. The title does not provide any new substantive disclosure thresholds, rates, or filing deadlines beyond the existing obligations under Regulations 46 and 62, and no additional timing, validation, or enforcement details are stated in the provided content.\n\nBecause no body text was provided, this should be treated as a high-level operational update rather than a description of a new legal requirement. The material compliance takeaway is simply that the NSE has introduced a dedicated module for these filings, and companies covered by SEBI LODR should verify that their internal processes, sign-off chain, and filing calendar are aligned to use the new system as soon as applicable.",
+          "summarySource": "title"
         },
         {
           "sr": 229,
@@ -24302,7 +24438,9 @@
           "cat": "Circular",
           "title": "Release of New Digital Portal for filing of Information with the Exchange - for Financial results, Related Party Transactions (RPT) and Business Responsibility and Sustainability Report (BRSR) under SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_08072022_1.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_08072022_1.pdf",
+          "summary": "This appears to be a **general announcement** about the launch of a **new digital portal on the Exchange** for filing certain disclosures under the **SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (LODR)**. Based on the title alone, the portal is intended for submission of information relating to **financial results**, **related party transactions (RPTs)**, and the **Business Responsibility and Sustainability Report (BRSR)**. The practical implication for compliance teams is that listed entities that currently file these items with the Exchange should expect a **new filing mechanism/process** for these regulatory submissions, and should verify whether existing filing workflows, user access, formats, or authentication steps have changed.\n\nBecause no body text was provided, the document does **not specify any legal change to the underlying SEBI requirements themselves**, nor does it provide any exact **effective date, deadline, threshold, or rate**. It also does not state whether the portal is mandatory immediately, whether there is a transition period, or whether all listed entities or only certain categories of issuers are affected. In other words, the only clearly identifiable substance is the **availability of a new portal for these filings**, not a change in the substantive reporting obligations under LODR.\n\nFor compliance purposes, a team should treat this as an operational update requiring confirmation of the **filing route** for the three disclosure types named in the title, and should review any Exchange instructions that accompany the portal launch for cutover dates and procedural requirements. Since the document content is absent, a complete regulatory interpretation is not possible from the title alone, and the announcement should be read as a **general summary of a system/process change** rather than a detailed rule amendment.",
+          "summarySource": "title"
         },
         {
           "sr": 230,
@@ -24311,7 +24449,9 @@
           "cat": "Circular",
           "title": "Guidance Note on Regulation 13(3) of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 - Investor Complaints Report",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_07072022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_07072022.pdf",
+          "summary": "This is a general summary based only on the title, since no document text was provided. The guidance note relates to SEBI Regulation 13(3) under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, which concerns the investor complaints report that listed entities must provide as part of their ongoing disclosure and compliance obligations. For a corporate compliance team, the key point is that entities subject to the LODR framework should expect guidance on how investor complaints are to be reported, tracked, and disclosed to SEBI/exchanges, and should ensure their internal grievance-handling and reporting processes support accurate periodic submission of complaint status information. The title suggests the note is interpretive guidance rather than a new substantive regulation, so it likely clarifies the reporting format, content, or treatment of investor complaints under Regulation 13(3), rather than changing core legal obligations. Because no text is available, I cannot identify any specific deadlines, numerical thresholds, prescribed forms, or amended procedures; a compliance officer would need the full note to determine the exact reporting requirements and whether any particular class of listed entity or complaint category is affected.",
+          "summarySource": "title"
         },
         {
           "sr": 231,
@@ -24320,7 +24460,9 @@
           "cat": "Circular",
           "title": "Advisory under Regulation 46 and 62 of SEBI (Listing Obligation and Disclosure Requirements) Regulation, 2015",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_04072022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_04072022.pdf",
+          "summary": "This is a general advisory issued under Regulations 46 and 62 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, but no document text was provided, so the specific change, obligation, deadline, or affected entities cannot be identified from the source material. Based on the title alone, it appears to relate to disclosure obligations applicable to listed entities, likely concerning the availability and presentation of information on the company’s website and related investor-relations disclosures under those regulations. A compliance team should treat this as a notice that may affect listed companies subject to SEBI LODR requirements, but there is no basis in the provided content to state what must be changed, by when, or whether any numerical thresholds, filing formats, or procedural steps are newly required. If you can share the body of the advisory, I can produce a precise compliance summary covering the exact requirements and deadlines.",
+          "summarySource": "title"
         },
         {
           "sr": 232,
@@ -24329,7 +24471,9 @@
           "cat": "Circular",
           "title": "FAQ's - Disclosure of holding of specified securities and Holding of specified securities in dematerialized form",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30062022%20FAQ.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30062022%20FAQ.pdf",
+          "summary": "This appears to be an FAQ document on the disclosure requirements for **holding specified securities** and the **requirement to hold specified securities in dematerialized form**. Based on the title alone, the document likely explains when and how holders of specified securities must disclose their holdings, and what obligations apply to ensure those securities are maintained in demat form rather than in physical form. Because no document text was provided, I cannot identify any specific amendments, deadlines, thresholds, filing forms, or procedural changes; this should therefore be treated as a **general summary only** rather than a source for compliance decisions.\n\nFor a corporate compliance team, the practical takeaway is that this FAQ is likely intended to clarify compliance expectations for entities and persons covered by securities disclosure rules—such as issuers, promoters, substantial shareholders, or other holders of specified securities—especially around transparency of ownership and the dematerialization requirement. If you are responsible for equity compliance, shareholding disclosures, or maintaining investor records, you would want to review the actual FAQ text to confirm the exact reporting triggers, due dates, and any exceptions or transitional provisions.",
+          "summarySource": "title"
         },
         {
           "sr": 233,
@@ -24338,7 +24482,9 @@
           "cat": "Circular",
           "title": "Disclosure of holding of specified securities and Holding of specified securities in dematerialized form",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30062022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_30062022.pdf",
+          "summary": "This document appears to be a **general regulatory disclosure topic** rather than a specific rule change or filing notice, and no body text was provided, so the summary can only be based on the title: **“Disclosure of holding of specified securities and Holding of specified securities in dematerialized form.”** In substance, this refers to compliance requirements for reporting ownership/holding information relating to **specified securities** and to the requirement or expectation that those securities be maintained in **dematerialized (electronic) form** rather than physical form.\n\nFor a corporate compliance team, the key takeaway is that this type of requirement typically affects **entities that issue, hold, transfer, or report specified securities** and may impose obligations to **disclose current holdings accurately and maintain/convert securities into demat form** through the applicable depository system. Because no document text was provided, there are **no specific amended provisions, deadlines, thresholds, percentages, filing dates, or procedural changes** that can be identified from the title alone. Compliance should therefore treat this as a placeholder summary only and review the underlying regulation, circular, or filing instructions to determine the exact reporting format, who must file, when disclosures are due, and whether any securities must be dematerialized by a particular date.",
+          "summarySource": "title"
         },
         {
           "sr": 234,
@@ -24347,7 +24493,9 @@
           "cat": "Circular",
           "title": "Reduction of timelines for listing of units of privately placed Infrastructure Investment Trust (InvIT)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_28062022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_28062022.pdf",
+          "summary": "This document announces a reduction in the timelines for the listing of units of privately placed Infrastructure Investment Trusts (InvITs). In practical terms, the regulatory change appears to shorten the period within which a privately placed InvIT must complete listing of its units after the relevant issuance or placement process, thereby accelerating post-issuance marketability and compliance deadlines for affected sponsors, managers, and other issuers involved in privately placed InvIT structures.\n\nBecause no substantive text is provided beyond the title, the exact revised timeline, any transitional applicability, effective date, or specific procedural steps cannot be confirmed from the document excerpt alone. A compliance team should therefore treat this as a change affecting privately placed InvIT transactions and verify the final prescribed listing deadline, any implementation date, and whether the revised timeline applies prospectively, retrospectively, or only to offers/placements launched after the rule change. If you want, I can also help draft a compliance impact checklist for privately placed InvIT listings based on typical regulatory practice.",
+          "summarySource": "title"
         },
         {
           "sr": 235,
@@ -24356,7 +24504,9 @@
           "cat": "Circular",
           "title": "Filing of Report to SEBI in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_220622.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_220622.pdf",
+          "summary": "This is a general, title-based summary because no document text was provided. The filing appears to concern a mandatory report to the Securities and Exchange Board of India (SEBI) when an acquisition is made relying on an exemption under Regulation 10 of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 (SAST Regulations). In substance, the compliance point is that if an acquirer relies on one of the Regulation 10 exemption routes for a share acquisition that would otherwise trigger takeover obligations, the acquisition is still reportable to SEBI, and the company/acquirer should expect a filing requirement confirming the basis for the exemption and the details of the transaction.\n\nBecause the title does not include the actual regulatory text, the summary cannot identify the exact filing form, deadline, or numeric thresholds from the underlying provision. However, the affected parties are typically the acquirer and, depending on the transaction structure, the target company and its compliance/legal team, since they may need to ensure the exemption is properly documented and the report is filed in the manner prescribed by SEBI. A compliance team should treat this as a reminder that exemption-based acquisitions are not “self-executing” from a reporting perspective; the exemption must be supported by records showing why Regulation 10 applies, and the filing should be made promptly in accordance with the applicable SEBI requirement.",
+          "summarySource": "title"
         },
         {
           "sr": 236,
@@ -24365,7 +24515,9 @@
           "cat": "Circular",
           "title": "Guidance note for filing intimations w.r.t. Insolvency and Bankruptcy Code (IBC) / Inter-Creditors Agreement (ICA)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_070622.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_CIRCULAR_070622.pdf",
+          "summary": "This document appears to be a **guidance note** on how to file intimations related to the **Insolvency and Bankruptcy Code (IBC)** and/or an **Inter-Creditors Agreement (ICA)**, but **no substantive document text was provided**, so the summary can only be based on the title and should be treated as a **general, non-specific overview** rather than a definitive compliance reading. Based on the title, the guidance likely concerns the **process and manner of notifying or reporting relevant events/actions** under the IBC and ICA framework, which would typically affect **lenders, creditors, resolution professionals, and other entities required to communicate filings or developments to the relevant regulator or authority**. Because the underlying content is missing, I cannot confirm any **specific deadlines, prescribed forms, thresholds, reporting triggers, procedural steps, or filing timelines**.\n\nFor compliance purposes, the only safe conclusion is that this note is likely intended to clarify **how intimations should be submitted when an insolvency proceeding is initiated or when creditors act under an ICA**, and that firms involved in debt restructuring, default management, or insolvency-related processes should review the actual guidance before acting. Since no text is available, there is **no verified change in law, no stated effective date, and no numerical requirement** that can be summarized from the provided material. If you share the actual document text, I can produce a full compliance-focused summary with the specific obligations, dates, and affected parties.",
+          "summarySource": "title"
         },
         {
           "sr": 237,
@@ -24374,7 +24526,9 @@
           "cat": "Circular",
           "title": "Extension of facility for conducting annual meeting and other meetings of unitholders of REITs and InvITs through Video Conferencing (VC) or through Other Audio-Visual means (OAVM)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_07062022_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_07062022_0.pdf",
+          "summary": "This is a general summary based only on the title, since no document text was provided. The notice appears to extend the facility for Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs) to conduct their annual meetings and other meetings of unitholders through Video Conferencing (VC) or Other Audio-Visual Means (OAVM), rather than requiring physical in-person meetings. For a compliance team, the key implication is that REITs and InvITs may continue using virtual meeting formats for unitholder meetings during the extended period, subject to the applicable regulatory conditions, procedural safeguards, and disclosure requirements that govern VC/OAVM meetings.  \n\nBecause the title indicates an “extension,” the operative change is likely a continuation or renewal of an existing temporary facility rather than a wholly new regime; however, no effective date, end date, or specific compliance timeline can be confirmed from the provided content. No thresholds, voting requirements, quorum changes, or filing obligations are specified in the title alone, and none can be reliably inferred without the underlying circular or regulation. A compliance officer should therefore treat this as a notice to verify the exact extended period, any conditions attached to virtual meeting conduct, and whether existing meeting-notice, participation, voting, and recordkeeping procedures need to be updated to reflect the extension.",
+          "summarySource": "title"
         },
         {
           "sr": 238,
@@ -24383,7 +24537,9 @@
           "cat": "Circular",
           "title": "Circular on Development of Passive Funds",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_07062022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_07062022.pdf",
+          "summary": "This circular concerns the development of passive funds, but no body text was provided, so only a high-level, general summary can be given based on the title alone. A document with this title would typically address regulatory or policy measures intended to encourage, structure, or oversee the growth of passive investment products such as index funds, ETFs, or other funds designed to track a benchmark rather than actively select securities. For a corporate compliance team, the practical takeaway is that the circular likely has implications for fund managers, asset management firms, distributors, and possibly custodians or other market intermediaries involved in launching, marketing, operating, or reporting on passive funds.\n\nBecause the actual text is not available, no specific changes, thresholds, effective dates, filing deadlines, portfolio requirements, disclosure obligations, or procedural steps can be confirmed. Compliance should therefore treat this as a placeholder summary only and review the full circular before determining whether any new product governance, labeling, investment restriction, disclosure, or reporting obligations apply.",
+          "summarySource": "title"
         },
         {
           "sr": 239,
@@ -24392,7 +24548,9 @@
           "cat": "Circular",
           "title": "Standard Operating Procedures (SOP) for dispute resolution under the Stock Exchange arbitration mechanism for disputes between a Listed Company and/or Registrars to an Issue and Share Transfer Agents (RTAs) and its Shareholder(s)/Investor(s)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31052022_6.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31052022_6.pdf",
+          "summary": "This document appears to be a **Standard Operating Procedure (SOP)** governing how disputes are to be handled under the **Stock Exchange arbitration mechanism** when the dispute is between a **listed company and/or its Registrars to an Issue and Share Transfer Agents (RTAs)** and its **shareholders/investors**. Because no substantive text was provided, this can only be summarized at a high level: the SOP would be expected to set out the procedural framework for initiating, processing, and resolving such disputes through the exchange’s arbitration/dispute-resolution system, rather than through ordinary internal company grievance handling alone.\n\nFor a compliance team, the key point is that the document is likely intended to define the **mandatory workflow and responsibilities** for affected entities—namely **listed companies, RTAs, and related shareholder/investor-facing teams**—when a dispute arises. It would typically address matters such as how a complaint is filed, what documentation must be retained or submitted, which forum or exchange process applies, and the steps and timelines for arbitration or related dispute resolution. However, since the actual SOP text is not available here, **no specific deadlines, monetary thresholds, procedural time limits, or substantive obligations can be confirmed from the provided content**.\n\nIn practical terms, a compliance officer should treat the title as indicating that the company and its RTA may have to **participate in exchange-administered arbitration** for investor-related disputes and therefore should ensure internal readiness for records production, complaint escalation, coordination with the RTA, and timely response to arbitration notices. This is a **general summary based only on the title**, not a document-specific compliance interpretation.",
+          "summarySource": "title"
         },
         {
           "sr": 240,
@@ -24401,7 +24559,9 @@
           "cat": "Circular",
           "title": "Simplification of procedure and standardization of formats of documents for issuance of duplicate securities certificates",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25052022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25052022.pdf",
+          "summary": "This document appears to be a general regulatory/process change concerning how duplicate securities certificates are issued, with the stated aim of simplifying the procedure and standardizing the required document formats. Based on the title alone, the practical effect is that entities involved in the issuance, transfer, custody, or administration of securities certificates should expect a more uniform application process and prescribed templates or forms when a certificate has to be reissued as a duplicate. The change likely affects issuers, transfer agents, registrars, custodians, and other market intermediaries that handle securities documentation and replacement of lost, damaged, destroyed, or otherwise unavailable certificates.\n\nBecause no underlying text was provided, I cannot identify the exact procedural steps, filing requirements, responsible authority, effective date, deadlines, fees, thresholds, or any specific exceptions. A compliance team should treat this as a notice to review internal workflows for duplicate certificate requests, ensure staff use only the newly standardized formats once issued, and confirm whether any legacy forms or affidavit requirements have been replaced or simplified. Until the full text is available, the safest interpretation is that this is a documentation-and-process harmonization measure rather than a substantive change to securities ownership rights.",
+          "summarySource": "title"
         },
         {
           "sr": 241,
@@ -24410,7 +24570,9 @@
           "cat": "Circular",
           "title": "Streamlining the Process of Rights Issue",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_20052022_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_20052022_0.pdf",
+          "summary": "This appears to be a general, title-only item rather than a full regulatory text: **“Streamlining the Process of Rights Issue.”** Based on the title alone, the document is likely describing a procedural simplification or efficiency reform for **rights issues**—that is, equity offerings in which existing shareholders are given the right to buy additional shares, typically in proportion to their current holdings. However, because no underlying content is provided, there are **no specific legal obligations, effective dates, thresholds, filing requirements, approval steps, or affected entities** that can be identified with certainty.  \n\nFor a corporate compliance team, the safest interpretation is that this item may signal **changes to the mechanics, timing, documentation, or regulatory review process** for companies conducting rights issues, but the exact substance cannot be confirmed from the title alone. Any compliance impact would depend on the actual rule text or guidance—particularly whether it changes issuer disclosure obligations, shareholder notice periods, underwriting steps, stock exchange or regulator approvals, or procedural timelines.  \n\nIf you share the full document text, I can produce a complete compliance-focused summary with all operative requirements, deadlines, thresholds, and affected parties.",
+          "summarySource": "title"
         },
         {
           "sr": 242,
@@ -24419,7 +24581,9 @@
           "cat": "Circular",
           "title": "Simplification of procedure and standardization of formats of documents for transmission of securities",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_19052022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_19052022.pdf",
+          "summary": "This is a general, title-based summary only, because no document text was provided. The measure appears to be a regulatory/process update aimed at making the transmission of securities documents easier and more uniform by simplifying the procedure and standardizing the document formats used for such transmissions. For a corporate compliance team, the practical implication is that any entity involved in transferring, submitting, or processing securities-related documents may need to adopt the revised standardized forms and follow the streamlined procedure instead of any prior local or ad hoc documentation practices.\n\nBecause the underlying text is not available, no specific effective date, filing deadline, threshold, affected market segment, or form number can be confirmed from the title alone. A compliance officer should therefore treat this as a signal to check the full rule or guidance for the exact transmission process, mandatory document templates, execution requirements, and whether the change applies to all securities transfers or only particular instruments, counterparties, or intermediaries. If you can provide the actual document text, I can produce a complete, requirement-level compliance summary with dates, obligations, and impacted entities.",
+          "summarySource": "title"
         },
         {
           "sr": 243,
@@ -24428,7 +24592,9 @@
           "cat": "Circular",
           "title": "Relaxation from compliance with certain provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_16052022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_16052022.pdf",
+          "summary": "This appears to be a **general/placeholder notice** based only on the title, with no substantive document text provided, so a compliance team should treat this summary as high-level and confirm the exact relief language in the underlying SEBI circular or order before taking action. The title indicates that SEBI has issued a **relaxation from compliance with certain provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (LODR Regulations)**, meaning some listed entities may receive temporary or limited exemption from specific LODR requirements. Because the content is not provided, the exact **provisions covered, the entities affected, the scope of relief, any conditions attached, and the effective period or deadline dates** cannot be determined from the supplied text.\n\nFor compliance purposes, the key takeaway is that this is **not a new ongoing obligation by itself**, but rather a potential **regulatory easing** that could change whether, when, or how certain LODR filings, disclosures, approvals, or governance requirements must be met. A corporate compliance officer would need to verify the actual SEBI text to identify: which listed companies or classes of issuers are covered, whether the relaxation is temporary or permanent, whether it applies prospectively or retrospectively, and whether any alternate reporting, board approval, or disclosure conditions remain in force. Until that underlying text is reviewed, the safe approach is to assume the standard LODR requirements continue to apply except to the extent explicitly waived by the final instrument.",
+          "summarySource": "title"
         },
         {
           "sr": 244,
@@ -24437,7 +24603,9 @@
           "cat": "Circular",
           "title": "Reduction of timelines for listing of units of Infrastructure Investment Trust (InvIT)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_02052022_19_0.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_02052022_19_0.pdf",
+          "summary": "This appears to be a **general summary based only on the title**, because no document text was provided. The title indicates a regulatory change that **shortens the timeline for listing units of an Infrastructure Investment Trust (InvIT)**, so the substantive effect is likely a faster post-issuance or post-allotment process for getting InvIT units listed on the exchange. For a compliance team, the key implication is that any issuer, sponsor, manager, trustee, or intermediary involved in an InvIT issuance or listing process would need to review their internal workflows, listing applications, disclosure preparations, coordination with the stock exchange, and settlement steps to ensure they can meet the newly reduced timeline.\n\nBecause no body text is available, I cannot state the exact **old timeline, new timeline, effective date, applicability thresholds, or any procedural exceptions** without risking inaccuracy. If this were an actual regulatory update, the compliance impact would typically include updating transaction checklists, transaction documents, and responsibility matrices so that all listing-related actions are completed within the shortened deadline. If you provide the full text or a link to the document, I can produce a precise compliance summary with the exact dates, requirements, and affected parties.",
+          "summarySource": "title"
         },
         {
           "sr": 245,
@@ -24446,7 +24614,9 @@
           "cat": "Circular",
           "title": "Reduction of timelines for listing of units of Real Estate Investment Trust (REIT)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_02052022_20.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_02052022_20.pdf",
+          "summary": "This is a general summary based on the title only, because no document text was provided. The item appears to announce a reduction in the timeline for listing units of a Real Estate Investment Trust (REIT), which likely means the regulator has shortened the period between issuance/allotment of REIT units and the date by which those units must be admitted to trading on an exchange. For a corporate compliance team, the practical significance is that any REIT issuer, sponsor, manager, trustee, intermediary, or listing advisor involved in bringing REIT units to market would need to follow a faster post-issue listing process and ensure all listing documentation, exchange filings, approvals, and operational readiness are completed earlier than under the prior regime. Because the underlying text is unavailable, no exact number of days, effective date, threshold, or procedural detail can be confirmed from the document itself; a compliance review would need the full notice/circular to identify the revised timeline and any transitional provisions or exceptions.",
+          "summarySource": "title"
         },
         {
           "sr": 246,
@@ -24455,7 +24625,9 @@
           "cat": "Circular",
           "title": "Frequently Asked Questions (FAQs) – Disclosure of Related Party Transactions under regulation 23 of SEBI (LODR) Regulations, 2015",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25042022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25042022.pdf",
+          "summary": "This document appears to be a **Frequently Asked Questions (FAQ) guide** on the **disclosure of related party transactions under Regulation 23 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (LODR)**. Because no body text was provided, there are **no specific amended requirements, thresholds, deadlines, approval mechanics, or procedural changes available to summarize** from the document itself; based on the title alone, the document is likely intended to clarify how listed entities should identify, approve, and disclose transactions involving related parties under Regulation 23. For a corporate compliance team, the relevant subject matter would typically concern whether a transaction is with a “related party,” whether it qualifies as a related party transaction, what approvals are needed from audit committee, board, and/or shareholders, and what disclosures must be made to stock exchanges or in annual reporting. However, **this title-only reference does not indicate any particular new obligation or change**, so any compliance impact would need to be confirmed by reviewing the actual FAQ text or the underlying Regulation 23 requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 247,
@@ -24464,7 +24636,9 @@
           "cat": "Circular",
           "title": "XBRL based filing of Investor Grievance for Listed Companies at NSE",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_11042022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_11042022.pdf",
+          "summary": "This appears to be a general notice about **XBRL-based filing of Investor Grievance information for listed companies at NSE**. Based on the title alone, the document is likely informing listed entities that investor grievance reporting must now be submitted in **XBRL format** rather than through a non-structured or manual reporting method. The requirement would apply to **companies listed on the National Stock Exchange (NSE)** and relates specifically to their **investor grievance disclosures/reporting obligations**.\n\nBecause no body text was provided, I cannot identify any specific **effective date, deadline, threshold, filing frequency, technical specifications, transition timeline, or penalty/consequence language**. A compliance team should therefore treat this as an indication that NSE may require structured electronic filing for grievance-related compliance reporting and should confirm the exact filing scope, due dates, and submission process directly from the full circular or the exchange’s filing instructions before taking action.",
+          "summarySource": "title"
         },
         {
           "sr": 248,
@@ -24473,7 +24647,9 @@
           "cat": "Circular",
           "title": "Clarification on applicability of Regulation 23(4) read with Regulation 23(3)(e) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 in relation to Related Party Transactions",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_08042022_2.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_08042022_2.pdf",
+          "summary": "This document is a clarification on how Regulation 23(4), read together with Regulation 23(3)(e), of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 applies to related party transactions. Based on the title alone, it appears to address when and how listed entities must treat certain related party transactions under SEBI’s disclosure and approval framework, but the specific interpretive change, threshold, procedural requirement, or exemption is not provided here. It likely concerns the scope of applicability for transactions involving related parties and the circumstances in which the relevant provisions of Regulation 23 are triggered, but the exact entities, activities, monetary limits, approval steps, and effective date cannot be determined from the provided content.\n\nFor compliance purposes, the only reliable takeaway from the title is that this is a SEBI clarification affecting listed companies subject to the LODR Regulations and their handling of related party transactions, especially the interaction between the general framework in Regulation 23(4) and the disclosure/approval language in Regulation 23(3)(e). Because no text of the clarification is available, a compliance team should treat this as a general notice to review internal related-party transaction policies, board/audit committee approval workflows, and disclosure controls against the actual SEBI clarification before relying on any specific interpretation. This summary is necessarily general because the document content was not provided.",
+          "summarySource": "title"
         },
         {
           "sr": 249,
@@ -24482,7 +24658,9 @@
           "cat": "Circular",
           "title": "Standard Operating Procedures (SOP) for dispute resolution available under the stock exchange arbitration mechanism for disputes between a listed company and its shareholder(s)/investor(s)",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_08042022_1.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_08042022_1.pdf",
+          "summary": "This document appears to be a general Standard Operating Procedure governing how disputes between a listed company and its shareholder(s)/investor(s) may be taken up and handled through the stock exchange arbitration mechanism. Based on the title alone, the operative subject matter is dispute resolution, not substantive corporate or securities rules, and the SOP likely explains the process parties must follow when they choose—or are required—to use exchange-based arbitration instead of ordinary court litigation. It would be relevant to listed companies and to their shareholders or investors where a disagreement arises in connection with their relationship, transactions, or rights as market participants in a listed entity.\n\nBecause no body text was provided, I cannot identify any actual procedural steps, filing forms, time limits, fees, exchange jurisdiction rules, appeal/review rights, or enforcement mechanics that the SOP may contain. I also cannot confirm whether the SOP imposes mandatory pre-arbitration notice requirements, deadlines for initiating claims, documentation standards, hearing procedures, or obligations on the listed company to participate in arbitration. No effective date, transition period, monetary threshold, or amendment date is available from the title alone.\n\nIn compliance terms, the only defensible conclusion is that the document concerns the availability of stock-exchange arbitration as a formal dispute resolution channel for listed-company/shareholder-investor disputes, and a compliance team should review the full SOP before determining internal response procedures, escalation protocols, and recordkeeping requirements. This is a general summary based solely on the title and does not reflect any specific operative provisions.",
+          "summarySource": "title"
         },
         {
           "sr": 250,
@@ -24491,7 +24669,9 @@
           "cat": "Circular",
           "title": "FAQ’s - LODR amendments dated August 03, 2021",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_08042022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_08042022.pdf",
+          "summary": "The document appears to be a general FAQ on amendments to the SEBI Listing Obligations and Disclosure Requirements (LODR) regulations dated August 03, 2021, but no substantive text was provided, so a precise rule-by-rule summary cannot be extracted from the document itself. Based on the title alone, the material subject matter would be compliance changes under the LODR framework, which typically affects listed entities and, depending on the amendment, may also impact their promoters, board members, audit committees, key managerial personnel, and disclosure/compliance functions. The title suggests the document is intended to explain the August 03, 2021 amendments in a question-and-answer format, likely covering what changed, who is affected, when the changes took effect, and what reporting or governance steps listed companies must now follow.\n\nBecause the underlying content is unavailable, I cannot responsibly state any specific thresholds, dates, procedures, or obligations beyond that general inference. For a compliance team, the safest interpretation is that this is a non-substantive placeholder title referencing the August 03, 2021 LODR amendment FAQs, and the actual compliance requirements would need to be confirmed against the full FAQ text and the underlying amended SEBI circular/regulation.",
+          "summarySource": "title"
         },
         {
           "sr": 251,
@@ -24500,7 +24680,9 @@
           "cat": "Circular",
           "title": "Processing of waiver applications by the Exchanges in case of commonly listed entities",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31032022_1.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31032022_1.pdf",
+          "summary": "This document appears to be a general guidance or policy item concerning how exchanges should handle waiver applications when an entity is listed on more than one exchange. Based on the title alone, it likely addresses procedural coordination among exchanges for “commonly listed entities,” meaning issuers whose securities are listed on multiple exchanges and who may seek relief from certain exchange-level requirements through a waiver application. For a compliance team, the practical takeaway is that waiver requests in a dual-listed or cross-listed context may be processed differently than for single-listed issuers, potentially involving exchange coordination, consistency checks, or reliance on a lead exchange’s review process.\n\nBecause no document text was provided, there are no confirmed effective dates, deadlines, numeric thresholds, fees, or substantive rule changes that can be stated with certainty. There is also no information on whether the guidance applies to all exchanges, only specific categories of listed entities, or particular waivers tied to listing rules, disclosure obligations, or corporate action approvals. A compliance officer should therefore treat this as a placeholder summary only and review the full document before assuming any operational obligations, filing requirements, or timing standards.",
+          "summarySource": "title"
         },
         {
           "sr": 252,
@@ -24509,7 +24691,9 @@
           "cat": "Circular",
           "title": "Clarification on applicability of Regulation 23 of  SEBI  (Listing  Obligations  and Disclosure Requirements) Regulations, 2015 in relation to Related Party Transactions",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31032022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_31032022.pdf",
+          "summary": "This document is a clarification on when Regulation 23 of SEBI’s Listing Obligations and Disclosure Requirements Regulations, 2015 applies to related party transactions. Based on the title alone, it appears aimed at listed entities and their compliance teams, and it likely addresses the scope of Regulation 23 so companies can determine which transactions must be treated as related party transactions for approval, disclosure, and governance purposes.\n\nBecause no document text was provided, I cannot identify the specific change, interpretation, thresholds, exceptions, effective date, or procedural requirement being clarified. For compliance purposes, the safe takeaway is that any listed entity should review its related party transaction framework against the clarified applicability of Regulation 23 and ensure its internal approval and disclosure processes are aligned with SEBI’s current interpretation. If you share the actual circular/order text, I can produce a precise, complete compliance summary with the exact obligations, affected entities, and dates.",
+          "summarySource": "title"
         },
         {
           "sr": 253,
@@ -24518,7 +24702,9 @@
           "cat": "Circular",
           "title": "Automation of disclosure requirements under SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 - System Driven Disclosures - Ease of doing business",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_07032022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_07032022.pdf",
+          "summary": "This document appears, from the title alone, to concern a SEBI initiative to automate disclosure obligations under the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, specifically the “System Driven Disclosures” framework intended to improve ease of doing business. In practical terms, the likely regulatory change is a shift from manual or participant-initiated disclosure reporting toward disclosures being generated and/or transmitted automatically through a system-based process when specified shareholding or acquisition events occur under the Takeover Regulations. Because the underlying text is not provided, I cannot identify the exact disclosure triggers, thresholds, entities covered, filing timelines, or technical procedures with certainty; however, the title indicates the initiative is aimed at disclosure compliance under the 2011 takeover regime and would therefore matter to acquirers, promoters, persons acting in concert, listed companies, and intermediaries involved in monitored acquisitions or shareholding changes.  \n\nFor a compliance team, the key implication is that disclosure obligations under the Takeover Regulations may no longer rely solely on manual monitoring and filing by the reporting person, and internal surveillance processes should be checked to ensure transactions are captured accurately by the system and that any automated disclosures generated by the market infrastructure or depositories are reconciled against company records and statutory reporting obligations. Since no effective date, threshold percentage, or procedural detail is included in the title, those specifics cannot be confirmed from the provided content and should be verified in the full circular/notification before implementation.",
+          "summarySource": "title"
         },
         {
           "sr": 254,
@@ -24527,7 +24713,9 @@
           "cat": "Circular",
           "title": "Extension to SEBI Circular on “Relaxation in adherence to prescribed timelines issued by SEBI due to Covid 19” dated April 13, 2020",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25022022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25022022.pdf",
+          "summary": "This is a general summary based on the title only, since no document text was provided. The circular appears to extend the relief originally granted by SEBI in its April 13, 2020 circular titled “Relaxation in adherence to prescribed timelines issued by SEBI due to Covid 19,” which suggests that certain SEBI-mandated filing, reporting, disclosure, certification, or other compliance deadlines were given temporary relaxation because of Covid-19 disruptions. The key compliance takeaway is that the earlier deadline extension/relaxation was not a one-time measure but has been continued for an additional period under this new circular, so regulated entities should assume the affected timelines remain relaxed for the scope and duration specified in the extension.\n\nBecause the full text is not available, I cannot identify the exact regulated entities, the specific obligations covered, the length of the extension, or the precise revised deadlines, thresholds, or procedural requirements. For a compliance team, the practical action item is to verify which of your SEBI reporting or submission obligations were covered under the April 13, 2020 Covid-19 relaxation circular and confirm whether those timelines were extended further by this follow-on circular, then update internal compliance calendars and responsibility matrices accordingly. If you share the body of the circular, I can produce a precise, obligation-by-obligation summary with all dates and affected requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 255,
@@ -24536,7 +24724,9 @@
           "cat": "Circular",
           "title": "Approach to securities market data access and terms of usage of data provided by data sources in Indian securities market",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25022022_1.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_25022022_1.pdf",
+          "summary": "This is a general, title-based summary only, because no document text was provided. The subject appears to be the framework governing how market data from Indian securities markets is accessed and how data users may use information supplied by official data sources. For a corporate compliance team, the likely focus is on the permissions, restrictions, and contractual or policy terms that apply to receiving, storing, redistributing, displaying, or otherwise commercializing securities market data sourced from Indian market infrastructure providers or related data sources.\n\nBased on the title alone, the document likely addresses who may access market data, under what conditions, and what usage limitations apply to prevent unauthorized redistribution or misuse. It may also set expectations around licensing, attribution, technical access controls, permissible internal versus external use, and compliance obligations for firms that integrate exchange or market data into trading, analytics, client reporting, or vendor products. Because no body text was provided, there are no specific effective dates, thresholds, rates, filing deadlines, or procedural steps that can be reliably stated.\n\nA compliance officer should treat this as a notice to review all arrangements involving Indian securities market data for contractual restrictions, user entitlements, and downstream sharing rights, especially where data is passed to affiliates, clients, or third-party service providers. If you can provide the actual text, I can produce a precise summary covering concrete obligations, deadlines, affected entities, and any numeric requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 256,
@@ -24545,7 +24735,9 @@
           "cat": "Circular",
           "title": "Release of New Digital Portal for filing of Information with the Exchange – for Equity Announcements and Disclosures under SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_17022022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_17022022.pdf",
+          "summary": "This appears to be a notice announcing the release of a new digital portal for submitting information to the Exchange in connection with equity announcements and disclosures under the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011. Based on the title alone, the key change is procedural: filings that were previously made through existing channels are being moved to, or at least supplemented by, a new online portal specifically for equity-related announcements and mandatory disclosures under the takeover regulations.\n\nFor a compliance team, the practical implication is that entities and persons subject to disclosure obligations under the SEBI SAST Regulations — including acquirers, promoters, and other reporting parties required to make takeover-related announcements or disclosures to the Exchange — should expect a new submission method and may need to update internal filing workflows, access credentials, and reviewer/approver processes accordingly. Because no body text was provided, no specific effective date, cutoff date, filing deadline, threshold, or procedural rule can be confirmed from the document itself, and there is no indication from the title alone of any change to substantive disclosure thresholds or reporting triggers.\n\nCompliance teams should treat this as an operational filing update and verify whether the Exchange has mandated use of the portal immediately, whether it applies to all equity announcements and SAST disclosures or only certain filing types, and whether any parallel email/manual submission channels remain available during any transition period. Since the content was not provided, this is only a general summary and should be validated against the full circular or notice before implementation.",
+          "summarySource": "title"
         },
         {
           "sr": 257,
@@ -24554,7 +24746,9 @@
           "cat": "Circular",
           "title": "Conversion of Private Unlisted InvIT into Private Listed InvIT",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_15022022_8.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_15022022_8.pdf",
+          "summary": "This appears to be a general regulatory topic rather than a specific rule text, and no document content was provided beyond the title, so the summary must be based on the title only. The subject is the conversion of a **private unlisted InvIT** (Infrastructure Investment Trust) into a **private listed InvIT**, which implies a change in the trust’s status from privately held and unlisted to privately held but admitted to listing on a recognized stock exchange. For a compliance team, the key issue is that such a conversion would typically affect the trust’s governance, disclosure, reporting, valuation, investor communication, and ongoing compliance obligations, because listing generally brings stricter market-facing requirements than an unlisted structure.\n\nBecause no operative text is provided, there are **no specific effective dates, deadlines, thresholds, filing steps, approval conditions, or entity-specific obligations** that can be stated from the document itself. The title suggests the affected entity is the **InvIT** and, indirectly, its sponsor, investment manager, trustee, and investors, but the exact requirements for conversion cannot be confirmed without the underlying regulation or circular. In practice, a compliance officer would want to verify whether the conversion requires investor consent, exchange approval, amendments to trust documents, disclosures to unitholders, updated compliance policies, and any conditions on eligibility for listing.",
+          "summarySource": "title"
         },
         {
           "sr": 258,
@@ -24563,7 +24757,9 @@
           "cat": "Circular",
           "title": "Disclosures in the abridged prospectus and front cover page of the offer document",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_15022022_6.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_15022022_6.pdf",
+          "summary": "This document appears to concern the disclosure requirements for the abridged prospectus and the front cover page of an offer document, but no substantive text was provided beyond the title, so only a general compliance-oriented summary is possible. Based on the title alone, the likely requirement is that issuers preparing an offer document must include prescribed disclosures prominently on the front cover page and in the abridged prospectus so that investors receive key offer information upfront before making an investment decision. A compliance team should treat this as a disclosure-format and content obligation affecting public offerings or other securities issuance documents where an abridged prospectus is required, and should verify that the final materials match the applicable regulatory template, including any mandatory legends, risk statements, offer details, issuer/issue identifiers, and any other information that must be displayed on the cover page. Because no document text, dates, thresholds, or specific amendments were supplied, there are no identifiable effective dates, numeric thresholds, or change details to report from the source provided.",
+          "summarySource": "title"
         },
         {
           "sr": 259,
@@ -24572,7 +24768,9 @@
           "cat": "Circular",
           "title": "Framework for conversion of Private Listed InvIT into Public InvIT",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_15022022_7.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_15022022_7.pdf",
+          "summary": "This document appears to be a framework governing how a **Private Listed Infrastructure Investment Trust (InvIT)** may be converted into a **Public InvIT**. Because no body text was provided, this can only be summarized at a high level from the title, and it should be treated as a **general summary rather than a review of specific legal requirements**.\n\nFor a corporate compliance team, the key implication is that the framework likely establishes the **process, eligibility conditions, approvals, disclosure obligations, and regulatory filings** required when an entity that is currently structured and/or listed as a private InvIT seeks to transition into public status. Such a conversion would typically affect the InvIT sponsor, trustee, investment manager, unit holders, and any intermediaries involved in listing, issuance, or transfer of units, and it may impose new obligations around investor categorization, public float, governance, reporting, and ongoing compliance under the public InvIT regime.\n\nBecause the actual text is not available, I cannot identify the **specific thresholds, timelines, procedural steps, or numerical conditions** that may apply, nor can I confirm whether the framework sets out mandatory approvals, lock-ins, valuation requirements, or filing deadlines. If you share the underlying circular/regulation, I can provide a precise compliance-focused summary with all operative requirements and dates.",
+          "summarySource": "title"
         },
         {
           "sr": 260,
@@ -24581,7 +24779,9 @@
           "cat": "Circular",
           "title": "Schemes of Arrangement by Listed Entities",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_01022022.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_01022022.pdf",
+          "summary": "This document appears to be a general topic heading rather than a substantive regulatory notice, and no underlying text was provided. Based on the title, “Schemes of Arrangement by Listed Entities,” it likely concerns the legal and regulatory process by which a listed company restructures itself through a court-approved scheme of arrangement, such as a merger, reorganization, capital reduction, debt compromise, or similar corporate action. Because no content is included, there are no specific rule changes, deadlines, thresholds, filing requirements, approval percentages, or procedural obligations that can be summarized with certainty.\n\nFor a compliance team, the only defensible takeaway is that the subject matter is arrangements involving listed entities, which typically would require careful review for securities law, stock exchange, shareholder approval, disclosure, and court-sanction requirements. However, the document itself does not state what is required, which entities are affected, or when any obligations take effect. This should therefore be treated as a placeholder title only, not a substantive compliance directive.",
+          "summarySource": "title"
         },
         {
           "sr": 261,
