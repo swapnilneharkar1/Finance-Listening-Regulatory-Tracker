@@ -56,6 +56,7 @@ function newItemsFromData() {
   const labels = tabLabels();
   const out = {};
   for (const [key, tab] of Object.entries(doc.data || {})) {
+    if (key.startsWith('ALLNEWS')) continue;  // copies of Newsletter items: already emailed under Newsletter
     const fresh = (tab.rows || []).filter(r => r.isNew);
     if (!fresh.length) continue;
     const regKey = key.replace(/_\d+$/, '');
