@@ -114,6 +114,14 @@
   .reg-nfra  { color: var(--accent-nfra); }
   .reg-pcaob { color: var(--accent-pcaob); }
   .reg-newsletter { color: var(--accent-newsletter); }
+  .reg-allnews { color: #0e7490; }
+  /* ALL NEWS: outlet groups, keyword chips, extra filters */
+  .an-sel { max-width: 230px; }
+  .an-group td { background: #f1f5f9; font-weight: 700; font-size: 13px; color: #0f172a; padding: 9px 14px !important; border-top: 2px solid #cbd5e1; }
+  .an-group .an-group-count { display: inline-block; margin-left: 8px; font-size: 11px; font-weight: 700; color: #fff; background: #0e7490; border-radius: 20px; padding: 1px 8px; }
+  .an-kw { display: inline-block; margin: 0 4px 4px 0; padding: 2px 8px; border-radius: 12px; font-size: 10.5px; font-weight: 600; background: #ecfeff; color: #0e7490; border: 1px solid #a5f3fc; cursor: pointer; white-space: nowrap; }
+  .an-kw:hover { background: #cffafe; }
+  .an-src { display: block; font-size: 11px; color: var(--text-secondary); margin-top: 3px; }
   .reg-taxation { color: var(--accent-taxation); }
   .reg-taxation { color: var(--accent-taxation); }
 
@@ -362,6 +370,11 @@
       <span class="reg-full">Bank &amp; NBFC News</span>
       <span class="reg-count" id="count-NEWSLETTER">—</span>
     </button>
+    <button class="reg-btn reg-allnews" data-reg="ALLNEWS" onclick="selectReg('ALLNEWS')">
+      <span class="reg-name">All News</span>
+      <span class="reg-full">Every outlet in one place · last 30 days</span>
+      <span class="reg-count" id="count-ALLNEWS">—</span>
+    </button>
   </div>
 
   <div class="content-panel">
@@ -375,6 +388,12 @@
       </div>
       <select class="year-sel" id="yearSel" onchange="filterTable()">
         <option value="">All Years</option>
+      </select>
+      <select class="year-sel an-sel" id="anSrcSel" onchange="filterTable()" style="display:none">
+        <option value="">All outlets</option>
+      </select>
+      <select class="year-sel an-sel" id="anKwSel" onchange="filterTable()" style="display:none">
+        <option value="">All keywords</option>
       </select>
       <button class="btn-refresh" id="refreshBtn" onclick="refreshCurrent()">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
@@ -551,6 +570,14 @@ const REGULATORS = {
       { label: 'ETBFSI',            cat: 'News', rss: null,                                                                    src: 'https://bfsi.economictimes.indiatimes.com/',                       parser: 'linklist' },
     ]
   },
+  ALLNEWS: {
+    name: 'All News — every outlet, last 30 days',
+    color: '#0e7490',
+    tabs: [
+      // Built by the scraper (data key ALLNEWS_0) from all Newsletter outlets, kept for 30 days.
+      { label: 'All News', cat: 'News', rss: null, src: '', parser: '' },
+    ]
+  },
   TAXATION: {
     name: 'Taxation — Direct & Indirect Tax',
     color: '#b45309',
@@ -606,7 +633,7 @@ function selectReg(reg) {
 function renderSubtabs() {
   const reg = REGULATORS[currentReg];
   const bar = document.getElementById('subtabBar');
-  bar.innerHTML = `<span class="panel-title">${currentReg} <span class="subtab-count" id="panelCount">0</span></span>`;
+  bar.innerHTML = `<span class="panel-title">${currentReg === 'ALLNEWS' ? 'ALL NEWS' : currentReg} <span class="subtab-count" id="panelCount">0</span></span>`;
   reg.tabs.forEach((tab, i) => {
     const btn = document.createElement('button');
     btn.className = 'subtab' + (i === currentTabIdx ? ' active' : '');
@@ -688,6 +715,7 @@ async function loadTab(forceRefresh = false) {
   setLoading(false);
   renderTable();
   populateYears(rows);
+  configureAllNews(regKey, rows);
 
   const genEl = document.getElementById('footerTime');
   if (genEl && staticData?.generatedAt) {
@@ -744,14 +772,59 @@ function renderTable() {
 }
 
 function filterTable() {
-  const q = document.getElementById('searchInput').value.toLowerCase();
+  const q = document.getElementById('searchInput').value.toLowerCase().trim();
   const yr = document.getElementById('yearSel').value;
+  const isAll = currentReg === 'ALLNEWS';
+  const src = isAll ? document.getElementById('anSrcSel').value : '';
+  const kw = isAll ? document.getElementById('anKwSel').value : '';
   filteredRows = allRows.filter(r => {
-    if (yr && String(r.year) !== yr) return false;
-    if (q && !r.title.toLowerCase().includes(q) && !(r.desc||'').toLowerCase().includes(q)) return false;
+    if (!isAll && yr && String(r.year) !== yr) return false;
+    if (src && r.source !== src) return false;
+    if (kw && !(r.kw || []).includes(kw)) return false;
+    if (q) {
+      const hay = isAll
+        ? [r.title, r.desc, r.summary, r.source, (r.kw || []).join(' ')].join(' ').toLowerCase()
+        : (r.title.toLowerCase() + ' ' + (r.desc || '').toLowerCase());
+      if (!hay.includes(q)) return false;
+    }
     return true;
   });
   renderRows();
+}
+
+/* ── ALL NEWS: outlet + keyword filters, grouped by outlet ── */
+function configureAllNews(regKey, rows) {
+  const isAll = regKey === 'ALLNEWS';
+  const srcSel = document.getElementById('anSrcSel');
+  const kwSel = document.getElementById('anKwSel');
+  document.getElementById('yearSel').style.display = isAll ? 'none' : '';
+  srcSel.style.display = kwSel.style.display = isAll ? '' : 'none';
+  const vs = document.getElementById('visitSrcLink'); if (vs) vs.style.display = isAll ? 'none' : '';
+  const th = document.querySelectorAll('#dataTable thead th');
+  if (th[2]) th[2].textContent = isAll ? 'KEYWORDS' : 'CATEGORY';
+  const si = document.getElementById('searchInput');
+  si.placeholder = isAll ? 'Search news by keyword, title or outlet…' : 'Search updates…';
+  if (!isAll) { srcSel.value = ''; kwSel.value = ''; return; }
+  const real = rows.filter(r => r.source);
+  const count = (arr) => arr.reduce((m, x) => (m[x] = (m[x] || 0) + 1, m), {});
+  const outlets = REGULATORS.NEWSLETTER ? REGULATORS.NEWSLETTER.tabs.map(t => t.label) : [];
+  const sc = count(real.map(r => r.source));
+  const srcOrder = [...outlets.filter(o => sc[o]), ...Object.keys(sc).filter(o => !outlets.includes(o))];
+  const curS = srcSel.value, curK = kwSel.value;
+  srcSel.innerHTML = '<option value="">All outlets</option>' +
+    srcOrder.map(o => `<option value="${esc(o)}">${esc(o)} (${sc[o]})</option>`).join('');
+  const kc = count(real.flatMap(r => r.kw || []));
+  kwSel.innerHTML = '<option value="">All keywords</option>' +
+    Object.keys(kc).sort((a, b) => kc[b] - kc[a] || a.localeCompare(b))
+      .map(k => `<option value="${esc(k)}">${esc(k)} (${kc[k]})</option>`).join('');
+  if (sc[curS]) srcSel.value = curS;
+  if (kc[curK]) kwSel.value = curK;
+  filterTable();
+}
+
+function pickAllNewsKeyword(k) {
+  const sel = document.getElementById('anKwSel');
+  if ([...sel.options].some(o => o.value === k)) { sel.value = k; filterTable(); }
 }
 
 function renderRows() {
@@ -762,12 +835,32 @@ function renderRows() {
     document.getElementById('footerInfo').textContent = '0 items';
     return;
   }
-  filteredRows.forEach((r, idx) => {
+  const isAll = currentReg === 'ALLNEWS';
+  let lastSrc = null, sr = 0;
+  const groupCounts = isAll ? filteredRows.reduce((m, r) => (m[r.source] = (m[r.source] || 0) + 1, m), {}) : {};
+  const outlets = (isAll && REGULATORS.NEWSLETTER) ? REGULATORS.NEWSLETTER.tabs.map(t => t.label) : [];
+  const ordered = isAll
+    ? [...filteredRows].sort((a, b) => {
+        const ia = outlets.indexOf(a.source), ib = outlets.indexOf(b.source);
+        return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);   // stable sort keeps newest first inside each outlet
+      })
+    : filteredRows;
+  ordered.forEach((r, idx) => {
+    if (isAll && r.source !== lastSrc) {
+      lastSrc = r.source;
+      const g = document.createElement('tr');
+      g.className = 'an-group';
+      g.innerHTML = `<td colspan="6">${esc(r.source || 'Other')}<span class="an-group-count">${groupCounts[r.source] || 0}</span></td>`;
+      tbody.appendChild(g);
+    }
+    sr++;
     const tr = document.createElement('tr');
     tr.innerHTML = `
-      <td class="sr">${String(idx+1).padStart(2,'0')}</td>
-      <td class="date-col">${r.date}</td>
-      <td class="cat-col"><span class="tag ${tagClass(r.cat)}">${esc(r.cat)}</span></td>
+      <td class="sr">${String(isAll ? sr : idx+1).padStart(2,'0')}</td>
+      <td class="date-col">${r.date && r.date !== '—' ? r.date : (r.firstSeen ? new Date(r.firstSeen).toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'}) : '—')}</td>
+      <td class="cat-col">${isAll
+        ? ((r.kw || []).slice(0, 3).map(k => `<span class="an-kw" title="Show all news with this keyword" onclick="pickAllNewsKeyword(this.dataset.k)" data-k="${esc(k)}">${esc(k)}</span>`).join('') || '<span class="tag tag-update">News</span>')
+        : `<span class="tag ${tagClass(r.cat)}">${esc(r.cat)}</span>`}</td>
       <td class="title-col">
         <span class="title-main">${esc(r.title)}${r.isNew ? '<span class="row-new-badge">NEW</span>' : ''}</span>
       </td>
