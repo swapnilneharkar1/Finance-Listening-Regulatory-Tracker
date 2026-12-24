@@ -1601,6 +1601,68 @@ function carryOverSummaries(output, previous) {
   if (carried > 0) console.log(`\n[summaries] Carried over ${carried} existing summaries from previous run.`);
 }
 
+/* ── ALL NEWS: every Newsletter outlet in one list, kept for 30 days ──
+   The Newsletter tabs only hold the last few days (each outlet's maxAgeDays). ALLNEWS_0 is
+   built after every run from (a) this run's Newsletter rows and (b) the previous ALL NEWS
+   list, so stories stay visible for ALL_NEWS_DAYS even after they drop off the outlet tabs.
+   Same keyword filters as the Newsletter tabs (it only ever contains their rows). Each row
+   gets "source" (the outlet) and "kw" (the keywords it matched) for the portal's grouping,
+   source filter and keyword search. Not part of REGULATORS, so it never triggers emails. */
+const ALL_NEWS_KEY = 'ALLNEWS_0';
+const ALL_NEWS_DAYS = 30;
+
+function buildAllNews(output, previous) {
+  const nl = (REGULATORS.NEWSLETTER && REGULATORS.NEWSLETTER.tabs) || [];
+  const defaultKw = (nl.find(t => t.keywordFilter && t.keywordFilter.length) || {}).keywordFilter || [];
+  const now = Date.now();
+  const cutoff = now - ALL_NEWS_DAYS * 86400000;
+  const keyOf = r => r.link || `${r.title}|${r.date}`;
+  const normTitle = t => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const dateMs = r => { const d = new Date(r.date); return (r.date && r.date !== '—' && !isNaN(d)) ? d.getTime() : null; };
+  const matchKw = (r, list) => {
+    const text = ((r.title || '') + ' ' + (r.desc || '')).toLowerCase();
+    const hits = [];
+    for (const k of list) { const lk = k.toLowerCase().trim(); if (lk && text.includes(lk) && !hits.includes(lk)) hits.push(lk); }
+    // most specific (longest) first, so "rbi penalty" shows before "rbi"
+    return hits.sort((a, b) => b.length - a.length).slice(0, 8);
+  };
+
+  const prevRows = ((previous[ALL_NEWS_KEY] || {}).rows) || [];
+  const byKey = new Map(prevRows.map(r => [keyOf(r), { ...r, isNew: false }]));
+
+  for (const tab of nl) {
+    const entry = output[tab.key];
+    if (!entry || !Array.isArray(entry.rows)) continue;
+    for (const r of entry.rows) {
+      if (!r.title || /^⚠/.test(r.title)) continue;
+      const k = keyOf(r);
+      const old = byKey.get(k) || {};
+      const desc = String(r.desc || '').slice(0, 400);
+      byKey.set(k, {
+        ...old,
+        date: r.date, year: r.year, cat: tab.label, title: r.title, link: r.link, desc,
+        source: tab.label,
+        kw: matchKw(r, tab.keywordFilter && tab.keywordFilter.length ? tab.keywordFilter : defaultKw),
+        summary: r.summary || old.summary, summarySource: r.summarySource || old.summarySource,
+        isNew: !!r.isNew,
+        firstSeen: old.firstSeen || now,
+      });
+    }
+  }
+
+  const seenTitles = new Set();
+  const rows = [...byKey.values()]
+    .map(r => ({ ...r, _t: dateMs(r) || r.firstSeen || now }))
+    .filter(r => r._t >= cutoff)
+    .sort((a, b) => b._t - a._t)
+    .filter(r => { const t = normTitle(r.title); if (!t || seenTitles.has(t)) return false; seenTitles.add(t); return true; })
+    .map(({ _t, ...r }, i) => ({ ...r, sr: i + 1 }));
+  for (const r of rows) if (!r.summary) { delete r.summary; delete r.summarySource; }
+
+  output[ALL_NEWS_KEY] = { rows, ts: now, ok: true, newCount: rows.filter(r => r.isNew).length, days: ALL_NEWS_DAYS };
+  console.log(`\n[all-news] ${rows.length} stories from ${new Set(rows.map(r => r.source)).size} outlet(s), last ${ALL_NEWS_DAYS} days.`);
+}
+
 async function main() {
   // Load previous output so a source that fails this run doesn't wipe out
   // the last good data — we keep serving stale-but-real data over nothing.
@@ -1657,6 +1719,12 @@ async function main() {
     await sendNotificationEmail(newByRegulator);
   } else {
     console.log('\nNo new items since last run — skipping notification email.');
+  }
+
+  try { buildAllNews(output, previous); }
+  catch (e) {  // never let this break the regular scrape; keep the last good list
+    console.log('[all-news] could not build: ' + e.message);
+    if (previous[ALL_NEWS_KEY]) output[ALL_NEWS_KEY] = previous[ALL_NEWS_KEY];
   }
 
   const final = { generatedAt: new Date().toISOString(), data: output };
