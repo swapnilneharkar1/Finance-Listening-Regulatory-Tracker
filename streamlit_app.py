@@ -42,8 +42,8 @@ HTML_FILE = "regulatory_tracker_live.html"
 DATA_FILE = "data/regulatory_data.json"
 RAW_URL = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{DATA_FILE}"
 ALL_REGULATORS = ["RBI", "SEBI", "BSE", "NSE", "IRDAI", "IEPFA", "MCA",
-                  "NFRA", "PCAOB", "TAXATION", "NEWSLETTER", "TREASURY"]
-REG_LABELS = {"TREASURY": "Treasury Peer Benchmarking"}
+                  "NFRA", "PCAOB", "TAXATION", "NEWSLETTER", "ALLNEWS", "TREASURY"]
+REG_LABELS = {"TREASURY": "Treasury Peer Benchmarking", "ALLNEWS": "All News"}
 
 
 def reg_label(r: str) -> str:
@@ -203,6 +203,8 @@ def allowed_regulators(user: dict) -> list[str]:
     regs = [str(r).upper() for r in user.get("regulators", [])]
     if "ALL" in regs:
         return ALL_REGULATORS
+    if "NEWSLETTER" in regs:  # All News is the Newsletter outlets combined: same access
+        regs.append("ALLNEWS")
     return [r for r in ALL_REGULATORS if r in regs]  # keep portal order
 
 
