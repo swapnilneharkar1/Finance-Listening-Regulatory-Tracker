@@ -1018,7 +1018,9 @@
           "title": "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3NvTzRYclVtYWZaenFBak1USFhPVW5vUDhuNmZicF9XLXA3OFVJRTdwOU1ZZVBQakdDZUQtdS1VQ0Jyd1J2VElXdGFfaTd6ZkUzYm5fVjVxZEZSX28yWGFpWU9Wc2E4LTl3aU5QcFJfM0NoYWdOcFhhd3dGaktXcGgteDdaR2UzYVhCdnlydmF2YkpsU3c?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "This “document” does not contain a regulatory or financial rule, filing, guidance, or policy text that a corporate compliance team could act on. Instead, it appears to be page-code/javascript from a web article titled **“Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention”**, with no substantive legal, regulatory, or compliance requirements in the content provided.\n\nBecause the body is essentially script and tracking code, there are **no effective dates, deadlines, thresholds, rates, entity coverage provisions, reporting obligations, procedural requirements, or compliance changes** to summarize. There is also no indication of any action required of banks, broker-dealers, public companies, investment advisers, or other regulated entities. For compliance purposes, this should be treated as **non-substantive page metadata/code rather than a source document imposing obligations**.",
+          "summarySource": "desc"
         },
         {
           "sr": 27,
@@ -1124,7 +1126,9 @@
           "title": "SouthState Bank Corporation (SSB) Stock forecasts - Yahoo Finance Australia",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdEF3N2c1RHJ3TFM1amxmeS1MM1pfSzg2dWZzaDROQ2s0bjRKaHRQTk1SUk80VXN6VlkzNXRxNWJaNjliTUttVTBfZUpEdV9UZnRzdHJFUjBPbkYyRWgwb3ZoUExMMTk5bGE0Q1BhTnJ4OHJ2S2Z2XzF5MFNuUnZBTjBtTmNXbVVSejJFTE8yU1NSRUk?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "This “document” is not a regulatory filing or financial disclosure at all; it is mostly embedded webpage JavaScript from a Yahoo Finance Australia page for SouthState Bank Corporation (SSB) stock forecasts. The content shown contains no substantive business, legal, compliance, or financial reporting requirement, and it does not announce any change, obligation, deadline, threshold, rate, or affected entity beyond the page being associated with SSB stock forecasts. The visible code is routine browser/page-performance logic that tracks image loading and page rendering, with functions such as `initAft()` and counters for above-the-fold images; it does not impose any compliance duties on SouthState Bank Corporation or any other regulated party.\n\nFor a compliance team, the only relevant conclusion is that no actionable regulatory or financial requirement can be extracted from this excerpt. There are no effective dates, filing deadlines, disclosure obligations, capital or liquidity thresholds, transaction limits, or operational requirements stated in the provided content. If you intended to summarize an actual regulatory or financial document, please provide the filing text, announcement, or report itself rather than the webpage code wrapper.",
+          "summarySource": "desc"
         },
         {
           "sr": 36,
@@ -1242,7 +1246,9 @@
           "title": "State Street SPDR S&P Regional Banking ETF (KRE) - Yahoo! Finance Canada",
           "desc": "State Street SPDR S&P Regional Banking ETF (KRE)&nbsp;&nbsp;Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXp3WHpOcEg2NklxcXNKYlp0aDNkQk9QaTNJOEJ6QVlzYWNQNHhNTDc3VzlVZElmb2R4MWdobFdpVTQ1b0JCSGpldnVtWnpzT1ZJLV8wcDYtbUpKdENMMFM5WXZIbk82MW4tYTkyNU1mVW9tS2xoRVhCWHNhZG84dVN6NDc4WkRGb3lNaUtRQm0?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The provided document does not contain a regulatory filing, rule change, or substantive financial disclosure. It is only a Yahoo! Finance Canada page title for the State Street SPDR S&P Regional Banking ETF (KRE), with no accompanying text, metrics, holdings data, risk disclosure, regulatory requirement, deadline, or compliance obligation.  \n\nFor a corporate compliance team, there is therefore nothing to summarize as a change in law, policy, reporting duty, or market requirement based on the content provided. If you intended a specific prospectus, filing, press release, or regulatory notice about KRE or State Street, please provide the full text so it can be summarized accurately.",
+          "summarySource": "desc"
         },
         {
           "sr": 46,
@@ -1494,7 +1500,9 @@
           "title": "Sensex crashes 786 points, Nifty slips below 25,300",
           "desc": "Articles2 min ReadSensex crashes 786 points, Nifty slips below 25,300Indian benchmark equity indices ended sharply lower on Thursday amid thin trading volumes, as concerns over higher interest rates and weakness in key sectors, including information technology (IT), FMCG and auto, weighed on investor sentiment.IANSPublished On Dec 24, 2026 at 04:23 PM ISTSet ETBFSI as your preferred source on GoogleShare Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on FacebookBookmarkCommentMumbai, Indian benchmark equity indices ended sharply lower on Thursday amid thin trading volumes, as concerns over higher interest rates and weakness in key sectors, including information technology (IT), FMCG and auto, weighed on investor sentiment.The 30-share Sensex plunged 786.13 points, or 0.95 per cent, to settle at 82,179.20, while the Nifty declined 245.60 points, or 0.96 per cent, to close at 25,280.40.Commenting on Nifty technical outlook, experts said that the index closed with a bearish candlestick formation below the crucial support of 25,400, indicating near-term weakness.\"Any recovery may face resistance around 25,500, while immediate support is placed at 25,200, followed by 25,000. Traders should maintain a cautious stance,\" analysts stated.The sharp decline came amid cautious investor sentiment over the interest rate outlook, even as global artificial intelligence (AI)-related stocks witnessed gains.Selling pressure was visible across several heavyweight stocks, with Tech Mahindra, Bharat Electronics Limited (BEL) and Hindustan Unilever Limited (HUL) emerging as the top losers on the Nifty index.The weakness was not limited to frontline indices, as broader markets also ended in negative territory.The Nifty MidCap 100 index declined 0.94 per cent, while the Nifty SmallCap 100 index slipped 0.45 per cent.The relatively smaller decline in the smallcap segment indicated that these stocks performed better than their larger counterparts during ",
           "link": "https://bfsi.economictimes.indiatimes.com/articles/sensex-crashes-786-points-nifty-slips-below-25300/137012570?utm_source=latest_news&utm_medium=homepage",
-          "isNew": false
+          "isNew": false,
+          "summary": "This article is a market wrap, not a regulatory filing or compliance directive, and it does not announce any new legal, reporting, disclosure, or procedural obligations for companies. It reports that Indian benchmark equities fell sharply on Dec. 24, 2026, with the Sensex dropping 786.13 points, or 0.95%, to 82,179.20 and the Nifty falling 245.60 points, or 0.96%, to 25,280.40, in thin trading volumes. The move was attributed to concerns about higher interest rates and weakness in information technology, FMCG, and auto stocks, with selling pressure noted in Tech Mahindra, BEL, and HUL.\n\nFor market monitoring purposes, the article flags a technical level on the Nifty: it closed below the key support of 25,400 in a bearish candlestick formation, which analysts said suggests near-term weakness. The cited near-term trading levels were resistance around 25,500 and support at 25,200, then 25,000, and analysts advised traders to remain cautious. Broader markets also softened, with the Nifty MidCap 100 down 0.94% and the Nifty SmallCap 100 down 0.45%. No deadlines, thresholds, compliance actions, or affected regulated entities beyond ordinary market participants are identified.",
+          "summarySource": "desc"
         },
         {
           "sr": 7,
@@ -1504,7 +1512,9 @@
           "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
           "desc": "Articles2 min ReadGold rises as dollar eases; Fed rate hike concerns linger* Traders see an 85% chance of a 25-basis-point US rate hike in January * US monthly inflation slows in November, but price pressures persist * Most markets closed for Christmas on FridayReutersPublished On Dec 24, 2026 at 04:18 PM ISTSet ETBFSI as your preferred source on GoogleShare Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on FacebookBookmarkComment* Traders see an 85% chance of a 25-basis-point US rate hike in January* US monthly inflation slows in November, but price pressures persist* Most markets closed for Christmas on Friday(Updates with latest prices)By Anushree Mukherjee- Gold prices climbed as the dollar weakened on Thursday, although lingering US inflation concerns kept investors wary of further Federal Reserve interest rate hikes next year.Spot gold rose 0.8% to $3,652.03 per ounce by 1010 GMT, while US gold futures for February delivery gained 1.4% to $3,667.00.The dollar weakened 0.1% against its peers, making greenback-priced bullion more affordable for overseas investors.\"Spot gold is finding a small measure of relief today as the US dollar takes a step back following US personal consumption expenditures data that didn't run away from market expectations,\" said Han Tan, chief market analyst at Bybit.Monthly US inflation slowed as expected in November against the backdrop of lower energy costs, but underlying price pressures persisted.\"The sooner the Fed can move past peak hawkishness, the greater the potential for gold's sustained rebound back above $4,500,\" Tan added.Traders see an 85% chance of a 25-basis-point US rate hike next month, and roughly a 63% probability of another such increase in March, according to CME Group's FedWatch Tool.While gold is considered an inflation hedge, higher interest rates weigh on the non-yielding metal.\"If the economy develops broadly as markets expect, gold could stay within about 5% of its end-N",
           "link": "https://bfsi.economictimes.indiatimes.com/articles/gold-rises-as-dollar-eases-fed-rate-hike-concerns-linger/137012474?utm_source=latest_news&utm_medium=homepage",
-          "isNew": false
+          "isNew": false,
+          "summary": "This article is a market commentary, not a regulatory filing or a new compliance rule, but it contains information relevant to treasury, investment, and market-risk monitoring. Gold prices rose because the U.S. dollar weakened slightly, making dollar-denominated bullion cheaper for non-U.S. buyers; spot gold was up 0.8% to **$3,652.03/oz** at **1010 GMT**, and February U.S. gold futures gained **1.4% to $3,667.00**. The macro backdrop described is that U.S. monthly inflation slowed in **November** as expected due to lower energy costs, but underlying price pressures remained, so investors continued to anticipate further Federal Reserve tightening.\n\nThe key forward-looking market expectation cited is that traders see an **85% probability of a 25-basis-point U.S. rate hike in January** and about a **63% probability of another 25-basis-point increase in March**, based on CME Group’s FedWatch Tool. The article also notes that most markets were closed for **Christmas on Friday**, which may affect liquidity and trading conditions. For compliance teams, the practical takeaway is that gold and other interest-rate-sensitive positions may continue to experience volatility as markets price in additional Fed hikes; this is relevant for valuation, risk limits, and any policy statements or disclosures tied to commodity and macro exposure. The article does not impose any direct filing, disclosure, or conduct obligations, but it signals continued inflation and rate-hike concerns that should be reflected in market-risk monitoring and scenario analysis.",
+          "summarySource": "desc"
         },
         {
           "sr": 8,
@@ -1514,7 +1524,9 @@
           "title": "SMEs account for over 60% of India's IPOs in April-November: SEBI chief",
           "desc": "Articles2 min ReadSMEs account for over 60% of India's IPOs in April-November: SEBI chiefSmall and medium enterprises (SMEs) accounted for over 60 per cent of India's initial public offerings (IPOs) during the first eight months of the current financial year (FY27), Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey said on Thursday.ANIPublished On Dec 24, 2026 at 04:10 PM ISTSet ETBFSI as your preferred source on GoogleShare Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on FacebookBookmarkCommentBengaluru (Karnataka) [India], December 24 (ANI): Small and medium enterprises (SMEs) accounted for over 60 per cent of India's initial public offerings (IPOs) during the first eight months of the current financial year (FY27), Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey said on Thursday.Addressing the SME IPO Awareness Seminar in Bengaluru, Pandey highlighted the growing participation of smaller businesses in capital markets to meet their financing needs.\"Of the 252 IPOs that mobilised around Rs 1.6 lakh crore during April to November of this financial year, 156 were SME IPOs,\" Pandey said.He noted that since the introduction of dedicated SME listing platforms in 2012, more than 1,500 SMEs have raised over Rs 44,000 crore through IPOs.Pandey said raising money by selling shares allows businesses to fund capacity expansion, establish new facilities and enter new markets without fixed repayment obligations associated with borrowings.The growing participation of SMEs comes amid SEBI's recent overhaul of the SME IPO framework aimed at widening investor participation and reducing fundraising costs for smaller businesses.At its board meeting on December 22, SEBI approved reducing the minimum application amount for SME IPOs from Rs 2 lakh to Rs 1 lakh and increasing the minimum number of allottees from 200 to 500.The regulator also approved single-share trading on SME platforms and the re",
           "link": "https://bfsi.economictimes.indiatimes.com/articles/smes-account-for-over-60-of-indias-ipos-in-april-november-sebi-chief/137012178?utm_source=latest_news&utm_medium=homepage",
-          "isNew": false
+          "isNew": false,
+          "summary": "SEBI’s chairman said SMEs made up more than 60% of India’s IPOs during April–November of FY27, but the document’s compliance significance is the regulatory change SEBI approved on December 22 to overhaul the SME IPO framework. The key changes are that the minimum application amount for SME IPOs has been cut from Rs 2 lakh to Rs 1 lakh, the minimum number of allottees required has been raised from 200 to 500, and single-share trading has been permitted on SME platforms. These measures are intended to widen investor participation and reduce fundraising costs for smaller issuers, so companies planning SME listings, as well as intermediaries handling such offerings, need to update offering documentation, application processes, allotment mechanics, and trading system support to reflect the new thresholds and trading lot structure.\n\nThe article also provides context relevant to compliance and transaction planning: 156 of the 252 IPOs that raised roughly Rs 1.6 lakh crore from April to November were SME IPOs, and since dedicated SME listing platforms were launched in 2012, more than 1,500 SMEs have raised over Rs 44,000 crore through IPOs. The practical implication is that the SME route is becoming a more material capital-raising channel, and any firm involved in underwriting, advising, broking, registrar, exchange, or issuer-side compliance should expect greater participation and potentially broader retail investor access because of the lower application threshold.",
+          "summarySource": "desc"
         },
         {
           "sr": 9,
@@ -24980,7 +24992,9 @@
           "cat": "Orders",
           "title": "Corrigendum to Adjudication Order Imposing Penalties under Section 62 of the Companies Act, 2013 in the Matter of M/s Integris Medtech Limited |\n                                    \n                                        3 MB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "summary": "This document is a **corrigendum** to an earlier **adjudication order imposing penalties under Section 62 of the Companies Act, 2013** in the matter of **M/s Integris Medtech Limited**. Based on the title alone, the only clearly identifiable substance is that a prior penalty order under the Companies Act has been **corrected or amended**, rather than a new enforcement action being initiated. Because the underlying text is not provided, the specific correction, the exact penalty amount, the parties subject to the penalty, and any revised findings or directions cannot be confirmed from the available content.  \n\nFor compliance purposes, the key point is that this is a **regulatory correction to an existing Section 62 adjudication order**, so the company and any affected officers should review the original order and this corrigendum together to determine whether the amendment changes the liability, penalty computation, compliance findings, or any deadline for payment or appeal. No effective date, payment deadline, or quantitative threshold is stated in the title. This is a **general summary only** and should not be treated as a complete statement of the order’s obligations without the underlying text.",
+          "summarySource": "title"
         },
         {
           "sr": 2,
@@ -24989,7 +25003,9 @@
           "cat": "Orders",
           "title": "Adjudication Order under Section 42 of the Companies Act, 2013 in the Matter of M/s.Hindustan Coca-Cola Holdings Private Limited. |\n                                    \n                                        4 MB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "summary": "This appears to be an **adjudication order under Section 42 of the Companies Act, 2013** concerning **M/s. Hindustan Coca-Cola Holdings Private Limited**, which generally indicates a regulatory enforcement action tied to some aspect of a **private placement or other securities issuance/compliance requirement under Section 42**. Based on the title alone, the document is likely addressing whether the company complied with the statutory conditions for issuing securities on a private placement basis, and if not, it may impose penalties, corrective directions, or other compliance measures under the Act. Because the document content was not provided, I cannot state the specific violation, amount of penalty, timeline, or remedial steps ordered.\n\nFor a corporate compliance team, the key point is that this is an **official adjudication proceeding** under the Companies Act rather than a general advisory notice, so it would be material to review if your organization is the named entity or has related transaction exposure. Section 42 matters typically involve requirements around the offer process, limits on the number and type of offerees, receipt of application money through proper banking channels, filing of prescribed returns, and completion within statutory timelines; however, **none of those details can be confirmed from the title alone**. If you share the body of the order, I can provide a precise compliance summary including the exact findings, penalties, deadlines, and any mandatory follow-up actions.",
+          "summarySource": "title"
         },
         {
           "sr": 3,
@@ -24998,7 +25014,9 @@
           "cat": "Orders",
           "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU INVESTMENTS PRIVATE LIMITED |\n                                    \n                                        428 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "summary": "This appears to be an adjudication order issued under Section 134 of the Companies Act, 2013 concerning M/s. SDU Investments Private Limited. Based on the title alone, the document indicates that the company has been found in violation of Section 134, which generally relates to requirements connected with the Board’s report and its approval/authentication obligations, but the specific facts of the breach, the exact lapse, and any penalty amount are not available because no document text was provided. A compliance team should treat this as a formal regulatory enforcement matter involving that specific private limited company and review whether similar Section 134 reporting, approval, signing, or disclosure controls are adequately implemented. No effective date, deadline, penalty figure, or remedial instruction can be confirmed from the title alone, so the summary is necessarily limited and should be verified against the full order before relying on it for compliance action.",
+          "summarySource": "title"
         },
         {
           "sr": 4,
@@ -25007,7 +25025,9 @@
           "cat": "Orders",
           "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        394 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "summary": "This document is an adjudication order finding **M/s. SDU Projects Private Limited** in violation of **Section 134 of the Companies Act, 2013**, which generally concerns the **approval, signing, and disclosure requirements for financial statements and the Board’s report**. Based on the title alone, the order appears to be a formal enforcement action imposing consequences for non-compliance with that statutory provision, rather than a new rule or industry-wide regulatory change.\n\nFor a corporate compliance team, the key takeaway is that the company involved was subject to regulatory scrutiny for a Section 134 breach, which can signal deficiencies in the preparation, authentication, approval, or filing/disclosure process for annual financial reporting and related governance documentation. Because the actual order text is not provided, the specific factual breach, penalty amount, deadline to pay, and any directions or remedial steps cannot be identified from the title alone.\n\nNo effective date, deadline, monetary penalty, or additional procedural requirement is visible from the information provided. This should therefore be treated as a **general summary only**, and the full adjudication order would be needed to determine the precise violation, the amount of any penalty or late fee, the compliance deadline, and whether any officers/directors were also penalized or directed to take corrective action.",
+          "summarySource": "title"
         },
         {
           "sr": 5,
@@ -25016,7 +25036,9 @@
           "cat": "Orders",
           "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 179 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        424 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "summary": "This is an adjudication order for a violation of Section 179 of the Companies Act, 2013 involving M/s. SDU Projects Private Limited. Based on the title alone, the document indicates that the company has been found to have contravened a statutory requirement tied to Section 179, which generally governs the powers of the board of directors and the board-level approvals/actions that must be taken in accordance with the Act and applicable rules. Because no body text was provided, the specific factual breach, amount of any penalty, corrective directions, deadline for compliance, and any appeal or payment instructions cannot be identified from the available content.\n\nFor a compliance team, the key takeaway is that this is an enforcement action under the Companies Act, 2013 directed at a specific private company, and it likely concerns an instance where board powers or approvals were exercised without proper statutory authorization or procedural compliance. The order should be treated as a signal to review whether similar board resolutions, delegations, or decision-making practices in the company are fully aligned with Section 179 requirements and the company’s internal governance procedures. Since the text is unavailable, no reliable conclusion can be drawn about whether the order has broader application beyond this company, or about any exact monetary exposure or remedial filing obligation.",
+          "summarySource": "title"
         }
       ],
       "ts": 1798110687140,
@@ -25032,7 +25054,9 @@
           "cat": "Orders",
           "title": "Adjudication order for violation of section 29 of Companies Act, 2013 in the matter of M/s. Kanoria Plaschem Limited. |\n                                    \n                                        26 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#",
+          "summary": "This document is an adjudication order concerning a violation of Section 29 of the Companies Act, 2013 in the matter of M/s. Kanoria Plaschem Limited. Based on the title alone, the order indicates that the company has been found to have contravened the statutory requirements under Section 29, which generally relates to the form and manner in which securities must be issued or transferred in compliance with prescribed rules. Because no body text or operative portion of the order is provided, the specific facts of the violation, the exact compliance lapse, the penalty amount, any directions issued, and any timelines for payment or remediation cannot be identified from the available content.\n\nFor a compliance team, the only definite takeaway from the title is that this is an enforcement/adjudication matter under the Companies Act involving a named company, and it may signal regulatory scrutiny over the company’s securities-related compliance practices. There are no stated effective dates, deadlines, thresholds, or procedural requirements available in the provided material. This should therefore be treated as a general notice of an adverse regulatory order rather than a detailed compliance instruction, and the full order would be needed to determine the precise obligation, exposure, and any appeal or rectification steps.",
+          "summarySource": "title"
         },
         {
           "sr": 2,
@@ -25041,7 +25065,9 @@
           "cat": "Orders",
           "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s. Kanoria Plaschem Ltd |\n                                    \n                                        27 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#",
+          "summary": "This appears to be an adjudication order under section 203 of the Companies Act, 2013 concerning M/s. Kanoria Plaschem Ltd., indicating that the company was found to have violated the statutory requirements related to the appointment and functioning of key managerial personnel under that section. Because the document content is not provided, the specific factual findings, period of default, penalty amount, and any directions or deadlines imposed by the adjudicating authority cannot be confirmed from the title alone.\n\nFor compliance purposes, the key point is that section 203 violations typically arise where a company fails to appoint the required whole-time Key Managerial Personnel—such as a Managing Director, Chief Executive Officer, manager, Company Secretary, or Chief Financial Officer—within the timelines prescribed by the Act, or otherwise does not maintain compliance with the mandated KMP structure. An adjudication order in this context usually means the regulator has formally determined a contravention and may impose monetary penalties on the company and possibly on officers in default, depending on the facts and the statutory provisions applied.\n\nSince no body text is available, there is no way to state the exact penalty, effective date, cure period, or whether any further action was ordered beyond the adjudication itself. A compliance team should therefore treat this as a signal to review the company’s section 203 compliance history, confirm whether required KMP appointments were made and maintained, and check whether any show-cause notice, order, appeal right, or payment deadline accompanied the order in the underlying document.",
+          "summarySource": "title"
         },
         {
           "sr": 3,
@@ -25050,7 +25076,9 @@
           "cat": "Orders",
           "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s. Zerodh asset management Pvt Ltd |\n                                    \n                                        44 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#",
+          "summary": "This appears to be an adjudication order issued for a violation of **Section 203 of the Companies Act, 2013** in the matter of **M/s. Zerodh Asset Management Pvt. Ltd.** Based on the title alone, the document indicates that a regulatory authority has formally found or is addressing a non-compliance issue related to Section 203, which generally concerns the appointment and conduct of key managerial personnel and related corporate governance obligations. Because no document text is provided, the specific facts of the violation, the exact nature of the non-compliance, and any penalty amount or corrective directions cannot be confirmed from the source supplied.\n\nFor compliance purposes, the key takeaway is that this is a **company-specific enforcement action**, so it affects **M/s. Zerodh Asset Management Pvt. Ltd.** directly and may be relevant to any affiliated entities or compliance functions responsible for officer appointments, filings, or board/governance oversight. The title does not provide any effective date, deadline, monetary penalty, or specific remedial steps, so those details should be checked in the full order before relying on it. As a general compliance alert, the existence of an adjudication order suggests the company should review its Section 203 compliance position, any filing history, and internal controls relating to mandatory managerial appointments and governance documentation.\n\nSince the document content was not supplied, this should be treated as a **general summary based on the title only**, not a substitute for reviewing the underlying order.",
+          "summarySource": "title"
         },
         {
           "sr": 4,
@@ -25059,7 +25087,9 @@
           "cat": "Orders",
           "title": "Adjudication order for violation of section 143 of Companies Act, 2013 in the matter of M/s.KAPIL PROPERTY DEVELOPERS LIMITED |\n                                    \n                                        32 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#",
+          "summary": "This is an adjudication order under section 143 of the Companies Act, 2013 concerning M/s. Kapil Property Developers Limited. Based on the title alone, the document appears to address a violation of the statutory duties of auditors or related compliance obligations under section 143, and it likely results in an enforcement action or penalty determination against the company and/or responsible persons. However, because no document text was provided, the specific factual findings, the exact nature of the section 143 violation, the amount of any penalty, the persons held liable, and any compliance deadlines or corrective directions cannot be confirmed from the available information.\n\nFor a compliance team, the key takeaway is that this is a formal regulatory adjudication involving alleged non-compliance with Companies Act audit/reporting requirements, which can signal heightened scrutiny around audit process controls, disclosures, cooperation with auditors, and statutory reporting. The title indicates the matter is company-specific and not a general rulemaking, so the impact is likely confined to the named entity and its officers, unless the order discusses broader compliance expectations in the full text. Because no content is available, this should be treated only as a general summary, and the underlying order should be reviewed before taking any action or assessing specific legal exposure.",
+          "summarySource": "title"
         },
         {
           "sr": 5,
@@ -25068,7 +25098,9 @@
           "cat": "Orders",
           "title": "Adjudication order for violation of section 118(10) of Companies Act, 2013 in the matter of M/s. Stanley Lifestyles Limited |\n                                    \n                                        33 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#",
+          "summary": "This document is an adjudication order concerning an alleged violation of section 118(10) of the Companies Act, 2013 in the matter of M/s. Stanley Lifestyles Limited. Based on the title alone, the order appears to relate to non-compliance with the statutory requirements governing minutes and related secretarial record-keeping obligations under section 118, and it is being addressed specifically to Stanley Lifestyles Limited rather than as a general industry-wide rule change. However, no body text was provided, so the document’s actual findings, the specific nature of the breach, any facts relied on by the adjudicating authority, and any directions or penalties imposed cannot be confirmed from the available content.\n\nBecause the underlying text is missing, there are no stated effective dates, deadlines, monetary penalties, remediation steps, or other compliance actions that can be summarized with certainty. For a compliance team, the only confirmed takeaway is that this is an enforcement/adjudication matter under section 118(10) involving Stanley Lifestyles Limited, and the full order would need to be reviewed to determine what conduct was alleged, whether a penalty was levied, and whether any corrective filing or governance action is required.",
+          "summarySource": "title"
         }
       ],
       "ts": 1798110698651,
@@ -29714,7 +29746,9 @@
           "kw": [],
           "isNew": false,
           "firstSeen": 1798112175595,
-          "sr": 1
+          "sr": 1,
+          "summary": "This article is a market wrap, not a regulatory filing or compliance directive, and it does not announce any new legal, reporting, disclosure, or procedural obligations for companies. It reports that Indian benchmark equities fell sharply on Dec. 24, 2026, with the Sensex dropping 786.13 points, or 0.95%, to 82,179.20 and the Nifty falling 245.60 points, or 0.96%, to 25,280.40, in thin trading volumes. The move was attributed to concerns about higher interest rates and weakness in information technology, FMCG, and auto stocks, with selling pressure noted in Tech Mahindra, BEL, and HUL.\n\nFor market monitoring purposes, the article flags a technical level on the Nifty: it closed below the key support of 25,400 in a bearish candlestick formation, which analysts said suggests near-term weakness. The cited near-term trading levels were resistance around 25,500 and support at 25,200, then 25,000, and analysts advised traders to remain cautious. Broader markets also softened, with the Nifty MidCap 100 down 0.94% and the Nifty SmallCap 100 down 0.45%. No deadlines, thresholds, compliance actions, or affected regulated entities beyond ordinary market participants are identified.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
@@ -29727,7 +29761,9 @@
           "kw": [],
           "isNew": false,
           "firstSeen": 1798112175595,
-          "sr": 2
+          "sr": 2,
+          "summary": "This article is a market commentary, not a regulatory filing or a new compliance rule, but it contains information relevant to treasury, investment, and market-risk monitoring. Gold prices rose because the U.S. dollar weakened slightly, making dollar-denominated bullion cheaper for non-U.S. buyers; spot gold was up 0.8% to **$3,652.03/oz** at **1010 GMT**, and February U.S. gold futures gained **1.4% to $3,667.00**. The macro backdrop described is that U.S. monthly inflation slowed in **November** as expected due to lower energy costs, but underlying price pressures remained, so investors continued to anticipate further Federal Reserve tightening.\n\nThe key forward-looking market expectation cited is that traders see an **85% probability of a 25-basis-point U.S. rate hike in January** and about a **63% probability of another 25-basis-point increase in March**, based on CME Group’s FedWatch Tool. The article also notes that most markets were closed for **Christmas on Friday**, which may affect liquidity and trading conditions. For compliance teams, the practical takeaway is that gold and other interest-rate-sensitive positions may continue to experience volatility as markets price in additional Fed hikes; this is relevant for valuation, risk limits, and any policy statements or disclosures tied to commodity and macro exposure. The article does not impose any direct filing, disclosure, or conduct obligations, but it signals continued inflation and rate-hike concerns that should be reflected in market-risk monitoring and scenario analysis.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
@@ -29740,7 +29776,9 @@
           "kw": [],
           "isNew": false,
           "firstSeen": 1798112175595,
-          "sr": 3
+          "sr": 3,
+          "summary": "SEBI’s chairman said SMEs made up more than 60% of India’s IPOs during April–November of FY27, but the document’s compliance significance is the regulatory change SEBI approved on December 22 to overhaul the SME IPO framework. The key changes are that the minimum application amount for SME IPOs has been cut from Rs 2 lakh to Rs 1 lakh, the minimum number of allottees required has been raised from 200 to 500, and single-share trading has been permitted on SME platforms. These measures are intended to widen investor participation and reduce fundraising costs for smaller issuers, so companies planning SME listings, as well as intermediaries handling such offerings, need to update offering documentation, application processes, allotment mechanics, and trading system support to reflect the new thresholds and trading lot structure.\n\nThe article also provides context relevant to compliance and transaction planning: 156 of the 252 IPOs that raised roughly Rs 1.6 lakh crore from April to November were SME IPOs, and since dedicated SME listing platforms were launched in 2012, more than 1,500 SMEs have raised over Rs 44,000 crore through IPOs. The practical implication is that the SME route is becoming a more material capital-raising channel, and any firm involved in underwriting, advising, broking, registrar, exchange, or issuer-side compliance should expect greater participation and potentially broader retail investor access because of the lower application threshold.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
@@ -30282,7 +30320,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798112175595,
-          "sr": 35
+          "sr": 35,
+          "summary": "This “document” does not contain a regulatory or financial rule, filing, guidance, or policy text that a corporate compliance team could act on. Instead, it appears to be page-code/javascript from a web article titled **“Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention”**, with no substantive legal, regulatory, or compliance requirements in the content provided.\n\nBecause the body is essentially script and tracking code, there are **no effective dates, deadlines, thresholds, rates, entity coverage provisions, reporting obligations, procedural requirements, or compliance changes** to summarize. There is also no indication of any action required of banks, broker-dealers, public companies, investment advisers, or other regulated entities. For compliance purposes, this should be treated as **non-substantive page metadata/code rather than a source document imposing obligations**.",
+          "summarySource": "desc"
         },
         {
           "date": "24 Dec 2026",
@@ -30297,7 +30337,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798112175595,
-          "sr": 36
+          "sr": 36,
+          "summary": "This “document” is not a regulatory filing or financial disclosure at all; it is mostly embedded webpage JavaScript from a Yahoo Finance Australia page for SouthState Bank Corporation (SSB) stock forecasts. The content shown contains no substantive business, legal, compliance, or financial reporting requirement, and it does not announce any change, obligation, deadline, threshold, rate, or affected entity beyond the page being associated with SSB stock forecasts. The visible code is routine browser/page-performance logic that tracks image loading and page rendering, with functions such as `initAft()` and counters for above-the-fold images; it does not impose any compliance duties on SouthState Bank Corporation or any other regulated party.\n\nFor a compliance team, the only relevant conclusion is that no actionable regulatory or financial requirement can be extracted from this excerpt. There are no effective dates, filing deadlines, disclosure obligations, capital or liquidity thresholds, transaction limits, or operational requirements stated in the provided content. If you intended to summarize an actual regulatory or financial document, please provide the filing text, announcement, or report itself rather than the webpage code wrapper.",
+          "summarySource": "desc"
         },
         {
           "date": "23 Dec 2026",
@@ -31215,7 +31257,9 @@
           ],
           "isNew": false,
           "firstSeen": 1798112175595,
-          "sr": 89
+          "sr": 89,
+          "summary": "The provided document does not contain a regulatory filing, rule change, or substantive financial disclosure. It is only a Yahoo! Finance Canada page title for the State Street SPDR S&P Regional Banking ETF (KRE), with no accompanying text, metrics, holdings data, risk disclosure, regulatory requirement, deadline, or compliance obligation.  \n\nFor a corporate compliance team, there is therefore nothing to summarize as a change in law, policy, reporting duty, or market requirement based on the content provided. If you intended a specific prospectus, filing, press release, or regulatory notice about KRE or State Street, please provide the full text so it can be summarized accurately.",
+          "summarySource": "desc"
         }
       ],
       "ts": 1798112175595,
