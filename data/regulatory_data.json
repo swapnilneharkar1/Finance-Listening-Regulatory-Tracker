@@ -1737,7 +1737,9 @@
           "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
           "desc": "<img src=\"https://sb.scorecardresearch.com/p?c1=2&amp;c2=8021726&amp;cv=4.4.0&amp;cj=1\" alt><iframe title=\"Google Tag Manager\" src=\"https://www.googletagmanager.com/ns.html?id=GTM-M8D9H9R\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> Sensex( %) Nifty( %) Nifty Midcap( %) Nifty Smallcap( %) Nifty Bank( %) Nifty IT( %) #DiscText.discTexttoggle { transform: translate(0%, 0); opacity: 1; } @media (max-width:767px) { #DiscText.discTexttoggle { transform: translate(1%, 0); } .trendSlideBox .slide-arrow { display: none; } } @media (max-width:767px) { .header-active .headerabt .logo-div .bpdAll { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 55px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 40px !important; } .navsubscribe ul {justify-content: space-between;} } @media (min-width:768px) and (max-width:1024px) { .header-active .headerabt .logo-div .bpdAll { max-width: 100px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 90px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 110px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 68px !important; } } .Menumodal_overlay { position: fixed; background: rgba(0, 0, 0, 0.6); align-items: center; z-index: 111111; height: 100vh; width: 100%; top: 0; left: 0; bottom: 0; right: 0; } .Menumodal_overlay .Menumodal-box { transform: translateX(0); } .Menumodal_overlay.active { display: flex; } .Menumodal-box { position: relative; width: 95%; max-width: 95%; margin: 20px auto; padding: 15px; background: white; border-radius: 6px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); transform: translateX(-100%); transition: transform 2s ease; } .Menumodal-close { position: absolute; top: -2px; right: 8px; border: none; background: transparent; font-size: 35px; cursor: pointer; color: #282b32; z-index",
           "link": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document is not a regulatory or compliance notice; it is a market-news article reporting that Indian equity markets fell nearly 2% over the week because of weaker global cues and deteriorating investor sentiment. The content provided does not announce any rule change, filing obligation, deadline, threshold, enforcement action, or operational requirement, and it does not impose any new compliance procedures on a company.\n\nThe only substantive financial information conveyed is market performance: the Sensex, Nifty, Nifty Midcap, Nifty Smallcap, Nifty Bank, and Nifty IT indices are referenced as the affected market measures, but the excerpt does not include the actual percentage moves for each index in the text shown. There are no dates, no effective periods, no affected regulated entities, and no transaction, disclosure, capitalization, or reporting thresholds stated. For a corporate compliance team, the practical takeaway is simply that this article is informational market commentary rather than a source of actionable regulatory requirements.",
+          "summarySource": "desc"
         },
         {
           "sr": 2,
@@ -1922,7 +1924,9 @@
           "title": "Bank of Canada says there's enough cash to go around as withdrawal demand jumps - Yahoo! Finance Canada",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTzRHaWl0MVVvNXQ4Vjk0TzZiWFVLeGxkUWRwQnVZdUNsaVBZc2NsZlNQVnlRTHVrS21hc2E5cnJ3S0o0dWhPSkJMMV9hWHdoUDVYTVN3dUxjcFRmbENyamZnSVV4d3RDNGdxMWZNQnlzQk5paldha0lXR3BnX1hjVThGaXRaZw?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided “document” is not the underlying Yahoo Finance article itself; it is only webpage/JavaScript boilerplate and tracking code from the page. It does not contain the substantive report about the Bank of Canada, any regulatory statement, any policy change, or any financial requirement that a compliance team could act on. There are no compliance-relevant dates, thresholds, rates, affected entities, obligations, or procedural changes in the text supplied.\n\nBecause the actual article content is missing, there is nothing material to summarize for regulatory/compliance purposes beyond noting that the page title indicates the topic was a Bank of Canada statement about sufficient cash in the system despite higher withdrawal demand. If you can provide the article text or a cleaner extraction of the body content, I can produce a proper compliance-focused summary with the specific facts, dates, and operational implications.",
+          "summarySource": "desc"
         },
         {
           "sr": 3,
@@ -2208,7 +2212,9 @@
           "title": "Should You Buy Berkshire Hathaway Stock While Bank Stocks Are in a Bear Market?",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYlZyNW5sMWpjUXA4TEx6bXhZMmoyTnZzdnRvc2hQV3Q3TjRzYUoxdGN6cjVtMndPaXl4VHpOdHQySGs4WkgxVVdCRml1cUxGVzZJLXRpeGlZV3B3cXMyaHF5RjUzck96dnF4Q0VwNWZoWVFLc1dlODRzWnpNWjVkc2hRWFFMbmotM3ZTZ0ttQm5RMDZfaWFnNGl2UG9pQ2lu?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided content does not contain a regulatory, financial, or compliance requirement at all. It is just embedded webpage/JavaScript loading code associated with an article titled **“Should You Buy Berkshire Hathaway Stock While Bank Stocks Are in a Bear Market?”** and includes browser-side functions related to image tracking, page loading, and performance measurement. There are **no rules, deadlines, filing obligations, threshold changes, rates, affected entities, enforcement dates, or procedural requirements** stated in the text.\n\nFor a corporate compliance team, the only material point is that this is **not a compliance document** and does **not impose any new obligations** on the organization. If you intended to provide the underlying article or a regulatory notice, please resend the actual text so I can summarize the substantive requirements accurately.",
+          "summarySource": "desc"
         },
         {
           "sr": 27,
@@ -2218,7 +2224,9 @@
           "title": "Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbXdyTmkyUFpnWFduMHNvelE4S0ptcG01MzBMQmlwN3hNaU9pdkpraGV4UmtjTnFtSlB0OGllSTZRQllOemRqZmhzcUp2S0JjZVhZb18wWWw5OHhYOXFSVjhPaTZxRWpLdVZjOXBKXzZfZWlGemRCWS0wYkF4UTJiRzV3R1U1STB4X1IzZXFwcFBHMENXZnc?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided content is not a regulatory or financial filing; it is mostly webpage/javascript code from an article page titled “Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?” Because the actual article text is not included, there are no substantive compliance, financial, or regulatory requirements to summarize from the material shown. No deadlines, thresholds, rates, affected entities, or procedural obligations are stated in the content itself.\n\nFrom a compliance perspective, the only clearly identifiable information is the article headline, which suggests a broker research action involving Bank of America and the equity ticker OKLO, specifically that a rating or price target may have been changed while a “Buy” recommendation was retained. However, the document content provided does not include the underlying analysis, the revised target, the reason for the change, or any official disclosure or filing language. As a result, there is nothing here that would trigger a compliance action or monitoring obligation based on the text alone.\n\nIf you want, I can also help in one of two ways:  \n1. summarize the actual article if you paste the readable text, or  \n2. interpret the headline as an investment-research event and explain the likely compliance implications for a corporate team.",
+          "summarySource": "desc"
         },
         {
           "sr": 28,
@@ -2252,7 +2260,9 @@
           "title": "Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFZ4MlcySnpyMG53LUVDSzhmU3hxSzMyOEEwN1hTNV94QmNXQkluUlE0b1U1bmI2M3JqdkpUTnFwSHpocms4SUhoeHRvRXlNeHZGWUFkVWV5LVA4QXVFMDJXUVFlV3MxSEFXSzJHNHJmdV8yRG5NcmF3MFFxa0NfemZDV1BzbTNKOVVKM0I2MGlISFpIU2ZRNnNXVQ?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The “document” content provided is not a regulatory or financial filing at all; it is mostly embedded webpage/javascript code and tracking logic, with no substantive policy, rule, filing, market notice, or compliance requirement text to summarize. The only meaningful non-code item is the title, “Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike,” which appears to describe a news article about Federal Reserve policy expectations, not a binding requirement. No effective dates, deadlines, thresholds, rate changes, obligations, affected entities, or procedures are stated in the actual content.\n\nFrom a compliance perspective, there is nothing in this text that imposes or changes duties on a company, regulator, broker-dealer, issuer, bank, or other regulated entity. If you intended to provide the underlying article or a regulatory notice, please resend the actual substantive text or PDF extract and I can produce a full compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 31,
@@ -2574,7 +2584,9 @@
           "title": "Bank of America Spots 5 Stock Plays as America Ages",
           "desc": "Bank of America Spots 5 Stock Plays as America Ages&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZlk4aDJTMDhYNTJlMlY2OENqTHQwQV9PcE4tMGdBLXhMYmJPYUZ6eU1MSkl6RzFOQ2hrQ1VPQ3BXWjhPSC1RMjN3T1NERXY3Vk95emxlQ2U5Qjc4TGs5MGhKNnJlQWNUUUFGZ0l6azhKOURQVW9lWTRsZERpMWoyMnVia1VGYVNZbExCVmNIYm9CdFJRZHc?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a Yahoo Finance article headline rather than a regulatory or financial compliance document, and the provided content contains no substantive body text to summarize. Based on the title alone, the piece seems to discuss Bank of America identifying five stock investment ideas in connection with demographic aging in the United States, which is market commentary rather than a legal or compliance requirement. No specific obligations, deadlines, thresholds, reporting duties, affected entities, or procedural changes are present in the text you provided. If you want, paste the full article or source document and I can produce a compliance-oriented summary of the actual substantive content.",
+          "summarySource": "desc"
         },
         {
           "sr": 58,
@@ -26346,7 +26358,9 @@
           "cat": "Orders",
           "title": "Adjudication order for violation of section 29 of Companies Act, 2013 in the matter of M/s. Kanoria Plaschem Limited. |\n                                    \n                                        26 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#",
+          "summary": "This is an adjudication order concerning an alleged violation of Section 29 of the Companies Act, 2013 by M/s. Kanoria Plaschem Limited. Based on the title alone, the document appears to be a formal enforcement action by the relevant regulator/adjudicating authority addressing non-compliance with the securities/issue requirements that Section 29 governs, which generally relate to prescribed modes of issuing, holding, and transacting in securities. The only clearly identified affected entity is M/s. Kanoria Plaschem Limited; no other parties, deadlines, monetary penalties, or corrective directions can be confirmed from the title alone.\n\nBecause the document content was not provided, a full compliance summary cannot identify the exact breach, the period of non-compliance, any penalty amount, appeal rights, remedial steps, or whether the order imposes any specific future compliance obligation. For a corporate compliance team, the practical takeaway is that this is a regulatory adjudication matter involving a company-level Section 29 violation and should be treated as a formal adverse compliance order until the underlying text is reviewed.",
+          "summarySource": "title"
         },
         {
           "sr": 2,
@@ -26355,7 +26369,9 @@
           "cat": "Orders",
           "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s. Kanoria Plaschem Ltd |\n                                    \n                                        27 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#",
+          "summary": "This appears to be an adjudication order issued under section 203 of the Companies Act, 2013 concerning M/s. Kanoria Plaschem Ltd., indicating that the company was found to have violated the requirements of section 203. Based on the title alone, the order likely addresses non-compliance with the statutory obligations relating to the appointment and functioning of key managerial personnel and/or the required company officers covered by section 203, but the exact facts, dates, penalty amount, and remedial directions cannot be confirmed because the document text was not provided.\n\nFor compliance purposes, the key takeaway is that the regulator has taken formal enforcement action against the company for a section 203 breach, which signals that companies subject to this provision must ensure ongoing compliance with the prescribed governance and filing requirements and maintain evidence of proper appointments, continuity, and board-approved arrangements where applicable. Since no body text is available, there is no way to identify the precise default, any deadlines for correction, any monetary penalty imposed, or whether any specific officers were named or penalized. This should be treated as a general summary only, and the full order would be needed to determine the exact compliance implications and whether any follow-up action is required.",
+          "summarySource": "title"
         },
         {
           "sr": 3,
@@ -26364,7 +26380,9 @@
           "cat": "Orders",
           "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s. Zerodh asset management Pvt Ltd |\n                                    \n                                        44 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#",
+          "summary": "This appears to be an adjudication order issued for a violation of Section 203 of the Companies Act, 2013 in the matter of M/s. Zerodh Asset Management Pvt. Ltd. Based on the title alone, the document likely concerns a company-law compliance action against this specific entity for non-compliance with Section 203, which generally relates to the required appointment and functioning of key managerial personnel and associated filing/compliance obligations. Because the actual text of the order is not provided, I cannot confirm the specific factual findings, penalty amount, dates, corrective directions, or any deadlines imposed by the adjudicating authority.\n\nFor a corporate compliance team, the key takeaway from the title is that this is an enforcement action under the Companies Act against a named company, signaling that regulators found an apparent breach of a statutory governance requirement tied to Section 203. If your organization is related to, affiliated with, or otherwise monitoring this entity, the compliance focus should be on whether the company failed to meet the applicable KMP appointment/continuity requirements, whether any related filings or board-level approvals were delayed or omitted, and whether any penalty or remedial compliance direction was ordered. Since no document text is available, this should be treated as a general summary only, not a substitute for the order itself.",
+          "summarySource": "title"
         },
         {
           "sr": 4,
@@ -26373,7 +26391,9 @@
           "cat": "Orders",
           "title": "Adjudication order for violation of section 143 of Companies Act, 2013 in the matter of M/s.KAPIL PROPERTY DEVELOPERS LIMITED |\n                                    \n                                        32 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#",
+          "summary": "This document is an adjudication order concerning an alleged violation of Section 143 of the Companies Act, 2013 in the matter of M/s. Kapil Property Developers Limited. Based on the title alone, it appears to be an enforcement action by the competent authority addressing non-compliance related to the statutory duties of auditors under Section 143, which governs auditors’ rights, responsibilities, reporting obligations, and related disclosures. The order would be relevant to the named company and any associated directors, officers, auditors, or compliance personnel involved in the audit process or in responding to the adjudication. Because no body text is provided, there are no visible details here about the specific contravention, penalty amount, compliance directions, deadlines, or remedial steps imposed. This should therefore be treated as a general enforcement notice tied to Section 143 compliance for the named company, with further review of the full order needed to determine the exact violation, monetary consequences, and any corrective actions required.",
+          "summarySource": "title"
         },
         {
           "sr": 5,
@@ -26382,7 +26402,9 @@
           "cat": "Orders",
           "title": "Adjudication order for violation of section 118(10) of Companies Act, 2013 in the matter of M/s. Stanley Lifestyles Limited |\n                                    \n                                        33 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders.html#",
+          "summary": "This is an adjudication order concerning an alleged violation of section 118(10) of the Companies Act, 2013 in the matter of M/s. Stanley Lifestyles Limited. Based on the title alone, the document appears to be an enforcement action rather than a new rule or policy change: it indicates that the company was subject to adjudication for non-compliance with the legal requirement under section 118(10), which relates to compliance with prescribed Secretarial Standards for board and committee processes. Because the document text is not provided, the exact nature of the violation, the facts found by the adjudicating officer, the penalty amount, any directions to remedy the breach, and any deadline for payment or appeal cannot be confirmed from the title alone.\n\nFor a compliance team, the key takeaway is that this is a formal regulatory action under the Companies Act, 2013 involving Stanley Lifestyles Limited, and it underscores the need to ensure that board and committee meetings, minutes, and related governance processes comply with the applicable Secretarial Standards. No specific effective date, monetary penalty, or corrective procedure can be extracted without the body of the order, so this should be treated as a general summary only.",
+          "summarySource": "title"
         }
       ],
       "ts": 1798151953084,
@@ -32368,7 +32390,9 @@
           "kw": [],
           "isNew": true,
           "firstSeen": 1798152855857,
-          "sr": 80
+          "sr": 80,
+          "summary": "This document is not a regulatory or compliance notice; it is a market-news article reporting that Indian equity markets fell nearly 2% over the week because of weaker global cues and deteriorating investor sentiment. The content provided does not announce any rule change, filing obligation, deadline, threshold, enforcement action, or operational requirement, and it does not impose any new compliance procedures on a company.\n\nThe only substantive financial information conveyed is market performance: the Sensex, Nifty, Nifty Midcap, Nifty Smallcap, Nifty Bank, and Nifty IT indices are referenced as the affected market measures, but the excerpt does not include the actual percentage moves for each index in the text shown. There are no dates, no effective periods, no affected regulated entities, and no transaction, disclosure, capitalization, or reporting thresholds stated. For a corporate compliance team, the practical takeaway is simply that this article is informational market commentary rather than a source of actionable regulatory requirements.",
+          "summarySource": "desc"
         },
         {
           "date": "24 Dec 2026",
@@ -32383,7 +32407,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798152855857,
-          "sr": 81
+          "sr": 81,
+          "summary": "The provided “document” is not the underlying Yahoo Finance article itself; it is only webpage/JavaScript boilerplate and tracking code from the page. It does not contain the substantive report about the Bank of Canada, any regulatory statement, any policy change, or any financial requirement that a compliance team could act on. There are no compliance-relevant dates, thresholds, rates, affected entities, obligations, or procedural changes in the text supplied.\n\nBecause the actual article content is missing, there is nothing material to summarize for regulatory/compliance purposes beyond noting that the page title indicates the topic was a Bank of Canada statement about sufficient cash in the system despite higher withdrawal demand. If you can provide the article text or a cleaner extraction of the body content, I can produce a proper compliance-focused summary with the specific facts, dates, and operational implications.",
+          "summarySource": "desc"
         },
         {
           "date": "24 Dec 2026",
@@ -32399,7 +32425,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798152855857,
-          "sr": 82
+          "sr": 82,
+          "summary": "The provided content does not contain a regulatory, financial, or compliance requirement at all. It is just embedded webpage/JavaScript loading code associated with an article titled **“Should You Buy Berkshire Hathaway Stock While Bank Stocks Are in a Bear Market?”** and includes browser-side functions related to image tracking, page loading, and performance measurement. There are **no rules, deadlines, filing obligations, threshold changes, rates, affected entities, enforcement dates, or procedural requirements** stated in the text.\n\nFor a corporate compliance team, the only material point is that this is **not a compliance document** and does **not impose any new obligations** on the organization. If you intended to provide the underlying article or a regulatory notice, please resend the actual text so I can summarize the substantive requirements accurately.",
+          "summarySource": "desc"
         },
         {
           "date": "24 Dec 2026",
@@ -32414,7 +32442,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798152855857,
-          "sr": 83
+          "sr": 83,
+          "summary": "The “document” content provided is not a regulatory or financial filing at all; it is mostly embedded webpage/javascript code and tracking logic, with no substantive policy, rule, filing, market notice, or compliance requirement text to summarize. The only meaningful non-code item is the title, “Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike,” which appears to describe a news article about Federal Reserve policy expectations, not a binding requirement. No effective dates, deadlines, thresholds, rate changes, obligations, affected entities, or procedures are stated in the actual content.\n\nFrom a compliance perspective, there is nothing in this text that imposes or changes duties on a company, regulator, broker-dealer, issuer, bank, or other regulated entity. If you intended to provide the underlying article or a regulatory notice, please resend the actual substantive text or PDF extract and I can produce a full compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "date": "23 Dec 2026",
@@ -32794,7 +32824,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798152855857,
-          "sr": 105
+          "sr": 105,
+          "summary": "The provided content is not a regulatory or financial filing; it is mostly webpage/javascript code from an article page titled “Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?” Because the actual article text is not included, there are no substantive compliance, financial, or regulatory requirements to summarize from the material shown. No deadlines, thresholds, rates, affected entities, or procedural obligations are stated in the content itself.\n\nFrom a compliance perspective, the only clearly identifiable information is the article headline, which suggests a broker research action involving Bank of America and the equity ticker OKLO, specifically that a rating or price target may have been changed while a “Buy” recommendation was retained. However, the document content provided does not include the underlying analysis, the revised target, the reason for the change, or any official disclosure or filing language. As a result, there is nothing here that would trigger a compliance action or monitoring obligation based on the text alone.\n\nIf you want, I can also help in one of two ways:  \n1. summarize the actual article if you paste the readable text, or  \n2. interpret the headline as an investment-research event and explain the likely compliance implications for a corporate team.",
+          "summarySource": "desc"
         },
         {
           "date": "22 Dec 2026",
@@ -33307,7 +33339,9 @@
           ],
           "isNew": false,
           "firstSeen": 1798152855857,
-          "sr": 135
+          "sr": 135,
+          "summary": "This appears to be a Yahoo Finance article headline rather than a regulatory or financial compliance document, and the provided content contains no substantive body text to summarize. Based on the title alone, the piece seems to discuss Bank of America identifying five stock investment ideas in connection with demographic aging in the United States, which is market commentary rather than a legal or compliance requirement. No specific obligations, deadlines, thresholds, reporting duties, affected entities, or procedural changes are present in the text you provided. If you want, paste the full article or source document and I can produce a compliance-oriented summary of the actual substantive content.",
+          "summarySource": "desc"
         },
         {
           "date": "20 Dec 2026",
