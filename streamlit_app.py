@@ -61,6 +61,15 @@ TREASURY_REPO_DEFAULT = "swapnilneharkar1/Finance-Listening-Regulatory-Tracker"
 
 BASE_DIR = Path(__file__).parent
 
+# Force Streamlit's light theme even when the user's Windows/browser is in dark mode
+# (dark mode gave white text in the white login boxes). Same as theme.base = "light" in
+# .streamlit/config.toml, done here so no extra file is needed.
+try:
+    st._config.set_option("theme.base", "light")
+    st._config.set_option("theme.primaryColor", "#1a56db")  # portal blue instead of Streamlit red
+except Exception:
+    pass
+
 st.set_page_config(page_title="Finance Listening Portal", page_icon="📊",
                    layout="wide", initial_sidebar_state="collapsed")
 
@@ -109,6 +118,35 @@ HIDE_CLOUD_BADGES = """<script>
 with st.container(key="cloudbadges"):
     components.html(HIDE_CLOUD_BADGES, height=0)
 st.markdown("<style>.st-key-cloudbadges{display:none!important}</style>", unsafe_allow_html=True)
+
+# Always light. Streamlit follows the browser/Windows dark mode and then writes white text,
+# while our screens have white boxes: users saw white text on white in the login fields.
+st.markdown("""<style>
+  :root, html, body, .stApp {color-scheme: light !important;}
+  .stApp {color: #1a2030;}
+  .stApp [data-testid="stWidgetLabel"], .stApp [data-testid="stWidgetLabel"] p,
+  .stApp [data-testid="stMarkdownContainer"]:not(button [data-testid="stMarkdownContainer"]),
+  .stApp [data-testid="stMarkdownContainer"]:not(button [data-testid="stMarkdownContainer"]) p,
+  .stApp h1, .stApp h2, .stApp h3, .stApp h4 {color: #1a2030;}
+  .stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stCaptionContainer"] p {color: #5a6474;}
+  .stApp input, .stApp textarea, .stApp [data-baseweb="select"] div, .stApp [data-baseweb="input"] input {
+    color: #1a2030 !important; -webkit-text-fill-color: #1a2030 !important; caret-color: #1a2030 !important;
+    background-color: #fff !important;
+  }
+  .stApp [data-baseweb="input"], .stApp [data-baseweb="textarea"], .stApp [data-baseweb="select"] > div,
+  .stApp [data-baseweb="base-input"] {background-color: #fff !important; border-color: #d7dce3 !important;}
+  .stApp input::placeholder, .stApp textarea::placeholder {
+    color: #9aa3b0 !important; -webkit-text-fill-color: #9aa3b0 !important; opacity: 1 !important;
+  }
+  .stApp [data-baseweb="input"] button svg, .stApp [data-baseweb="select"] svg {fill: #5a6474 !important; color: #5a6474 !important;}
+  .stApp [data-baseweb="tag"] span {color: #1a56db !important;}
+  [data-baseweb="popover"] li, [data-baseweb="popover"] ul, [data-baseweb="menu"] {background: #fff !important; color: #1a2030 !important;}
+  .stApp [data-testid="stCheckbox"] label, .stApp [data-testid="stRadio"] label {color: #1a2030 !important;}
+  .stApp input:-webkit-autofill {-webkit-box-shadow: 0 0 0 40px #fff inset !important;}
+  .stApp [data-baseweb="input"] > div, .stApp [data-baseweb="input"] button {background-color: #fff !important;}
+  .stApp [data-baseweb="input"]:focus-within {border-color: #1a56db !important;}
+  .stApp [data-testid="InputInstructions"] {color: #9aa3b0 !important;}
+</style>""", unsafe_allow_html=True)
 
 
 @st.cache_data
