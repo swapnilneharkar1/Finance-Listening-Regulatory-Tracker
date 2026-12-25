@@ -596,7 +596,9 @@
           "title": "Bank of India suspends digital banking services amid persistent cyberattack attempts",
           "desc": "skip to content Advertisement function checkAndLoadWindowSizeScript() { if (window.jQuery) { // jQuery is loaded, include your script jQuery(document).ready(function($) { // Your existing script for checking window width if (window.innerWidth) var page_w = window.innerWidth; else if (document.all) var page_w = document.body.clientWidth; if (page_w > 1024) { $(\".add-left, .add-right\").show(); } else { $(\".add-left, .add-right\").hide(); } }); } else { // jQuery is not loaded, check again after 0.2 seconds setTimeout(checkAndLoadWindowSizeScript, 200); } } // Initial call to the function checkAndLoadWindowSizeScript(); Bank of India suspends digital banking services amid persistent cyberattack attempts The suspension comes days after Bank of India temporarily halted mobile banking operations at its Uganda subsidiary after an attempt to gain unauthorised access to its mobile application was detected. By: Express Web Desk2 min readNew DelhiDec 24, 2026 09:41 PM IST The bank said customers of its Omni Neo mobile banking application would be able to view their accounts, but all transaction-related services would remain suspended. (Photo: Wikimedia Commons) Add to Favourite on Google Whatsapp twitter Facebook Reddit PRINT AI Narration Listen 00:00 0.5x 0.75x 1x 1.25x 1.5x 2x State-owned Bank of India on Thursday suspended several digital banking services temporarily as a precautionary measure amid persistent attempts to launch cyberattacks on its systems. In a communication to customers, the bank said its Omni Retail Internet Banking and Omni Biz Corporate Internet Banking services would be unavailable temporarily until further notice. The lender, however, did not indicate how long the online banking services would remain suspended. Story continues below. Subscribe to see fewer ads. .ie-mobile-ad-carousel { overflow: hidden; position: relative; touch-action: pan-y; margin-bottom: 10px; margin-left: -1.25rem; margin-right: -1.25rem; width: calc(100% + 40px); height: 350px; }",
           "link": "https://indianexpress.com/article/business/bank-of-india-online-banking-services-suspended-11020093/",
-          "isNew": true
+          "isNew": true,
+          "summary": "Bank of India has temporarily suspended several digital banking services as a precaution after repeated attempts to launch cyberattacks on its systems. The bank notified customers that its **Omni Retail Internet Banking** and **Omni Biz Corporate Internet Banking** platforms are **unavailable until further notice**, with **no timeline** provided for restoration.\n\nThe document also notes that this move follows a separate, recent incident at Bank of India’s **Uganda subsidiary**, where the bank **temporarily halted mobile banking operations** after detecting an attempt to gain **unauthorised access** to its mobile application. For the current suspension, the bank did not say that customers must take any action, but compliance teams should treat this as an operational cybersecurity response affecting both **retail and corporate online banking channels**. The notice contains no numerical thresholds, regulatory filing deadlines, or stated remediation procedures beyond the service suspension itself.\n\nIf you want, I can also turn this into a short compliance bulletin with “impact / risk / actions to monitor” headings.",
+          "summarySource": "desc"
         }
       ],
       "ts": 1798217856504,
@@ -663,7 +665,9 @@
           "title": "RBI sounds out gold loan NBFCs on regulatory relief amid price correction",
           "desc": "<img src=\"https://sb.scorecardresearch.com/p?c1=2&amp;c2=8021726&amp;cv=4.4.0&amp;cj=1\" alt><iframe title=\"Google Tag Manager\" src=\"https://www.googletagmanager.com/ns.html?id=GTM-M8D9H9R\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> @media (max-width:767px) { .header-active .headerabt .logo-div .bpdAll { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 55px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 40px !important; } .navsubscribe ul {justify-content: space-between;} } @media (min-width:768px) and (max-width:1024px) { .header-active .headerabt .logo-div .bpdAll { max-width: 100px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 90px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 110px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 68px !important; } } .Menumodal_overlay { position: fixed; background: rgba(0, 0, 0, 0.6); align-items: center; z-index: 111111; height: 100vh; width: 100%; top: 0; left: 0; bottom: 0; right: 0; } .Menumodal_overlay .Menumodal-box { transform: translateX(0); } .Menumodal_overlay.active { display: flex; } .Menumodal-box { position: relative; width: 95%; max-width: 95%; margin: 20px auto; padding: 15px; background: white; border-radius: 6px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); transform: translateX(-100%); transition: transform 2s ease; } .Menumodal-close { position: absolute; top: -2px; right: 8px; border: none; background: transparent; font-size: 35px; cursor: pointer; color: #282b32; z-index: 11; } .header-active.Menumodal-active .scrlhide { transform: none; } Home / Finance / News / RBI sounds out gold loan NBFCs on regulatory relief amid price correctionRBI sounds out gold loan NBFCs on regulatory relief amid price correctionGold loan NBFCs have sought relaxation in NPA no",
           "link": "https://www.business-standard.com/finance/news/rbi-sounds-out-gold-loan-nbfcs-on-regulatory-relief-amid-price-correction-126122500609_1.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document reports that the Reserve Bank of India (RBI) has begun consulting gold-loan NBFCs on possible regulatory relief in response to a correction in gold prices. The key issue appears to be that these lenders are seeking relaxation in non-performing asset (NPA) classification rules, suggesting that recent gold-price movements may be affecting repayment behavior, collateral adequacy, or asset quality metrics for firms whose lending is heavily concentrated in gold-backed loans.  \n\nFor a compliance team, the practical significance is that this is an early policy signal rather than a finalized rule change: the RBI is “sounding out” affected NBFCs, so no new mandatory compliance requirement is stated yet in the excerpt, but firms in the gold-loan NBFC segment should expect possible future changes to prudential treatment, asset classification, or recovery/collateral norms. The document does not provide any effective date, implementation timeline, threshold, or numerical parameter, and it does not indicate that the RBI has already granted relief.  \n\nCompliance officers at gold-loan NBFCs should therefore monitor RBI communications closely for any draft circulars, consultation papers, or amendments that could alter NPA recognition, provisioning, or loan-to-value-related monitoring for gold-backed lending. The document’s immediate takeaway is that the regulator is actively reviewing whether the existing framework needs adjustment because of the gold price correction, and affected firms should be prepared for changes that could impact delinquency measurement, reporting, and risk management practices once the RBI formalizes its position.",
+          "summarySource": "desc"
         },
         {
           "sr": 2,
@@ -673,7 +677,9 @@
           "title": "Higher nominal GDP growth may give Centre, states fiscal room: RBI paper",
           "desc": "<img src=\"https://sb.scorecardresearch.com/p?c1=2&amp;c2=8021726&amp;cv=4.4.0&amp;cj=1\" alt><iframe title=\"Google Tag Manager\" src=\"https://www.googletagmanager.com/ns.html?id=GTM-M8D9H9R\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> @media (max-width:767px) { .header-active .headerabt .logo-div .bpdAll { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 55px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 40px !important; } .navsubscribe ul {justify-content: space-between;} } @media (min-width:768px) and (max-width:1024px) { .header-active .headerabt .logo-div .bpdAll { max-width: 100px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 90px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 110px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 68px !important; } } .Menumodal_overlay { position: fixed; background: rgba(0, 0, 0, 0.6); align-items: center; z-index: 111111; height: 100vh; width: 100%; top: 0; left: 0; bottom: 0; right: 0; } .Menumodal_overlay .Menumodal-box { transform: translateX(0); } .Menumodal_overlay.active { display: flex; } .Menumodal-box { position: relative; width: 95%; max-width: 95%; margin: 20px auto; padding: 15px; background: white; border-radius: 6px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); transform: translateX(-100%); transition: transform 2s ease; } .Menumodal-close { position: absolute; top: -2px; right: 8px; border: none; background: transparent; font-size: 35px; cursor: pointer; color: #282b32; z-index: 11; } .header-active.Menumodal-active .scrlhide { transform: none; } Home / Economy / News / Higher nominal GDP growth may give Centre, states fiscal room: RBI paperHigher nominal GDP growth may give Centre, states fiscal room: RBI paperAn RBI staff paper says higher-than-budgeted nomin",
           "link": "https://www.business-standard.com/economy/news/higher-nominal-gdp-growth-may-give-centre-states-fiscal-room-rbi-paper-126122500572_1.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This RBI staff paper is not itself a binding rule or notification; it is an analytical note arguing that if India’s nominal GDP grows faster than the Budget assumption, the Centre and states may get more fiscal space than currently projected. The document’s key policy point is that fiscal ratios such as the deficit-to-GDP ratio can improve mechanically when the GDP denominator rises, even if the absolute level of government borrowing does not change, which can create room for additional spending or faster deficit reduction without changing the headline fiscal target.  \n\nFor a corporate compliance team, the practical takeaway is that this is a macro-fiscal signal rather than a new compliance obligation: it does not impose a deadline, filing requirement, tax change, or operational rule on businesses. However, it may be relevant for treasury, budgeting, and government-facing teams because stronger nominal growth can affect expectations around public expenditure, borrowing, interest-rate conditions, and future fiscal policy choices by the Centre and state governments.  \n\nNo specific rates, thresholds, or effective dates are provided in the excerpt you shared, and no particular sector, entity, or transaction is directly regulated by this text. If you want, I can also turn this into a more internal compliance-style note focused on “business impact / monitoring points.”",
+          "summarySource": "desc"
         },
         {
           "sr": 3,
@@ -683,7 +689,9 @@
           "title": "India's forex reserves fall $1.17 billion to $700.87 billion: RBI data",
           "desc": "<img src=\"https://sb.scorecardresearch.com/p?c1=2&amp;c2=8021726&amp;cv=4.4.0&amp;cj=1\" alt><iframe title=\"Google Tag Manager\" src=\"https://www.googletagmanager.com/ns.html?id=GTM-M8D9H9R\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> @media (max-width:767px) { .header-active .headerabt .logo-div .bpdAll { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 55px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 40px !important; } .navsubscribe ul {justify-content: space-between;} } @media (min-width:768px) and (max-width:1024px) { .header-active .headerabt .logo-div .bpdAll { max-width: 100px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 90px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 110px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 68px !important; } } .Menumodal_overlay { position: fixed; background: rgba(0, 0, 0, 0.6); align-items: center; z-index: 111111; height: 100vh; width: 100%; top: 0; left: 0; bottom: 0; right: 0; } .Menumodal_overlay .Menumodal-box { transform: translateX(0); } .Menumodal_overlay.active { display: flex; } .Menumodal-box { position: relative; width: 95%; max-width: 95%; margin: 20px auto; padding: 15px; background: white; border-radius: 6px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); transform: translateX(-100%); transition: transform 2s ease; } .Menumodal-close { position: absolute; top: -2px; right: 8px; border: none; background: transparent; font-size: 35px; cursor: pointer; color: #282b32; z-index: 11; } .header-active.Menumodal-active .scrlhide { transform: none; } Home / Finance / News / India's forex reserves fall $1.17 billion to $700.87 billion: RBI dataIndia's forex reserves fall $1.17 billion to $700.87 billion: RBI dataIndia's foreign currency assets rose by $920 million t",
           "link": "https://www.business-standard.com/finance/news/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-rbi-data-126122500570_1.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document is not a regulatory filing or compliance directive; it is a news report summarizing Reserve Bank of India (RBI) data on India’s foreign exchange reserves. The only substantive point reported is that India’s forex reserves declined by **$1.17 billion** to **$700.87 billion** in the relevant reporting week. It also notes that **foreign currency assets rose by $920 million**, implying that the overall reserve decline was driven by other components, but the excerpt provided does not give the full breakdown or explain the reasons for the movement.\n\nThere are **no new legal, regulatory, or procedural requirements** stated in the text, and no compliance deadline, filing date, or implementation timeline is mentioned. The piece does not identify any regulated entities that must take action, nor does it impose any reporting, capital, liquidity, treasury, or disclosure obligations on businesses. For a corporate compliance team, the practical relevance is limited to monitoring macroeconomic conditions and any downstream effects on foreign exchange exposure, treasury planning, or India-related market risk, rather than responding to a direct rule change.",
+          "summarySource": "desc"
         },
         {
           "sr": 4,
@@ -693,7 +701,9 @@
           "title": "Gold price fall raises risks for NBFCs with exposure to gold loans",
           "desc": "<img src=\"https://sb.scorecardresearch.com/p?c1=2&amp;c2=8021726&amp;cv=4.4.0&amp;cj=1\" alt><iframe title=\"Google Tag Manager\" src=\"https://www.googletagmanager.com/ns.html?id=GTM-M8D9H9R\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> @media (max-width:767px) { .header-active .headerabt .logo-div .bpdAll { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 55px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 40px !important; } .navsubscribe ul {justify-content: space-between;} } @media (min-width:768px) and (max-width:1024px) { .header-active .headerabt .logo-div .bpdAll { max-width: 100px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 90px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 110px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 68px !important; } } .Menumodal_overlay { position: fixed; background: rgba(0, 0, 0, 0.6); align-items: center; z-index: 111111; height: 100vh; width: 100%; top: 0; left: 0; bottom: 0; right: 0; } .Menumodal_overlay .Menumodal-box { transform: translateX(0); } .Menumodal_overlay.active { display: flex; } .Menumodal-box { position: relative; width: 95%; max-width: 95%; margin: 20px auto; padding: 15px; background: white; border-radius: 6px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); transform: translateX(-100%); transition: transform 2s ease; } .Menumodal-close { position: absolute; top: -2px; right: 8px; border: none; background: transparent; font-size: 35px; cursor: pointer; color: #282b32; z-index: 11; } .header-active.Menumodal-active .scrlhide { transform: none; } Home / Finance / News / Gold price fall raises risks for NBFCs with exposure to gold loansGold price fall raises risks for NBFCs with exposure to gold loansGold prices have fallen 25% from their January peak, raising L",
           "link": "https://www.business-standard.com/finance/news/gold-price-fall-raises-risks-for-nbfcs-with-exposure-to-gold-loans-126122500555_1.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This article is a risk-focused market piece rather than a rulemaking or formal regulatory notice, so it does **not** impose a new legal requirement, deadline, filing, or effective date. Its key point is that a sharp decline in gold prices is increasing credit and collateral risk for **NBFCs with significant gold-loan exposure**: the article says gold prices have fallen **25% from their January peak**, which can weaken the collateral value backing these loans and increase the likelihood that borrowers may no longer have adequate margin coverage. For a compliance or credit-risk team, the practical implication is that lenders should reassess their gold-loan portfolios, monitor loan-to-value ratios more closely, and be alert to the possibility of higher delinquency, additional margin calls, and potential pressure on recovery values if borrowers default.\n\nBecause the document is only partially provided and appears to be a news headline/article excerpt, it does not state any new regulatory thresholds, capital requirements, or supervisory instructions from a regulator. The operative compliance issue is therefore internal risk management: NBFCs exposed to gold loans should review concentration risk, collateral valuation practices, and any triggers in their lending policies that depend on gold price movements. If you want, I can also turn this into a short “compliance action points” memo for the credit/risk team.",
+          "summarySource": "desc"
         },
         {
           "sr": 5,
@@ -703,7 +713,9 @@
           "title": "Banks return to bond market as liquidity squeeze pushes up funding costs",
           "desc": "<img src=\"https://sb.scorecardresearch.com/p?c1=2&amp;c2=8021726&amp;cv=4.4.0&amp;cj=1\" alt><iframe title=\"Google Tag Manager\" src=\"https://www.googletagmanager.com/ns.html?id=GTM-M8D9H9R\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> @media (max-width:767px) { .header-active .headerabt .logo-div .bpdAll { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 55px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 60px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 40px !important; } .navsubscribe ul {justify-content: space-between;} } @media (min-width:768px) and (max-width:1024px) { .header-active .headerabt .logo-div .bpdAll { max-width: 100px !important; } .header-active .headerabt .logo-div .bpdialogue { max-width: 90px !important; } .header-active .headerabt .logo-div .bpdround { max-width: 110px !important; } .header-active .headerabt .logo-div .bpdlogolens { max-width: 68px !important; } } .Menumodal_overlay { position: fixed; background: rgba(0, 0, 0, 0.6); align-items: center; z-index: 111111; height: 100vh; width: 100%; top: 0; left: 0; bottom: 0; right: 0; } .Menumodal_overlay .Menumodal-box { transform: translateX(0); } .Menumodal_overlay.active { display: flex; } .Menumodal-box { position: relative; width: 95%; max-width: 95%; margin: 20px auto; padding: 15px; background: white; border-radius: 6px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); transform: translateX(-100%); transition: transform 2s ease; } .Menumodal-close { position: absolute; top: -2px; right: 8px; border: none; background: transparent; font-size: 35px; cursor: pointer; color: #282b32; z-index: 11; } .header-active.Menumodal-active .scrlhide { transform: none; } Home / Finance / News / Banks return to bond market as liquidity squeeze pushes up funding costsBanks return to bond market as liquidity squeeze pushes up funding costsLenders raise Rs 22,000 crore through infrastructu",
           "link": "https://www.business-standard.com/finance/news/banks-return-to-bond-market-as-liquidity-squeeze-pushes-up-funding-costs-126122500545_1.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is a news item about Indian banks returning to the bond market because a liquidity squeeze has increased their funding costs. Its key substance is that lenders have raised approximately **Rs 22,000 crore** through infrastructure-related bond issuance, which indicates banks are actively seeking longer-term market funding rather than relying only on deposits or short-term borrowing. For a compliance team, the relevant takeaway is not a new legal rule or regulatory filing requirement, but a market-development signal that banks are adjusting funding structures in response to tighter liquidity and higher cost of funds.\n\nNo explicit regulatory change, deadline, or compliance obligation is stated in the text provided. The document does not identify any new thresholds, reporting dates, mandatory procedures, or affected categories of institutions beyond “banks” or “lenders” participating in bond issuance. If your organization issues or invests in bank bonds, the practical implication is to monitor funding-cost trends, issuance activity, and any related treasury or ALM impacts, but the article itself does not impose a formal compliance action.",
+          "summarySource": "desc"
         },
         {
           "sr": 6,
@@ -828,7 +840,9 @@
           "title": "News of the day: Next Bank of Canada governor, stock market predictions, tackling holiday costs, data breaches and more - Yahoo! Finance Canada",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6X2RROXp2MEV0YW9IeVlMd3p0UTVPaXJoSXFwR1RoTW9mdjkyaUJ0SmFOSFNDNHY1SGgzSDllRzM2azJnQzZxYU5LQTg1WnNBcU1xZUxHOVFBRUUteDBQajh0NkNZek1WaWxlRzZUdnJQZ0lCM0tmYWt5bVp3TEE?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The content provided does not contain a regulatory or financial document with substantive compliance obligations; it is primarily webpage/javascript rendering code from a Yahoo Finance Canada page titled “News of the day: Next Bank of Canada governor, stock market predictions, tackling holiday costs, data breaches and more.” There are no disclosed rules, policy changes, filing requirements, deadlines, thresholds, rates, or affected entities described in the text itself. The visible material is just page instrumentation and image-loading code (for example, functions like `initAft()` and tracking of images above the fold), which is not a compliance requirement and does not impose obligations on a corporate team.\n\nAccordingly, there is nothing in this excerpt that a compliance officer would need to implement, monitor, or calendar. If you intended to provide the underlying article text or a regulation/filing notice, please send that content and I can summarize the substantive requirements, dates, and impacted parties precisely.",
+          "summarySource": "desc"
         },
         {
           "sr": 8,
@@ -886,7 +900,9 @@
           "title": "Apollo Nears Deal to Become Chelsea FC’s Main Lender",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT0EzMl9FRU0wQUtzajlfLWtNVDVvMEdodnN5ZENqZ3Etc0syY3RZa2c1Qk9RaWFESjVYbmlEcGRnaWhfdEtEV3dXTE1Yd2NXdTFPb1k1aVFkS2V6S3NfUjlwdGxKQkZicEl5X3ZIRU95cm40NTRiNUs0Y1dJN3ZrWmdSQktwNVd3N291cm10WEh5TkFwVWNpVTdsemthUQ?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The provided content does not contain the text of a regulatory or financial filing; it appears to be webpage/JavaScript tracking code associated with an article titled **“Apollo Nears Deal to Become Chelsea FC’s Main Lender.”** Because the substantive article body is not included, there are **no actual regulatory requirements, deadlines, thresholds, approvals, or compliance obligations** to summarize from the supplied text. The only identifiable business fact is the headline implication that **Apollo is nearing a financing arrangement to become Chelsea FC’s primary lender**, which may be relevant commercially, but the document excerpt itself does not state the terms of that deal, whether it is finalized, or any conditions attached to it.\n\nFrom a compliance perspective, this excerpt does **not** impose any new procedures, reporting duties, covenant changes, licensing obligations, disclosure requirements, or transaction-specific conditions. It also does not identify affected legal entities beyond the reference to **Apollo** and **Chelsea FC**, and it provides **no date, rate, loan amount, maturity, security package, or covenant details**. If you intended to provide the full article or a formal regulatory document, please paste the substantive text and I can produce a complete compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 13,
@@ -1076,7 +1092,9 @@
           "title": "Aussie expat has 25-year mortgage at 1.2 per cent as experts say local banks could provide 'better conditions' - Yahoo Finance Australia",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUE5XWlFBdllnblU4QU1OMFdnVXByWV9ZOHlHMWExNWlKM0o3aUlORGk5WGtMbUViM0ctRlBKdmNNOGtHWkp4d0tiV2FSVUNkckJVRFpuVm5Rd3VfdTcyeWZlM0MwazZmZW5vR0oyV0lSQWVDTmNEYmpuWHRHSWR1a1luT21EdElVYnhDeG5pSTlnS0RhUmdBV0d1N0ExVmxBRk50aXVuUTNLSHhidWNySUJtY1pLaDhTMGtXWUZKSU0yNHp4VDhhdWZTbEFuclprMlRyYkVxRUE0dGNqWEd1SEtucHBPdmpjbjF4QQ?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document does **not** contain a regulatory rule, filing requirement, or policy change. It is a Yahoo Finance Australia article whose visible content is only page/script code and the article title, “Aussie expat has 25-year mortgage at 1.2 per cent as experts say local banks could provide ‘better conditions’.” There are **no stated obligations, deadlines, effective dates, thresholds, rates that change, or compliance procedures** in the text provided.\n\nFor a corporate compliance team, the practical takeaway is that this is **not a compliance document** and imposes **no direct legal or operational requirements** on regulated entities based on the content shown. The only substantive point suggested by the title is that the article discusses an Australian expat’s 25-year mortgage at 1.2% and commentary that local banks may be able to offer better terms, but the actual article body is not present in the provided content. If you intended to summarize the underlying news story itself, the article text would need to be provided.",
+          "summarySource": "desc"
         },
         {
           "sr": 29,
@@ -1290,7 +1308,9 @@
           "title": "Japanese Bank Stocks Retail Investors Are Watching As Rates Reset",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHlqRmx5SmdvRWhTRlUxRDhtY3N2ZEVUMHFyVy1md2ZoM0h5YkpUZUxDVF9oQVhYVVdRcHlGRksxendIc3ZYRDd5dmZFcndQUDcxTWF4S0lkQmoybDYyelUwX195M2pRVXJ4blAxd1hUWUoyZFNrbVBiWVVqOUJTRHBEZG9vbXh2M0dLSHpldkRDWTgyNzM0YV9CQy1QNnpFbmpSYg?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided “document” does not contain any substantive regulatory or financial content to summarize. It is just webpage/script code and tracking logic (for example, references to image-loading, visibility checks, and browser callbacks such as `initAft()`, `wiz_progress`, and `stopScanForCss`), along with the page title “Japanese Bank Stocks Retail Investors Are Watching As Rates Reset.” There are no disclosed regulatory changes, compliance requirements, deadlines, thresholds, rates, affected entities, or procedural obligations in the text shown.\n\nFor a compliance team, the only defensible conclusion is that no actionable legal or regulatory requirement can be extracted from this content. If you intended to provide the actual article or filing, please resend the substantive text or upload the correct document, and I can summarize the compliance-relevant changes in detail.",
+          "summarySource": "desc"
         },
         {
           "sr": 47,
@@ -1427,7 +1447,9 @@
           "title": "India's forex reserves rise to $700.87 billion in week ended December 18: RBI",
           "desc": ".article_author .byline_txt, .author_wrapper .byline_txt{ font: 400 14px/20px 'Josefin Sans', sans-serif !important; color: #343434 !important; display: inline-block; display: inline-block; width: auto !important;} @media screen and (max-width: 1279px){ .article_author .byline_txt, .author_wrapper .byline_txt{ font-size: 12px !important; line-height: 18px !important; width: auto !important;}} .articlename_join_follow{ display: flex; align-items: center; margin-bottom: 40px;} .articlename_join_follow .left_block{ width: calc(100% - 220px);} .join_follow{ float: right;} .join_follow{ display: flex; margin-left: 0;} .join_follow a:first-child span{ vertical-align: middle;} .join_follow a{ margin-left: 5px; color: #000000;} .join_follow span{ display: inline-block; vertical-align: text-bottom; margin-right: 5px;} .show_in_mobile{ display: none;} .articlename_join_follow.linechngs{ align-items: center;} .articlename_join_follow.linechngs .article_author{ border-right: 0;} .articlename_join_follow.linechngs .article_schedule{ line-height: 25px;} .articlename_join_follow .left_block{ position: relative; top: 0;} .join_follow .joinus_desktop{ width: 88px; height: 40px;} .join_follow .followus_desktop{ width: 106px; height: 40px;} .join_follow .preferred_desktop{ width: 150px; height: 40px;} .join_follow .joinus_mobile, .join_follow .followus_mobile{ display: none;} @media screen and (max-width: 980px){ .join_follow a{ margin-left: 0px;} .join_follow span{ margin-left: 0px; margin-right: 0;} .articlename_join_follow{ display: block; margin-bottom: 5px;} .articlename_join_follow .left_block{ width: 100%; bottom: 8px; top: unset;} .join_follow{ text-align: center; display: flex !important; justify-content: center; float: none; margin-top: 0; margin-bottom: 20px; gap: 10px;} .show_in_desktop{ display: none;} .show_in_mobile{ display: block;} .articlename_join_follow.linechngs .article_schedule{ line-height: 20px;} .join_follow .joinus_mobile{ background: url(\"https://images.mon",
           "link": "https://www.moneycontrol.com/news/business/banks/india-s-forex-reserves-rise-to-700-87-billion-in-week-ended-december-18-rbi-14111430.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is a short market update, not a rulemaking or compliance directive. It reports that India’s foreign exchange reserves increased to **$700.87 billion** in the **week ended December 18**, according to the **Reserve Bank of India (RBI)**. No new obligations, reporting requirements, deadlines, thresholds, or procedural changes are announced for regulated entities, and the text does not indicate any direct compliance impact beyond informing readers of the RBI’s reserve position.",
+          "summarySource": "desc"
         },
         {
           "sr": 2,
@@ -16020,7 +16042,9 @@
           "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
           "desc": "RBI/DPSS/2026-27/485CO.DPSS.POLC.No.S993/02-10-007/2026-2027    December 24, 2026    Reserve Bank of India (Payment Systems &ndash; Miscellaneous) Directions, 2026                  Table of Contents  ",
           "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document shown is only the title page/header of the Reserve Bank of India’s “Payment Systems – Miscellaneous” Directions, 2026, issued as RBI/DPSS/2026-27/485CO.DPSS.POLC.No.S993/02-10-007/2026-2027 dated December 24, 2026. Based on the content provided, there is no substantive regulatory text yet to summarize: no operative requirements, definitions, thresholds, timelines, reporting obligations, licensing changes, or compliance deadlines are visible in the excerpt.\n\nFor a corporate compliance team, the only confirmed information from the provided text is that RBI has issued a formal directions document under the payment systems framework and that it appears to be organized with a table of contents, but the actual obligations cannot be determined without the body of the directions. If you share the full text or subsequent pages, I can produce a detailed compliance summary covering affected entities, required actions, effective dates, and any penalties, limits, or procedural changes.",
+          "summarySource": "desc"
         },
         {
           "sr": 2,
@@ -16030,7 +16054,9 @@
           "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
           "desc": "RBI/DPSS/2026-27/484        CO.DPSS.POLC.No.S992/02-10-006/2026-27       December 24, 2026      Reserve Bank of India (Digital Payments &ndash; Customer Protection) Directions, 2026                   ",
           "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is a Reserve Bank of India directive titled **“Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026”** issued on **December 24, 2026** (reference: **RBI/DPSS/2026-27/484** and **CO.DPSS.POLC.No.S992/02-10-006/2026-27**). Based on the text provided, it appears to be the issuance notice for a new set of customer-protection directions governing **digital payments**, but the actual operative requirements, scope, deadlines, and technical compliance rules are not included in the excerpt.\n\nFor a compliance team, the only certain takeaway from the supplied content is that the RBI has formally issued a new directions instrument in the digital payments/customer protection area and that the effective regulatory framework should be checked in the full circular or annexed directions text. Because no substantive provisions are visible here, I cannot reliably identify affected entities, mandatory procedures, thresholds, reporting obligations, timelines, or penalties from this excerpt alone.\n\nIf you can share the full circular text or annex, I can produce a complete compliance summary covering the exact obligations, applicability, dates, and any implementation requirements.",
+          "summarySource": "desc"
         },
         {
           "sr": 3,
@@ -16040,7 +16066,9 @@
           "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
           "desc": "",
           "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
-          "isNew": true
+          "isNew": true,
+          "summary": "This appears to be a regulatory instrument issued by the Reserve Bank of India titled **“Payment Systems – Operational Governance) Directions, 2026.”** Because no document text was provided, I cannot state the exact rule changes, deadlines, thresholds, or procedures with confidence; the only reliable inference from the title is that the directions are aimed at **operational governance standards for payment systems** in India and would likely apply to entities operating or participating in regulated payment systems, such as payment system operators, banks, and other authorized payment service providers.\n\nFor a compliance team, the key practical takeaway is that this is likely a **new or updated RBI governance framework** for how payment systems must be managed operationally, potentially covering areas such as oversight, internal controls, risk management, accountability, incident handling, service resilience, and compliance reporting. However, without the actual text, I cannot specify what changed, whether there are implementation timelines or effective dates, or whether any numeric thresholds, reporting frequencies, or procedural mandates were introduced.\n\nIf you share the body of the directions, I can produce a full compliance-grade summary with the exact obligations, impacted entities, deadlines, and any action items.",
+          "summarySource": "title"
         },
         {
           "sr": 4,
@@ -16050,7 +16078,9 @@
           "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
           "desc": "RBI/DOR/2026-27/349      DOR.GOV.REC.No.293/18.10.006/2026-27      December 22, 2026      Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026      The Reserve Bank",
           "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a very limited excerpt of the RBI document: it identifies the title, reference numbers, and date, but does not include the operative amendments or substantive direction text. Based on the material provided, the Reserve Bank of India issued the “Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026” on December 22, 2026, under references RBI/DOR/2026-27/349 and DOR.GOV.REC.No.293/18.10.006/2026-27. The document clearly concerns Asset Reconstruction Companies (ARCs), so those entities are the intended regulated population, but the excerpt does not state what rule changed, what compliance obligation was added, any numerical limits or thresholds, whether there are reporting or filing requirements, or when any change becomes effective. \n\nFor a compliance briefing, the key takeaway is simply that a second amendment direction affecting ARCs was formally issued by the RBI on December 22, 2026, but the substantive requirements cannot be summarized from the text shown because the operative clauses are missing. If you can provide the full body of the circular/direction, I can produce a complete compliance summary with the specific regulatory changes, deadlines, and affected activities.",
+          "summarySource": "desc"
         },
         {
           "sr": 5,
@@ -16060,7 +16090,9 @@
           "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
           "desc": "RBI/DOR/2026-27/348  DOR.GOV.REC.No.292/18.10.016/2026-27  December 22, 2026  Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026  The Reserve Bank had issued the Reserve B",
           "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
-          "isNew": false
+          "isNew": false,
+          "summary": "The Reserve Bank of India has issued the **Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026** on **December 22, 2026** under reference **RBI/DOR/2026-27/348** and **DOR.GOV.REC.No.292/18.10.016/2026-27**. Based on the excerpt provided, the notice appears to be an amendment to the RBI’s existing directions governing **credit information companies (CICs)**, but the actual operative changes, thresholds, timelines, or compliance obligations are not visible in the text supplied. \n\nFor a compliance team, the key point from the available content is that this is a formal RBI regulatory amendment affecting the **credit information company framework** in India, and the full instrument would need to be reviewed to identify the specific provisions changed, any new reporting or governance requirements, and any effective date or transition period. Because the excerpt cuts off immediately after “The Reserve Bank had issued the Reserve B…,” it does not contain the substance of the amendments, so no specific obligations, deadlines, or numerical thresholds can be reliably summarized from the text provided.\n\nIf you share the full text, I can produce a complete compliance-focused summary covering the exact amendments, affected entities, and implementation requirements.",
+          "summarySource": "desc"
         },
         {
           "sr": 6,
@@ -16070,7 +16102,9 @@
           "title": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
           "desc": "RBI/DOR/2026-27/347      DOR.GOV.REC.No.291/18.10.013/2026-27      December 22, 2026      Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026      Th",
           "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document is the Reserve Bank of India’s “Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026,” issued on December 22, 2026. Based on the content provided, it appears to be an RBI direction amending the governance framework applicable to non-banking financial companies (NBFCs), but the excerpt cuts off immediately after the title and does not include the operative provisions, changes, effective date, compliance deadlines, thresholds, or affected categories of NBFCs.\n\nFor a compliance team, the only firm takeaway from the supplied text is that this is a formal RBI regulatory issuance under references RBI/DOR/2026-27/347 and DOR.GOV.REC.No.291/18.10.013/2026-27 dated December 22, 2026, and it likely introduces or modifies governance-related requirements for NBFCs. However, because the substantive clauses are missing, it is not possible to identify what exactly changed, which entities are covered, or what new obligations must be implemented. If you can provide the full text or the specific amended clauses, I can produce a complete compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 7,
@@ -16080,7 +16114,9 @@
           "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
           "desc": "RBI/DOR/2026-27/346  DOR.GOV.REC.No.290/18.10.015/2026-27  December 22, 2026  Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026  The Reserve Bank had issu",
           "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
-          "isNew": false
+          "isNew": false,
+          "summary": "I’m sorry, but the document text you provided is cut off almost immediately after “The Reserve Bank had issu…”, so I can’t reliably summarize the actual requirements, effective dates, thresholds, or compliance obligations without risking inaccuracy.\n\nIf you paste the full text of the directions (or even the remaining paragraphs and any annexure/schedule), I can produce a complete compliance-focused summary that captures:\n- what was changed,\n- which rural co-operative banks or related entities are affected,\n- any new governance requirements,\n- effective date / transition timeline,\n- reporting, approval, board, or documentation obligations,\n- and any quantitative thresholds or deadlines.",
+          "summarySource": "desc"
         },
         {
           "sr": 8,
@@ -16090,7 +16126,9 @@
           "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
           "desc": "RBI/DOR/2026-27/345  DOR.GOV.REC.No.289/18.10.014/2026-27  December 22, 2026  Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026  The Reserve Bank had issu",
           "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
-          "isNew": false
+          "isNew": false,
+          "summary": "The Reserve Bank of India issued the **Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026** on **December 22, 2026** under reference **RBI/DOR/2026-27/345** and **DOR.GOV.REC.No.289/18.10.014/2026-27**. However, the document content provided here stops immediately after the opening phrase, “**The Reserve Bank had issued...**,” so the substantive amendments, affected provisions, thresholds, deadlines, and compliance obligations are not visible in the text supplied.\n\nBecause the actual amendment language is missing, I cannot accurately summarize what changed, which urban co-operative banks or governance activities are affected, or whether there are any new requirements, effective dates, reporting obligations, or transition timelines. If you provide the remainder of the document, I can produce a complete compliance-focused summary covering the exact regulatory changes and operational impact.",
+          "summarySource": "desc"
         },
         {
           "sr": 9,
@@ -16100,7 +16138,9 @@
           "title": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
           "desc": "RBI/DOR/2026-27/344 DOR.SOG(SPE).REC.No.288/13-04-001/2026-27 December 22, 2026  Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026 The Reserve Bank ha",
           "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
-          "isNew": false
+          "isNew": false,
+          "summary": "The Reserve Bank of India issued the **Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026** on **December 22, 2026** under reference **RBI/DOR/2026-27/344** and **DOR.SOG(SPE).REC.No.288/13-04-001/2026-27**. However, the document text provided stops immediately after the opening words (“The Reserve Bank ha...”) and does not include the actual amendment provisions, affected institutions, operative requirements, thresholds, dates, or compliance instructions.\n\nBecause the substantive text is missing, I cannot reliably summarize what changed or what compliance obligations were imposed without risking invention. If you can provide the remainder of the document, I can produce a full compliance-focused summary covering the exact regulatory changes, effective date(s), impacted entities, and any filing, reporting, governance, or procedural requirements.",
+          "summarySource": "desc"
         },
         {
           "sr": 10,
@@ -16110,7 +16150,9 @@
           "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
           "desc": "RBI/DOR/2026-27/343      DOR.HGG.GOV.No.287/29.67.001/2026-27      December 22, 2026      Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026      The Reserve Bank had",
           "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
-          "isNew": false
+          "isNew": false,
+          "summary": "The Reserve Bank of India issued the **Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026** on **December 22, 2026** under reference **RBI/DOR/2026-27/343** and **DOR.HGG.GOV.No.287/29.67.001/2026-27**. However, the document text provided here is truncated immediately after “The Reserve Bank had…,” so the actual amendment content, operative requirements, affected entities, deadlines, thresholds, and any compliance procedures are **not visible** in the excerpt.\n\nFrom the material provided, the only definite takeaway is that this is an RBI governance amendment direction aimed at **Regional Rural Banks (RRBs)**, and it likely modifies existing governance instructions for those entities. A compliance team would need the full text to determine what changed, who is affected, whether there are new board/governance, reporting, approval, fit-and-proper, appointment, tenure, or disclosure requirements, and whether any immediate or phased compliance date applies.\n\nIf you can share the remainder of the document, I can produce a complete, officer-ready summary with all operative details and deadlines.",
+          "summarySource": "desc"
         }
       ],
       "ts": 1798218063355,
@@ -29598,7 +29640,9 @@
           ],
           "isNew": false,
           "firstSeen": 1798219258155,
-          "sr": 1
+          "sr": 1,
+          "summary": "This document is a short market update, not a rulemaking or compliance directive. It reports that India’s foreign exchange reserves increased to **$700.87 billion** in the **week ended December 18**, according to the **Reserve Bank of India (RBI)**. No new obligations, reporting requirements, deadlines, thresholds, or procedural changes are announced for regulated entities, and the text does not indicate any direct compliance impact beyond informing readers of the RBI’s reserve position.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
@@ -29874,7 +29918,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798219258155,
-          "sr": 17
+          "sr": 17,
+          "summary": "The document reports that the Reserve Bank of India (RBI) has begun consulting gold-loan NBFCs on possible regulatory relief in response to a correction in gold prices. The key issue appears to be that these lenders are seeking relaxation in non-performing asset (NPA) classification rules, suggesting that recent gold-price movements may be affecting repayment behavior, collateral adequacy, or asset quality metrics for firms whose lending is heavily concentrated in gold-backed loans.  \n\nFor a compliance team, the practical significance is that this is an early policy signal rather than a finalized rule change: the RBI is “sounding out” affected NBFCs, so no new mandatory compliance requirement is stated yet in the excerpt, but firms in the gold-loan NBFC segment should expect possible future changes to prudential treatment, asset classification, or recovery/collateral norms. The document does not provide any effective date, implementation timeline, threshold, or numerical parameter, and it does not indicate that the RBI has already granted relief.  \n\nCompliance officers at gold-loan NBFCs should therefore monitor RBI communications closely for any draft circulars, consultation papers, or amendments that could alter NPA recognition, provisioning, or loan-to-value-related monitoring for gold-backed lending. The document’s immediate takeaway is that the regulator is actively reviewing whether the existing framework needs adjustment because of the gold price correction, and affected firms should be prepared for changes that could impact delinquency measurement, reporting, and risk management practices once the RBI formalizes its position.",
+          "summarySource": "desc"
         },
         {
           "date": "25 Dec 2026",
@@ -29889,7 +29935,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798219258155,
-          "sr": 18
+          "sr": 18,
+          "summary": "This RBI staff paper is not itself a binding rule or notification; it is an analytical note arguing that if India’s nominal GDP grows faster than the Budget assumption, the Centre and states may get more fiscal space than currently projected. The document’s key policy point is that fiscal ratios such as the deficit-to-GDP ratio can improve mechanically when the GDP denominator rises, even if the absolute level of government borrowing does not change, which can create room for additional spending or faster deficit reduction without changing the headline fiscal target.  \n\nFor a corporate compliance team, the practical takeaway is that this is a macro-fiscal signal rather than a new compliance obligation: it does not impose a deadline, filing requirement, tax change, or operational rule on businesses. However, it may be relevant for treasury, budgeting, and government-facing teams because stronger nominal growth can affect expectations around public expenditure, borrowing, interest-rate conditions, and future fiscal policy choices by the Centre and state governments.  \n\nNo specific rates, thresholds, or effective dates are provided in the excerpt you shared, and no particular sector, entity, or transaction is directly regulated by this text. If you want, I can also turn this into a more internal compliance-style note focused on “business impact / monitoring points.”",
+          "summarySource": "desc"
         },
         {
           "date": "25 Dec 2026",
@@ -29904,7 +29952,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798219258155,
-          "sr": 19
+          "sr": 19,
+          "summary": "This document is not a regulatory filing or compliance directive; it is a news report summarizing Reserve Bank of India (RBI) data on India’s foreign exchange reserves. The only substantive point reported is that India’s forex reserves declined by **$1.17 billion** to **$700.87 billion** in the relevant reporting week. It also notes that **foreign currency assets rose by $920 million**, implying that the overall reserve decline was driven by other components, but the excerpt provided does not give the full breakdown or explain the reasons for the movement.\n\nThere are **no new legal, regulatory, or procedural requirements** stated in the text, and no compliance deadline, filing date, or implementation timeline is mentioned. The piece does not identify any regulated entities that must take action, nor does it impose any reporting, capital, liquidity, treasury, or disclosure obligations on businesses. For a corporate compliance team, the practical relevance is limited to monitoring macroeconomic conditions and any downstream effects on foreign exchange exposure, treasury planning, or India-related market risk, rather than responding to a direct rule change.",
+          "summarySource": "desc"
         },
         {
           "date": "25 Dec 2026",
@@ -29920,7 +29970,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798219258155,
-          "sr": 20
+          "sr": 20,
+          "summary": "This article is a risk-focused market piece rather than a rulemaking or formal regulatory notice, so it does **not** impose a new legal requirement, deadline, filing, or effective date. Its key point is that a sharp decline in gold prices is increasing credit and collateral risk for **NBFCs with significant gold-loan exposure**: the article says gold prices have fallen **25% from their January peak**, which can weaken the collateral value backing these loans and increase the likelihood that borrowers may no longer have adequate margin coverage. For a compliance or credit-risk team, the practical implication is that lenders should reassess their gold-loan portfolios, monitor loan-to-value ratios more closely, and be alert to the possibility of higher delinquency, additional margin calls, and potential pressure on recovery values if borrowers default.\n\nBecause the document is only partially provided and appears to be a news headline/article excerpt, it does not state any new regulatory thresholds, capital requirements, or supervisory instructions from a regulator. The operative compliance issue is therefore internal risk management: NBFCs exposed to gold loans should review concentration risk, collateral valuation practices, and any triggers in their lending policies that depend on gold price movements. If you want, I can also turn this into a short “compliance action points” memo for the credit/risk team.",
+          "summarySource": "desc"
         },
         {
           "date": "25 Dec 2026",
@@ -29933,7 +29985,9 @@
           "kw": [],
           "isNew": true,
           "firstSeen": 1798219258155,
-          "sr": 21
+          "sr": 21,
+          "summary": "The document is a news item about Indian banks returning to the bond market because a liquidity squeeze has increased their funding costs. Its key substance is that lenders have raised approximately **Rs 22,000 crore** through infrastructure-related bond issuance, which indicates banks are actively seeking longer-term market funding rather than relying only on deposits or short-term borrowing. For a compliance team, the relevant takeaway is not a new legal rule or regulatory filing requirement, but a market-development signal that banks are adjusting funding structures in response to tighter liquidity and higher cost of funds.\n\nNo explicit regulatory change, deadline, or compliance obligation is stated in the text provided. The document does not identify any new thresholds, reporting dates, mandatory procedures, or affected categories of institutions beyond “banks” or “lenders” participating in bond issuance. If your organization issues or invests in bank bonds, the practical implication is to monitor funding-cost trends, issuance activity, and any related treasury or ALM impacts, but the article itself does not impose a formal compliance action.",
+          "summarySource": "desc"
         },
         {
           "date": "25 Dec 2026",
@@ -29949,7 +30003,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798219258155,
-          "sr": 22
+          "sr": 22,
+          "summary": "The provided “document” does not contain any substantive regulatory or financial content to summarize. It is just webpage/script code and tracking logic (for example, references to image-loading, visibility checks, and browser callbacks such as `initAft()`, `wiz_progress`, and `stopScanForCss`), along with the page title “Japanese Bank Stocks Retail Investors Are Watching As Rates Reset.” There are no disclosed regulatory changes, compliance requirements, deadlines, thresholds, rates, affected entities, or procedural obligations in the text shown.\n\nFor a compliance team, the only defensible conclusion is that no actionable legal or regulatory requirement can be extracted from this content. If you intended to provide the actual article or filing, please resend the substantive text or upload the correct document, and I can summarize the compliance-relevant changes in detail.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
@@ -31405,7 +31461,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798219258155,
-          "sr": 108
+          "sr": 108,
+          "summary": "The content provided does not contain a regulatory or financial document with substantive compliance obligations; it is primarily webpage/javascript rendering code from a Yahoo Finance Canada page titled “News of the day: Next Bank of Canada governor, stock market predictions, tackling holiday costs, data breaches and more.” There are no disclosed rules, policy changes, filing requirements, deadlines, thresholds, rates, or affected entities described in the text itself. The visible material is just page instrumentation and image-loading code (for example, functions like `initAft()` and tracking of images above the fold), which is not a compliance requirement and does not impose obligations on a corporate team.\n\nAccordingly, there is nothing in this excerpt that a compliance officer would need to implement, monitor, or calendar. If you intended to provide the underlying article text or a regulation/filing notice, please send that content and I can summarize the substantive requirements, dates, and impacted parties precisely.",
+          "summarySource": "desc"
         },
         {
           "date": "23 Dec 2026",
@@ -31820,7 +31878,9 @@
           ],
           "isNew": false,
           "firstSeen": 1798219258155,
-          "sr": 132
+          "sr": 132,
+          "summary": "The provided content does not contain the text of a regulatory or financial filing; it appears to be webpage/JavaScript tracking code associated with an article titled **“Apollo Nears Deal to Become Chelsea FC’s Main Lender.”** Because the substantive article body is not included, there are **no actual regulatory requirements, deadlines, thresholds, approvals, or compliance obligations** to summarize from the supplied text. The only identifiable business fact is the headline implication that **Apollo is nearing a financing arrangement to become Chelsea FC’s primary lender**, which may be relevant commercially, but the document excerpt itself does not state the terms of that deal, whether it is finalized, or any conditions attached to it.\n\nFrom a compliance perspective, this excerpt does **not** impose any new procedures, reporting duties, covenant changes, licensing obligations, disclosure requirements, or transaction-specific conditions. It also does not identify affected legal entities beyond the reference to **Apollo** and **Chelsea FC**, and it provides **no date, rate, loan amount, maturity, security package, or covenant details**. If you intended to provide the full article or a formal regulatory document, please paste the substantive text and I can produce a complete compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "date": "22 Dec 2026",
@@ -32079,7 +32139,9 @@
           ],
           "isNew": false,
           "firstSeen": 1798219258155,
-          "sr": 147
+          "sr": 147,
+          "summary": "This document does **not** contain a regulatory rule, filing requirement, or policy change. It is a Yahoo Finance Australia article whose visible content is only page/script code and the article title, “Aussie expat has 25-year mortgage at 1.2 per cent as experts say local banks could provide ‘better conditions’.” There are **no stated obligations, deadlines, effective dates, thresholds, rates that change, or compliance procedures** in the text provided.\n\nFor a corporate compliance team, the practical takeaway is that this is **not a compliance document** and imposes **no direct legal or operational requirements** on regulated entities based on the content shown. The only substantive point suggested by the title is that the article discusses an Australian expat’s 25-year mortgage at 1.2% and commentary that local banks may be able to offer better terms, but the actual article body is not present in the provided content. If you intended to summarize the underlying news story itself, the article text would need to be provided.",
+          "summarySource": "desc"
         },
         {
           "date": "21 Dec 2026",
