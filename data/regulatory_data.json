@@ -882,7 +882,9 @@
           "cat": "Case Law",
           "title": "Service Tax | Certified Bank Statements Acceptable in Lieu of FIRCs: CESTAT Bangalore",
           "desc": "The post Certified Bank Statements Acceptable in Lieu of FIRCs: CESTAT Bangalore appeared first on TaxGuru.",
-          "link": "https://taxguru.in/service-tax/certified-bank-statements-acceptable-lieu-fircs-cestat-bangalore.html"
+          "link": "https://taxguru.in/service-tax/certified-bank-statements-acceptable-lieu-fircs-cestat-bangalore.html",
+          "summary": "The document indicates, at a high level, that the CESTAT Bangalore has accepted certified bank statements as a substitute for Foreign Inward Remittance Certificates (FIRCs) for service tax purposes. This matters for entities claiming proof of receipt of foreign exchange in connection with export of services or other cross-border service-tax matters, because it suggests that where an FIRC is unavailable, a properly certified bank statement may be accepted as evidence of inward remittance.  \n\nThe notice provided here does not include the underlying facts of the case, the exact legal reasoning, any monetary thresholds, filing deadlines, or whether the ruling applies generally or only to the specific facts before the tribunal. It also does not state any new procedural filing requirement, but the practical compliance point is that taxpayers dealing with service tax/export-of-service claims should retain certified bank statements as supporting documentation if FIRCs cannot be produced.  \n\nBecause the source text is only a headline and excerpt reference, a compliance team should treat this as a potentially helpful evidentiary precedent rather than a standalone rule change, and should verify the full tribunal decision before relying on it in a current dispute or refund/eligibility claim.",
+          "summarySource": "desc"
         }
       ],
       "ts": 1798271807325,
@@ -1184,7 +1186,9 @@
           "cat": "Law Update",
           "title": "Income Tax | TPO Cannot Apply CUP Method to Technical Assistance Fee Alone After Accepting TNMM: Delhi HC",
           "desc": "The post TPO Cannot Apply CUP Method to Technical Assistance Fee Alone After Accepting TNMM: Delhi HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/tpo-cannot-apply-cup-method-technical-assistance-fee-accepting-tnmm-delhi-hc.html"
+          "link": "https://taxguru.in/income-tax/tpo-cannot-apply-cup-method-technical-assistance-fee-accepting-tnmm-delhi-hc.html",
+          "summary": "The document is a short headline noting a Delhi High Court tax ruling: once the Transfer Pricing Officer (TPO) has accepted the Transactional Net Margin Method (TNMM) as the appropriate arm’s-length method for a taxpayer’s international transactions, the TPO cannot separately apply the Comparable Uncontrolled Price (CUP) method only to a technical assistance fee component in order to make an adjustment. In practical terms, the reported position is that the tax authority may not “split” a transaction or selectively benchmark one fee element under a different method after having already accepted the taxpayer’s overall transfer pricing methodology for the relevant controlled transactions.\n\nFor a compliance team, the takeaway is that technical assistance fees paid to associated enterprises should be supported within the broader transfer pricing analysis and documentation, because the court’s headline indicates the taxpayer successfully challenged a reassessment approach that isolated that fee from the TNMM analysis. The document does not provide the underlying facts, monetary amounts, assessment year, filing deadlines, or any procedural instructions beyond the legal principle, and it does not announce a change in law so much as a judicial limitation on the TPO’s method-selection approach.",
+          "summarySource": "desc"
         },
         {
           "sr": 28,
@@ -1193,7 +1197,9 @@
           "cat": "Law Update",
           "title": "Income Tax | TPO Cannot Question Commercial Expediency of Royalty Payments to Associated Enterprises: ITAT Chennai",
           "desc": "The post TPO Cannot Question Commercial Expediency of Royalty Payments to Associated Enterprises: ITAT Chennai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/tpo-cannot-question-commercial-expediency-royalty-payments-enterprises-itat-chennai.html"
+          "link": "https://taxguru.in/income-tax/tpo-cannot-question-commercial-expediency-royalty-payments-enterprises-itat-chennai.html",
+          "summary": "The document is not itself a regulatory text or full financial ruling; it is only the headline of a tax-law article: **“Income Tax | TPO Cannot Question Commercial Expediency of Royalty Payments to Associated Enterprises: ITAT Chennai.”** Based on the title alone, the apparent substance is that the **Income Tax Appellate Tribunal (ITAT), Chennai** held that a **Transfer Pricing Officer (TPO)** cannot sit in judgment over the **commercial expediency** of royalty payments made by an Indian taxpayer to its **associated enterprise(s) / related party(ies)**. In other words, the issue appears to be whether the tax administration can disallow or adjust a royalty expense simply because it thinks the payment was not commercially necessary, and the tribunal’s position in the headline suggests that the TPO’s role is limited and does not extend to replacing the taxpayer’s business judgment on whether the royalty arrangement made commercial sense.\n\nFor a compliance team, the practical takeaway is that **royalty arrangements with associated enterprises remain a transfer-pricing risk area**, but this headline suggests the ITAT may have reinforced that a TPO should focus on arm’s-length pricing and not on second-guessing the business rationale behind the payment itself. No dates, monetary thresholds, filing deadlines, rate changes, or procedural instructions are provided in the content shown, so there is **no specific operational compliance deadline** to extract from this excerpt. Because the full article text is not included, the exact facts, holding, and whether the ruling applies broadly or only to the specific taxpayer’s circumstances cannot be confirmed from the provided content.",
+          "summarySource": "desc"
         },
         {
           "sr": 29,
@@ -1202,7 +1208,9 @@
           "cat": "Law Update",
           "title": "Income Tax | No Section 40(a)(i) Disallowance on Software Support Charges Not Liable to TDS: ITAT Chennai",
           "desc": "The post No Section 40(a)(i) Disallowance on Software Support Charges Not Liable to TDS: ITAT Chennai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/no-section-40-disallowance-software-support-charges-not-liable-tds-itat-chennai.html"
+          "link": "https://taxguru.in/income-tax/no-section-40-disallowance-software-support-charges-not-liable-tds-itat-chennai.html",
+          "summary": "This document is not a regulatory circular or statutory update; it is a brief article headline from TaxGuru reporting an Income Tax Appellate Tribunal (ITAT) Chennai decision. The stated holding is that software support charges were not subject to tax deduction at source (TDS), and therefore no disallowance could be made under Section 40(a)(i) of the Income-tax Act for failure to deduct TDS on those payments. For compliance purposes, the practical implication is that the tribunal viewed the nature of the software support charges as not triggering the withholding obligation that would otherwise create a Section 40(a)(i) expense disallowance. \n\nHowever, the provided text contains no case facts, no dates, no monetary thresholds, no procedural directions, and no explanation of the factual basis for the ruling beyond the headline. It also does not identify whether the payee was resident or non-resident, the exact characterization of the payment, or whether the decision is binding beyond the case in question. A compliance team should therefore treat this as a news summary of a judicial outcome rather than as a standalone operational rule, and should review the underlying ITAT order or legal advice before changing withholding practices on software support payments.",
+          "summarySource": "desc"
         },
         {
           "sr": 30,
@@ -1222,7 +1230,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Export Incentives Form Part of Operating Income for Transfer Pricing: ITAT Visakhapatnam",
           "desc": "The post Export Incentives Form Part of Operating Income for Transfer Pricing: ITAT Visakhapatnam appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/export-incentives-form-part-operating-income-transfer-pricing-itat-visakhapatnam.html"
+          "link": "https://taxguru.in/income-tax/export-incentives-form-part-operating-income-transfer-pricing-itat-visakhapatnam.html",
+          "summary": "The document is only a headline, so the substantive takeaway is limited: it reports an ITAT Visakhapatnam ruling that export incentives are to be treated as part of operating income for transfer pricing purposes. For a compliance team, the key implication is that when preparing transfer pricing analyses for export-oriented businesses, export incentive receipts should be included in operating income rather than excluded as non-operating income, which can affect operating margin calculations and comparability analysis. This may directly influence benchmarking, arm’s-length margin testing, and documentation for entities that earn export incentives in the course of their business.\n\nNo effective date, filing deadline, threshold, tax rate change, or procedural implementation detail is provided in the text. The document also does not identify the exact incentive scheme involved, the taxpayer category, or whether the decision has any broader nationwide application beyond the cited ITAT Visakhapatnam case.",
+          "summarySource": "desc"
         },
         {
           "sr": 32,
@@ -1231,7 +1241,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Export Incentives Form Part of Business Income: ITAT Bangalore",
           "desc": "The post Export Incentives Form Part of Business Income: ITAT Bangalore appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/export-incentives-form-part-business-income-itat-bangalore.html"
+          "link": "https://taxguru.in/income-tax/export-incentives-form-part-business-income-itat-bangalore.html",
+          "summary": "The only substantive content provided is the headline, which indicates that an Income Tax Appellate Tribunal (ITAT) Bangalore decision held that export incentives are to be treated as part of business income. No operative facts, dates, thresholds, procedural requirements, or statutory amendments are included in the document text itself, so there is no detailed compliance instruction to extract beyond the legal outcome suggested by the title.\n\nFor a corporate compliance team, the practical implication of the stated ruling is that export incentive receipts should be reviewed as business income for income-tax purposes, at least in the context of the Bangalore ITAT decision referenced. However, because the underlying article text is not provided, the exact incentives covered, the reasoning, any conditions or exceptions, and whether the ruling is binding only on the parties or has broader persuasive effect cannot be confirmed from this document alone.",
+          "summarySource": "desc"
         },
         {
           "sr": 33,
@@ -1262,7 +1274,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Primary Agricultural Credit Society Eligible for Deduction on Co-operative Bank Interest: ITAT Chennai",
           "desc": "The post Primary Agricultural Credit Society Eligible for Deduction on Co-operative Bank Interest: ITAT Chennai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/primary-agricultural-credit-society-eligible-deduction-operative-bank-interest-itat-chennai.html"
+          "link": "https://taxguru.in/income-tax/primary-agricultural-credit-society-eligible-deduction-operative-bank-interest-itat-chennai.html",
+          "summary": "The document is a brief tax-law update reporting that the Income Tax Appellate Tribunal (ITAT), Chennai, held that a Primary Agricultural Credit Society (PACS) is eligible to claim a deduction on interest income earned from a co-operative bank. In practical terms, the reported decision supports the tax treatment of such interest as qualifying for deduction under the relevant co-operative society exemption/deduction provisions, rather than being automatically treated as fully taxable business income.\n\nFor a compliance team, the key point is that entities structured as PACS or similar co-operative credit societies may have a stronger basis to exclude or deduct interest received from a co-operative bank when computing taxable income, subject to the exact facts and the applicable statutory conditions. The update does not provide the tribunal’s full reasoning, the section number applied, the amount in dispute, any filing deadline, or a prospective compliance change; it is a case-law note rather than a rulemaking or filing notice.\n\nAccordingly, the immediate compliance action is to review whether your co-operative entity earns interest from co-operative banks and whether that income has been, or should be, treated as deductible under the relevant income-tax provisions in light of this ITAT Chennai ruling. Because the document is only a headline-style summary, it should be treated as a legal/tax precedent alert rather than definitive operational guidance without checking the full decision and the current statutory language.",
+          "summarySource": "desc"
         },
         {
           "sr": 36,
@@ -1271,7 +1285,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Interest on Deposits with Co-operative Banks Eligible for Section 80P(2)(d) Deduction: ITAT Chennai",
           "desc": "The post Interest on Deposits with Co-operative Banks Eligible for Section 80P(2)(d) Deduction: ITAT Chennai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/interest-deposits-operative-banks-eligible-section-80p-2-deduction-itat-chennai.html"
+          "link": "https://taxguru.in/income-tax/interest-deposits-operative-banks-eligible-section-80p-2-deduction-itat-chennai.html",
+          "summary": "The only substantive information provided is the article title, which indicates that the ITAT Chennai has addressed whether interest earned on deposits placed with co-operative banks qualifies for deduction under Section 80P(2)(d) of the Income-tax Act. Based on the title alone, the apparent issue is a tax position affecting entities eligible for Section 80P deductions—typically co-operative societies—where interest income from deposits with co-operative banks may be treated as deductible rather than taxable, subject to the tribunal’s ruling. However, the actual document content included here contains no case facts, holding, reasoning, effective date, monetary thresholds, compliance deadlines, or implementation instructions beyond that headline-level topic.\n\nBecause the full text of the decision or article is not provided, a compliance team should not rely on this excerpt as a complete statement of law or policy. If the underlying article or order is available, I can summarize the specific holding, the affected taxpayer categories, and any practical filing or disclosure implications in detail.",
+          "summarySource": "desc"
         },
         {
           "sr": 37,
@@ -1280,7 +1296,9 @@
           "cat": "Law Update",
           "title": "Corporate Law | Urgent Interim Relief in Trademark Disputes Exempts Suit from Pre-Institution Mediation: Delhi HC",
           "desc": "The post Urgent Interim Relief in Trademark Disputes Exempts Suit from Pre-Institution Mediation: Delhi HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/urgent-interim-relief-trademark-disputes-exempts-suit-pre-institution-mediation-delhi-hc.html"
+          "link": "https://taxguru.in/corporate-law/urgent-interim-relief-trademark-disputes-exempts-suit-pre-institution-mediation-delhi-hc.html",
+          "summary": "The provided “document” does not contain the underlying regulatory or legal text itself; it only gives a headline and a source note. From the title alone, the reported point is that the Delhi High Court held that when a plaintiff in a trademark dispute seeks urgent interim relief, the suit may be filed without first going through the pre-institution mediation process. This appears to be a procedural exemption relevant to trademark litigation, likely affecting businesses and legal teams that need immediate injunctive relief to stop alleged infringement or passing off.\n\nBecause no article text, order, statute excerpt, date, or case details are included, there are no specific deadlines, thresholds, filing steps, monetary amounts, or entity-specific compliance obligations that can be confirmed from the supplied content. If you want, I can still help in one of two ways: summarize the legal implication of the headline as a compliance issue, or analyze the full article/order if you provide the actual text.",
+          "summarySource": "desc"
         },
         {
           "sr": 38,
@@ -1289,7 +1307,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Section 148 Notice for AY 2016-17 Issued After 31.03.2023 Time-Barred: ITAT Delhi",
           "desc": "The post Section 148 Notice for AY 2016-17 Issued After 31.03.2023 Time-Barred: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-148-notice-ay-2016-17-issued-31-03-2023-time-barred-itat-delhi.html"
+          "link": "https://taxguru.in/income-tax/section-148-notice-ay-2016-17-issued-31-03-2023-time-barred-itat-delhi.html",
+          "summary": "The document indicates a tax controversy outcome concerning reassessment notices under Section 148 of the Income-tax Act for Assessment Year (AY) 2016-17. The key point is that a notice issued under Section 148 after 31 March 2023 was held to be time-barred by the ITAT Delhi, meaning the attempted reopening of the AY 2016-17 assessment was treated as invalid because the statutory deadline for issuing such a notice had expired.\n\nFor compliance purposes, the practical implication is that tax authorities cannot validly initiate reassessment for AY 2016-17 by serving a Section 148 notice after 31.03.2023, and any such notice is vulnerable to challenge on limitation grounds. This affects taxpayers and entities that may be subject to income-tax reassessment for that year, particularly where the department seeks to reopen completed assessments beyond the permissible time period. No additional procedural requirements, rates, thresholds, or filing obligations are stated in the provided content beyond the timing bar and the resulting invalidity of the late notice.",
+          "summarySource": "desc"
         },
         {
           "sr": 39,
@@ -1298,7 +1318,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Mere Survey Statement Cannot Justify Addition Without Corroborative Evidence: Bombay HC",
           "desc": "The post Mere Survey Statement Cannot Justify Addition Without Corroborative Evidence: Bombay HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/mere-survey-statement-cannot-justify-addition-without-corroborative-evidence-bombay-hc.html"
+          "link": "https://taxguru.in/income-tax/mere-survey-statement-cannot-justify-addition-without-corroborative-evidence-bombay-hc.html",
+          "summary": "The document is only a headline, not the underlying ruling or circular, so there are no operative dates, thresholds, procedural changes, or specific compliance instructions to report beyond the title itself. Based on the title, the Bombay High Court is being reported as holding that a statement made during a tax survey, by itself, is not enough to support an income-tax addition unless the tax authority also has corroborative evidence. In practical compliance terms, this suggests that assessments or additions should not rest solely on an employee’s, director’s, or taxpayer’s survey-time admission if the department cannot back it up with independent documentary or other supporting material.  \n\nFor a corporate compliance team, the key implication is evidentiary: if the company is subject to a survey, any statements made during the survey may be relied upon by the tax department, but this headline indicates the court requires additional proof before an addition can be sustained. Because the document provided does not include the actual judgment text, it does not specify the facts, tax years, amounts, or the exact evidentiary standard applied in the case, so no further concrete compliance obligation can be extracted from the source shown.",
+          "summarySource": "desc"
         },
         {
           "sr": 40,
@@ -1307,7 +1329,9 @@
           "cat": "Law Update",
           "title": "Income Tax | ITAT Delhi Upholds Section 68 Addition on Penny Stock LTCG Based on SEBI Findings and Broker Involvement",
           "desc": "The post ITAT Delhi Upholds Section 68 Addition on Penny Stock LTCG Based on SEBI Findings and Broker Involvement appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-delhi-upholds-section-68-addition-penny-stock-ltcg-based-sebi-findings-broker-involvement.html"
+          "link": "https://taxguru.in/income-tax/itat-delhi-upholds-section-68-addition-penny-stock-ltcg-based-sebi-findings-broker-involvement.html",
+          "summary": "The document is a case update reporting that the ITAT Delhi upheld an income-tax addition under Section 68 in relation to alleged bogus long-term capital gains (LTCG) from penny-stock transactions. The central compliance point is that the tribunal accepted the tax authorities’ reliance on SEBI findings and broker involvement to conclude that the claimed LTCG was not genuine, meaning the transaction proceeds were treated as unexplained credits rather than tax-exempt capital gains. For companies, traders, intermediaries, or individuals claiming LTCG benefits from low-priced or thinly traded securities, the decision reinforces that tax authorities may scrutinize not only the transaction documentation but also market manipulation indicators, SEBI investigations, and the role of brokers or intermediaries in the trade chain.\n\nNo statutory amendment, filing deadline, rate change, or new procedural rule is described in the document; it is a judicial outcome with enforcement significance rather than a new regulation. The practical compliance takeaway is that taxpayers and finance teams should expect enhanced substantiation requirements for penny-stock LTCG claims, including robust evidence of source of funds, genuine acquisition and sale, demat/broker records, and consistency with market behavior, because failure to establish genuineness can result in Section 68 additions and denial of the claimed tax treatment.",
+          "summarySource": "desc"
         },
         {
           "sr": 41,
@@ -1316,7 +1340,9 @@
           "cat": "Law Update",
           "title": "Corporate Law | Municipality Cannot Take Private Land for Road Construction Without Compensation: SC",
           "desc": "The post Municipality Cannot Take Private Land for Road Construction Without Compensation: SC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/municipality-cannot-private-land-road-construction-without-compensation-supreme-court.html"
+          "link": "https://taxguru.in/corporate-law/municipality-cannot-private-land-road-construction-without-compensation-supreme-court.html",
+          "summary": "The document is not a substantive regulatory or financial filing; it only states that a post titled **“Municipality Cannot Take Private Land for Road Construction Without Compensation: SC”** appeared first on **TaxGuru**. No actual legal analysis, case facts, statutory change, compliance deadline, threshold, or operational requirement is provided in the content supplied. Because the text contains no underlying ruling details, there is **no extractable compliance obligation** for a corporate team from the document itself beyond noting that the referenced topic appears to concern a Supreme Court position that municipalities cannot appropriate private land for road construction without paying compensation.",
+          "summarySource": "desc"
         },
         {
           "sr": 42,
@@ -1325,7 +1351,9 @@
           "cat": "Law Update",
           "title": "Fema / RBI | Retraction Cannot Defeat Benami Proceedings Where Admissions Are Corroborated: SAFEMA",
           "desc": "SAFEMA upholds Rs. 7.78 lakh benami attachment, holding that subsequent retractions cannot invalidate original statements supported by corroborative evidence.The post Retraction Cannot Defeat Benami P",
-          "link": "https://taxguru.in/rbi/retraction-cannot-defeat-benami-proceedings-admissions-corroborated-safema.html"
+          "link": "https://taxguru.in/rbi/retraction-cannot-defeat-benami-proceedings-admissions-corroborated-safema.html",
+          "summary": "The document reports a SAFEMA decision confirming a benami attachment of Rs. 7.78 lakh and clarifying that later retractions do not automatically nullify earlier admissions if those original statements are supported by corroborative evidence. In practical terms, the ruling reinforces that enforcement authorities may rely on initial self-incriminating statements, provided they are backed by other material, even when the person later withdraws or contradicts them.  \n\nFor compliance teams, the key takeaway is evidentiary and procedural: businesses and individuals involved in asset, ownership, or transaction disclosures cannot assume that a later correction or retraction will erase exposure if the original admission has already been independently substantiated. The decision signals that benami proceedings may continue despite retractions where the record includes corroboration, so internal investigations, document retention, and statement management should be handled carefully and consistently.  \n\nThe document does not indicate any new filing deadline, rate, threshold, or rule change beyond the affirmed attachment amount of Rs. 7.78 lakh and the legal principle applied by SAFEMA. Instead, it primarily serves as a precedent on how admissions are treated in benami enforcement matters and how corroborating evidence can preserve the validity of proceedings.",
+          "summarySource": "desc"
         },
         {
           "sr": 43,
@@ -1334,7 +1362,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Political Party’s Non-Disclosure Cannot Bar Genuine Section 80GGC Deduction: ITAT Rajkot",
           "desc": "The post Political Party’s Non-Disclosure Cannot Bar Genuine Section 80GGC Deduction: ITAT Rajkot appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/political-partys-non-disclosure-cannot-bar-genuine-section-80ggc-deduction-itat-rajkot.html"
+          "link": "https://taxguru.in/income-tax/political-partys-non-disclosure-cannot-bar-genuine-section-80ggc-deduction-itat-rajkot.html",
+          "summary": "The document is not a regulatory notice or rule text; it is a brief article headline only. It reports that, according to the ITAT Rajkot, a political party’s failure to disclose a donation in its own records or filings cannot by itself defeat a taxpayer’s claim for a genuine deduction under Section 80GGC of the Income-tax Act. In practical compliance terms, the key point appears to be that where a taxpayer has actually made a qualifying contribution to a political party, the deduction should not be denied solely because the receiving political party did not properly disclose the receipt. No effective date, monetary threshold, procedural change, or additional filing requirement is provided in the content shown. Because the full article text is not included, no further substantive compliance obligations can be reliably extracted beyond this case-law proposition.",
+          "summarySource": "desc"
         },
         {
           "sr": 44,
@@ -1343,7 +1373,9 @@
           "cat": "Law Update",
           "title": "Fema / RBI | Benami Proceedings Valid if Reasons to Believe Independently Formed: SAFEMA",
           "desc": "The post Benami Proceedings Valid if Reasons to Believe Independently Formed: SAFEMA appeared first on TaxGuru.",
-          "link": "https://taxguru.in/rbi/benami-proceedings-valid-reasons-independently-formed-safema.html"
+          "link": "https://taxguru.in/rbi/benami-proceedings-valid-reasons-independently-formed-safema.html",
+          "summary": "The provided “document” does not contain the underlying regulatory text or any operative legal/financial requirements; it only provides the headline, “Benami Proceedings Valid if Reasons to Believe Independently Formed: SAFEMA,” and a note that the post appeared on TaxGuru. Based on the title alone, the apparent subject is a legal/practical point under benami law: proceedings are considered valid where the authority’s “reasons to believe” are formed independently, rather than mechanically relying on another agency’s input or a prior allegation. However, the content supplied here does not state the facts, holding, legal standard, effective date, affected entities, deadlines, monetary thresholds, or any compliance steps, so no reliable substantive compliance summary can be drawn from the text provided.\n\nIf you want, paste the actual article or order text and I can produce a full compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 45,
@@ -1363,7 +1395,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Share Premium Addition Deleted as Asset-Based Valuation Permissible Under Section 56(2)(viib): ITAT Ahmedabad",
           "desc": "The post Share Premium Addition Deleted as Asset-Based Valuation Permissible Under Section 56(2)(viib): ITAT Ahmedabad appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/share-premium-addition-deleted-asset-based-valuation-permissible-section-56-2-viib-itat-ahmedabad.html"
+          "link": "https://taxguru.in/income-tax/share-premium-addition-deleted-asset-based-valuation-permissible-section-56-2-viib-itat-ahmedabad.html",
+          "summary": "The document is a short tax-news headline reporting an Income Tax Appellate Tribunal (ITAT) Ahmedabad ruling that deleted an income-tax addition made on share premium under Section 56(2)(viib) of the Income-tax Act. The stated substantive point is that an asset-based valuation method was held to be permissible for determining share premium, which meant the tax authorities’ attempt to tax the premium as excess consideration did not stand in this case. This appears to affect closely held companies issuing shares at a premium, because Section 56(2)(viib) is the provision that can tax the excess of issue price over fair market value in specified circumstances. \n\nNo effective date, filing deadline, numerical threshold, rate, or procedural amendment is provided in the text, and the content is not a statute or circular but a brief summary of a tribunal outcome. For compliance purposes, the only clear takeaway is that, at least in this case, the ITAT accepted asset-based valuation as a valid basis for defending share premium under Section 56(2)(viib), so companies considering share issuances at premium should ensure their valuation support is documented and methodologically defensible.",
+          "summarySource": "desc"
         },
         {
           "sr": 47,
@@ -1372,7 +1406,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Reassessment Quashed for Failure to Dispose of Assessee’s Objections by Speaking Order: ITAT Delhi",
           "desc": "The post Reassessment Quashed for Failure to Dispose of Assessee’s Objections by Speaking Order: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/reassessment-quashed-failure-dispose-assessees-objections-speaking-order-itat-delhi.html"
+          "link": "https://taxguru.in/income-tax/reassessment-quashed-failure-dispose-assessees-objections-speaking-order-itat-delhi.html",
+          "summary": "This document appears to be a brief article title rather than the underlying regulatory order itself, so the only substantive point available is a tax-litigation outcome: the ITAT Delhi quashed a reassessment because the Assessing Officer did not dispose of the taxpayer’s objections by a speaking order. In practical compliance terms, the case reinforces that when an income-tax reassessment is initiated and the assessee raises objections, those objections must be formally considered and decided with a reasoned, written order before the reassessment proceeds. The document does not provide the factual background, assessment year, tax amounts, statutory provisions invoked, or any filing deadline, so no transaction-specific thresholds or rates can be extracted from the text provided.\n\nFor a corporate compliance team, the key takeaway is procedural rather than substantive: if the company receives reopening/reassessment notices and submits objections, it should ensure the tax authority issues a speaking order addressing those objections; failure to do so may invalidate the reassessment. Because the text is only the title and source line (“The post Reassessment Quashed for Failure to Dispose of Assessee’s Objections by Speaking Order: ITAT Delhi appeared first on TaxGuru”), no additional compliance obligations beyond this general procedural safeguard can be confirmed from the document itself.",
+          "summarySource": "desc"
         },
         {
           "sr": 48,
@@ -1414,7 +1450,9 @@
           "cat": "Law Update",
           "title": "Corporate Law | Kerala HC Acquits Accused in Cheque Bounce Cases Over Evidentiary Deficiencies",
           "desc": "The post Kerala HC Acquits Accused in Cheque Bounce Cases Over Evidentiary Deficiencies appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/kerala-hc-acquits-accused-cheque-bounce-cases-evidentiary-deficiencies.html"
+          "link": "https://taxguru.in/corporate-law/kerala-hc-acquits-accused-cheque-bounce-cases-evidentiary-deficiencies.html",
+          "summary": "The document is a brief news item reporting a Kerala High Court decision in cheque bounce litigation, not a regulatory circular or statutory amendment. It states that the court acquitted the accused in cheque bounce cases because of evidentiary deficiencies, meaning the prosecution/complainant did not establish the case sufficiently under the evidence presented. No new law, rule change, filing requirement, threshold, deadline, or compliance procedure is described in the text provided.\n\nFor a corporate compliance team, the only actionable takeaway is general rather than prescriptive: cheque dishonor cases under the applicable legal framework remain highly dependent on proper documentary and evidentiary support, and weak evidence can defeat enforcement. The document does not identify the parties, the amounts involved, the specific evidentiary gaps, or any broader change in legal standards.",
+          "summarySource": "desc"
         },
         {
           "sr": 52,
@@ -1423,7 +1461,9 @@
           "cat": "Law Update",
           "title": "Corporate Law | Cash Loan Remains Legally Enforceable Despite Section 269SS Violation: Himachal Pradesh HC",
           "desc": "The post Cash Loan Remains Legally Enforceable Despite Section 269SS Violation: Himachal Pradesh HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/cash-loan-remains-legally-enforceable-section-269ss-violation-himachal-pradesh-hc.html"
+          "link": "https://taxguru.in/corporate-law/cash-loan-remains-legally-enforceable-section-269ss-violation-himachal-pradesh-hc.html",
+          "summary": "The document is a brief report on a Himachal Pradesh High Court ruling holding that a cash loan can remain legally enforceable even if the transaction violated Section 269SS of the Income-tax Act. Section 269SS generally prohibits acceptance of loans or deposits of ₹20,000 or more otherwise than through prescribed banking channels, and violations can trigger tax penalties; however, the court’s point in this reported decision is that breach of that tax-law provision does not automatically make the underlying loan agreement void or unenforceable between the parties.\n\nFor a compliance team, the practical takeaway is that accepting or advancing large cash loans still creates tax and regulatory exposure, even if the civil debt may still be recoverable in court. The ruling affects businesses and individuals who take or give loan funds in cash at or above the statutory threshold, because they should continue to avoid cash funding arrangements and use traceable banking modes to reduce penalty risk and evidentiary disputes. The document itself does not provide a new compliance deadline or amend the law; it simply reports the court’s interpretation that Section 269SS violation does not by itself extinguish enforceability of the loan.",
+          "summarySource": "desc"
         },
         {
           "sr": 53,
@@ -1443,7 +1483,9 @@
           "cat": "Law Update",
           "title": "Fema / RBI | Mere Retraction Cannot Defeat Benami Proceedings: SAFEMA",
           "desc": "The post Mere Retraction Cannot Defeat Benami Proceedings: SAFEMA appeared first on TaxGuru.",
-          "link": "https://taxguru.in/rbi/mere-retraction-cannot-defeat-benami-proceedings-safema.html"
+          "link": "https://taxguru.in/rbi/mere-retraction-cannot-defeat-benami-proceedings-safema.html",
+          "summary": "The only substantive content provided here is the title, “Fema / RBI | Mere Retraction Cannot Defeat Benami Proceedings: SAFEMA,” plus a note that the post originally appeared on TaxGuru. No actual regulatory text, facts, holdings, dates, thresholds, or procedural requirements are included in the document content itself, so there is not enough material to produce a reliable compliance summary of the underlying decision or rule change.\n\nBased on the title alone, the apparent topic is a SAFEMA/benami-proceedings issue in the FEMA/RBI context, and the headline suggests a legal principle that simply withdrawing or retracting a statement or position will not automatically stop benami proceedings. However, a compliance officer would need the underlying article, order, circular, or judgment text to know what conduct was at issue, which entities were affected, what the decision held, whether any deadlines or procedural steps were imposed, and whether there are any practical compliance implications.",
+          "summarySource": "desc"
         },
         {
           "sr": 55,
@@ -1507,7 +1549,9 @@
           "cat": "Law Update",
           "title": "Corporate Law | Personal Air Ticket Refund Dispute Not a Commercial Dispute: Delhi HC",
           "desc": "The post Personal Air Ticket Refund Dispute Not a Commercial Dispute: Delhi HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/personal-air-ticket-refund-dispute-not-commercial-dispute-delhi-hc.html"
+          "link": "https://taxguru.in/corporate-law/personal-air-ticket-refund-dispute-not-commercial-dispute-delhi-hc.html",
+          "summary": "The document indicates that the Delhi High Court held that a dispute over a refund for a personal airline ticket is **not a “commercial dispute.”** This means the matter does not fall within the special commercial dispute framework simply because it involves a ticket purchase or a refund claim; instead, the court treated it as a personal/non-commercial dispute.\n\nFor compliance purposes, the key takeaway is limited but important: companies should not assume that every customer refund, ticketing, or travel-related dispute will automatically be handled as a commercial matter under specialized commercial court procedures. The classification depends on the nature of the transaction and the parties’ relationship, and here the court distinguished a personal air ticket refund claim from a commercial dispute.\n\nNo effective date, deadline, monetary threshold, filing requirement, or new procedural obligation is stated in the provided content. The note appears to be a short headline-style reference to the case rather than a detailed regulatory text, so it does not provide additional operational requirements beyond the court’s classification of the dispute.",
+          "summarySource": "desc"
         },
         {
           "sr": 61,
@@ -1516,7 +1560,9 @@
           "cat": "Law Update",
           "title": "Corporate Law | Mere Commercial Use of Property Does Not Make Eviction Suit a Commercial Dispute: Calcutta HC",
           "desc": "The post Mere Commercial Use of Property Does Not Make Eviction Suit a Commercial Dispute: Calcutta HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/mere-commercial-property-not-eviction-suit-commercial-dispute-calcutta-hc.html"
+          "link": "https://taxguru.in/corporate-law/mere-commercial-property-not-eviction-suit-commercial-dispute-calcutta-hc.html",
+          "summary": "The provided document does not contain a regulatory filing, rule, or substantive legal text; it is only a headline stating that a Calcutta High Court decision held that mere commercial use of property does not, by itself, convert an eviction suit into a “commercial dispute.” No operative requirements, deadlines, reporting obligations, thresholds, or compliance procedures are included in the content provided, and no specific parties, statutory amendments, or implementation dates are identified.  \n\nFor a corporate compliance team, the only useful takeaway from the text given is the apparent legal principle signaled by the title: simply using property for commercial purposes is not necessarily enough to trigger commercial dispute treatment in an eviction matter under the court’s reasoning. However, because the actual judgment text is not included, the document does not provide the facts, legal test, exceptions, or practical compliance implications needed to assess whether this affects any particular landlord, tenant, or property arrangement.",
+          "summarySource": "desc"
         },
         {
           "sr": 62,
@@ -1525,7 +1571,9 @@
           "cat": "Law Update",
           "title": "Goods and Services Tax | GST Penalty for Missing E-Way Bill During February–March 2018 Quashed: Allahabad HC",
           "desc": "The post GST Penalty for Missing E-Way Bill During February–March 2018 Quashed: Allahabad HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-penalty-missing-bill-february-march-2018-quashed-allahabad-hc.html"
+          "link": "https://taxguru.in/goods-and-service-tax/gst-penalty-missing-bill-february-march-2018-quashed-allahabad-hc.html",
+          "summary": "The document is only a headline and a source note, so it does not provide the underlying facts of the court ruling, the legal reasoning, the parties involved, or the full procedural posture. What can be stated from the title is that the Allahabad High Court quashed a GST penalty imposed for the absence of an e-way bill in February–March 2018, implying that an enforcement action taken for that period was set aside by the court. For compliance purposes, the apparent significance is that a penalty relating to a missing e-way bill during that early GST implementation period was not upheld, which may be relevant to similar disputes involving transportation documentation requirements around that time. However, the document itself does not specify the amount of the penalty, the statutory provision used, whether the ruling applies broadly or only to the particular facts of the case, or any ongoing compliance rule changes; it also does not state any new deadline or procedure.",
+          "summarySource": "desc"
         },
         {
           "sr": 63,
@@ -1534,7 +1582,9 @@
           "cat": "Law Update",
           "title": "Goods and Services Tax | GST Penalty Upheld as Additional Business Place Registered After Goods Detention: Allahabad HC",
           "desc": "The post GST Penalty Upheld as Additional Business Place Registered After Goods Detention: Allahabad HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-penalty-upheld-additional-business-place-registered-goods-detention-allahabad-hc.html"
+          "link": "https://taxguru.in/goods-and-service-tax/gst-penalty-upheld-additional-business-place-registered-goods-detention-allahabad-hc.html",
+          "summary": "The document’s stated subject is an Allahabad High Court ruling on GST enforcement, specifically a penalty that was upheld after goods were detained and the taxpayer later registered an additional business place. However, the only substantive text provided is the headline and the note that the post appeared on TaxGuru; no actual facts, legal reasoning, dates, amounts, statutory provisions, or procedural directions from the court decision are included in the supplied content.\n\nBased on the title alone, the apparent issue is that tax authorities detained goods during transit or inspection, and the taxpayer’s later registration of an additional place of business did not prevent the GST penalty from being sustained. For compliance purposes, the headline suggests a risk area for businesses operating from multiple locations: any unregistered additional business place may be treated as a compliance failure, and post-detention regularization may not cure the violation or avoid penalty. But because the underlying decision text is absent, I cannot reliably state the exact penalty provision, the factual timeline, the court’s holding, or any precise compliance obligations beyond that general implication.",
+          "summarySource": "desc"
         },
         {
           "sr": 64,
@@ -1543,7 +1593,9 @@
           "cat": "Law Update",
           "title": "Income Tax | ITAT Delhi Quashes Rs. 28.47 Crore Reassessment for Unauthorised Section 153D Approval",
           "desc": "The post ITAT Delhi Quashes Rs. 28.47 Crore Reassessment for Unauthorised Section 153D Approval appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-delhi-quashes-rs-28-47-crore-reassessment-unauthorised-section-153d-approval.html"
+          "link": "https://taxguru.in/income-tax/itat-delhi-quashes-rs-28-47-crore-reassessment-unauthorised-section-153d-approval.html",
+          "summary": "The document is only a headline and provides no substantive regulatory text beyond indicating that the ITAT Delhi quashed a reassessment involving Rs. 28.47 crore because the Section 153D approval was unauthorized. Based on the title alone, the apparent issue is a tax reassessment order being invalidated on procedural grounds related to approval authority under Section 153D of the Income-tax Act, rather than on the underlying merits of the tax adjustment.\n\nFor a compliance team, the key takeaway is that reassessment actions under Section 153D must be supported by valid approval from the legally authorized authority; if the approval is issued by someone lacking authority, the reassessment can be struck down. The headline does not disclose which taxpayer, assessment years, tax issues, or factual basis for the Rs. 28.47 crore demand were involved, nor does it provide any filing deadline, effective date, or new procedural rule beyond the implied requirement to ensure authorization is properly obtained before proceeding with reassessment.",
+          "summarySource": "desc"
         },
         {
           "sr": 65,
@@ -1552,7 +1604,9 @@
           "cat": "Law Update",
           "title": "Income Tax | ITAT Quashes Search Assessments for Invalid Notice Service and Mechanical Section 153D Approval",
           "desc": "The post ITAT Quashes Search Assessments for Invalid Notice Service and Mechanical Section 153D Approval appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-quashes-search-assessments-invalid-notice-service-mechanical-section-153d-approval.html"
+          "link": "https://taxguru.in/income-tax/itat-quashes-search-assessments-invalid-notice-service-mechanical-section-153d-approval.html",
+          "summary": "The document title indicates a tax tribunal outcome in which the Income Tax Appellate Tribunal (ITAT) quashed search-related assessments because the statutory notice was not validly served and the approval required under Section 153D had been granted mechanically rather than through proper application of mind. For a compliance team, the key point is that search assessment proceedings can be invalidated if the department fails to follow mandatory procedural requirements, especially proper service of notice and meaningful supervisory approval before the assessment is finalized.\n\nNo substantive tax-rate change, threshold change, or new filing obligation is described in the provided content. The only material compliance takeaway is procedural: where a search assessment is initiated, the tax authority must ensure lawful notice service and a genuine, reasoned Section 153D approval; otherwise, the assessment may be struck down on appeal.",
+          "summarySource": "desc"
         },
         {
           "sr": 66,
@@ -1561,7 +1615,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Old Section 149 Limitation Prevails in Time-Barred Reassessment: Delhi HC",
           "desc": "The post Old Section 149 Limitation Prevails in Time-Barred Reassessment: Delhi HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-149-limitation-prevails-time-barred-reassessment-delhi-hc.html"
+          "link": "https://taxguru.in/income-tax/section-149-limitation-prevails-time-barred-reassessment-delhi-hc.html",
+          "summary": "The document provided does not contain the underlying regulatory or judicial text itself; it only gives the title of a TaxGuru post: **“Income Tax | Old Section 149 Limitation Prevails in Time-Barred Reassessment: Delhi HC.”** From the title alone, the apparent subject is a Delhi High Court ruling on income-tax reassessment timelines, indicating that the **pre-amendment (“old”) limitation period under Section 149** was held to govern a reassessment attempt that was already **time-barred**. For a compliance team, the likely practical takeaway is that the tax authorities cannot rely on a later or amended limitation framework to revive a reassessment action if, under the old Section 149 rule applicable to the relevant assessment year or notice date, the reassessment would already have been out of time.\n\nHowever, because the actual case facts, dates, statutory thresholds, and holding are not included in the text you provided, I cannot reliably state the specific deadline date, monetary threshold, assessment year, notice window, or procedural steps affected. If you share the full article, judgment excerpt, or notice details, I can produce a complete compliance summary with the exact timeline, affected taxpayers, and operational implications.",
+          "summarySource": "desc"
         },
         {
           "sr": 67,
@@ -1570,7 +1626,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Extended 10-Year Reassessment Limitation Cannot Revive Time-Barred Cases: Bombay HC",
           "desc": "The post Extended 10-Year Reassessment Limitation Cannot Revive Time-Barred Cases: Bombay HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/extended-10-year-reassessment-limitation-cannot-revive-time-barred-cases-bombay-hc.html"
+          "link": "https://taxguru.in/income-tax/extended-10-year-reassessment-limitation-cannot-revive-time-barred-cases-bombay-hc.html",
+          "summary": "The document is only a brief headline, not the underlying court order or a full regulatory text, so it does not contain the actual legal reasoning, operative directions, dates, thresholds, or procedural requirements needed for a substantive compliance summary. Based on the title alone, it appears to concern an Income Tax ruling by the Bombay High Court holding that the extended 10-year reassessment limitation period cannot be used to reopen cases that were already time-barred under the prior law. In practical terms, the implied compliance point is that the tax authority’s ability to issue reassessment notices remains constrained by limitation rules, and an expanded limitation provision does not retroactively “revive” reassessment actions that had already expired. However, because the body of the document is absent, I cannot reliably state which taxpayers, assessment years, notice deadlines, statutory provisions, or procedural obligations were addressed. If you can provide the full article, judgment summary, or the order itself, I can produce a complete compliance-focused summary with the specific legal effect and any deadlines or affected categories.",
+          "summarySource": "desc"
         },
         {
           "sr": 68,
@@ -1579,7 +1637,9 @@
           "cat": "Law Update",
           "title": "Finance | IFSCA Seeks Comments on List of GPUs and Data Centre Equipment Eligible for IFSC Leasing",
           "desc": "IFSCA proposes 26 categories of GPUs and connected data centre equipment for IFSC leasing and invites public comments by December 31, 2026.The post IFSCA Seeks Comments on List of GPUs and Data Centre",
-          "link": "https://taxguru.in/finance/ifsca-seeks-comments-list-gpus-data-centre-equipment-eligible-ifsc-leasing.html"
+          "link": "https://taxguru.in/finance/ifsca-seeks-comments-list-gpus-data-centre-equipment-eligible-ifsc-leasing.html",
+          "summary": "The International Financial Services Centres Authority (IFSCA) has issued a consultation inviting public comments on a proposed list of equipment that would be eligible for leasing in an IFSC. The proposal covers 26 categories of GPUs and related data centre equipment, indicating that IFSCA is considering formal recognition of these assets for leasing transactions within the IFSC framework.\n\nFor compliance purposes, the key action item is the comment deadline: stakeholders are invited to submit feedback by **December 31, 2026**. The document does not itself announce an operative rule or immediate compliance obligation yet; rather, it is a **draft/proposed list** seeking market input before finalization. Entities involved in IFSC leasing—particularly lessors, lessees, and firms involved in GPU-intensive or data-centre infrastructure arrangements—should assess whether any of their assets or planned transactions would fall within the proposed 26-category scope and, if relevant, consider commenting before the deadline.\n\nNo specific numerical thresholds, rates, or enforcement dates beyond the comment deadline are provided in the excerpt, and no new filing, licensing, or reporting procedure is described yet. The main compliance relevance is preparatory: monitor the finalization of the eligible asset list, because it could expand or clarify what hardware may be leased in IFSC structures and thus affect transaction structuring, asset eligibility reviews, and internal leasing approval processes.",
+          "summarySource": "desc"
         },
         {
           "sr": 69,
@@ -1588,7 +1648,9 @@
           "cat": "Law Update",
           "title": "Income Tax | Commission on Bogus Purchases Unsustainable Without Supporting Evidence: ITAT Mumbai",
           "desc": "The post Commission on Bogus Purchases Unsustainable Without Supporting Evidence: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/commission-bogus-purchases-unsustainable-without-supporting-evidence-itat-mumbai.html"
+          "link": "https://taxguru.in/income-tax/commission-bogus-purchases-unsustainable-without-supporting-evidence-itat-mumbai.html",
+          "summary": "The provided document does not contain the underlying regulatory or financial analysis; it only states that a post titled **“Commission on Bogus Purchases Unsustainable Without Supporting Evidence: ITAT Mumbai”** appeared first on TaxGuru. Because no case facts, holding, dates, tax years, percentages, parties, or procedural details are included in the text you provided, there is no substantive ruling or compliance requirement that can be reliably summarized from the document itself.\n\nAt most, the title suggests that the **ITAT Mumbai** addressed a dispute involving an **income tax commission disallowance or addition related to alleged bogus purchases**, and that the tribunal found such a commission claim **unsustainable when not backed by supporting evidence**. However, the document excerpt does not specify **who was affected, what evidence was missing, whether any additions were deleted or sustained, the assessment year, the amount involved, or any deadline or new compliance obligation**.\n\nFor a compliance team, the only safe takeaway from the provided text is that, in tax controversies involving alleged bogus purchases, **unsupported estimates or commission claims may not be upheld without evidentiary backing**. To produce a complete and accurate compliance summary, the actual body of the article or decision would be needed.",
+          "summarySource": "desc"
         },
         {
           "sr": 70,
@@ -1652,7 +1714,9 @@
           "cat": "Law Update",
           "title": "Service Tax | Certified Bank Statements Acceptable in Lieu of FIRCs: CESTAT Bangalore",
           "desc": "The post Certified Bank Statements Acceptable in Lieu of FIRCs: CESTAT Bangalore appeared first on TaxGuru.",
-          "link": "https://taxguru.in/service-tax/certified-bank-statements-acceptable-lieu-fircs-cestat-bangalore.html"
+          "link": "https://taxguru.in/service-tax/certified-bank-statements-acceptable-lieu-fircs-cestat-bangalore.html",
+          "summary": "The document indicates, at a high level, that the CESTAT Bangalore has accepted certified bank statements as a substitute for Foreign Inward Remittance Certificates (FIRCs) for service tax purposes. This matters for entities claiming proof of receipt of foreign exchange in connection with export of services or other cross-border service-tax matters, because it suggests that where an FIRC is unavailable, a properly certified bank statement may be accepted as evidence of inward remittance.  \n\nThe notice provided here does not include the underlying facts of the case, the exact legal reasoning, any monetary thresholds, filing deadlines, or whether the ruling applies generally or only to the specific facts before the tribunal. It also does not state any new procedural filing requirement, but the practical compliance point is that taxpayers dealing with service tax/export-of-service claims should retain certified bank statements as supporting documentation if FIRCs cannot be produced.  \n\nBecause the source text is only a headline and excerpt reference, a compliance team should treat this as a potentially helpful evidentiary precedent rather than a standalone rule change, and should verify the full tribunal decision before relying on it in a current dispute or refund/eligibility claim.",
+          "summarySource": "desc"
         }
       ],
       "ts": 1798271809855,
