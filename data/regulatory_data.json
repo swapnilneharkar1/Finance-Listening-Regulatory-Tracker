@@ -2176,7 +2176,9 @@
           "title": "Toronto's largest food bank sees low holiday donations this year - Yahoo! Finance Canada",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWlUwbFlmZG5Wa2NYblBabnpCVF9sRi1yaHhpUjFBeEFGaUM2bWc4a3ctOFlGaTJrSjJaV1djMTVySHhCc2xHOWplY3ZQbUh5bmd0MlhLX0JxOTBwZlRiM3J0UjhVQjNPYkR6b3llZzZ0TkJzSk13N05XVFNkcmQ4djB6UUdobnc?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document is not a regulatory or financial filing and contains no substantive policy, rule, or compliance requirement to summarize. It is essentially a Yahoo! Finance Canada page title plus embedded webpage scripting code, with the visible title indicating a news story about Toronto’s largest food bank receiving low holiday donations this year. There are no legal obligations, deadlines, thresholds, rates, reporting requirements, affected entities, or procedural changes described in the content provided.\n\nFrom a corporate compliance perspective, the only relevant takeaway is that the supplied text does not include an actionable regulatory update. If you intended to summarize the underlying news article rather than the page source, please provide the article text or a clean excerpt and I can produce a full compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 32,
@@ -2222,7 +2224,9 @@
           "title": "Your money in 2027: What to expect in mortgages, investing, banking, credit cards, and more",
           "desc": "Your money in 2027: What to expect in mortgages, investing, banking, credit cards, and more&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTmROSi1weVVGTHZOa1g2UERXYnE1Ym5WQW82N1BGTFN3cXlpUDBuOVJDN0VXLWMwVUxGZFFpTXhtWEwwdUNyNG1MZFQ1ZER2cmhGRktSZmpRWGJqeE1FM0VYMmtqU2hnR3FNcFlqR0R2UHdBVFUtN0dHWW1ERlN4c0VRMlN5OXVjTFdVLTQ3TnFNV3FuNG5acm1EVUdyY2tPYTF3eklpZllXdkU?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The provided “document” is only a Yahoo Finance article title — “Your money in 2027: What to expect in mortgages, investing, banking, credit cards, and more” — with no substantive article text, regulatory text, or financial rule changes included. Because there is no actual content beyond the headline, there are no specific requirements, deadlines, thresholds, affected entities, or compliance obligations to summarize. From a compliance perspective, this cannot be treated as a source document for any policy or legal change; it appears to be a general consumer-oriented forecast article rather than a formal regulatory filing, rulemaking, or financial notice. If you can provide the full article text or the underlying regulatory/financial document, I can produce a complete compliance-focused summary with all operative details.",
+          "summarySource": "desc"
         },
         {
           "sr": 36,
@@ -2340,7 +2344,9 @@
           "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUowWTJLdktrZVRWRWQ0R3JQVEZfMmQ2U21OREZiVk5RTUlEWUZwV01OM2FHV1RjdE43TTVhTU9fNEVyNFpxYnFLRWdhMzdzM0VTdkVfSG83WHNjRExCRkZrTFd4cWtpNXJkUnR2ZzJQWU5LYUhUaWg2NmFyTXQ4LWRFNzVOWkw5MGQ2MUpOYkpqOEFIaURwMg?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document does not contain a regulatory filing, rule change, or compliance directive. It is instead a page title and embedded website/javascript code from a web article or page-rendering script, with no substantive legal, financial, or operational requirements stated in the content provided. There are no effective dates, deadlines, thresholds, rates, reporting obligations, licensing requirements, or affected entities described in the body text you supplied.\n\nFrom a compliance perspective, the only meaningful information visible is the title, “The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1,” which suggests the page is about XRP/Ripple market developments and possibly a banking event, but the actual article content is not included. Based on the provided text alone, there is nothing to assess for compliance action, and no obligations appear to be imposed on any company or business activity.\n\nIf you intended to summarize the underlying article or regulatory document, please provide the actual text content rather than the page script/markup so I can produce a proper compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "sr": 46,
@@ -2446,7 +2452,9 @@
           "title": "First International Bank of Israel Ltd (FBKIF) Seasonal returns chart - Yahoo Finance UK",
           "desc": "First International Bank of Israel Ltd (FBKIF) Seasonal returns chart&nbsp;&nbsp;Yahoo Finance UK",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TVnF5SWhYeGhSZ1Jqb0FyaTFfbzAyQTdCZzNIM2VSVWlnZkpNNzJoUHU1Q19HWWU1ay1HSUhqM2dLRDYxdU1GTmJ0S0d2M1J1TTIzQ3NMZFQxcVJ2eTBRRmJIQQ?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The provided content does not contain a regulatory or financial disclosure with compliance obligations; it is just a fragment of Yahoo Finance page scripting code associated with rendering a “Seasonal returns chart” for First International Bank of Israel Ltd (FBKIF). There are no stated rule changes, filing requirements, deadlines, effective dates, thresholds, rates, or mandated actions for any entity or activity. The only identifiable substance is technical page logic that tracks image loading and “above the fold” status, calls functions such as `initAft()`, and stops a CSS scan, which is unrelated to corporate compliance. As a result, there is no compliance-relevant requirement to summarize from this text.",
+          "summarySource": "desc"
         },
         {
           "sr": 55,
@@ -8606,7 +8614,9 @@
           "title": "Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers",
           "desc": "Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers Click here to provide your comments Aug 27, 2026| Reports : Reports for Public Comments Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers<a href='https://www.sebi.gov.in/sebiweb/publiccommentv2/PublicCommentAction.do?doPublicComments=yes' target='_blank' style='color:#007ffc'> Click here to provide your comments </a>",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/aug-2026/exemption-from-the-requirement-of-mandatory-merchant-banker-appointment-for-small-value-debt-through-private-placement-by-certain-listed-issuers_104040.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This consultation paper proposes an exemption from the current requirement that a merchant banker must be mandatorily appointed for private placement of small-value debt by certain listed issuers. The document indicates that the proposal specifically targets “certain listed issuers” raising “small-value debt” through private placement, but the excerpt provided does not state the exact issuer categories, debt size threshold, or any additional eligibility conditions beyond that framing. \n\nAt this stage, the document is a public consultation notice rather than a final rule, and it invites comments through the SEBI public comment mechanism. The notice date shown is **August 27, 2026**, which appears to be the publication date for the consultation paper and the start of the comment period, but the excerpt does **not** provide a closing deadline for submissions. \n\nFor compliance purposes, the immediate significance is that SEBI is considering easing the procedural requirement to appoint a merchant banker for these transactions, which could reduce transaction friction and compliance cost if adopted. However, because the document excerpt does not include the operative text, effective date, implementation timeline, or the exact scope of “small-value debt” and “certain listed issuers,” a compliance team should treat this as a pending proposal and monitor the final consultation outcome or any subsequent circular/regulatory amendment before changing internal issuance processes.",
+          "summarySource": "desc"
         },
         {
           "sr": 18,
@@ -26259,7 +26269,9 @@
           "cat": "Orders",
           "title": "Corrigendum to Adjudication Order Imposing Penalties under Section 62 of the Companies Act, 2013 in the Matter of M/s Integris Medtech Limited |\n                                    \n                                        3 MB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "summary": "This document is a **corrigendum** to an earlier **adjudication order imposing penalties under Section 62 of the Companies Act, 2013** in the matter of **M/s Integris Medtech Limited**. Based on the title alone, the only clear substance is that the authority has issued a correction or amendment to a prior penalty order, rather than a brand-new enforcement action. The underlying issue involves **Section 62**, which generally concerns **further issue of share capital / rights issues / employee stock options / conversion of securities** under the Companies Act, so the matter likely relates to compliance with those capital issuance procedures, but the exact facts, violation, and penalty terms are not available from the provided content.\n\nFor a corporate compliance team, the key takeaway is that this document appears to **modify, clarify, or correct details in an existing penalty order** against **M/s Integris Medtech Limited**. Because no body text was provided, there are **no visible deadline dates, penalty amounts, thresholds, procedural instructions, or affected parties beyond the named company** that can be stated with confidence. Any compliance review should therefore refer back to the original adjudication order and this corrigendum together to determine whether the correction affects the amount of penalty, the findings, the identity of the noticee(s), or any compliance timeline.",
+          "summarySource": "title"
         },
         {
           "sr": 2,
@@ -26268,7 +26280,9 @@
           "cat": "Orders",
           "title": "Adjudication Order under Section 42 of the Companies Act, 2013 in the Matter of M/s.Hindustan Coca-Cola Holdings Private Limited. |\n                                    \n                                        4 MB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "summary": "This document is an **adjudication order under Section 42 of the Companies Act, 2013** concerning **M/s. Hindustan Coca-Cola Holdings Private Limited**. Based on the title alone, it appears to be a regulatory enforcement action addressing a likely violation or non-compliance related to **Section 42**, which governs **private placement of securities** and the associated procedural requirements under the Companies Act.\n\nFor a compliance team, the key point is that this is not a policy update or general guidance; it is an **order in a specific matter** involving a named company, indicating that the regulator has taken up adjudication for an alleged breach of the private placement framework. Because no body text was provided, the exact facts, the specific contravention, the penalty amount, any remedial directions, and any deadlines for payment, appeal, or rectification are **not available from the title alone**.\n\nWhat can be inferred is that the order likely concerns compliance obligations around Section 42 filings, offer documentation, board/shareholder approvals, limits on the number of offerees, use of application money, or related procedural conditions for private placement, but the title does **not** specify which of these were at issue. There are also no stated effective dates, monetary thresholds, or compliance deadlines available in the provided content. For internal purposes, this should be treated as a **company-specific enforcement proceeding under the private placement provisions**, and the full order would be needed to determine the precise breach, penalty exposure, and any lessons for similar transactions.",
+          "summarySource": "title"
         },
         {
           "sr": 3,
@@ -26277,7 +26291,9 @@
           "cat": "Orders",
           "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU INVESTMENTS PRIVATE LIMITED |\n                                    \n                                        428 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "summary": "This document is an adjudication order concerning an alleged violation of Section 134 of the Companies Act, 2013 involving M/s. SDU Investments Private Limited. Based on the title alone, the matter appears to relate to the statutory requirements around approval, signing, and disclosure obligations for a company’s financial statements and board’s report, and the order likely addresses non-compliance by the named company with those requirements.\n\nBecause no body text was provided, the specific facts, the exact nature of the violation, the findings of the adjudicating authority, the penalty amount (if any), the effective date, any compliance cure period, and any instructions or directions imposed cannot be confirmed from the available content. From a compliance perspective, the only clearly identified affected entity is M/s. SDU Investments Private Limited, and the document should be treated as a regulatory enforcement matter under the Companies Act, 2013 involving Section 134.\n\nThis is therefore a general summary based on the title only, not a full document-based extraction. For a complete compliance assessment, the operative order text would need to be reviewed to determine the precise breach, financial exposure, timelines for payment or rectification, and any appeal or further reporting obligations.",
+          "summarySource": "title"
         },
         {
           "sr": 4,
@@ -26286,7 +26302,9 @@
           "cat": "Orders",
           "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        394 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "summary": "This appears to be an adjudication order under Section 134 of the Companies Act, 2013 concerning M/s. SDU Projects Private Limited. Based on the title alone, the document indicates that the company was found in violation of Section 134, which generally relates to the Directors’ Report and the accompanying financial statements/sign-offs and disclosures required to be laid before members. An adjudication order of this kind typically means the designated authority has formally determined non-compliance and imposed or proposed a penalty or other enforcement action on the company and potentially its officers in default, but the specific contravention, penalty amount, dates, and remedial directions cannot be confirmed from the title alone.\n\nFor a compliance team, the only clearly identifiable point is that this is an enforcement action against this specific private limited company for a Section 134 breach, so it should be treated as a signal to review whether the company’s board reporting, approval, signature, and disclosure processes for annual financial reporting were properly completed. Because no body text was provided, there is no way to extract the exact factual findings, the effective date of the order, the time allowed for payment or appeal, or any special compliance steps ordered in the case. This is therefore only a general summary based on the title, not a substantive report of the order’s contents.",
+          "summarySource": "title"
         },
         {
           "sr": 5,
@@ -26295,7 +26313,9 @@
           "cat": "Orders",
           "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 179 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        424 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "summary": "This is an adjudication order finding a violation of Section 179 of the Companies Act, 2013 in the matter of **M/s. SDU Projects Private Limited**. Based on the title alone, the document appears to concern a regulatory enforcement action against the company for non-compliance with the statutory duties or approvals governed by Section 179, which deals with powers of the board of directors and matters requiring board resolution. Because no body text is provided, the specific facts of the violation, the conduct at issue, the penalty amount, the adjudicating authority, and any deadline for payment or remedial action cannot be confirmed from the available content.  \n\nFor a compliance team, the key takeaway is that this is a **formal adjudication/order related to board-governance compliance** and therefore may indicate deficiencies in how the company approved, documented, or authorized certain board-level decisions. If your organization is involved with this entity, or if you are assessing analogous governance controls, you should review whether board resolutions, approval matrices, and statutory registers were properly maintained for actions falling under Section 179. Since the title does not disclose effective dates, amounts, or corrective instructions, this summary is necessarily general and should be supplemented with the full order before taking any compliance action.",
+          "summarySource": "title"
         }
       ],
       "ts": 1798312701786,
@@ -31278,7 +31298,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798313860886,
-          "sr": 20
+          "sr": 20,
+          "summary": "This document does not contain a regulatory filing, rule change, or compliance directive. It is instead a page title and embedded website/javascript code from a web article or page-rendering script, with no substantive legal, financial, or operational requirements stated in the content provided. There are no effective dates, deadlines, thresholds, rates, reporting obligations, licensing requirements, or affected entities described in the body text you supplied.\n\nFrom a compliance perspective, the only meaningful information visible is the title, “The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1,” which suggests the page is about XRP/Ripple market developments and possibly a banking event, but the actual article content is not included. Based on the provided text alone, there is nothing to assess for compliance action, and no obligations appear to be imposed on any company or business activity.\n\nIf you intended to summarize the underlying article or regulatory document, please provide the actual text content rather than the page script/markup so I can produce a proper compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
@@ -31796,7 +31818,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798313860886,
-          "sr": 50
+          "sr": 50,
+          "summary": "This document is not a regulatory or financial filing and contains no substantive policy, rule, or compliance requirement to summarize. It is essentially a Yahoo! Finance Canada page title plus embedded webpage scripting code, with the visible title indicating a news story about Toronto’s largest food bank receiving low holiday donations this year. There are no legal obligations, deadlines, thresholds, rates, reporting requirements, affected entities, or procedural changes described in the content provided.\n\nFrom a corporate compliance perspective, the only relevant takeaway is that the supplied text does not include an actionable regulatory update. If you intended to summarize the underlying news article rather than the page source, please provide the article text or a clean excerpt and I can produce a full compliance-focused summary.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
@@ -33757,7 +33781,9 @@
           ],
           "isNew": false,
           "firstSeen": 1798313860886,
-          "sr": 165
+          "sr": 165,
+          "summary": "The provided “document” is only a Yahoo Finance article title — “Your money in 2027: What to expect in mortgages, investing, banking, credit cards, and more” — with no substantive article text, regulatory text, or financial rule changes included. Because there is no actual content beyond the headline, there are no specific requirements, deadlines, thresholds, affected entities, or compliance obligations to summarize. From a compliance perspective, this cannot be treated as a source document for any policy or legal change; it appears to be a general consumer-oriented forecast article rather than a formal regulatory filing, rulemaking, or financial notice. If you can provide the full article text or the underlying regulatory/financial document, I can produce a complete compliance-focused summary with all operative details.",
+          "summarySource": "desc"
         },
         {
           "date": "22 Dec 2026",
