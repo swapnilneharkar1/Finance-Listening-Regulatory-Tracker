@@ -2,11 +2,13 @@ name: Treasury Peer Benchmarking
 
 # Collects NBFC annual reports, extracts borrowing / investment figures and rebuilds
 # data/treasury/benchmark.json for the portal's "Treasury Peer Benchmarking" dashboards.
+# Also collects the quarterly documents (results, investor presentations, debt KIDs) as text
+# into data/treasury/docs/, which the VM's ai-treasury-extract.js turns into quarterly.json.
 # Separate from the hourly "Scrape Regulatory Data" workflow; only reports not processed
 # before are downloaded, so weekly runs are quick once the history is in.
 on:
   schedule:
-    - cron: '0 * * * *'    # Mondays 01:30 UTC (07:00 IST)
+    - cron: '43 1 * * *'   # daily 07:13 IST (01:43 UTC)
   workflow_dispatch:
     inputs:
       force:
@@ -28,7 +30,7 @@ concurrency:
 jobs:
   treasury:
     runs-on: ubuntu-latest
-    timeout-minutes: 120   # first run downloads ~5 annual reports per NBFC; later runs only new ones
+    timeout-minutes: 150   # first run downloads ~5 annual reports per NBFC; later runs only new ones
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -57,7 +59,17 @@ jobs:
         env:
           TREASURY_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force || 'false' }}
           TREASURY_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.only || '' }}
+          # Treasury's corrections from the portal (same secret the email notifier uses)
+          PORTAL_AUTH_TOKEN: ${{ secrets.PORTAL_AUTH_TOKEN }}
+          PORTAL_AUTH_REPO: swapnilneharkar1/portal-auth
+          PORTAL_AUTH_PATH: portal_auth.json
         run: node treasury.js
+      - name: Collect quarterly results, investor presentations and debt KIDs
+        working-directory: scraper
+        env:
+          TREASURY_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.only || '' }}
+        # a failure here never blocks the annual benchmark above from being saved
+        run: node treasury-docs.js || echo "::warning::Quarterly document collection failed - see the log above"
       - name: Commit results
         run: |
           git config user.name "regulatory-tracker-bot"
