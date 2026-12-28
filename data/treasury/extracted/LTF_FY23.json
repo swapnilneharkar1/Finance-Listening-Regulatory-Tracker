@@ -1,0 +1,106 @@
+{
+ "ok": true,
+ "fy": "FY23",
+ "prevFy": "FY22",
+ "unit": "crore",
+ "pages": 563,
+ "standalonePages": [
+  365,
+  448
+ ],
+ "statement": {
+  "investments": {
+   "cy": 11391.51,
+   "py": 9202.12,
+   "note": "7",
+   "page": 365
+  },
+  "borrowings": {
+   "cy": 5,
+   "py": 5,
+   "note": "14",
+   "page": 365
+  },
+  "subordinated": {
+   "cy": 0,
+   "py": 99.82,
+   "note": "15",
+   "page": 365
+  },
+  "finance_cost": {
+   "cy": 6.05,
+   "py": 73.49,
+   "note": "27",
+   "page": 366
+  }
+ },
+ "borrowing": {
+  "FY23": [
+   {
+    "label": "Loan repayable on demand from a bank",
+    "category": "Other borrowings",
+    "value": 5,
+    "page": 392,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cumulative compulsorily redeemable preference shares (CRPS)",
+    "category": "Subordinated debt",
+    "value": 0,
+    "page": 392,
+    "section": "subordinated"
+   }
+  ],
+  "FY22": [
+   {
+    "label": "Loan repayable on demand from a bank",
+    "category": "Other borrowings",
+    "value": 5,
+    "page": 392,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cumulative compulsorily redeemable preference shares (CRPS)",
+    "category": "Subordinated debt",
+    "value": 99.82,
+    "page": 392,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY23": [
+   {
+    "label": "Axis Liquid Fund - Direct Growth",
+    "category": "Other investments",
+    "value": 0,
+    "page": 389
+   }
+  ]
+ },
+ "totals": {
+  "FY23": 5,
+  "FY22": 104.82
+ },
+ "finance_cost": {
+  "FY23": 6.05,
+  "FY22": 73.49
+ },
+ "log": [
+  "debt_securities: not on the balance sheet (treated as nil)",
+  "borrowings: 1 lines from note p.392, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 1 lines from note p.392, reconciles to balance sheet",
+  "investments: 1 lines from note p.389"
+ ],
+ "investment_total": {
+  "FY23": 11391.51,
+  "FY22": 9202.12
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_22159_L&TFH_2022_2023_04072023122603_07042023130001.zip",
+ "via": "NSE",
+ "reportFy": "FY23",
+ "extractor": 3,
+ "sha": "a9802c506b87ff04",
+ "extractedAt": "2026-12-28T11:35:16.307Z"
+}

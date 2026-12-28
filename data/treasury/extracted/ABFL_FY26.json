@@ -1,0 +1,192 @@
+{
+ "ok": true,
+ "fy": "FY26",
+ "prevFy": "FY25",
+ "unit": "crore",
+ "pages": 615,
+ "standalonePages": [
+  271,
+  454
+ ],
+ "statement": {
+  "investments": {
+   "cy": 16691.37,
+   "py": 12829.4,
+   "note": "8",
+   "page": 271
+  },
+  "debt_securities": {
+   "cy": 49211.63,
+   "py": 37065.73,
+   "note": "19",
+   "page": 271
+  },
+  "borrowings": {
+   "cy": 82141.75,
+   "py": 69860.79,
+   "note": "20",
+   "page": 271
+  },
+  "subordinated": {
+   "cy": 7061.33,
+   "py": 4209.16,
+   "note": "21",
+   "page": 271
+  },
+  "finance_cost": {
+   "cy": 9111.96,
+   "py": 7981.36,
+   "note": "34",
+   "page": 272
+  }
+ },
+ "borrowing": {
+  "FY26": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 49211.63,
+    "page": 271,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 82141.75,
+    "page": 271,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 7061.33,
+    "page": 271,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ],
+  "FY25": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 37065.73,
+    "page": 271,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 69860.79,
+    "page": 271,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 4209.16,
+    "page": 271,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ]
+ },
+ "investments": {
+  "FY26": [
+   {
+    "label": "Investment in Government Securities",
+    "category": "Government securities",
+    "value": 3092.79,
+    "page": 302
+   },
+   {
+    "label": "Investment in Equity Instruments*",
+    "category": "Equity",
+    "value": 6.85,
+    "page": 302
+   },
+   {
+    "label": "Investment in Alternate Funds",
+    "category": "Other investments",
+    "value": 0,
+    "page": 302
+   },
+   {
+    "label": "Investment in Debentures",
+    "category": "Bonds & NCDs",
+    "value": 4088.21,
+    "page": 302
+   },
+   {
+    "label": "Investment in Security Receipts",
+    "category": "Other investments",
+    "value": 507.31,
+    "page": 302
+   },
+   {
+    "label": "Investment in Pass through",
+    "category": "PTCs",
+    "value": 0,
+    "page": 302
+   },
+   {
+    "label": "Investment in Mutual Funds",
+    "category": "Mutual funds",
+    "value": 10.79,
+    "page": 302
+   },
+   {
+    "label": "Investment in Equity Shares of",
+    "category": "Equity",
+    "value": 7532.7,
+    "page": 302
+   },
+   {
+    "label": "Investment in Equity Shares of",
+    "category": "Equity",
+    "value": 1346.2,
+    "page": 302
+   },
+   {
+    "label": "Investment in Equity Shares of",
+    "category": "Equity",
+    "value": 29.75,
+    "page": 302
+   },
+   {
+    "label": "Investment in Preference Shares",
+    "category": "Equity",
+    "value": 123.72,
+    "page": 302
+   }
+  ]
+ },
+ "totals": {
+  "FY26": 138414.71,
+  "FY25": 111135.68
+ },
+ "finance_cost": {
+  "FY26": 9111.96,
+  "FY25": 7981.36
+ },
+ "log": [
+  "debt_securities: note p.310; breakdown sums to 182.74 vs balance sheet 49211.63 -> using balance-sheet total",
+  "borrowings: note p.338; breakdown sums to 0.00 vs balance sheet 82141.75 -> using balance-sheet total",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: note p.341; breakdown sums to 0.00 vs balance sheet 7061.33 -> using balance-sheet total",
+  "investments: 11 lines from note p.302"
+ ],
+ "investment_total": {
+  "FY26": 16691.37,
+  "FY25": 12829.4
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf",
+ "via": "NSE",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "sha": "5582e72e4a340c99",
+ "extractedAt": "2026-12-28T11:34:18.797Z"
+}

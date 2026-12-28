@@ -1,0 +1,184 @@
+{
+ "ok": true,
+ "fy": "FY22",
+ "prevFy": "FY21",
+ "unit": "crore (assumed)",
+ "pages": 418,
+ "standalonePages": [
+  204,
+  323
+ ],
+ "statement": {
+  "investments": {
+   "cy": 81971.1,
+   "py": 42892.2,
+   "note": "7",
+   "page": 204
+  },
+  "debt_securities": {
+   "cy": 66030.15,
+   "py": 82593.08,
+   "note": "19",
+   "page": 204
+  },
+  "borrowings": {
+   "cy": 557669.31,
+   "py": 635488.12,
+   "note": "20",
+   "page": 204
+  },
+  "subordinated": {
+   "cy": 48881.87,
+   "py": 73397.53,
+   "note": "21",
+   "page": 204
+  },
+  "finance_cost": {
+   "cy": 50928.64,
+   "py": 87459.56,
+   "note": "34",
+   "page": 205
+  }
+ },
+ "borrowing": {
+  "FY22": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 66030.15,
+    "page": 204,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "a) term loans - Secured from banks",
+    "category": "Bank term loans",
+    "value": 259550.64,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "from other parties",
+    "category": "Other borrowings",
+    "value": 19831.49,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "capital demand loans) - Secured from banks",
+    "category": "Cash credit & WCDL",
+    "value": 218454.54,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "Other loans liability against securitisation - Secured",
+    "category": "Securitisation",
+    "value": 59832.64,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 48881.87,
+    "page": 204,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ],
+  "FY21": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 82593.08,
+    "page": 204,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "a) term loans - Secured from banks",
+    "category": "Bank term loans",
+    "value": 166091.76,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "from other parties",
+    "category": "Other borrowings",
+    "value": 2863.32,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "capital demand loans) - Secured from banks",
+    "category": "Cash credit & WCDL",
+    "value": 274150.94,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "Other loans liability against securitisation - Secured",
+    "category": "Securitisation",
+    "value": 192382.1,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 73397.53,
+    "page": 204,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ]
+ },
+ "investments": {
+  "FY22": [
+   {
+    "label": "Subsidiary",
+    "category": "Subsidiaries, associates & JVs",
+    "value": 81970.94,
+    "page": 225
+   },
+   {
+    "label": "Joint ventures **",
+    "category": "Subsidiaries, associates & JVs",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "Others",
+    "category": "Other investments",
+    "value": 0.16,
+    "page": 225
+   }
+  ]
+ },
+ "totals": {
+  "FY22": 672581.3300000001,
+  "FY21": 791478.7300000001
+ },
+ "finance_cost": {
+  "FY22": 50928.64,
+  "FY21": 87459.56
+ },
+ "log": [
+  "debt_securities: note p.235; breakdown sums to 132060.30 vs balance sheet 66030.15 -> using balance-sheet total",
+  "borrowings: 4 lines from note p.236, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: note p.237; breakdown sums to 97763.74 vs balance sheet 48881.87 -> using balance-sheet total",
+  "investments: 3 lines from note p.225"
+ ],
+ "investment_total": {
+  "FY22": 81971.1,
+  "FY21": 42892.2
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_20258_POONAWALLA_2021_2022_06072022184423_07062022190009.zip",
+ "via": "NSE",
+ "reportFy": "FY22",
+ "extractor": 3,
+ "sha": "5f87ea170613563b",
+ "extractedAt": "2026-12-28T11:35:55.743Z"
+}

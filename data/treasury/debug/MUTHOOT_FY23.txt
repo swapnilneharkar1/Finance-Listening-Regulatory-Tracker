@@ -1,0 +1,423 @@
+https://nsearchives.nseindia.in/annual_reports/AR_23731_MUTHOOTFIN_2022_2023_07092023132020_09072023140003.zip
+Reason: breakdown problems: debt_securities: note p.213; breakdown sums to 0.00 vs balance sheet 137383.63 -> using balance-sheet total | borrowings: note p.219; breakdown sums to 0.00 vs balance sheet 358992.41 -> using balance-sheet total | subordinated: note p.222; breakdown sums to 0.00 vs balance sheet 967.03 -> using balance-sheet total
+Pages: 430
+Repeated header/footer lines (ignored): particulars | standalone | financial | statements | in millions except for share data and unless otherwise stated | march 31 2023 march 31 2022 | notes | forming part of financial statements
+
+===== page 176 =====
+Balance Sheet
+as at March 31, 2023
+(` in millions, except for share data and unless otherwise stated)
+As at   As at
+Particulars   Notes
+March 31, 2023   March 31, 2022
+I.   ASSETS
+1   Financial assets
+a) Cash and cash equivalents   5   64,288.01   91,785.15
+b) Bank Balance other than (a) above   5   323.95   643.98
+c) Derivative financial instruments   6   -   605.01
+d) Receivables   7
+(I) Trade receivables   16.06   21.44
+(II) Other receivables   -   -
+e) Loans   8   642,648.80   593,842.34
+f) Investments   9   13,168.59   13,204.83
+g) Other financial assets   10   1,336.19   1,224.98
+2   Non-financial Assets
+a) Deferred tax assets (Net)   32   401.54   485.45
+b) Property, Plant and Equipment   11   2,682.10   2,636.92
+c) Capital work-in-progress   11   674.27   456.48
+d) Other intangible assets   12   35.59   37.36
+e) Other non-financial assets   13   623.04   602.94
+Total Assets   726,198.14   705,546.88
+II.   LIABILITIES AND EQUITY
+LIABILITIES
+1   Financial Liabilities
+a) Derivative financial instruments   6   1,892.41   4,797.97
+b) Payables   14
+(I) Trade payables
+(i) total outstanding dues of micro enterprises and small enterprises   -   -
+(ii) total outstanding dues of creditors other than micro enterprises and   1,257.70   1,143.66
+small enterprises
+(II) Other payables
+(i) total outstanding dues of micro enterprises and small enterprises   -   -
+(ii) total outstanding dues of creditors other than micro enterprises and   701.68   367.92
+small enterprises
+c) Debt securities   15   137,383.63   124,978.88
+d) Borrowings (other than debt securities)   16   358,992.41   371,709.88
+e) Subordinated liabilities   17   967.03   1,423.74
+f) Other financial liabilities   18   9,564.12   11,782.01
+2   Non-financial Liabilities
+a) Current tax liabilities (net)   789.38   1,353.28
+b) Provisions   19   3,515.56   3,598.35
+c) Other non-financial liabilities   20   514.94   945.47
+EQUITY
+a) Equity share capital   21   4,014.48   4,013.45
+b) Other equity   22   206,604.80   179,432.27
+Total Liabilities and Equity   726,198.14   705,546.88
+Notes on accounts form part of standalone financial statements
+As per our report of even date attached
+For Elias George & Co.   For Babu A. Kallivayalil & Co.   For and on behalf of the Board of Directors
+(FRN : 000801S)   (FRN : 005374S)
+sd/-   sd/-   sd/-   sd/-
+Ranjit Mathews P   Babu Abraham Kallivayalil   George Jacob Muthoot   George Alexander Muthoot
+Partner   Partner   Chairman & Whole-time Director   Managing Director
+Chartered Accountants   Chartered Accountants   DIN: 00018235   DIN: 00016787
+Membership No. 205377   Membership No. 026973
+sd/-   sd/-
+Oommen K. Mammen   Rajesh A
+Chief Financial Officer   Company Secretary
+Place: Kochi   Place: Kochi
+Date: May 19, 2023   Date: May 19, 2023
+172 Muthoot Finance Limited
+
+===== page 177 =====
+Standalone
+Financial
+Statements
+Statement of Profit and Loss
+for the year ended March 31, 2023
+(` in millions, except for share data and unless otherwise stated)
+Year ended   Year ended
+Particulars   Notes
+March 31, 2023   March 31, 2022
+Revenue from operations
+(i) Interest income   23   103,686.11   109,560.28
+(ii) Dividend income   23.77   7.88
+(iii) Net gain on fair value changes   24   672.70   473.93
+(iv) Sale of services   25   90.70   139.69
+(v) Service charges   675.21   641.46
+(I) Total Revenue from operations   105,148.49   110,823.24
+(II) Other Income   26   288.99   160.69
+(III)Total Income (I + II)   105,437.48   110,983.93
+Expenses
+(i) Finance costs   27   36,991.40   38,357.62
+(ii) Impairment on financial instruments   28   605.27   1,270.47
+(iii) Employee benefits expenses   29   11,994.41   10,302.16
+(iv) Depreciation, amortization and impairment   30   583.14   539.14
+(v) Other expenses   31   8,599.00   7,421.00
+(IV)Total Expenses (IV)   58,773.22   57,890.39
+(V) Profit before tax (III- IV)   46,664.26   53,093.54
+(VI)Tax Expense:   32
+(1) Current tax   12,069.87   13,586.13
+(2) Deferred tax   (58.47)   (35.63)
+(3) Taxes relating to prior years   (82.45)   -
+(VII)Profit for the year (V- VI)   34,735.31   39,543.04
+(VIII)Other Comprehensive Income
+A)   (i) Items that will not be reclassified to profit or loss
+- Remeasurement of defined benefit plans   48.95   23.86
+- Fair value changes on equity instruments through other comprehensive   (84.82)   61.51
+income
+- Changes in value of forward element of forward contract   405.35   (670.21)
+(ii) Income tax relating to items that will not be reclassified to profit or loss   (92.99)   147.19
+Subtotal (A)   276.49   (437.65)
+B)   (i) Items that will be reclassified to profit or loss
+- Effective portion of gain/(loss) on hedging instruments in cash flow   245.23   (40.34)
+hedges
+(ii) Income tax relating to items that will be reclassified to profit or loss   (61.72)   10.15
+Subtotal (B)   183.51   (30.19)
+Other Comprehensive Income (A + B) (VIII)   460.00   (467.84)
+(IX)Total comprehensive income for the year (VII+VIII)   35,195.31   39,075.20
+(X) Earnings per equity share   33
+(Face value of ₹10/- each)
+Basic (₹)   86.54   98.55
+Diluted (₹)   86.52   98.50
+Notes on accounts form part of standalone financial statements
+As per our report of even date attached
+For Elias George & Co.   For Babu A. Kallivayalil & Co.   For and on behalf of the Board of Directors
+(FRN : 000801S)   (FRN : 005374S)
+sd/-   sd/-   sd/-   sd/-
+Ranjit Mathews P   Babu Abraham Kallivayalil   George Jacob Muthoot   George Alexander Muthoot
+Partner   Partner   Chairman & Whole-time Director   Managing Director
+Chartered Accountants   Chartered Accountants   DIN: 00018235   DIN: 00016787
+Membership No. 205377   Membership No. 026973
+sd/-   sd/-
+Oommen K. Mammen   Rajesh A
+Chief Financial Officer   Company Secretary
+Place: Kochi   Place: Kochi
+Date: May 19, 2023   Date: May 19, 2023
+Annual Report 2022-23 173
+
+===== page 178 =====
+- -   -   -
+5.98
+Total
+(1.98)
+157.35
+(625.17)
+(8,023.92)39,543.04   (8,026.91)34,735.31
+- - - - - -   - - - -
+plans)43.55 148,376.97   23.86   (6.01)61.40 179,432.27
+Income
+of Other
+Other Items
+Comprehensive
+(Remeasurementof defined benefit
+- - - - - -   - - - -
+Cost of   168.68
+HedgingReserve   (670.21)
+Other Comprehensive Income(156.74)   (658.28)
+- - - - - -   - - - -
+10.15
+Hedges   (40.34)
+Effective
+in millions, except for share data and unless otherwise stated) portion ofCash Flow(173.95)   (204.14)
+I
+(
+1.49 1.03   - - - - - -   - - - -
+Amount
+4,011.964,013.454,014.48   61.52
+Equity
+Income473.04   (15.48)519.08
+instruments
+through Other
+Comprehensive
+-   - -   -   -
+9.16
+Number149,410102,965
+RetainedEarnings
+39,543.04   34,735.31
+61,749.05(8,023.92)(7,908.62)   85,359.55(8,026.91)(6,947.06)
+401,195,856
+401,345,266401,448,231
+- - - -   -   -   - - -
+Share   (1.98)   61.74   (9.16)
+Option
+Reserves and Surplus 105.00   (41.28)
+Outstanding
+- - - - - -   -   -   - - - -
+GeneralReserve
+2,676.33   2,676.33
+- - - - - -   -   -   - - - -
+Reserve22.1(c))
+Debenture(Refer Note35,123.97   35,123.97
+Redemption
+- - - - -   -   -   - - - -
+47.26
+Premium
+Securities
+15,016.44   15,063.70
+- -   - - -   -   -   -   - -
+Reserve
+Statutory   7,908.62   6,947.06
+33,520.29   41,428.90
+Equity Share CapitalEquity shares of ₹10/- each issued, subscribed and fully paidOther Equity
+Statement of changes in Equityfor the year ended March 31, 2023a.   ParticularsAs at April 01, 2021Shares issued in exercise of Employee Stock Options during the yearAs at March 31, 2022Shares issued in exercise of Employee Stock Options during the yearAs at March 31, 2023b.   Particulars Balance as at April 01, 2021Interim Dividend for 2020-21Tax on dividendTransfer to/from retained earningsProfit for the year after income taxShare based payment expensesShare option exercised duringthe yearOther Comprehensive Income(OCI) for theyear before income taxIncome Tax on OCIBalance as at March 31, 2022Interim Dividend for 2021-22Transfer to/ from retained earningsProfit for the year after income taxTransfer from ESOP reserves
+174 Muthoot Finance Limited
+===== note page 213 =====
+Standalone
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+14.2 Other Payables Ageing Schedule
+As at March 31,2023
+Particulars   Outstanding for following periods from due date of payment
+Less than 1 year   1-2 years   2-3 years More than 3 years   Total
+(i) MSME   -   -   -   -   -
+(ii) Others   693.45   5.68   2.55   -   701.68
+(iii)Disputed dues – MSME   -   -   -   -   -
+(iv) Disputed dues – Others   -   -   -   -   -
+As at March 31,2022
+Particulars   Outstanding for following periods from due date of payment
+Less than 1 year   1-2 years   2-3 years More than 3 years   Total
+(i) MSME   -   -   -   -   -
+(ii) Others   364.89   3.03   -   -   367.92
+(iii)Disputed dues – MSME   -   -   -   -   -
+(iv) Disputed dues – Others   -   -   -   -   -
+Note 15: Debt Securities
+As at March 31, 2023   As at March 31, 2022
+At fair   At fair
+Designated   Designated
+At   value   At   value
+Particulars   at fair value   at fair value
+amortised through   Total   amortised through   Total
+through   through
+cost profit or   cost profit or
+profit or loss   profit or loss
+loss   loss
+Secured Non-Convertible   844.50   -   -   844.50   2,194.56   -   -   2,194.56
+Debentures*
+(Secured by mortgage of
+immovable property and pari
+passu floating charge on current
+assets, book debts, loans &
+advances and receivables
+including gold loan receivables)
+(Refer note 15.1)
+Secured Non-Convertible   120,763.13   -   - 120,763.13 113,912.67   -   - 113,912.67
+Debentures -Listed**
+(Secured by mortgage of
+immovable property and pari
+passu floating charge on current
+assets, book debts, loans &
+advances and receivables
+including gold loan receivables/
+Secured by pari passu floating
+charge on current assets, book
+debts, loans & advances and
+receivables including gold loan
+receivables)
+(Refer note 15.2 & 15.3)
+Annual Report 2022-23 209
+===== note page 219 =====
+Standalone
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+Note 16: Borrowings (other than debt securities)
+As at March 31, 2023
+At fair value Designated at fair
+Particulars
+At amortised cost   through profit   value through   Total
+or loss   profit or loss
+(a) Term loan
+(i) from banks*
+Term loan (Secured by pari passu floating charge on   159,381.46   -   -   159,381.46
+current assets, book debts, Loans & advances and
+receivables including gold loan receivables)
+(Terms of Repayment: ₹857.14 millions in 2 half
+yearly installments and ₹70,763.33 millions in
+1-2-3-4 quarterly installments during FY 2023-
+24, ₹857.14 millions in 2 half yearly installments,
+₹52,849.53 millions in 1-2-3-4 quarterly installments
+and ₹2,000.00 millions in bullet payment during FY
+2024-25, ₹21,742.57 millions in 1-2-3-4 quarterly
+installments during FY 2025-26, ₹7,169.96 millions
+in 1-3-4 quarterly installments during FY 2026-27,
+₹3,216.01 millions in 1-3-4 quarterly installments
+during FY 2027-28. Rate of Interest: 7.50-9.55 % p.a.)
+Term Loan (Secured by specific charge on vehicles)   -   -   -   -
+(ii) from financial institutions*
+Term loan (Secured by pari passu floating charge on   1,749.57   -   -   1,749.57
+current assets, book debts, Loans & advances and
+receivables including gold loan receivables)
+(Terms of Repayment: ₹218.75 millions in 1 quarterly
+installment during FY 2023-24, ₹875 millions in 4
+quarterly installments during FY 2024-25, ₹656.25
+millions in 3 quarterly installments during FY 2025-
+26. Rate of Interest: 8.25% p.a.)
+Term Loan (Secured by specific charge on vehicles)   5.37   -   -   5.37
+(Terms of Repayment: ₹3.90 millions during FY 2023-
+24 in 6-8-12 monthly installments, ₹1.48 millions
+during FY 2024-25 in 7 monthly installments Rate of
+Interest: 8.90-9.90% p.a.).
+(b) Loans from related party
+Loan from Directors and Relatives (Unsecured)   6,150.14   -   -   6,150.14
+(Terms of Repayment: Repayable on demand- Rate of
+Interest: 8% p.a,)
+(c) Loans repayable on demand
+(i) from banks*
+Overdraft against Deposit with Banks (Secured by a   -   -   -   -
+lien on Fixed Deposit with Banks)
+Cash Credit/Short Term Loan (Secured by pari passu   132,999.92   -   -   132,999.92
+floating charge on current assets, book debts, Loans
+& advances and receivables including gold loan
+receivables)
+(ii) from financial institutions*
+Short term loan (Secured by pari passu floating   1,999.51   -   -   1,999.51
+charge on current assets, book debts, Loans &
+advances and receivables including gold loan
+receivables)
+Annual Report 2022-23 215
+===== note page 222 =====
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+Note 17: Subordinated Liabilities
+As at March 31, 2023   As at March 31, 2022
+Designated   Designated
+At fair   At fair
+at fair   at fair
+At   value   At   value
+Particulars   value   value
+amortised   through   Total amortised   through   Total
+through   through
+cost   profit or   cost   profit or
+profit or   profit or
+loss   loss
+loss   loss
+Subordinated Debt* (Refer note 17.1)   -   -   -   -   -   -   -   -
+Subordinated Debt- Listed**   967.03   -   -   967.03   1,423.74   -   - 1,423.74
+(Refer note 17.2 & 17.3)
+Total (A)   967.03   -   - 967.03 1,423.74   -   - 1,423.74
+Subordinated Liabilities in India   967.03   -   -   967.03   1,423.74   -   - 1,423.74
+Subordinated Liabilities outside India   -   -   -   -   -   -   -   -
+Total (B)   967.03   -   - 967.03 1,423.74   -   - 1,423.74
+*Excludes unpaid (unclaimed) matured debentures of ₹11.98 millions (March 31, 2022: ₹18.62 millions) shown as a part of Other financial liabilities
+in Note 18.
+**Includes EIR impact of transaction cost; excludes unpaid (unclaimed) matured listed debentures of ₹4.96 millions (March 31, 2022: ₹7.07 millions)
+shown as a part of Other financial liabilities in Note 18.
+The amortised cost of Subordinated Liabilities in Note 17 above does not include interest accrued but not due aggregating to
+₹788.91 millions (March 31,2022: ₹960.06 millions) disclosed separately under Other financial liabilities in Note 18.
+17.1 Subordinated Debt
+Subordinated Debt is subordinated to the claims of other creditors and qualifies as Tier II capital under the Non-Banking
+Financial Company - Systemically Important Non-Deposit taking Company and Deposit taking Company (Reserve Bank)
+Directions,2016. The principal amount of outstanding privately placed subordinated debt stood at ₹11.98 millions (March
+31,2022: ₹18.62 millions)
+Amount   Amount   Redemption
+Series   Date of allotment   As at   As at   Period from the   Interest Rate %
+March 31, 2023   March 31, 2022 date of allotment
+XII   01.04.2013 - 07.07.2013   2.82   3.77   66 months   12.67
+XI   01.10.2012 - 31.03.2013   4.14   5.47   66 months   12.67-13.39
+X   01.04.2012 - 30.09.2012   1.58   2.67   66 months   12.67-13.39
+IX   01.11.2011 - 31.03.2012   0.92   1.69   66 months   12.67-13.39
+VIII   01.07.2011 - 31.10.2011   1.00   1.22   66 months   12.67
+VII   01.04.2011 - 30.06.2011   0.48   0.66   66 months   12.67
+VII   08.02.2011 - 31.03.2011   0.08   0.08   66 months   12.67
+VII   01.01.2011 - 07.02.2011   0.43   0.48   72 months   11.61
+VI   01.07.2010 - 31.12.2010   0.37   0.48   72 months   11.61
+V   01.01.2010 - 30.06.2010   0.16   0.76   72 months   11.61
+IV   17.08.2009 - 31.12.2009   -   0.89   72 months   11.61
+IV   01.07.2009 - 16.08.2009   -   0.05   72 months   12.50
+IV   01.07.2009 - 16.08.2009   -   0.40   69 months   12.12
+Sub Total   11.98   18.62
+Less: Unpaid (Unclaimed) matured   11.98   18.62
+debentures shown as a part of Other
+financial liabilities
+Total   -   -
+218 Muthoot Finance Limited
+===== note page 202 =====
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+8.3 Reconciliation of ECL balance is given below:
+2022-23   2021-22
+Particulars   Stage 1   Stage 2   Stage 1   Stage 2
+Stage 3   Total   Stage 3   Total
+Collective Collective   Collective Collective
+ECL allowance - opening balance   5,169.69   209.80 1,839.42 7,218.91 5,591.56   60.42   605.51 6,257.49
+New assets originated or purchased   5,859.16   -   - 5,859.16 6,037.17   -   - 6,037.17
+Assets derecognised or repaid   (5,751.47) (183.72) (1,605.91) (7,541.10) (6,155.80)   (52.35) (459.78) (6,667.93)
+(excluding write offs)
+Transfers to Stage 1   7.61   (5.56)   (2.05)   -   2.29   (1.12)   (1.17)   -
+Transfers to Stage 2   (77.31)   78.34   (1.04)   (0.01) (218.67)   218.70   (0.03)   -
+Transfers to Stage 3   (194.91)   (8.71)   203.62   - (170.15)   (4.39)   174.54   -
+Impact on year end ECL of exposures   80.16   9.82 2,199.84 2,289.82   83.29   (11.46) 1,809.78 1,881.61
+transferred between stages during the
+year
+Amounts written off   -   - (169.16) (169.16)   -   - (289.43) (289.43)
+ECL allowance - closing balance   5,092.93   99.97 2,464.72 7,657.62 5,169.69   209.80 1,839.42 7,218.91
+Note 9: Investments
+As at March 31, 2023
+At Fair value
+Particulars   Amortised
+Through Other   Designated at fair
+Through   At cost   Total
+Cost Comprehensive   value through Sub-total
+profit or loss
+Income   profit or loss
+i) Government securities   1,874.62   -   -   -   -   -   1,874.62
+ii) Equity instruments
+Subsidiaries   -   -   -   -   - 9,272.32   9,272.32
+Others   -   1,875.66   0.03   - 1,875.69   -   1,875.69
+iii) Preference shares
+Subsidiaries   -   -   -   -   -   145.96   145.96
+Total Gross (A)   1,874.62   1,875.66   0.03   - 1,875.69 9,418.28 13,168.59
+i) Investments outside India   -   452.03   -   -   452.03   700.10   1,152.13
+ii) Investments in India   1,874.62   1,423.63   0.03   - 1,423.66 8,718.18 12,016.46
+Total Gross (B)   1,874.62   1,875.66   0.03   - 1,875.69 9,418.28 13,168.59
+Less: Allowance for impairment loss ( C)   -   -   -   -   -   -   -
+Total - Net D = (A) - (C )   1,874.62   1,875.66   0.03   - 1,875.69 9,418.28 13,168.59
+198 Muthoot Finance Limited

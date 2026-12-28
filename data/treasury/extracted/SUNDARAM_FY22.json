@@ -1,0 +1,169 @@
+{
+ "ok": true,
+ "fy": "FY22",
+ "prevFy": "FY21",
+ "unit": "crore",
+ "pages": 247,
+ "standalonePages": [
+  82,
+  175
+ ],
+ "statement": {
+  "investments": {
+   "cy": 5318.67,
+   "py": 4052.4,
+   "note": "9",
+   "page": 82
+  },
+  "debt_securities": {
+   "cy": 13751.2,
+   "py": 14692.94,
+   "note": "18",
+   "page": 82
+  },
+  "borrowings": {
+   "cy": 7363.11,
+   "py": 6860.05,
+   "note": "19",
+   "page": 82
+  },
+  "deposits": {
+   "cy": 4219.73,
+   "py": 4154.55,
+   "note": "20",
+   "page": 82
+  },
+  "subordinated": {
+   "cy": 2501.24,
+   "py": 2505.87,
+   "note": "21",
+   "page": 82
+  },
+  "finance_cost": {
+   "cy": 1700.11,
+   "py": 2030.73,
+   "note": "30",
+   "page": 83
+  }
+ },
+ "borrowing": {
+  "FY22": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 12774.63,
+    "page": 111,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 976.57,
+    "page": 111,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 6149.41,
+    "page": 111,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 1198.28,
+    "page": 111,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 4219.73,
+    "page": 112,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 2501.24,
+    "page": 82,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ],
+  "FY21": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 12710.77,
+    "page": 111,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 1982.18,
+    "page": 111,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 6101.18,
+    "page": 111,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 758.87,
+    "page": 111,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 4154.55,
+    "page": 112,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 2505.87,
+    "page": 82,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ]
+ },
+ "investments": {
+  "FY22": []
+ },
+ "totals": {
+  "FY22": 27819.86,
+  "FY21": 28213.42
+ },
+ "finance_cost": {
+  "FY22": 1700.11,
+  "FY21": 2030.73
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.111, reconciles to balance sheet",
+  "borrowings: 2 lines from note p.111, reconciles to balance sheet",
+  "deposits: 1 lines from note p.112, reconciles to balance sheet",
+  "subordinated: note p.112; breakdown not readable -> using balance-sheet total",
+  "investments: note p.101; breakdown not readable (sum 3349.21 vs balance sheet 5318.67) -> book size only"
+ ],
+ "investment_total": {
+  "FY22": 5318.67,
+  "FY21": 4052.4
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
+ "via": "NSE",
+ "reportFy": "FY22",
+ "extractor": 3,
+ "sha": "57b2bb1b03f9ecf1",
+ "extractedAt": "2026-12-28T11:36:14.744Z"
+}

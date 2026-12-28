@@ -1,0 +1,266 @@
+{
+ "ok": true,
+ "fy": "FY24",
+ "prevFy": "FY23",
+ "unit": "crore",
+ "pages": 504,
+ "standalonePages": [
+  278,
+  396
+ ],
+ "statement": {
+  "investments": {
+   "cy": 5156.58,
+   "py": 3779.69,
+   "note": "9",
+   "page": 278
+  },
+  "debt_securities": {
+   "cy": 4340.46,
+   "py": 5194.09,
+   "note": "20",
+   "page": 278
+  },
+  "borrowings": {
+   "cy": 13966.67,
+   "py": 10526.89,
+   "note": "21",
+   "page": 278
+  },
+  "subordinated": {
+   "cy": 1703.77,
+   "py": 1659.51,
+   "note": "22",
+   "page": 278
+  },
+  "finance_cost": {
+   "cy": 1717.21,
+   "py": 1455.96,
+   "note": "30",
+   "page": 279
+  }
+ },
+ "borrowing": {
+  "FY24": [
+   {
+    "label": "Non Convertible Debentures - Secured*",
+    "category": "Secured NCDs",
+    "value": 3374.05,
+    "page": 311,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers - Unsecured",
+    "category": "Commercial paper",
+    "value": 850,
+    "page": 311,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Secured NCDs",
+    "value": 154.82,
+    "page": 311,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From banks and financial institution (refer note note (b) to (g))",
+    "category": "FI & NHB loans",
+    "value": 10520.48,
+    "page": 314,
+    "section": "borrowings"
+   },
+   {
+    "label": "From others (refer note (g))",
+    "category": "Other borrowings",
+    "value": 1250.94,
+    "page": 314,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cash credit/ overdraft",
+    "category": "Cash credit & WCDL",
+    "value": 2083.04,
+    "page": 314,
+    "section": "borrowings"
+   },
+   {
+    "label": "Securitization liability",
+    "category": "Securitisation",
+    "value": 135.45,
+    "page": 314,
+    "section": "borrowings"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Other borrowings",
+    "value": 61.3,
+    "page": 314,
+    "section": "borrowings"
+   },
+   {
+    "label": "Non Convertible Debentures - Unsecured*",
+    "category": "Subordinated debt",
+    "value": 1608.78,
+    "page": 316,
+    "section": "subordinated"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Subordinated debt",
+    "value": 109.51,
+    "page": 316,
+    "section": "subordinated"
+   }
+  ],
+  "FY23": [
+   {
+    "label": "Non Convertible Debentures - Secured*",
+    "category": "Secured NCDs",
+    "value": 5033.29,
+    "page": 311,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers - Unsecured",
+    "category": "Commercial paper",
+    "value": 0,
+    "page": 311,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Secured NCDs",
+    "value": 171.62,
+    "page": 311,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From banks and financial institution (refer note note (b) to (g))",
+    "category": "FI & NHB loans",
+    "value": 8148.15,
+    "page": 314,
+    "section": "borrowings"
+   },
+   {
+    "label": "From others (refer note (g))",
+    "category": "Other borrowings",
+    "value": 1232.55,
+    "page": 314,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cash credit/ overdraft",
+    "category": "Cash credit & WCDL",
+    "value": 620.75,
+    "page": 314,
+    "section": "borrowings"
+   },
+   {
+    "label": "Securitization liability",
+    "category": "Securitisation",
+    "value": 564.26,
+    "page": 314,
+    "section": "borrowings"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Other borrowings",
+    "value": 13.45,
+    "page": 314,
+    "section": "borrowings"
+   },
+   {
+    "label": "Non Convertible Debentures - Unsecured*",
+    "category": "Subordinated debt",
+    "value": 1586.17,
+    "page": 316,
+    "section": "subordinated"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Subordinated debt",
+    "value": 91.54,
+    "page": 316,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY24": [
+   {
+    "label": "Mutual funds",
+    "category": "Mutual funds",
+    "value": 0,
+    "page": 302
+   },
+   {
+    "label": "Alternate investment funds",
+    "category": "Other investments",
+    "value": 20.77,
+    "page": 302
+   },
+   {
+    "label": "Security receipts",
+    "category": "Other investments",
+    "value": 2911.03,
+    "page": 302
+   },
+   {
+    "label": "Government securities",
+    "category": "Government securities",
+    "value": 5.05,
+    "page": 302
+   },
+   {
+    "label": "Bonds",
+    "category": "Bonds & NCDs",
+    "value": 54.72,
+    "page": 302
+   },
+   {
+    "label": "Preference shares",
+    "category": "Equity",
+    "value": 40.16,
+    "page": 302
+   },
+   {
+    "label": "Equity instruments in subsidiaries",
+    "category": "Subsidiaries, associates & JVs",
+    "value": 2107.81,
+    "page": 302
+   },
+   {
+    "label": "in others",
+    "category": "Other investments",
+    "value": 24.13,
+    "page": 302
+   }
+  ]
+ },
+ "totals": {
+  "FY24": 20148.369999999995,
+  "FY23": 17461.78
+ },
+ "finance_cost": {
+  "FY24": 1717.21,
+  "FY23": 1455.96
+ },
+ "log": [
+  "debt_securities: 3 lines from note p.311, reconciles to balance sheet",
+  "borrowings: 5 lines from note p.314, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 2 lines from note p.316, reconciles to balance sheet",
+  "investments: 8 lines from note p.302"
+ ],
+ "investment_total": {
+  "FY24": 5156.58,
+  "FY23": 3779.69
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26331_IIFL_2023_2024_18102024122016.pdf",
+ "via": "NSE",
+ "reportFy": "FY24",
+ "extractor": 3,
+ "sha": "9425c04ecc3ff4cb",
+ "extractedAt": "2026-12-28T11:36:42.448Z"
+}

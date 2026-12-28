@@ -1,0 +1,181 @@
+{
+ "ok": true,
+ "fy": "FY24",
+ "prevFy": "FY23",
+ "unit": "crore",
+ "pages": 331,
+ "standalonePages": [
+  136,
+  247
+ ],
+ "statement": {
+  "investments": {
+   "cy": 6382.92,
+   "py": 5062.82,
+   "note": "10",
+   "page": 136
+  },
+  "debt_securities": {
+   "cy": 13334.13,
+   "py": 13721.13,
+   "note": "19",
+   "page": 136
+  },
+  "borrowings": {
+   "cy": 19349.98,
+   "py": 11986.91,
+   "note": "20",
+   "page": 136
+  },
+  "deposits": {
+   "cy": 5745.23,
+   "py": 4806.04,
+   "note": "21",
+   "page": 136
+  },
+  "subordinated": {
+   "cy": 2447.55,
+   "py": 2240.86,
+   "note": "22",
+   "page": 136
+  },
+  "finance_cost": {
+   "cy": 2575.79,
+   "py": 1780.26,
+   "note": "31",
+   "page": 137
+  }
+ },
+ "borrowing": {
+  "FY24": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 11403.71,
+    "page": 170,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 1930.42,
+    "page": 170,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 17303.54,
+    "page": 171,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 2043.6,
+    "page": 171,
+    "section": "borrowings"
+   },
+   {
+    "label": "Others",
+    "category": "Other borrowings",
+    "value": 2.84,
+    "page": 171,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 5745.23,
+    "page": 171,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated Non Convertible Debentures",
+    "category": "Subordinated debt",
+    "value": 2447.55,
+    "page": 171,
+    "section": "subordinated"
+   }
+  ],
+  "FY23": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 11291.62,
+    "page": 170,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 2429.51,
+    "page": 170,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 9903.29,
+    "page": 171,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 2083.62,
+    "page": 171,
+    "section": "borrowings"
+   },
+   {
+    "label": "Others",
+    "category": "Other borrowings",
+    "value": 0,
+    "page": 171,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 4806.04,
+    "page": 171,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated Non Convertible Debentures",
+    "category": "Subordinated debt",
+    "value": 2240.86,
+    "page": 171,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY24": []
+ },
+ "totals": {
+  "FY24": 40876.89,
+  "FY23": 32754.940000000002
+ },
+ "finance_cost": {
+  "FY24": 2575.79,
+  "FY23": 1780.26
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.170, reconciles to balance sheet",
+  "borrowings: 3 lines from note p.171, reconciles to balance sheet",
+  "deposits: 1 lines from note p.171, reconciles to balance sheet",
+  "subordinated: 1 lines from note p.171, reconciles to balance sheet",
+  "investments: note p.157; breakdown not readable (sum 3647.04 vs balance sheet 6382.92) -> book size only"
+ ],
+ "investment_total": {
+  "FY24": 6382.92,
+  "FY23": 5062.82
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24614_SUNDARMFIN_2023_2024_22072024173436.pdf",
+ "via": "NSE",
+ "reportFy": "FY24",
+ "extractor": 3,
+ "sha": "faeae62b3e654f9a",
+ "extractedAt": "2026-12-28T11:36:08.735Z"
+}

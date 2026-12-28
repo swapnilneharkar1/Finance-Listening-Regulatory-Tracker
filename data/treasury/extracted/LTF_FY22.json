@@ -1,0 +1,170 @@
+{
+ "ok": true,
+ "fy": "FY22",
+ "prevFy": "FY21",
+ "unit": "crore",
+ "pages": 302,
+ "standalonePages": [
+  115,
+  192
+ ],
+ "statement": {
+  "investments": {
+   "cy": 9202.12,
+   "py": 10069.68,
+   "note": "7",
+   "page": 115
+  },
+  "debt_securities": {
+   "cy": 0,
+   "py": 652.98,
+   "note": "14",
+   "page": 115
+  },
+  "borrowings": {
+   "cy": 5,
+   "py": 0,
+   "note": "15",
+   "page": 115
+  },
+  "subordinated": {
+   "cy": 99.82,
+   "py": 1120.24,
+   "note": "16",
+   "page": 115
+  },
+  "finance_cost": {
+   "cy": 73.49,
+   "py": 192.96,
+   "note": "27",
+   "page": 116
+  }
+ },
+ "borrowing": {
+  "FY22": [
+   {
+    "label": "Commercial paper (net) (Refer note 14a)",
+    "category": "Commercial paper",
+    "value": 0,
+    "page": 142,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Redeemable non convertible debentures (Refer note 14b)",
+    "category": "Secured NCDs",
+    "value": 0,
+    "page": 142,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Loan repayable on demand from a bank",
+    "category": "Other borrowings",
+    "value": 5,
+    "page": 142,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cumulative compulsorily redeemable preference shares (CRPS)",
+    "category": "Subordinated debt",
+    "value": 99.82,
+    "page": 143,
+    "section": "subordinated"
+   }
+  ],
+  "FY21": [
+   {
+    "label": "Commercial paper (net) (Refer note 14a)",
+    "category": "Commercial paper",
+    "value": 448.75,
+    "page": 142,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Redeemable non convertible debentures (Refer note 14b)",
+    "category": "Secured NCDs",
+    "value": 204.23,
+    "page": 142,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Loan repayable on demand from a bank",
+    "category": "Other borrowings",
+    "value": 0,
+    "page": 142,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cumulative compulsorily redeemable preference shares (CRPS)",
+    "category": "Subordinated debt",
+    "value": 1120.24,
+    "page": 143,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY22": [
+   {
+    "label": "L&T Financial Consultants Limited",
+    "category": "Other investments",
+    "value": 18.75,
+    "page": 138
+   },
+   {
+    "label": "L&T Finance Limited",
+    "category": "Other investments",
+    "value": 9037.47,
+    "page": 138
+   },
+   {
+    "label": "L&T Investment Management Limited",
+    "category": "Other investments",
+    "value": 867.56,
+    "page": 138
+   },
+   {
+    "label": "L&T Finance hoLdings",
+    "category": "Other investments",
+    "value": 135,
+    "page": 138
+   },
+   {
+    "label": "L&T Mutual Fund Trustee Limited",
+    "category": "Mutual funds",
+    "value": 0.15,
+    "page": 139
+   },
+   {
+    "label": "L&T Infra Credit Limited",
+    "category": "Other investments",
+    "value": 145.75,
+    "page": 139
+   }
+  ]
+ },
+ "totals": {
+  "FY22": 104.82,
+  "FY21": 1773.22
+ },
+ "finance_cost": {
+  "FY22": 73.49,
+  "FY21": 192.96
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.142, reconciles to balance sheet",
+  "borrowings: 1 lines from note p.142, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 1 lines from note p.143, reconciles to balance sheet",
+  "investments: 6 lines from note p.138"
+ ],
+ "investment_total": {
+  "FY22": 9202.12,
+  "FY21": 10069.68
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_20060_L&TFH_2021_2022_16062022183221_06162022190002.zip",
+ "via": "NSE",
+ "reportFy": "FY22",
+ "extractor": 3,
+ "sha": "a3c0118d3227b060",
+ "extractedAt": "2026-12-28T11:35:21.661Z"
+}

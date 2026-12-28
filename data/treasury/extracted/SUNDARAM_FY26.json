@@ -1,0 +1,195 @@
+{
+ "ok": true,
+ "fy": "FY26",
+ "prevFy": "FY25",
+ "unit": "crore",
+ "pages": 339,
+ "standalonePages": [
+  144,
+  261
+ ],
+ "statement": {
+  "investments": {
+   "cy": 9408.27,
+   "py": 6862.59,
+   "note": "10",
+   "page": 144
+  },
+  "debt_securities": {
+   "cy": 20591.65,
+   "py": 16245.96,
+   "note": "19",
+   "page": 144
+  },
+  "borrowings": {
+   "cy": 24986.62,
+   "py": 22131.48,
+   "note": "20",
+   "page": 144
+  },
+  "deposits": {
+   "cy": 6470.11,
+   "py": 6358.22,
+   "note": "21",
+   "page": 144
+  },
+  "subordinated": {
+   "cy": 2542,
+   "py": 2584.45,
+   "note": "22",
+   "page": 144
+  },
+  "finance_cost": {
+   "cy": 3668.01,
+   "py": 3253.95,
+   "note": "31",
+   "page": 145
+  }
+ },
+ "borrowing": {
+  "FY26": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 16967.71,
+    "page": 180,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 3623.94,
+    "page": 180,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 22033.85,
+    "page": 181,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 2950.11,
+    "page": 181,
+    "section": "borrowings"
+   },
+   {
+    "label": "Credit facilities from banks / ICD Borrowings",
+    "category": "Bank term loans",
+    "value": 2.66,
+    "page": 181,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 6170.12,
+    "page": 181,
+    "section": "deposits"
+   },
+   {
+    "label": "From others",
+    "category": "Deposits",
+    "value": 299.99,
+    "page": 181,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated Non Convertible Debentures",
+    "category": "Subordinated debt",
+    "value": 2542,
+    "page": 182,
+    "section": "subordinated"
+   }
+  ],
+  "FY25": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 11717.65,
+    "page": 180,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 4528.31,
+    "page": 180,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 19661.46,
+    "page": 181,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 2465.81,
+    "page": 181,
+    "section": "borrowings"
+   },
+   {
+    "label": "Credit facilities from banks / ICD Borrowings",
+    "category": "Bank term loans",
+    "value": 4.21,
+    "page": 181,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 6004.6,
+    "page": 181,
+    "section": "deposits"
+   },
+   {
+    "label": "From others",
+    "category": "Deposits",
+    "value": 353.62,
+    "page": 181,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated Non Convertible Debentures",
+    "category": "Subordinated debt",
+    "value": 2584.45,
+    "page": 182,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY26": []
+ },
+ "totals": {
+  "FY26": 54590.380000000005,
+  "FY25": 47320.10999999999
+ },
+ "finance_cost": {
+  "FY26": 3668.01,
+  "FY25": 3253.95
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.180, reconciles to balance sheet",
+  "borrowings: 3 lines from note p.181, reconciles to balance sheet",
+  "deposits: 2 lines from note p.181, reconciles to balance sheet",
+  "subordinated: 1 lines from note p.182, reconciles to balance sheet",
+  "investments: note p.166; breakdown not readable (sum 3424.44 vs balance sheet 9408.27) -> book size only"
+ ],
+ "investment_total": {
+  "FY26": 9408.27,
+  "FY25": 6862.59
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29484_SUNDARMFIN_2025_2026_A_8222403_29062026184633.pdf",
+ "via": "NSE",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "sha": "bf1cefce4a959b17",
+ "extractedAt": "2026-12-28T11:36:00.538Z"
+}

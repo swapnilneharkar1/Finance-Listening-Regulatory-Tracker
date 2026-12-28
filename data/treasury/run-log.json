@@ -1,5 +1,5 @@
 {
- "started": "2026-12-28T09:16:25.222Z",
+ "started": "2026-12-28T11:29:29.109Z",
  "companies": {
   "BFL": {
    "reports": [
@@ -172,7 +172,362 @@
    "missing": [
     "FY24"
    ]
+  },
+  "MUTHOOT": {
+   "reports": [
+    {
+     "fy": "FY26",
+     "status": "extraction error: Invalid PDF structure (pdf.js: Invalid Root reference.; 3719706 bytes; starts \"%PDF-1.7.%......\"; ends \".......~.......1......zTnk..*...\")",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_30252_MUTHOOTFIN_2025_2026_A_13395193_07082026203438.pdf"
+    },
+    {
+     "fy": "FY25",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_27357_MUTHOOTFIN_2024_2025_A_08082025173533.pdf",
+     "notes": [
+      "debt_securities: note p.210; breakdown sums to 0.00 vs balance sheet 235413.03 -> using balance-sheet total",
+      "borrowings: note p.214; breakdown sums to 7.38 vs balance sheet 662597.83 -> using balance-sheet total",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: note p.217; breakdown sums to 0.00 vs balance sheet 187.12 -> using balance-sheet total",
+      "investments: 7 lines from note p.197"
+     ]
+    },
+    {
+     "fy": "FY24",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26164_MUTHOOTFIN_2023_2024_0709202418949.pdf",
+     "notes": [
+      "debt_securities: note p.223; breakdown sums to 137383.63 vs balance sheet 163714.7 -> using balance-sheet total",
+      "borrowings: note p.228; breakdown sums to 0.00 vs balance sheet 423613.13 -> using balance-sheet total",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: note p.231; breakdown sums to 0.00 vs balance sheet 502.95 -> using balance-sheet total",
+      "investments: 5 lines from note p.212"
+     ]
+    },
+    {
+     "fy": "FY23",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_23731_MUTHOOTFIN_2022_2023_07092023132020_09072023140003.zip",
+     "notes": [
+      "debt_securities: note p.213; breakdown sums to 0.00 vs balance sheet 137383.63 -> using balance-sheet total",
+      "borrowings: note p.219; breakdown sums to 0.00 vs balance sheet 358992.41 -> using balance-sheet total",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: note p.222; breakdown sums to 0.00 vs balance sheet 967.03 -> using balance-sheet total",
+      "investments: 4 lines from note p.202"
+     ]
+    },
+    {
+     "fy": "FY22",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20660_MUTHOOTFIN_2021_2022_08082022131537_08082022140005.zip",
+     "notes": [
+      "debt_securities: note p.172; breakdown sums to 0.00 vs balance sheet 124978.88 -> using balance-sheet total",
+      "borrowings: note p.177; breakdown sums to 0.00 vs balance sheet 371709.88 -> using balance-sheet total",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: note p.180; breakdown sums to 0.00 vs balance sheet 1423.74 -> using balance-sheet total",
+      "investments: 4 lines from note p.160"
+     ]
+    }
+   ],
+   "missing": [
+    "FY26"
+   ]
+  },
+  "ABFL": {
+   "reports": [
+    {
+     "fy": "FY26",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf",
+     "notes": [
+      "debt_securities: note p.310; breakdown sums to 182.74 vs balance sheet 49211.63 -> using balance-sheet total",
+      "borrowings: note p.338; breakdown sums to 0.00 vs balance sheet 82141.75 -> using balance-sheet total",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: note p.341; breakdown sums to 0.00 vs balance sheet 7061.33 -> using balance-sheet total",
+      "investments: 11 lines from note p.302"
+     ]
+    },
+    {
+     "fy": "FY25",
+     "status": "not on BSE",
+     "url": "https://www.bseindia.com/bseplus/AnnualReport/540691/5406910325.pdf"
+    },
+    {
+     "fy": "FY24",
+     "status": "extraction failed: Standalone balance sheet not found",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_24631_ABCAPITAL_2023_2024_2307202416422.pdf"
+    },
+    {
+     "fy": "FY23",
+     "status": "extraction failed: Standalone balance sheet not found",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_22518_ABCAPITAL_2022_2023_26072023183514.zip"
+    },
+    {
+     "fy": "FY22",
+     "status": "extraction failed: Standalone balance sheet not found",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_21322_ABCAPITAL_2021_2022_05092022133036_09052022140007.zip"
+    }
+   ],
+   "missing": [
+    "FY24",
+    "FY23",
+    "FY22"
+   ]
+  },
+  "LTF": {
+   "reports": [
+    {
+     "fy": "FY26",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_29252_LTF_2025_2026_A_21164162_04052026204521.pdf",
+     "notes": [
+      "debt_securities: 2 lines from note p.262, reconciles to balance sheet",
+      "borrowings: 6 lines from note p.267, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 2 lines from note p.269, reconciles to balance sheet",
+      "investments: 1 lines from note p.260"
+     ]
+    },
+    {
+     "fy": "FY25",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_29098_LTF_2024_2025_A_15970910_16092025150020.pdf",
+     "notes": [
+      "debt_securities: 2 lines from note p.485, reconciles to balance sheet",
+      "borrowings: 6 lines from note p.496, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: note p.499; breakdown sums to 2201.01 vs balance sheet 1833.29 -> using balance-sheet total",
+      "investments: 1 lines from note p.480"
+     ]
+    },
+    {
+     "fy": "FY24",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_24054_LTF_2023_2024_30052024123700.pdf",
+     "notes": [
+      "debt_securities: note p.451; breakdown sums to 3681.72 vs balance sheet 29569.45 -> using balance-sheet total",
+      "borrowings: 6 lines from note p.466, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 2 lines from note p.471, reconciles to balance sheet",
+      "investments: 3 lines from note p.441"
+     ]
+    },
+    {
+     "fy": "FY23",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_22159_L&TFH_2022_2023_04072023122603_07042023130001.zip",
+     "notes": [
+      "debt_securities: not on the balance sheet (treated as nil)",
+      "borrowings: 1 lines from note p.392, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 1 lines from note p.392, reconciles to balance sheet",
+      "investments: 1 lines from note p.389"
+     ]
+    },
+    {
+     "fy": "FY22",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20060_L&TFH_2021_2022_16062022183221_06162022190002.zip",
+     "notes": [
+      "debt_securities: 2 lines from note p.142, reconciles to balance sheet",
+      "borrowings: 1 lines from note p.142, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 1 lines from note p.143, reconciles to balance sheet",
+      "investments: 6 lines from note p.138"
+     ]
+    }
+   ],
+   "missing": []
+  },
+  "POONAWALLA": {
+   "reports": [
+    {
+     "fy": "FY26",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_32120_POONAWALLA_2025_2026_A_11722406_05102026190830.pdf",
+     "notes": [
+      "debt_securities: 1 lines from note p.147, reconciles to balance sheet",
+      "borrowings: 6 lines from note p.147, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 3 lines from note p.148, reconciles to balance sheet",
+      "investments: 4 lines from note p.142"
+     ]
+    },
+    {
+     "fy": "FY25",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26785_POONAWALLA_2024_2025_A_07072025232416.pdf",
+     "notes": [
+      "debt_securities: 1 lines from note p.141, reconciles to balance sheet",
+      "borrowings: 6 lines from note p.141, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 3 lines from note p.142, reconciles to balance sheet",
+      "investments: 5 lines from note p.136"
+     ]
+    },
+    {
+     "fy": "FY24",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_24170_POONAWALLA_2023_2024_22062024235748.pdf",
+     "notes": [
+      "debt_securities: 1 lines from note p.114, reconciles to balance sheet",
+      "borrowings: 6 lines from note p.115, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 3 lines from note p.115, reconciles to balance sheet",
+      "investments: 3 lines from note p.110"
+     ]
+    },
+    {
+     "fy": "FY23",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_22132_POONAWALLA_2022_2023_01072023223520_07022023070000.zip",
+     "notes": [
+      "debt_securities: 1 lines from note p.226, reconciles to balance sheet",
+      "borrowings: 5 lines from note p.227, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 3 lines from note p.229, reconciles to balance sheet",
+      "investments: 4 lines from note p.218"
+     ]
+    },
+    {
+     "fy": "FY22",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20258_POONAWALLA_2021_2022_06072022184423_07062022190009.zip",
+     "notes": [
+      "debt_securities: note p.235; breakdown sums to 132060.30 vs balance sheet 66030.15 -> using balance-sheet total",
+      "borrowings: 4 lines from note p.236, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: note p.237; breakdown sums to 97763.74 vs balance sheet 48881.87 -> using balance-sheet total",
+      "investments: 3 lines from note p.225"
+     ]
+    }
+   ],
+   "missing": []
+  },
+  "SUNDARAM": {
+   "reports": [
+    {
+     "fy": "FY26",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_29484_SUNDARMFIN_2025_2026_A_8222403_29062026184633.pdf",
+     "notes": [
+      "debt_securities: 2 lines from note p.180, reconciles to balance sheet",
+      "borrowings: 3 lines from note p.181, reconciles to balance sheet",
+      "deposits: 2 lines from note p.181, reconciles to balance sheet",
+      "subordinated: 1 lines from note p.182, reconciles to balance sheet",
+      "investments: note p.166; breakdown not readable (sum 3424.44 vs balance sheet 9408.27) -> book size only"
+     ]
+    },
+    {
+     "fy": "FY25",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26630_SUNDARMFIN_2024_2025_A_27062025200019.pdf",
+     "notes": [
+      "debt_securities: 2 lines from note p.175, reconciles to balance sheet",
+      "borrowings: 3 lines from note p.176, reconciles to balance sheet",
+      "deposits: 2 lines from note p.176, reconciles to balance sheet",
+      "subordinated: 1 lines from note p.177, reconciles to balance sheet",
+      "investments: note p.162; breakdown not readable (sum 3421.44 vs balance sheet 6862.59) -> book size only"
+     ]
+    },
+    {
+     "fy": "FY24",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_24614_SUNDARMFIN_2023_2024_22072024173436.pdf",
+     "notes": [
+      "debt_securities: 2 lines from note p.170, reconciles to balance sheet",
+      "borrowings: 3 lines from note p.171, reconciles to balance sheet",
+      "deposits: 1 lines from note p.171, reconciles to balance sheet",
+      "subordinated: 1 lines from note p.171, reconciles to balance sheet",
+      "investments: note p.157; breakdown not readable (sum 3647.04 vs balance sheet 6382.92) -> book size only"
+     ]
+    },
+    {
+     "fy": "FY23",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_22100_SUNDARMFIN_2022_2023_28062023180515.zip",
+     "notes": [
+      "debt_securities: 2 lines from note p.153, reconciles to balance sheet",
+      "borrowings: 3 lines from note p.153, reconciles to balance sheet",
+      "deposits: 3 lines from note p.154, reconciles to balance sheet",
+      "subordinated: 1 lines from note p.154, reconciles to balance sheet",
+      "investments: note p.140; breakdown not readable (sum 3645.43 vs balance sheet 5062.82) -> book size only"
+     ]
+    },
+    {
+     "fy": "FY22",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
+     "notes": [
+      "debt_securities: 2 lines from note p.111, reconciles to balance sheet",
+      "borrowings: 2 lines from note p.111, reconciles to balance sheet",
+      "deposits: 1 lines from note p.112, reconciles to balance sheet",
+      "subordinated: note p.112; breakdown not readable -> using balance-sheet total",
+      "investments: note p.101; breakdown not readable (sum 3349.21 vs balance sheet 5318.67) -> book size only"
+     ]
+    }
+   ],
+   "missing": []
+  },
+  "IIFL": {
+   "reports": [
+    {
+     "fy": "FY26",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_29509_IIFL_2025_2026_A_22322551_30062026231858.pdf",
+     "notes": [
+      "debt_securities: 3 lines from note p.279, reconciles to balance sheet",
+      "borrowings: 6 lines from note p.286, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 2 lines from note p.287, reconciles to balance sheet",
+      "investments: 7 lines from note p.268"
+     ]
+    },
+    {
+     "fy": "FY25",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf",
+     "notes": [
+      "debt_securities: 3 lines from note p.365, reconciles to balance sheet",
+      "borrowings: 5 lines from note p.369, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 2 lines from note p.371, reconciles to balance sheet",
+      "investments: 7 lines from note p.354"
+     ]
+    },
+    {
+     "fy": "FY24",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26331_IIFL_2023_2024_18102024122016.pdf",
+     "notes": [
+      "debt_securities: 3 lines from note p.311, reconciles to balance sheet",
+      "borrowings: 5 lines from note p.314, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: 2 lines from note p.316, reconciles to balance sheet",
+      "investments: 8 lines from note p.302"
+     ]
+    },
+    {
+     "fy": "FY23",
+     "status": "extracted",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
+     "notes": [
+      "debt_securities: 2 lines from note p.314, reconciles to balance sheet",
+      "borrowings: 5 lines from note p.316, reconciles to balance sheet",
+      "deposits: not on the balance sheet (treated as nil)",
+      "subordinated: note p.318; breakdown sums to 1677.71 vs balance sheet 1659.51 -> using balance-sheet total",
+      "investments: 7 lines from note p.305"
+     ]
+    },
+    {
+     "fy": "FY22",
+     "status": "extraction error: Invalid PDF structure (pdf.js: Invalid PDF structure.; 5026714 bytes; starts \"%PDF-1.4.%.....5\"; ends \"T..RQ..wK.....?;..`nL.&..9BL:.. \")",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20063_IIFL_2021_2022_16062022204618.zip"
+    }
+   ],
+   "missing": []
   }
  },
- "finished": "2026-12-28T09:20:01.085Z"
+ "quarterly": [],
+ "finished": "2026-12-28T11:36:54.282Z"
 }

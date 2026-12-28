@@ -1,0 +1,209 @@
+{
+ "ok": true,
+ "fy": "FY23",
+ "prevFy": "FY22",
+ "unit": "crore",
+ "pages": 311,
+ "standalonePages": [
+  120,
+  229
+ ],
+ "statement": {
+  "investments": {
+   "cy": 5062.82,
+   "py": 5318.67,
+   "note": "9",
+   "page": 120
+  },
+  "debt_securities": {
+   "cy": 13721.13,
+   "py": 13751.2,
+   "note": "18",
+   "page": 120
+  },
+  "borrowings": {
+   "cy": 11986.91,
+   "py": 7363.11,
+   "note": "19",
+   "page": 120
+  },
+  "deposits": {
+   "cy": 4806.04,
+   "py": 4214.24,
+   "note": "20",
+   "page": 120
+  },
+  "subordinated": {
+   "cy": 2240.86,
+   "py": 2501.24,
+   "note": "21",
+   "page": 120
+  },
+  "finance_cost": {
+   "cy": 1777.09,
+   "py": 1700.11,
+   "note": "30",
+   "page": 121
+  }
+ },
+ "borrowing": {
+  "FY23": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 11291.62,
+    "page": 153,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 2429.51,
+    "page": 153,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 9903.29,
+    "page": 153,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 2083.62,
+    "page": 153,
+    "section": "borrowings"
+   },
+   {
+    "label": "Credit facilities from banks",
+    "category": "Bank term loans",
+    "value": 0,
+    "page": 153,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 4806.04,
+    "page": 154,
+    "section": "deposits"
+   },
+   {
+    "label": "From banks",
+    "category": "Deposits",
+    "value": 0,
+    "page": 154,
+    "section": "deposits"
+   },
+   {
+    "label": "From others",
+    "category": "Deposits",
+    "value": 0,
+    "page": 154,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated Non Convertible Debentures",
+    "category": "Subordinated debt",
+    "value": 2240.86,
+    "page": 154,
+    "section": "subordinated"
+   }
+  ],
+  "FY22": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 12774.63,
+    "page": 153,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 976.57,
+    "page": 153,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 6149.41,
+    "page": 153,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 1198.28,
+    "page": 153,
+    "section": "borrowings"
+   },
+   {
+    "label": "Credit facilities from banks",
+    "category": "Bank term loans",
+    "value": 15.42,
+    "page": 153,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 4214.24,
+    "page": 154,
+    "section": "deposits"
+   },
+   {
+    "label": "From banks",
+    "category": "Deposits",
+    "value": 0,
+    "page": 154,
+    "section": "deposits"
+   },
+   {
+    "label": "From others",
+    "category": "Deposits",
+    "value": 0,
+    "page": 154,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated Non Convertible Debentures",
+    "category": "Subordinated debt",
+    "value": 2501.24,
+    "page": 154,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY23": []
+ },
+ "totals": {
+  "FY23": 32754.940000000002,
+  "FY22": 27829.789999999994
+ },
+ "finance_cost": {
+  "FY23": 1777.09,
+  "FY22": 1700.11
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.153, reconciles to balance sheet",
+  "borrowings: 3 lines from note p.153, reconciles to balance sheet",
+  "deposits: 3 lines from note p.154, reconciles to balance sheet",
+  "subordinated: 1 lines from note p.154, reconciles to balance sheet",
+  "investments: note p.140; breakdown not readable (sum 3645.43 vs balance sheet 5062.82) -> book size only"
+ ],
+ "investment_total": {
+  "FY23": 5062.82,
+  "FY22": 5318.67
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_22100_SUNDARMFIN_2022_2023_28062023180515.zip",
+ "via": "NSE",
+ "reportFy": "FY23",
+ "extractor": 3,
+ "sha": "a67efe40246dcb51",
+ "extractedAt": "2026-12-28T11:36:11.367Z"
+}

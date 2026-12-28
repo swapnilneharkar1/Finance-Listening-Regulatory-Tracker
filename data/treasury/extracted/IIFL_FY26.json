@@ -1,0 +1,274 @@
+{
+ "ok": true,
+ "fy": "FY26",
+ "prevFy": "FY25",
+ "unit": "crore",
+ "pages": 534,
+ "standalonePages": [
+  244,
+  534
+ ],
+ "statement": {
+  "investments": {
+   "cy": 5844.41,
+   "py": 5457.57,
+   "note": "9",
+   "page": 244
+  },
+  "debt_securities": {
+   "cy": 15384.97,
+   "py": 11360,
+   "note": "19",
+   "page": 244
+  },
+  "borrowings": {
+   "cy": 19613.66,
+   "py": 11297.94,
+   "note": "20",
+   "page": 244
+  },
+  "subordinated": {
+   "cy": 3741.37,
+   "py": 1866.22,
+   "note": "21",
+   "page": 244
+  },
+  "finance_cost": {
+   "cy": 3273.29,
+   "py": 1848.72,
+   "note": "29",
+   "page": 245
+  }
+ },
+ "borrowing": {
+  "FY26": [
+   {
+    "label": "Non convertible debentures - secured {refer note (a) to (b)}",
+    "category": "Secured NCDs",
+    "value": 9562.92,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial papers - unsecured",
+    "category": "Commercial paper",
+    "value": 5742.9,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Secured NCDs",
+    "value": 238.23,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From banks and financial institution (refer note note (b))",
+    "category": "FI & NHB loans",
+    "value": 13556.12,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "From others",
+    "category": "Other borrowings",
+    "value": 0,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cash credit/ overdraft",
+    "category": "Cash credit & WCDL",
+    "value": 830,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Securitisation liability",
+    "category": "Securitisation",
+    "value": 5188.33,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Intercorporate Deposit",
+    "category": "Deposits",
+    "value": 62.42,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Other borrowings",
+    "value": 37.83,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Non convertible debentures- unsecured",
+    "category": "Subordinated debt",
+    "value": 3617.07,
+    "page": 287,
+    "section": "subordinated"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Subordinated debt",
+    "value": 157.67,
+    "page": 287,
+    "section": "subordinated"
+   }
+  ],
+  "FY25": [
+   {
+    "label": "Non convertible debentures - secured {refer note (a) to (b)}",
+    "category": "Secured NCDs",
+    "value": 8643.23,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial papers - unsecured",
+    "category": "Commercial paper",
+    "value": 2649.7,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Secured NCDs",
+    "value": 182.27,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From banks and financial institution (refer note note (b))",
+    "category": "FI & NHB loans",
+    "value": 9203.32,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "From others",
+    "category": "Other borrowings",
+    "value": 427.58,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cash credit/ overdraft",
+    "category": "Cash credit & WCDL",
+    "value": 1344.95,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Securitisation liability",
+    "category": "Securitisation",
+    "value": 341.33,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Intercorporate Deposit",
+    "category": "Deposits",
+    "value": 0,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Other borrowings",
+    "value": 43.12,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Non convertible debentures- unsecured",
+    "category": "Subordinated debt",
+    "value": 1784.4,
+    "page": 287,
+    "section": "subordinated"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Subordinated debt",
+    "value": 92.79,
+    "page": 287,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY26": [
+   {
+    "label": "Mutual funds",
+    "category": "Mutual funds",
+    "value": 0,
+    "page": 268
+   },
+   {
+    "label": "Alternate investment funds",
+    "category": "Other investments",
+    "value": 30.1,
+    "page": 268
+   },
+   {
+    "label": "Security receipts",
+    "category": "Other investments",
+    "value": 2921.45,
+    "page": 268
+   },
+   {
+    "label": "Government securities",
+    "category": "Government securities",
+    "value": 5.09,
+    "page": 268
+   },
+   {
+    "label": "Bonds",
+    "category": "Bonds & NCDs",
+    "value": 1032.22,
+    "page": 268
+   },
+   {
+    "label": "Equity instruments in subsidiaries",
+    "category": "Subsidiaries, associates & JVs",
+    "value": 2159.89,
+    "page": 268
+   },
+   {
+    "label": "in others",
+    "category": "Other investments",
+    "value": 21.65,
+    "page": 268
+   }
+  ]
+ },
+ "totals": {
+  "FY26": 38993.49,
+  "FY25": 24712.690000000006
+ },
+ "finance_cost": {
+  "FY26": 3273.29,
+  "FY25": 1848.72
+ },
+ "log": [
+  "debt_securities: 3 lines from note p.279, reconciles to balance sheet",
+  "borrowings: 6 lines from note p.286, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 2 lines from note p.287, reconciles to balance sheet",
+  "investments: 7 lines from note p.268"
+ ],
+ "investment_total": {
+  "FY26": 5844.41,
+  "FY25": 5457.57
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29509_IIFL_2025_2026_A_22322551_30062026231858.pdf",
+ "via": "NSE",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "sha": "e2feb22d38b62b3b",
+ "extractedAt": "2026-12-28T11:36:23.435Z"
+}

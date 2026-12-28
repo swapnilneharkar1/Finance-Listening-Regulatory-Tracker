@@ -1,0 +1,156 @@
+{
+ "ok": true,
+ "fy": "FY24",
+ "prevFy": "FY23",
+ "unit": "million",
+ "pages": 428,
+ "standalonePages": [
+  188,
+  309
+ ],
+ "statement": {
+  "investments": {
+   "cy": 2268.327,
+   "py": 1316.8590000000002,
+   "note": "9",
+   "page": 188
+  },
+  "debt_securities": {
+   "cy": 16371.470000000001,
+   "py": 13738.363000000001,
+   "note": "15",
+   "page": 188
+  },
+  "borrowings": {
+   "cy": 42361.313,
+   "py": 35899.241,
+   "note": "16",
+   "page": 188
+  },
+  "subordinated": {
+   "cy": 50.295,
+   "py": 96.703,
+   "note": "17",
+   "page": 188
+  },
+  "finance_cost": {
+   "cy": 4654.762000000001,
+   "py": 3699.1400000000003,
+   "note": "27",
+   "page": 189
+  }
+ },
+ "borrowing": {
+  "FY24": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 16371.470000000001,
+    "page": 188,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 42361.313,
+    "page": 188,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 50.295,
+    "page": 188,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ],
+  "FY23": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 13738.363000000001,
+    "page": 188,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 35899.241,
+    "page": 188,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 96.703,
+    "page": 188,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ]
+ },
+ "investments": {
+  "FY24": [
+   {
+    "label": "Government securities",
+    "category": "Government securities",
+    "value": 185.582,
+    "page": 212
+   },
+   {
+    "label": "Subsidiaries",
+    "category": "Subsidiaries, associates & JVs",
+    "value": 1680.232,
+    "page": 212
+   },
+   {
+    "label": "Others",
+    "category": "Other investments",
+    "value": 248.397,
+    "page": 212
+   },
+   {
+    "label": "Subsidiaries",
+    "category": "Subsidiaries, associates & JVs",
+    "value": 14.596000000000002,
+    "page": 212
+   },
+   {
+    "label": "Others",
+    "category": "Other investments",
+    "value": 139.52,
+    "page": 212
+   }
+  ]
+ },
+ "totals": {
+  "FY24": 58783.078,
+  "FY23": 49734.30700000001
+ },
+ "finance_cost": {
+  "FY24": 4654.762000000001,
+  "FY23": 3699.1400000000003
+ },
+ "log": [
+  "debt_securities: note p.223; breakdown sums to 137383.63 vs balance sheet 163714.7 -> using balance-sheet total",
+  "borrowings: note p.228; breakdown sums to 0.00 vs balance sheet 423613.13 -> using balance-sheet total",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: note p.231; breakdown sums to 0.00 vs balance sheet 502.95 -> using balance-sheet total",
+  "investments: 5 lines from note p.212"
+ ],
+ "investment_total": {
+  "FY24": 2268.327,
+  "FY23": 1316.8590000000002
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26164_MUTHOOTFIN_2023_2024_0709202418949.pdf",
+ "via": "NSE",
+ "reportFy": "FY24",
+ "extractor": 3,
+ "sha": "c6526e09bcf4f9a6",
+ "extractedAt": "2026-12-28T11:33:54.957Z"
+}
