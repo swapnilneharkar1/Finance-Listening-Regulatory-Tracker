@@ -93,7 +93,9 @@ async function nseReports(symbol) {
     let json = null;
     for (let attempt = 1; attempt <= 3 && !json; attempt++) {
       try { // the quote page sometimes redirects/reloads while we read ("Execution context was destroyed")
-        json = await page.evaluate(async u => { const r = await fetch(u, { credentials: 'include' }); return r.ok ? r.json() : null; }, api);
+        // NSE now redirects nseindia.com -> nseindia.in: call the API on the page's own address
+        const rel = new URL(api).pathname + new URL(api).search;
+        json = await page.evaluate(async u => { const r = await fetch(u, { credentials: 'include' }); return r.ok ? r.json() : null; }, rel);
       } catch (e) {
         if (attempt === 3) throw e;
         await page.waitForNavigation({ waitUntil: 'networkidle2', timeout: 20000 }).catch(() => {});
