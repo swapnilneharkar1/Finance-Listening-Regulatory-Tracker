@@ -1,0 +1,353 @@
+/**
+ * treasury-docs.js — collects the documents for quarterly Treasury benchmarking
+ * (runs in GitHub Actions after treasury.js, see .github/workflows/treasury.yml).
+ *
+ * For every company in treasury-sources.js, over the last `quarters` quarters:
+ *   • Quarterly financial results and investor presentations, from the company's
+ *     NSE announcements (BSE announcements as a fallback)
+ *   • Key Information Documents (KIDs) / information memoranda of its debt issues, from
+ *     NSE > Corporate Filings > Offer Documents > Debt
+ * Each document is downloaded once, its text is saved under data/treasury/docs/<KEY>/ and
+ * listed in data/treasury/docs/index.json. The VM's ai-treasury-extract.js then reads
+ * those texts with Azure OpenAI and writes data/treasury/quarterly.json.
+ * Only text is stored (no PDFs), and documents older than the quarter window are removed.
+ *
+ * Env: TREASURY_ONLY=BFL,CHOLA   limit to some companies
+ *      TREASURY_DOCS_MAX=60      most new documents to download in one run (default 60)
+ */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const crypto = require('crypto');
+const CONFIG = require('./treasury-sources');
+const { pdfToPages } = require('./treasury-extract');
+const { unzipPdfs } = require('./treasury');
+
+const OUT = path.join(__dirname, '..', 'data', 'treasury', 'docs');
+const INDEX = path.join(OUT, 'index.json');
+const LOG = path.join(OUT, 'run-log.json');
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+const ONLY = (process.env.TREASURY_ONLY || '').split(',').map(s => s.trim().toUpperCase()).filter(Boolean);
+const MAX_NEW = +(process.env.TREASURY_DOCS_MAX || 60);
+const QUARTERS = CONFIG.quarters || 8;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const sha = s => crypto.createHash('sha256').update(String(s)).digest('hex').slice(0, 12);
+const log = { at: new Date().toISOString(), companies: {}, offerDocs: {} };
+
+/* ── Periods ── */
+// Quarter-end date -> label. Indian FY: Q1 Apr–Jun, Q2 Jul–Sep, Q3 Oct–Dec, Q4 Jan–Mar.
+function periodOf(d) {
+  const m = d.getUTCMonth() + 1, y = d.getUTCFullYear() % 100;
+  const q = m <= 3 ? 4 : m <= 6 ? 1 : m <= 9 ? 2 : 3;
+  const fy = m <= 3 ? y : y + 1;
+  return `Q${q} FY${String(fy).padStart(2, '0')}`;
+}
+function quarterEndOnOrBefore(d) {
+  const y = d.getUTCFullYear();
+  const ends = [new Date(Date.UTC(y - 1, 11, 31)), new Date(Date.UTC(y, 2, 31)), new Date(Date.UTC(y, 5, 30)), new Date(Date.UTC(y, 8, 30)), new Date(Date.UTC(y, 11, 31))];
+  return ends.filter(e => e <= d).pop();
+}
+function periodKey(p) { // sortable number: Q1 FY26 -> 261, FY26 -> 265
+  const m = String(p).match(/(?:Q([1-4])\s*)?FY\s?(\d{2})/i);
+  return m ? +m[2] * 10 + (m[1] ? +m[1] : 5) : 0;
+}
+function recentPeriods(n) {
+  const out = []; let d = quarterEndOnOrBefore(new Date());
+  for (let i = 0; i < n; i++) { out.push(periodOf(d)); d = quarterEndOnOrBefore(new Date(d.getTime() - 86400000)); }
+  return out; // newest first
+}
+const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
+function parseAnyDate(s) {
+  s = String(s || '');
+  let m = s.match(/(\d{1,2})(?:st|nd|rd|th)?[\s\-.\/,]+([A-Za-z]{3,9})[\s\-.\/,]+(\d{4})/);
+  if (m && MONTHS[m[2].slice(0, 3).toLowerCase()] != null) return new Date(Date.UTC(+m[3], MONTHS[m[2].slice(0, 3).toLowerCase()], +m[1]));
+  m = s.match(/([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})/);
+  if (m && MONTHS[m[1].slice(0, 3).toLowerCase()] != null) return new Date(Date.UTC(+m[3], MONTHS[m[1].slice(0, 3).toLowerCase()], +m[2]));
+  m = s.match(/(\d{1,2})[\-.\/](\d{1,2})[\-.\/](\d{4})/);
+  if (m) return new Date(Date.UTC(+m[3], +m[2] - 1, +m[1]));
+  m = s.match(/(\d{4})-(\d{2})-(\d{2})/);
+  if (m) return new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+  return null;
+}
+// "quarter ended September 30, 2026", "Q2 FY27", "Q2FY2027", "H1 FY27", "half year ended 30.09.2026"
+function periodFromText(t) {
+  const s = String(t || '');
+  let m = s.match(/\b(Q[1-4]|H[12]|9M)\s*[-' ]?\s*FY\s*'?(?:20)?(\d{2})(?!\d)/i);
+  if (m) {
+    const tag = m[1].toUpperCase(), q = tag === 'H1' ? 2 : tag === 'H2' ? 4 : tag === '9M' ? 3 : +tag[1];
+    return `Q${q} FY${m[2]}`;
+  }
+  m = s.match(/(?:quarter|period|half[\s-]*year|year|nine months|months)\s+end(?:ed|ing)\s+(?:on\s+)?([^\n;()]{6,30})/i)
+    || s.match(/\bas\s+(?:on|at)\s+([^\n;()]{6,30})/i);
+  if (m) {
+    const d = parseAnyDate(m[1]);
+    if (d && d.getUTCFullYear() > 2015) return periodOf(quarterEndOnOrBefore(new Date(d.getTime() + 86400000 * 3)));
+  }
+  return null;
+}
+// Results / presentations come out 3–8 weeks after the quarter: the quarter before the filing date
+function periodFromFiling(d) { return d ? periodOf(quarterEndOnOrBefore(new Date(d.getTime() - 86400000 * 12))) : null; }
+
+/* ── Browser session for NSE (NSE refuses plain requests from cloud servers) ── */
+let _browser = null, _page = null;
+async function nsePage() {
+  if (_page) return _page;
+  const puppeteer = require('puppeteer');
+  _browser = await puppeteer.launch({ headless: 'new', executablePath: process.env.PUPPETEER_EXECUTABLE_PATH || undefined, args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'] });
+  _page = await _browser.newPage();
+  await _page.setUserAgent(UA);
+  await _page.goto('https://www.nseindia.com/companies-listing/corporate-filings-announcements', { waitUntil: 'networkidle2', timeout: 60000 }).catch(() => {});
+  return _page;
+}
+async function nseJson(apiPath) {
+  const url = apiPath.startsWith('http') ? apiPath : 'https://www.nseindia.com' + apiPath;
+  const page = await nsePage();
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      return await page.evaluate(async u => {
+        const r = await fetch(u, { credentials: 'include', headers: { Accept: 'application/json' } });
+        if (!r.ok) return { __status: r.status };
+        return r.json();
+      }, url);
+    } catch (e) { await sleep(3000); }
+  }
+  return null;
+}
+const ddmmyyyy = d => `${String(d.getUTCDate()).padStart(2, '0')}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${d.getUTCFullYear()}`;
+
+/* ── Announcements: results + investor presentations ── */
+const IP_RE = /investor\s*presentation|earnings\s*presentation|analysts?\s*(?:\/\s*investors?\s*)?(?:meet\s*)?presentation|investor\s*(?:deck|update)|earnings\s*update|presentation\s*(?:on|for)\s*(?:the\s*)?financial\s*results/i;
+const RES_RE = /financial\s*results?|results?\s*for\s*the\s*(?:quarter|half|year|period)/i;
+const NOT_RES = /newspaper|publication|advertis|intimation\s+of\s+(?:board|date)|trading\s*window|record\s*date|schedule\s*of\s*(?:analyst|investor)\s*meet|conference\s*call|audio|transcript|monitoring\s*agency/i;
+
+async function nseAnnouncements(symbol, from, to) {
+  const out = [];
+  // NSE answers best for ranges up to about a year: ask year by year
+  for (let end = new Date(to); end > from; end = new Date(end.getTime() - 365 * 86400000)) {
+    const start = new Date(Math.max(from.getTime(), end.getTime() - 364 * 86400000));
+    const j = await nseJson(`/api/corporate-announcements?index=equities&symbol=${encodeURIComponent(symbol)}&from_date=${ddmmyyyy(start)}&to_date=${ddmmyyyy(end)}`);
+    const rows = Array.isArray(j) ? j : Array.isArray(j && j.data) ? j.data : [];
+    for (const r of rows) {
+      const url = r.attchmntFile || r.attachment || '';
+      if (!/^https?:/.test(url)) continue;
+      out.push({ url, text: `${r.desc || ''} ${r.attchmntText || ''} ${r.subject || ''}`.replace(/\s+/g, ' ').trim(), date: parseAnyDate(r.an_dt || r.sort_date || r.dt), via: 'NSE' });
+    }
+    await sleep(1200);
+  }
+  return out;
+}
+
+async function bseAnnouncements(code, from, to) {
+  const ymd = d => d.toISOString().slice(0, 10).replace(/-/g, '');
+  const out = [];
+  for (let pageNo = 1; pageNo <= 15; pageNo++) {
+    const api = `https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=${pageNo}&strCat=-1&strPrevDate=${ymd(from)}&strScrip=${code}&strSearch=P&strToDate=${ymd(to)}&strType=C&subcategory=-1`;
+    let j = null;
+    try {
+      const r = await fetch(api, { headers: { 'User-Agent': UA, Accept: 'application/json', Referer: 'https://www.bseindia.com/', Origin: 'https://www.bseindia.com' }, signal: AbortSignal.timeout(30000) });
+      if (r.ok) j = await r.json();
+    } catch (e) { /* stop */ }
+    const rows = (j && j.Table) || [];
+    if (!rows.length) break;
+    for (const r of rows) {
+      if (!r.ATTACHMENTNAME) continue;
+      out.push({ url: `https://www.bseindia.com/xml-data/corpfiling/AttachLive/${r.ATTACHMENTNAME}`, text: `${r.NEWSSUB || ''} ${r.HEADLINE || ''} ${r.SUBCATNAME || ''}`.replace(/\s+/g, ' ').trim(), date: parseAnyDate(r.NEWS_DT || r.DT_TM), via: 'BSE' });
+    }
+    await sleep(800);
+  }
+  return out;
+}
+
+function classify(a) {
+  if (IP_RE.test(a.text)) return 'presentation';
+  if (RES_RE.test(a.text) && !NOT_RES.test(a.text)) return 'results';
+  return null;
+}
+
+/* ── Debt offer documents (KIDs) ── */
+// The page's data API isn't documented: open the page as a browser would, switch to the
+// "Debt" view and keep every JSON answer that lists documents. The API addresses seen are
+// written to the run log, so they can be pinned later if the page changes.
+let _offerDocs = null;
+async function offerDocs() {
+  if (_offerDocs) return _offerDocs;
+  const docs = [], apis = new Set();
+  try {
+    const page = await nsePage();
+    const grab = async resp => {
+      try {
+        const u = resp.url();
+        if (!/nseindia\.com\/api\//.test(u) || !/json/i.test(resp.headers()['content-type'] || '')) return;
+        const j = await resp.json();
+        const found = docsFromJson(j);
+        if (found.length) { apis.add(u); docs.push(...found); }
+      } catch (e) { /* not JSON */ }
+    };
+    page.on('response', grab);
+    await page.goto('https://www.nseindia.com/companies-listing/corporate-filings-offer-documents', { waitUntil: 'networkidle2', timeout: 60000 }).catch(() => {});
+    await sleep(2500);
+    // switch to "Debt"
+    const clicked = await page.evaluate(() => {
+      const els = [...document.querySelectorAll('a, button, li, label, span, div[role="tab"], input[type="radio"]')];
+      const el = els.find(e => /^\s*debt\s*$/i.test(e.textContent || e.value || '') && e.offsetParent !== null);
+      if (el) { el.click(); return true; }
+      return false;
+    });
+    await sleep(6000);
+    // widen the date range of every captured API call to the quarter window
+    const from = new Date(Date.now() - (QUARTERS * 92 + 30) * 86400000), to = new Date();
+    for (const u of [...apis]) {
+      if (!/from_?date|fromDate/i.test(u)) continue;
+      const wide = u.replace(/(from_?date|fromDate)=[^&]*/i, `$1=${ddmmyyyy(from)}`).replace(/(to_?date|toDate)=[^&]*/i, `$1=${ddmmyyyy(to)}`);
+      const j = await nseJson(wide);
+      const found = docsFromJson(j);
+      if (found.length) { apis.add(wide); docs.push(...found); }
+    }
+    page.off('response', grab);
+    log.offerDocs = { clickedDebt: clicked, apis: [...apis], documents: docs.length };
+  } catch (e) {
+    log.offerDocs = { error: e.message };
+  }
+  const seen = new Set();
+  _offerDocs = docs.filter(d => !seen.has(d.url) && seen.add(d.url));
+  return _offerDocs;
+}
+function docsFromJson(j) {
+  const out = [];
+  const walk = v => {
+    if (Array.isArray(v)) return v.forEach(walk);
+    if (!v || typeof v !== 'object') return;
+    const vals = Object.values(v);
+    const url = vals.find(x => typeof x === 'string' && /^https?:\/\/.+\.(pdf|zip)(\?|$)/i.test(x));
+    if (url) {
+      const text = vals.filter(x => typeof x === 'string' && x !== url).join(' | ');
+      const date = vals.map(x => typeof x === 'string' ? parseAnyDate(x) : null).filter(Boolean).sort((a, b) => b - a)[0] || null;
+      out.push({ url, text, date, via: 'NSE offer documents' });
+    }
+    vals.forEach(x => { if (x && typeof x === 'object') walk(x); });
+  };
+  walk(j);
+  return out;
+}
+
+/* ── Download + text ── */
+async function download(url) {
+  const asPdfs = buf => {
+    if (!buf || buf.length < 5) return null;
+    if (buf.slice(0, 5).toString() === '%PDF-') return [buf];
+    if (buf.slice(0, 2).toString() === 'PK') { const p = unzipPdfs(buf).map(x => x.pdf); return p.length ? p : null; }
+    return null;
+  };
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/pdf,*/*', Referer: new URL(url).origin + '/' }, signal: AbortSignal.timeout(180000) });
+    if (r.ok) { const got = asPdfs(Buffer.from(await r.arrayBuffer())); if (got) return got; }
+  } catch (e) { /* browser next */ }
+  try {
+    const page = await nsePage();
+    const b64 = await page.evaluate(async u => {
+      const r = await fetch(u, { credentials: 'include' }); if (!r.ok) return null;
+      const a = new Uint8Array(await r.arrayBuffer()); let s = '';
+      for (let i = 0; i < a.length; i += 0x8000) s += String.fromCharCode.apply(null, a.subarray(i, i + 0x8000));
+      return btoa(s);
+    }, url);
+    if (b64) return asPdfs(Buffer.from(b64, 'base64'));
+  } catch (e) { /* give up */ }
+  return null;
+}
+
+// KIDs run to hundreds of pages: keep only the pages about borrowings, lenders, maturities
+const KID_PAGE_RE = /borrowing|lender|debenture|\bNCDs?\b|commercial\s*paper|term\s*loan|cash\s*credit|working\s*capital\s*demand|\bECBs?\b|external\s*commercial|sub-?ordinated|perpetual|maturity\s*(?:profile|pattern)|asset\s*liability|\bALM\b|outstanding|securiti[sz]ation|top\s*(?:ten|10)\s*(?:lenders|holders|debt)|cost\s*of\s*(?:funds|borrowing)|investments?/i;
+async function toText(pdfs, type) {
+  const pages = [];
+  for (const pdf of pdfs) for (const lines of await pdfToPages(pdf)) pages.push(lines);
+  const keep = [];
+  pages.forEach((lines, i) => {
+    const t = (Array.isArray(lines) ? lines.join('\n') : String(lines || '')).replace(/[ \t]+/g, ' ').trim();
+    if (!t) return;
+    if (type === 'kid' && !KID_PAGE_RE.test(t)) return;
+    keep.push({ page: i + 1, text: t });
+  });
+  const cap = type === 'kid' ? 90 : type === 'presentation' ? 70 : 45;
+  return { pages: pages.length, kept: keep.slice(0, cap) };
+}
+
+/* ── Main ── */
+async function main() {
+  fs.mkdirSync(OUT, { recursive: true });
+  const index = fs.existsSync(INDEX) ? JSON.parse(fs.readFileSync(INDEX, 'utf8')) : { docs: [] };
+  const have = new Set(index.docs.map(d => d.url));
+  const window = recentPeriods(QUARTERS);         // newest first
+  const oldestKey = periodKey(window[window.length - 1]);
+  const from = new Date(Date.now() - (QUARTERS * 92 + 75) * 86400000), to = new Date();
+  let downloaded = 0;
+
+  const companies = CONFIG.companies.filter(c => !ONLY.length || ONLY.includes(c.key));
+  const offer = await offerDocs();
+  console.log(`NSE debt offer documents: ${offer.length} found` + (log.offerDocs.apis ? ` via ${log.offerDocs.apis.length} API call(s)` : ''));
+
+  for (const co of companies) {
+    const L = log.companies[co.key] = { results: 0, presentations: 0, kids: 0, new: 0, notes: [] };
+    console.log(`\n== ${co.name}`);
+    let ann = co.nse ? await nseAnnouncements(co.nse, from, to).catch(e => { L.notes.push('NSE: ' + e.message); return []; }) : [];
+    if (!ann.length && co.bse) { ann = await bseAnnouncements(co.bse, from, to); if (ann.length) L.notes.push('used BSE announcements (NSE gave none)'); }
+    console.log(`   announcements: ${ann.length}`);
+
+    // one results + one presentation per quarter (the latest filing wins: a revised deck replaces the first)
+    const wanted = new Map();
+    for (const a of ann.sort((x, y) => (x.date || 0) - (y.date || 0))) {
+      const type = classify(a); if (!type) continue;
+      const period = periodFromText(a.text) || periodFromFiling(a.date);
+      if (!period || periodKey(period) < oldestKey) continue;
+      wanted.set(`${type}|${period}`, { ...a, type, period });
+    }
+    // KIDs for this issuer: the 2 latest
+    if (co.issuer) {
+      const re = new RegExp(co.issuer, 'i');
+      const mine = offer.filter(d => re.test(d.text) && !/housing/i.test(d.text)).sort((a, b) => (b.date || 0) - (a.date || 0)).slice(0, 2);
+      for (const d of mine) wanted.set(`kid|${d.url}`, { ...d, type: 'kid', period: periodFromFiling(d.date) });
+    }
+
+    for (const d of wanted.values()) {
+      L[d.type === 'kid' ? 'kids' : d.type === 'results' ? 'results' : 'presentations']++;
+      if (have.has(d.url)) continue;
+      if (downloaded >= MAX_NEW) { L.notes.push('download limit reached; rest next run'); break; }
+      const pdfs = await download(d.url);
+      downloaded++;
+      if (!pdfs) { L.notes.push(`could not download ${d.type} ${d.period}: ${d.url}`); continue; }
+      let txt;
+      try { txt = await toText(pdfs, d.type); } catch (e) { L.notes.push(`could not read ${d.type} ${d.period}: ${e.message}`); continue; }
+      if (!txt.kept.length) { L.notes.push(`no text in ${d.type} ${d.period} (scanned?)`); continue; }
+      // KIDs say which date their borrowing tables are "as on": use that as the period
+      const period = d.type === 'kid' ? (periodFromText(txt.kept.map(p => p.text).join('\n').slice(0, 60000)) || d.period) : d.period;
+      const id = sha(d.url);
+      const rel = `${co.key}/${period.replace(' ', '_')}__${d.type}__${id}.txt`;
+      fs.mkdirSync(path.join(OUT, co.key), { recursive: true });
+      const header = `Company: ${co.name}\nType: ${d.type}\nPeriod: ${period}\nFiled: ${d.date ? d.date.toISOString().slice(0, 10) : ''}\nSource: ${d.url}\nTitle: ${d.text.slice(0, 300)}\nPages in document: ${txt.pages}\n`;
+      fs.writeFileSync(path.join(OUT, rel), header + txt.kept.map(p => `\n=== Page ${p.page} ===\n${p.text}`).join('\n'));
+      index.docs.push({ key: co.key, type: d.type, period, filed: d.date ? d.date.toISOString().slice(0, 10) : null, url: d.url, via: d.via, title: d.text.slice(0, 200), file: rel, id, pages: txt.pages, kept: txt.kept.length, added: new Date().toISOString() });
+      have.add(d.url); L.new++;
+      console.log(`   + ${d.type} ${period} (${txt.kept.length}/${txt.pages} pages)`);
+      await sleep(800);
+    }
+  }
+
+  // keep the quarter window only; KIDs: the 2 latest per company
+  const keepDocs = [];
+  for (const d of index.docs) {
+    if (d.type === 'kid') {
+      const kids = index.docs.filter(x => x.key === d.key && x.type === 'kid').sort((a, b) => String(b.filed).localeCompare(String(a.filed)));
+      if (kids.indexOf(d) < 2) keepDocs.push(d); else fs.rmSync(path.join(OUT, d.file), { force: true });
+    } else if (periodKey(d.period) >= oldestKey) keepDocs.push(d);
+    else fs.rmSync(path.join(OUT, d.file), { force: true });
+  }
+  index.docs = keepDocs.sort((a, b) => a.key.localeCompare(b.key) || periodKey(b.period) - periodKey(a.period));
+  index.generated_at = new Date().toISOString();
+  index.quarters = window;
+  fs.writeFileSync(INDEX, JSON.stringify(index, null, 2));
+  fs.writeFileSync(LOG, JSON.stringify(log, null, 2));
+  console.log(`\nDone: ${downloaded} downloaded this run, ${index.docs.length} documents kept.`);
+  if (_browser) await _browser.close();
+}
+
+if (require.main === module) main().catch(async e => { console.error(e); if (_browser) await _browser.close(); process.exit(1); });
+module.exports = { periodOf, periodKey, periodFromText, periodFromFiling, parseAnyDate, classify, docsFromJson, recentPeriods };
