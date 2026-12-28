@@ -1,0 +1,182 @@
+/**
+ * treasury-quarterly.js — puts the quarterly figures (data/treasury/quarterly.json, read from
+ * results, investor presentations and KIDs by the VM's ai-treasury-extract.js) and Treasury's
+ * own corrections (portal store, "treasury_overrides") into the benchmark built by treasury.js.
+ *
+ *   • every company gets `quarterly`: the last quarters' borrowing mix (by instrument and by
+ *     lender category), investment mix, cost of funds, top lenders and maturity profile
+ *   • a March quarter ("Q4 FY26") is also the financial-year-end position: where it has an
+ *     instrument split, it replaces the annual-report figures for that year (FY26), which
+ *     often could only be read as balance-sheet totals
+ *   • corrections typed in by Treasury win over everything, for annual and quarterly figures
+ * Priority on the dashboards: Treasury correction > results / presentation / KID > annual report.
+ */
+'use strict';
+
+const periodKey = p => { const m = String(p).match(/(?:Q([1-4])\s*)?FY\s?(\d{2})/i); return m ? +m[2] * 10 + (m[1] ? +m[1] : 5) : 0; };
+const fyOfQ4 = p => { const m = String(p).match(/^Q4\s*FY(\d{2})$/i); return m ? 'FY' + m[1] : null; };
+const TYPE_NAME = { results: 'financial results', presentation: 'investor presentation', kid: 'KID' };
+
+function mixOf(amounts, periods, total, cats) {
+  const a = {}, s = {};
+  const used = cats.filter(c => periods.some(p => (amounts[c] || {})[p]));
+  for (const c of used) { a[c] = {}; s[c] = {}; for (const p of periods) { a[c][p] = (amounts[c] || {})[p] || 0; s[c][p] = total[p] ? a[c][p] / total[p] : null; } }
+  return { categories: used, amounts: a, shares: s };
+}
+
+// amounts by category + reported total -> totals that add up (unexplained remainder shown as "not split")
+function settle(amounts, reported, notSplit) {
+  const sum = Object.values(amounts).reduce((x, v) => x + (v || 0), 0);
+  if (reported == null) return { amounts, total: sum || null };
+  if (sum > reported * 1.02) return { amounts, total: sum };     // parts larger than the stated total: trust the parts
+  const rest = reported - sum;
+  if (rest > reported * 0.02 && notSplit) amounts = { ...amounts, [notSplit]: rest };
+  return { amounts, total: reported };
+}
+
+function buildQuarterly(qc, cats, limit) {
+  const periods = Object.keys(qc.periods || {}).filter(p => /^Q[1-4] FY\d{2}$/.test(p)).sort((a, b) => periodKey(a) - periodKey(b)).slice(-limit);
+  const b = { total: {}, amounts: {}, cost: {}, finance_cost: {} }, l = { total: {}, amounts: {} }, i = { total: {}, amounts: {} };
+  const detail = {}, sources = {};
+  for (const p of periods) {
+    const x = qc.periods[p], bo = x.borrowing || {};
+    const inst = Object.fromEntries(Object.entries(bo.instruments || {}).map(([k, v]) => [k, v.v]));
+    const st = settle(inst, bo.total, 'Borrowings (not split)');
+    if (st.total) {
+      b.total[p] = st.total;
+      for (const [k, v] of Object.entries(st.amounts)) (b.amounts[k] = b.amounts[k] || {})[p] = v;
+    }
+    if (bo.cost_of_funds != null) b.cost[p] = bo.cost_of_funds;
+    if (bo.finance_cost != null) b.finance_cost[p] = bo.finance_cost;
+    const lend = Object.fromEntries(Object.entries(bo.lenders || {}).map(([k, v]) => [k, v.v]));
+    const ls = settle(lend, Object.keys(lend).length ? bo.total : null, 'Others');
+    if (ls.total && Object.keys(lend).length) { l.total[p] = ls.total; for (const [k, v] of Object.entries(ls.amounts)) (l.amounts[k] = l.amounts[k] || {})[p] = v; }
+    const inv = x.investments || {}, icat = Object.fromEntries(Object.entries(inv.categories || {}).map(([k, v]) => [k, v.v]));
+    const is = settle(icat, inv.total, 'Other investments');
+    if (is.total) { i.total[p] = is.total; for (const [k, v] of Object.entries(is.amounts)) (i.amounts[k] = i.amounts[k] || {})[p] = v; }
+    if ((bo.top_lenders || []).length || (bo.maturity || []).length) {
+      detail[p] = {
+        top_lenders: (bo.top_lenders || []).map(t => ({ name: t.name, instrument: t.instrument, amount: t.amount ? t.amount.v : (t.share && bo.total ? t.share.v * bo.total : null), share: t.share ? t.share.v : (t.amount && bo.total ? t.amount.v / bo.total : null) })),
+        maturity: (bo.maturity || []).map(m => ({ bucket: m.bucket, amount: m.amount ? m.amount.v : (m.share && bo.total ? m.share.v * bo.total : null), share: m.share ? m.share.v : (m.amount && bo.total ? m.amount.v / bo.total : null) })),
+        as_of: x.as_of,
+      };
+    }
+    sources[p] = { as_of: x.as_of, fields: Object.fromEntries(Object.entries(x.sources || {}).map(([k, v]) => [k, `${TYPE_NAME[v.type] || v.type}${v.filed ? ' filed ' + v.filed : ''}`])),
+                   documents: (x.documents || []).map(d => ({ type: TYPE_NAME[d.type] || d.type, url: d.url, filed: d.filed, notes: d.notes })) };
+  }
+  const bp = periods.filter(p => b.total[p] != null), lp = periods.filter(p => l.total[p] != null), ip = periods.filter(p => i.total[p] != null);
+  return {
+    periods,
+    borrowing: { periods: bp, total: b.total, mix: mixOf(b.amounts, bp, b.total, [...cats.borrowing, 'Borrowings (not split)']), cost: b.cost, finance_cost: b.finance_cost },
+    lenders: lp.length ? { periods: lp, total: l.total, mix: mixOf(l.amounts, lp, l.total, cats.lenders) } : null,
+    investments: ip.length ? { periods: ip, total: i.total, mix: mixOf(i.amounts, ip, i.total, cats.investments) } : null,
+    detail, sources,
+  };
+}
+
+// Replace a financial year's annual-report split with the March-quarter split
+function overlayYear(c, fy, q, part, cats, mixFn, label) {
+  const src = part === 'borrowing' ? q.borrowing : q.investments;
+  const qp = fy.replace(/^FY/, 'Q4 FY');
+  if (!src || src.total[qp] == null) return false;
+  const cs = src.mix.categories.filter(k => src.mix.amounts[k][qp]);
+  if (!cs.length || (cs.length === 1 && /not split/.test(cs[0]))) return false;   // nothing better than the annual report
+  let book = part === 'borrowing' ? c.borrowing : c.investments;
+  if (!book) { book = c.investments = { years: [], rows: [], total: {}, mix: null }; }
+  book.rows = book.rows.map(r => { const v = { ...r.values }, pg = { ...r.pages }; delete v[fy]; delete pg[fy]; return { ...r, values: v, pages: pg }; }).filter(r => Object.keys(r.values).length);
+  for (const k of cs) book.rows.push({ label: `${k} (${label})`, category: k, values: { [fy]: src.mix.amounts[k][qp] }, pages: {} });
+  book.total[fy] = src.total[qp];
+  if (!book.years.includes(fy)) book.years = [...book.years, fy].sort((a, b) => periodKey(a) - periodKey(b));
+  book.mix = mixFn(book.rows, book.years, book.total, cats);
+  return true;
+}
+
+/* Treasury corrections: { KEY: { period: { "borrowing:<category>"|"borrowing:total"|"investments:<category>"|
+   "investments:total"|"lenders:<category>"|"cost": {v, by, at} } } }  (amounts in ₹ crore, cost as a fraction) */
+function applyOverrides(c, ov, cats, mixFn) {
+  const applied = [];
+  for (const [period, fields] of Object.entries(ov || {})) {
+    const isQ = /^Q/.test(period);
+    for (const [field, o] of Object.entries(fields || {})) {
+      if (!o || o.v == null || isNaN(+o.v)) continue;
+      const [part, cat] = field.split(':');
+      const v = +o.v;
+      if (isQ) {
+        const q = c.quarterly; if (!q) continue;
+        if (part === 'cost') { q.borrowing.cost[period] = v; applied.push(`${period} cost`); continue; }
+        const book = q[part]; if (!book) continue;
+        if (cat === 'total') book.total[period] = v;
+        else {
+          book.mix.amounts[cat] = book.mix.amounts[cat] || {};
+          const old = book.mix.amounts[cat][period] || 0;
+          book.mix.amounts[cat][period] = v;
+          if (!book.mix.categories.includes(cat)) book.mix.categories.push(cat);
+          if (!fields[`${part}:total`]) book.total[period] = (book.total[period] || 0) + (v - old);   // total moves with the part
+        }
+        if (!book.periods.includes(period)) book.periods = [...book.periods, period].sort((a, b) => periodKey(a) - periodKey(b));
+        for (const k of book.mix.categories) { book.mix.amounts[k] = book.mix.amounts[k] || {}; book.mix.shares[k] = book.mix.shares[k] || {}; for (const p of book.periods) book.mix.shares[k][p] = book.total[p] ? (book.mix.amounts[k][p] || 0) / book.total[p] : null; }
+      } else {
+        if (part === 'cost') { c.borrowing.avg_cost[period] = v; applied.push(`${period} cost`); continue; }
+        if (part === 'lenders') continue;
+        const book = part === 'borrowing' ? c.borrowing : c.investments; if (!book) continue;
+        if (cat === 'total') book.total[period] = v;
+        else {
+          const old = book.rows.filter(r => r.category === cat).reduce((a, r) => a + (r.values[period] || 0), 0);
+          if (!fields[`${part}:total`]) book.total[period] = (book.total[period] || 0) + (v - old);   // total moves with the part
+          book.rows = book.rows.map(r => r.category === cat ? { ...r, values: Object.fromEntries(Object.entries(r.values).filter(([y]) => y !== period)) } : r);
+          book.rows.push({ label: `${cat} (corrected by Treasury)`, category: cat, values: { [period]: v }, pages: {} });
+        }
+        if (!book.years.includes(period)) book.years = [...book.years, period].sort((a, b) => periodKey(a) - periodKey(b));
+        book.mix = mixFn(book.rows, book.years, book.total, part === 'borrowing' ? cats.borrowing : cats.investments);
+      }
+      applied.push(`${period} ${field}`);
+    }
+  }
+  return applied;
+}
+
+/**
+ * @param companies  benchmark companies from treasury.js (changed in place; may be added to)
+ * @param config     treasury-sources.js
+ * @param quarterly  parsed quarterly.json or null
+ * @param overrides  { KEY: {...} } or null
+ * @param cats       { borrowing, investments, lenders }
+ * @param mixFn      treasury.js mix()
+ */
+function applyQuarterly(companies, config, quarterly, overrides, cats, mixFn) {
+  const notes = [];
+  const qcs = (quarterly && quarterly.companies) || {};
+  for (const co of config.companies) {
+    let c = companies.find(x => x.key === co.key);
+    const qc = qcs[co.key];
+    if (!c && !qc && !(overrides || {})[co.key]) continue;
+    if (!c) { // no annual report read yet: start from the quarterly figures
+      c = { key: co.key, name: co.name, short: co.short, sheet: 'quarterly filings', base: !!co.base,
+            borrowing: { years: [], rows: [], subtotals: [], total: {}, mix: { categories: [], amounts: {}, shares: {} }, finance_cost: {}, avg_borrowing: {}, avg_cost: {} },
+            investments: null, sources: {}, warnings: [] };
+      companies.push(c);
+    }
+    if (qc) {
+      c.quarterly = buildQuarterly(qc, cats, config.quarters || 8);
+      for (const p of Object.keys(qc.periods || {})) {
+        const fy = fyOfQ4(p); if (!fy) continue;
+        const label = `${p} ${Object.values(c.quarterly.sources[p] ? c.quarterly.sources[p].fields : {})[0] || 'filing'}`;
+        const b = overlayYear(c, fy, c.quarterly, 'borrowing', cats.borrowing, mixFn, label);
+        const i = overlayYear(c, fy, c.quarterly, 'investments', cats.investments, mixFn, label);
+        if (b || i) {
+          c.sources[fy] = { ...(c.sources[fy] || {}), report: p, via: 'quarterly filings', column: `${p} (${[b && 'borrowings', i && 'investments'].filter(Boolean).join(' and ')} from ${label})`, unit: 'crore' };
+          c.warnings = (c.warnings || []).filter(w => !w.startsWith(fy + ':') || !(b && /Debt securities|Borrowings/.test(w)));
+          notes.push(`${co.key} ${fy}: ${[b && 'borrowing', i && 'investment'].filter(Boolean).join(' + ')} split from ${p}`);
+        }
+      }
+    }
+    const ov = (overrides || {})[co.key];
+    if (ov) {
+      const done = applyOverrides(c, ov, cats, mixFn);
+      if (done.length) { c.validated = done; notes.push(`${co.key}: ${done.length} Treasury correction(s)`); }
+    }
+  }
+  return notes;
+}
+
+module.exports = { applyQuarterly, periodKey, buildQuarterly, settle };
