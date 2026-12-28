@@ -17,6 +17,7 @@ const path = require('path');
 const crypto = require('crypto');
 const CONFIG = require('./treasury-sources');
 const { extractReport } = require('./treasury-extract');
+const { applyQuarterly } = require('./treasury-quarterly');
 
 const OUT_DIR = path.join(__dirname, '..', 'data', 'treasury');
 const DEBUG_DIR = path.join(OUT_DIR, 'debug');
@@ -33,6 +34,8 @@ const BORROWING_CATEGORIES = [
   'Cash credit & WCDL', 'ECB loans', 'ECB bonds', 'Repo, TREPS & CBLO', 'Securitisation', 'Deposits',
   'Subordinated debt', 'Other borrowings', 'Debt securities (not split)', 'Borrowings (not split)',
 ];
+const LENDER_CATEGORIES = ['Banks', 'Mutual funds', 'Insurance companies', 'Financial institutions (NHB, SIDBI, NABARD)',
+  'Retail & HNI (incl. public NCDs)', 'Public deposits', 'Corporates & trusts', 'Foreign lenders & ECB', 'Others'];
 const INVESTMENT_CATEGORIES = [
   'Government securities', 'Treasury bills', 'STRIPS', 'Mutual funds', 'Certificates of deposit',
   'Commercial paper', 'PTCs', 'Bonds & NCDs', 'TREPS & repo', 'Fixed deposits',
@@ -442,6 +445,32 @@ function readouts(c) {
   return out;
 }
 
+/* ── Quarterly helpers ── */
+const qKey = p => { const m = String(p).match(/(?:Q([1-4])\s*)?FY\s?(\d{2})/i); return m ? +m[2] * 10 + (m[1] ? +m[1] : 5) : 0; };
+// average cost = finance cost / average of opening and closing borrowings (after quarterly / corrected totals)
+function recomputeCost(c) {
+  const b = c.borrowing; if (!b) return;
+  b.years = [...new Set(b.years)].filter(y => b.total[y] != null).sort((x, y) => fyNum(x) - fyNum(y));
+  for (const fy of b.years) {
+    const prev = fyOf(fyNum(fy) - 1);
+    if (b.total[prev] != null) b.avg_borrowing[fy] = (b.total[fy] + b.total[prev]) / 2;
+    if (b.finance_cost[fy] != null && b.avg_borrowing[fy] && !(c.validated || []).includes(`${fy} cost`)) b.avg_cost[fy] = b.finance_cost[fy] / b.avg_borrowing[fy];
+  }
+}
+// Treasury's corrections, kept in the portal's private store (same file the portal uses)
+async function loadOverrides() {
+  const { PORTAL_AUTH_TOKEN, PORTAL_AUTH_REPO, PORTAL_AUTH_PATH, PORTAL_AUTH_BRANCH } = process.env;
+  if (!PORTAL_AUTH_TOKEN) { console.log('  (PORTAL_AUTH_TOKEN not set: Treasury corrections are applied only on the portal)'); return null; }
+  try {
+    const repo = PORTAL_AUTH_REPO || 'swapnilneharkar1/portal-auth', p = PORTAL_AUTH_PATH || 'portal_auth.json';
+    const r = await fetch(`https://api.github.com/repos/${repo}/contents/${p}?ref=${PORTAL_AUTH_BRANCH || 'main'}`,
+      { headers: { Authorization: `Bearer ${PORTAL_AUTH_TOKEN}`, Accept: 'application/vnd.github+json' }, signal: AbortSignal.timeout(30000) });
+    if (!r.ok) { console.log(`  (could not read Treasury corrections: HTTP ${r.status})`); return null; }
+    const doc = JSON.parse(Buffer.from((await r.json()).content, 'base64').toString('utf8') || '{}');
+    return doc.treasury_overrides || null;
+  } catch (e) { console.log('  (could not read Treasury corrections: ' + e.message + ')'); return null; }
+}
+
 /* ── Main ── */
 async function main() {
   console.log('=== Treasury Peer Benchmarking — ' + new Date().toISOString() + (LOCAL_DIR ? ` (local test: ${LOCAL_DIR})` : '') + ' ===');
@@ -504,6 +533,17 @@ async function main() {
   }
   if (_browser) await _browser.close();
 
+  // Quarterly figures (VM: ai-treasury-extract.js) and Treasury's corrections (portal store)
+  const qPath = path.join(OUT_DIR, 'quarterly.json');
+  const quarterly = fs.existsSync(qPath) ? (() => { try { return JSON.parse(fs.readFileSync(qPath, 'utf8')); } catch (e) { return null; } })() : null;
+  const overrides = await loadOverrides();
+  const cfgNow = { ...CONFIG, companies: CONFIG.companies.filter(c => !ONLY.length || ONLY.includes(c.key)) };
+  const qNotes = applyQuarterly(companies, cfgNow, quarterly, overrides,
+    { borrowing: BORROWING_CATEGORIES, investments: INVESTMENT_CATEGORIES, lenders: LENDER_CATEGORIES }, mix);
+  if (qNotes.length) { console.log('\nQuarterly figures / corrections applied:'); qNotes.forEach(n => console.log('  ' + n)); }
+  runLog.quarterly = qNotes;
+  for (const c of companies) recomputeCost(c);
+
   const ord = Object.fromEntries(CONFIG.companies.map((c, i) => [c.key, i]));
   companies.sort((a, b) => ord[a.key] - ord[b.key]);
   const allYears = [...new Set(companies.flatMap(c => c.borrowing.years))].sort((a, b) => fyNum(a) - fyNum(b));
@@ -512,9 +552,11 @@ async function main() {
   const defYear = allYears.slice().reverse().find(fy => base?.borrowing.total[fy] != null && companies.filter(c => c !== base && c.borrowing.total[fy] != null).length) || allYears[allYears.length - 1];
   for (const c of companies) c.readouts = readouts(c);
   // fingerprint of the figures: AI summaries are shown only while it matches what they were written from
-  const fingerprint = crypto.createHash('sha256').update(JSON.stringify(companies.map(c => [c.key, c.borrowing, c.investments]))).digest('hex').slice(0, 16);
+  const fingerprint = crypto.createHash('sha256').update(JSON.stringify(companies.map(c => [c.key, c.borrowing, c.investments, c.quarterly || null]))).digest('hex').slice(0, 16);
   const out = {
-    source: 'Annual reports (standalone financial statements)', method: 'auto', generated_at: new Date().toISOString(), fingerprint,
+    source: quarterly ? 'Annual reports (standalone financial statements), quarterly results, investor presentations and KIDs' : 'Annual reports (standalone financial statements)', method: 'auto',
+    quarters: [...new Set(companies.flatMap(c => (c.quarterly && c.quarterly.periods) || []))].sort((a, b) => qKey(a) - qKey(b)),
+    lender_categories: LENDER_CATEGORIES, generated_at: new Date().toISOString(), fingerprint,
     companies, summary: defYear ? summaryTables(companies, defYear) : [], studies: [],
     years: allYears, default_year: defYear,
     borrowing_categories: BORROWING_CATEGORIES, investment_categories: INVESTMENT_CATEGORIES,
@@ -532,4 +574,5 @@ async function main() {
 }
 
 if (require.main === module) main().catch(async e => { console.error(e); if (_browser) await _browser.close(); process.exit(1); });
-module.exports = { mergeCompany, summaryTables, readouts, reportsFromJson, siteReports, fyFromText, publicUrl, unzipPdfs };
+module.exports = { mergeCompany, summaryTables, readouts, reportsFromJson, siteReports, fyFromText, publicUrl, unzipPdfs, mix, recomputeCost,
+  BORROWING_CATEGORIES, INVESTMENT_CATEGORIES, LENDER_CATEGORIES };
