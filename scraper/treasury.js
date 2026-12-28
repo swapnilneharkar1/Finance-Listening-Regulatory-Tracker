@@ -558,7 +558,11 @@ async function main() {
   const out = {
     source: quarterly ? 'Annual reports (standalone financial statements), quarterly results, investor presentations and KIDs' : 'Annual reports (standalone financial statements)', method: 'auto',
     quarters: [...new Set(companies.flatMap(c => (c.quarterly && c.quarterly.periods) || []))].sort((a, b) => qKey(a) - qKey(b)),
-    lender_categories: LENDER_CATEGORIES, generated_at: new Date().toISOString(), fingerprint,
+    lender_categories: LENDER_CATEGORIES,
+    quarterly_status: (() => { try {
+      const idx = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'docs', 'index.json'), 'utf8'));
+      return { documents: (idx.docs || []).length, collected_at: idx.generated_at, extracted_at: quarterly && quarterly.generated_at };
+    } catch (e) { return { documents: null, extracted_at: quarterly && quarterly.generated_at }; } })(), generated_at: new Date().toISOString(), fingerprint,
     companies, summary: defYear ? summaryTables(companies, defYear) : [], studies: [],
     years: allYears, default_year: defYear,
     borrowing_categories: BORROWING_CATEGORIES, investment_categories: INVESTMENT_CATEGORIES,
