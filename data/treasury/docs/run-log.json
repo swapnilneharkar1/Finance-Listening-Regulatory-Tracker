@@ -1,86 +1,76 @@
 {
-  "at": "2026-12-28T11:52:41.360Z",
+  "at": "2026-12-28T12:08:26.930Z",
   "companies": {
     "BFL": {
       "results": 8,
       "presentations": 8,
       "kids": 0,
-      "new": 16,
+      "new": 0,
       "notes": []
     },
     "MAHINDRA": {
       "results": 8,
       "presentations": 8,
       "kids": 0,
-      "new": 16,
+      "new": 0,
       "notes": []
     },
     "SHRIRAM": {
       "results": 8,
       "presentations": 8,
       "kids": 0,
-      "new": 16,
+      "new": 0,
       "notes": []
     },
     "CHOLA": {
-      "results": 6,
-      "presentations": 7,
+      "results": 7,
+      "presentations": 8,
       "kids": 0,
-      "new": 12,
-      "notes": [
-        "download limit reached; rest next run"
-      ]
+      "new": 3,
+      "notes": []
     },
     "HDB": {
-      "results": 1,
-      "presentations": 0,
-      "kids": 0,
-      "new": 0,
-      "notes": [
-        "download limit reached; rest next run"
-      ]
+      "results": 6,
+      "presentations": 6,
+      "kids": 1,
+      "new": 13,
+      "notes": []
     },
     "TATACAP": {
       "results": 0,
       "presentations": 0,
       "kids": 1,
-      "new": 0,
-      "notes": [
-        "download limit reached; rest next run"
-      ]
+      "new": 1,
+      "notes": []
     },
     "MUTHOOT": {
-      "results": 1,
-      "presentations": 0,
+      "results": 6,
+      "presentations": 8,
       "kids": 0,
-      "new": 0,
-      "notes": [
-        "download limit reached; rest next run"
-      ]
+      "new": 14,
+      "notes": []
     },
     "ABFL": {
-      "results": 1,
-      "presentations": 0,
+      "results": 6,
+      "presentations": 8,
       "kids": 0,
-      "new": 0,
+      "new": 13,
       "notes": [
-        "download limit reached; rest next run"
+        "could not download results Q3 FY25: https://nsearchives.nseindia.in/corporate/BM_Outcome_Financial_results_03022025signed_03022025142730.pdf"
       ]
     },
     "LTF": {
-      "results": 0,
-      "presentations": 1,
+      "results": 7,
+      "presentations": 7,
       "kids": 0,
-      "new": 0,
-      "notes": [
-        "download limit reached; rest next run"
-      ]
+      "new": 14,
+      "notes": []
     },
     "POONAWALLA": {
-      "results": 0,
+      "results": 1,
       "presentations": 1,
       "kids": 0,
-      "new": 0,
+      "new": 1,
       "notes": [
         "download limit reached; rest next run"
       ]
@@ -116,15 +106,15 @@
     "open https://www.nseindia.in/companies-listing/corporate-filings-announcements: HTTP 200 -> https://www.nseindia.in/companies-listing/corporate-filings-announcements"
   ],
   "offerApis": [
-    "https://www.nseindia.in/api/holiday-master?type=trading -> 200",
-    "https://www.nseindia.in/api/eventnotification -> 200",
     "https://www.nseindia.in/api/regulatorymodulestatus -> 200",
     "https://www.nseindia.in/api/marketStatus -> 200",
+    "https://www.nseindia.in/api/holiday-master?type=trading -> 200",
     "https://www.nseindia.in/api/regulatorymodulestatus -> 200",
-    "https://www.nseindia.in/api/corporates/offerdocs?index=equities&from_date=28-06-2026&to_date=28-12-2026 -> 200",
+    "https://www.nseindia.in/api/eventnotification -> 200",
     "https://www.nseindia.in/api/getNotes20?url=/companies-listing/corporate-filings-offer-documents -> 200",
-    "https://www.nseindia.in/api/corporates/offerdocs/equity/companylist -> 200",
+    "https://www.nseindia.in/api/corporates/offerdocs?index=equities&from_date=28-06-2026&to_date=28-12-2026 -> 200",
     "https://www.nseindia.in/api/corporates/offerdocs/sme/companylist -> 200",
+    "https://www.nseindia.in/api/corporates/offerdocs/equity/companylist -> 200",
     "https://www.nseindia.in/api/corporates/offerdocs?index=equities&from_date=22-11-2024&to_date=28-12-2026 -> 200"
   ]
 }

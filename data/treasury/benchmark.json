@@ -1,7 +1,16 @@
 {
- "source": "Annual reports (standalone financial statements)",
+ "source": "Annual reports (standalone financial statements), quarterly results, investor presentations and KIDs",
  "method": "auto",
- "quarters": [],
+ "quarters": [
+  "Q3 FY25",
+  "Q4 FY25",
+  "Q1 FY26",
+  "Q2 FY26",
+  "Q3 FY26",
+  "Q4 FY26",
+  "Q1 FY27",
+  "Q2 FY27"
+ ],
  "lender_categories": [
   "Banks",
   "Mutual funds",
@@ -13,8 +22,13 @@
   "Foreign lenders & ECB",
   "Others"
  ],
- "generated_at": "2026-12-28T11:52:41.251Z",
- "fingerprint": "df49015d77f70023",
+ "quarterly_status": {
+  "documents": 60,
+  "collected_at": "2026-12-28T11:55:48.287Z",
+  "extracted_at": "2026-12-28T12:02:18.664Z"
+ },
+ "generated_at": "2026-12-28T12:08:26.832Z",
+ "fingerprint": "7313abdd40c075c7",
  "companies": [
   {
    "key": "BFL",
@@ -39,17 +53,13 @@
        "FY21": 43071.71,
        "FY22": 59034.58,
        "FY23": 65669.85,
-       "FY24": 87596.09,
-       "FY25": 111010.88,
-       "FY26": 133527.08
+       "FY24": 87596.09
       },
       "pages": {
        "FY21": 171,
        "FY22": 171,
        "FY23": 210,
-       "FY24": 242,
-       "FY25": 255,
-       "FY26": 273
+       "FY24": 242
       }
      },
      {
@@ -59,17 +69,13 @@
        "FY21": 27080.25,
        "FY22": 29870.38,
        "FY23": 47894.7,
-       "FY24": 69238,
-       "FY25": 89737.66,
-       "FY26": 118000.45
+       "FY24": 69238
       },
       "pages": {
        "FY21": 171,
        "FY22": 171,
        "FY23": 210,
-       "FY24": 242,
-       "FY25": 255,
-       "FY26": 273
+       "FY24": 242
       }
      },
      {
@@ -79,17 +85,13 @@
        "FY21": 25803.43,
        "FY22": 30289.52,
        "FY23": 44489.79,
-       "FY24": 59966.66,
-       "FY25": 71365.52,
-       "FY26": 68485.55
+       "FY24": 59966.66
       },
       "pages": {
        "FY21": 171,
        "FY22": 171,
        "FY23": 210,
-       "FY24": 242,
-       "FY25": 255,
-       "FY26": 273
+       "FY24": 242
       }
      },
      {
@@ -99,18 +101,62 @@
        "FY21": 3898.61,
        "FY22": 3845.77,
        "FY23": 3630.29,
-       "FY24": 3577.9,
-       "FY25": 3103.54,
-       "FY26": 2805.31
+       "FY24": 3577.9
       },
       "pages": {
        "FY21": 171,
        "FY22": 171,
        "FY23": 210,
-       "FY24": 242,
-       "FY25": 255,
-       "FY26": 273
+       "FY24": 242
       }
+     },
+     {
+      "label": "Deposits (Q4 FY26 financial results filed 2026-04-29)",
+      "category": "Deposits",
+      "values": {
+       "FY26": 68533
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY26 financial results filed 2026-04-29)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY26": 185799.84
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY26 financial results filed 2026-04-29)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY26": 185799.84
+      },
+      "pages": {}
+     },
+     {
+      "label": "Deposits (Q4 FY25 financial results filed 2025-04-29)",
+      "category": "Deposits",
+      "values": {
+       "FY25": 71403
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY25 financial results filed 2025-04-29)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY25": 21438.199999999997
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY25 financial results filed 2025-04-29)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY25": 21438.199999999997
+      },
+      "pages": {}
      }
     ],
     "subtotals": [],
@@ -119,8 +165,8 @@
      "FY22": 123040.25000000001,
      "FY23": 161684.63,
      "FY24": 220378.65,
-     "FY25": 275217.6,
-     "FY26": 322818.38999999996
+     "FY25": 92841.2,
+     "FY26": 254332.84
     },
     "mix": {
      "categories": [
@@ -135,32 +181,32 @@
        "FY22": 30289.52,
        "FY23": 44489.79,
        "FY24": 59966.66,
-       "FY25": 71365.52,
-       "FY26": 68485.55
+       "FY25": 71403,
+       "FY26": 68533
       },
       "Subordinated debt": {
        "FY21": 3898.61,
        "FY22": 3845.77,
        "FY23": 3630.29,
        "FY24": 3577.9,
-       "FY25": 3103.54,
-       "FY26": 2805.31
+       "FY25": 0,
+       "FY26": 0
       },
       "Debt securities (not split)": {
        "FY21": 43071.71,
        "FY22": 59034.58,
        "FY23": 65669.85,
        "FY24": 87596.09,
-       "FY25": 111010.88,
-       "FY26": 133527.08
+       "FY25": 0,
+       "FY26": 0
       },
       "Borrowings (not split)": {
        "FY21": 27080.25,
        "FY22": 29870.38,
        "FY23": 47894.7,
        "FY24": 69238,
-       "FY25": 89737.66,
-       "FY26": 118000.45
+       "FY25": 42876.399999999994,
+       "FY26": 371599.68
       }
      },
      "shares": {
@@ -169,32 +215,32 @@
        "FY22": 0.24617570266640385,
        "FY23": 0.2751640029110992,
        "FY24": 0.27210739334323,
-       "FY25": 0.2593058002104517,
-       "FY26": 0.21214884938866094
+       "FY25": 0.7690874310112321,
+       "FY26": 0.2694618595066213
       },
       "Subordinated debt": {
        "FY21": 0.03904310293027821,
        "FY22": 0.031256194619240445,
        "FY23": 0.022452907242945727,
        "FY24": 0.01623523875838245,
-       "FY25": 0.011276677072977892,
-       "FY26": 0.008690056350259353
+       "FY25": 0,
+       "FY26": 0
       },
       "Debt securities (not split)": {
        "FY21": 0.43134686642498055,
        "FY22": 0.4797989275867043,
        "FY23": 0.40616012789836614,
        "FY24": 0.3974799282961394,
-       "FY25": 0.40335676206754223,
-       "FY26": 0.41362909963091016
+       "FY25": 0,
+       "FY26": 0
       },
       "Borrowings (not split)": {
        "FY21": 0.2711984497366155,
        "FY22": 0.2427691751276513,
        "FY23": 0.29622296194758896,
        "FY24": 0.31417743960224825,
-       "FY25": 0.3260607606490283,
-       "FY26": 0.36553199463016967
+       "FY25": 0.46182513797753577,
+       "FY26": 1.4610762809867572
       }
      }
     },
@@ -210,15 +256,15 @@
      "FY22": 111447.125,
      "FY23": 142362.44,
      "FY24": 191031.64,
-     "FY25": 247798.125,
-     "FY26": 299017.995
+     "FY25": 156609.925,
+     "FY26": 173587.02
     },
     "avg_cost": {
      "FY22": 0.06795267262390124,
      "FY23": 0.06522247019649284,
      "FY24": 0.07246673901768313,
-     "FY25": 0.07440471956759155,
-     "FY26": 0.07162438501401897
+     "FY25": 0.1177278515394219,
+     "FY26": 0.12337892545191455
     }
    },
    "investments": {
@@ -250,6 +296,14 @@
       "pages": {
        "FY22": 201
       }
+     },
+     {
+      "label": "Other investments (Q4 FY26 financial results filed 2026-04-29)",
+      "category": "Other investments",
+      "values": {
+       "FY26": 38074.37
+      },
+      "pages": {}
      }
     ],
     "total": {
@@ -262,7 +316,8 @@
     },
     "mix": {
      "categories": [
-      "Fixed deposits"
+      "Fixed deposits",
+      "Other investments"
      ],
      "amounts": {
       "Fixed deposits": {
@@ -272,6 +327,14 @@
        "FY24": 0,
        "FY25": 0,
        "FY26": 0
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 38074.37
       }
      },
      "shares": {
@@ -282,6 +345,14 @@
        "FY24": 0,
        "FY25": 0,
        "FY26": 0
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 1
       }
      }
     }
@@ -348,10 +419,10 @@
      }
     },
     "FY25": {
-     "report": "FY25",
-     "via": "NSE",
+     "report": "Q4 FY25",
+     "via": "quarterly filings",
      "url": "https://nsearchives.nseindia.com/annual_reports/AR_26674_BAJFINANCE_2024_2025_A_02072025000055.pdf",
-     "column": "current year",
+     "column": "Q4 FY25 (borrowings from Q4 FY25 financial results filed 2025-04-29)",
      "unit": "crore",
      "pages": {
       "investments": 255,
@@ -363,10 +434,10 @@
      }
     },
     "FY26": {
-     "report": "FY26",
-     "via": "NSE",
+     "report": "Q4 FY26",
+     "via": "quarterly filings",
      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
-     "column": "current year",
+     "column": "Q4 FY26 (borrowings and investments from Q4 FY26 financial results filed 2026-04-29)",
      "unit": "crore",
      "pages": {
       "investments": 273,
@@ -386,41 +457,542 @@
     "FY23: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
     "FY23: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
     "FY24: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
-    "FY24: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
-    "FY25: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
-    "FY25: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
-    "FY26: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
-    "FY26: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)"
+    "FY24: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)"
    ],
+   "quarterly": {
+    "periods": [
+     "Q3 FY25",
+     "Q4 FY25",
+     "Q1 FY26",
+     "Q2 FY26",
+     "Q3 FY26",
+     "Q4 FY26",
+     "Q1 FY27",
+     "Q2 FY27"
+    ],
+    "borrowing": {
+     "periods": [
+      "Q3 FY25",
+      "Q4 FY25",
+      "Q1 FY26",
+      "Q2 FY26",
+      "Q3 FY26",
+      "Q4 FY26",
+      "Q1 FY27",
+      "Q2 FY27"
+     ],
+     "total": {
+      "Q3 FY25": 68797,
+      "Q4 FY25": 92841.2,
+      "Q1 FY26": 355331,
+      "Q2 FY26": 72731.07,
+      "Q3 FY26": 209986.04,
+      "Q4 FY26": 254332.84,
+      "Q1 FY27": 127341,
+      "Q2 FY27": 370644.13
+     },
+     "mix": {
+      "categories": [
+       "Commercial paper",
+       "Bank term loans",
+       "ECB loans",
+       "Deposits",
+       "Subordinated debt",
+       "Other borrowings",
+       "Borrowings (not split)",
+       "Borrowings (not split)"
+      ],
+      "amounts": {
+       "Commercial paper": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 174112.19,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Bank term loans": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 71066.2,
+        "Q2 FY26": 0,
+        "Q3 FY26": 41504.26,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "ECB loans": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 21319.86,
+        "Q2 FY26": 0,
+        "Q3 FY26": 10827.2,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Deposits": {
+        "Q3 FY25": 68797,
+        "Q4 FY25": 71403,
+        "Q1 FY26": 88832.75,
+        "Q2 FY26": 0,
+        "Q3 FY26": 71037,
+        "Q4 FY26": 68533,
+        "Q1 FY27": 68534,
+        "Q2 FY27": 69671.82
+       },
+       "Subordinated debt": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 23259,
+        "Q2 FY27": 724.82
+       },
+       "Other borrowings": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 86617.58,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 133864.42
+       },
+       "Borrowings (not split)": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 21438.199999999997,
+        "Q1 FY26": 0,
+        "Q2 FY26": 72731.07,
+        "Q3 FY26": 0,
+        "Q4 FY26": 185799.84,
+        "Q1 FY27": 35548,
+        "Q2 FY27": 166383.06999999998
+       }
+      },
+      "shares": {
+       "Commercial paper": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 0.49,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Bank term loans": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 0.19999999999999998,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.19765247251674445,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "ECB loans": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 0.060000000000000005,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.05156152285170957,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Deposits": {
+        "Q3 FY25": 1,
+        "Q4 FY25": 0.7690874310112321,
+        "Q1 FY26": 0.25,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.3382939170622961,
+        "Q4 FY26": 0.2694618595066213,
+        "Q1 FY27": 0.5381927266159368,
+        "Q2 FY27": 0.18797497211138892
+       },
+       "Subordinated debt": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0.18265130633495888,
+        "Q2 FY27": 0.001955568539558417
+       },
+       "Other borrowings": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.4124920875692498,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0.36116697706773343
+       },
+       "Borrowings (not split)": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0.23091256898876789,
+        "Q1 FY26": 0,
+        "Q2 FY26": 1,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0.7305381404933786,
+        "Q1 FY27": 0.2791559670491044,
+        "Q2 FY27": 0.44890248228131924
+       }
+      }
+     },
+     "cost": {
+      "Q3 FY25": 0.07980000000000001,
+      "Q4 FY25": 0.0797,
+      "Q1 FY26": 0.0782,
+      "Q3 FY26": 0.07519999999999999,
+      "Q4 FY26": 0.0747,
+      "Q1 FY27": 0.0746
+     },
+     "finance_cost": {
+      "Q3 FY25": 4777.29,
+      "Q4 FY25": 4914.16,
+      "Q1 FY26": 5222,
+      "Q3 FY26": 5464,
+      "Q4 FY26": 5487.3,
+      "Q1 FY27": 5874,
+      "Q2 FY27": 6398.84
+     }
+    },
+    "lenders": {
+     "periods": [
+      "Q3 FY25",
+      "Q1 FY26",
+      "Q3 FY26",
+      "Q1 FY27"
+     ],
+     "total": {
+      "Q3 FY25": 68797,
+      "Q1 FY26": 355331,
+      "Q3 FY26": 180453.29,
+      "Q1 FY27": 127341
+     },
+     "mix": {
+      "categories": [
+       "Banks",
+       "Mutual funds",
+       "Foreign lenders & ECB",
+       "Others"
+      ],
+      "amounts": {
+       "Banks": {
+        "Q3 FY25": 19951.13,
+        "Q1 FY26": 92386.06,
+        "Q3 FY26": 3434.99,
+        "Q1 FY27": 31835.25
+       },
+       "Mutual funds": {
+        "Q3 FY25": 0,
+        "Q1 FY26": 181218.81,
+        "Q3 FY26": 0,
+        "Q1 FY27": 0
+       },
+       "Foreign lenders & ECB": {
+        "Q3 FY25": 0,
+        "Q1 FY26": 14213.24,
+        "Q3 FY26": 0,
+        "Q1 FY27": 8913.87
+       },
+       "Others": {
+        "Q3 FY25": 48845.869999999995,
+        "Q1 FY26": 67512.89000000001,
+        "Q3 FY26": 177018.30000000002,
+        "Q1 FY27": 86591.88
+       }
+      },
+      "shares": {
+       "Banks": {
+        "Q3 FY25": 0.29000000000000004,
+        "Q1 FY26": 0.26,
+        "Q3 FY26": 0.019035341500285196,
+        "Q1 FY27": 0.25
+       },
+       "Mutual funds": {
+        "Q3 FY25": 0,
+        "Q1 FY26": 0.51,
+        "Q3 FY26": 0,
+        "Q1 FY27": 0
+       },
+       "Foreign lenders & ECB": {
+        "Q3 FY25": 0,
+        "Q1 FY26": 0.04,
+        "Q3 FY26": 0,
+        "Q1 FY27": 0.07
+       },
+       "Others": {
+        "Q3 FY25": 0.71,
+        "Q1 FY26": 0.19000000000000003,
+        "Q3 FY26": 0.9809646584997148,
+        "Q1 FY27": 0.68
+       }
+      }
+     }
+    },
+    "investments": {
+     "periods": [
+      "Q4 FY26",
+      "Q2 FY27"
+     ],
+     "total": {
+      "Q4 FY26": 38074.37,
+      "Q2 FY27": 39701.07
+     },
+     "mix": {
+      "categories": [
+       "Other investments"
+      ],
+      "amounts": {
+       "Other investments": {
+        "Q4 FY26": 38074.37,
+        "Q2 FY27": 39701.07
+       }
+      },
+      "shares": {
+       "Other investments": {
+        "Q4 FY26": 1,
+        "Q2 FY27": 1
+       }
+      }
+     }
+    },
+    "detail": {},
+    "sources": {
+     "Q3 FY25": {
+      "as_of": "2024-12-31",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2025-01-29",
+       "as_of": "financial results filed 2025-01-29",
+       "instruments": "investor presentation filed 2025-01-29",
+       "lenders": "investor presentation filed 2025-01-29",
+       "cost_of_funds": "investor presentation filed 2025-01-29",
+       "finance_cost": "financial results filed 2025-01-29"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_29012025174328_InvestorPresentationQ3_29012025.pdf",
+        "filed": "2025-01-29",
+        "notes": "Standalone figures used where shown; borrowing mix on page 27 is standalone, while deposits on page 6 and mix on page 21 are consolidated."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_29012025171738_BFL_FinancialResultsQ3_29012025.pdf",
+        "filed": "2025-01-29",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q4 FY25": {
+      "as_of": "2025-03-31",
+      "fields": {
+       "borrowing_total": "financial results filed 2025-04-29",
+       "as_of": "financial results filed 2025-04-29",
+       "instruments": "investor presentation filed 2025-04-29",
+       "cost_of_funds": "investor presentation filed 2025-04-29",
+       "finance_cost": "financial results filed 2025-04-29"
+      },
+      "documents": [
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_29042025174347_BoardMeetingOutcomeApril2025.pdf",
+        "filed": "2025-04-29",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       },
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_29042025181101_InvestorPresentationforthequarterended31March2025.pdf",
+        "filed": "2025-04-29",
+        "notes": "Borrowings and cost of funds are shown on a consolidated basis in the document; standalone cost of funds is separately stated as 8.02% on page 41."
+       }
+      ]
+     },
+     "Q1 FY26": {
+      "as_of": "2025-06-30",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2025-07-24",
+       "as_of": "financial results filed 2025-07-24",
+       "instruments": "investor presentation filed 2025-07-24",
+       "lenders": "investor presentation filed 2025-07-24",
+       "cost_of_funds": "investor presentation filed 2025-07-24",
+       "finance_cost": "investor presentation filed 2025-07-24"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_24072025163506_IPQ12026_Signed.pdf",
+        "filed": "2025-07-24",
+        "notes": "Borrowing mix and cost of funds are shown for Bajaj Finance Limited standalone; a separate consolidated liability mix is also printed in the document."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_24072025152811_BSENSEOutcome.pdf",
+        "filed": "2025-07-24",
+        "notes": "Standalone figures used where both standalone and consolidated are shown; borrowing breakdown tables are not printed in this document."
+       }
+      ]
+     },
+     "Q2 FY26": {
+      "as_of": "2025-09-30",
+      "fields": {
+       "borrowing_total": "financial results filed 2025-11-10",
+       "as_of": "financial results filed 2025-11-10"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_05122025121320_BFLInvestordaypresentation05122025.pdf",
+        "filed": "2025-12-05",
+        "notes": "No borrowing/balance-sheet or investment schedule is printed in this presentation."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_10112025170715_OutcomeQ2FY2026.pdf",
+        "filed": "2025-11-10",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q3 FY26": {
+      "as_of": "2025-12-31",
+      "fields": {
+       "borrowing_total": "financial results filed 2026-02-03",
+       "as_of": "financial results filed 2026-02-03",
+       "instruments": "investor presentation filed 2026-02-03",
+       "lenders": "financial results filed 2026-02-03",
+       "cost_of_funds": "investor presentation filed 2026-02-03",
+       "finance_cost": "investor presentation filed 2026-02-03"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_03022026173017_InvestorPresentation_Upload.pdf",
+        "filed": "2026-02-03",
+        "notes": "Treasury figures are standalone for Bajaj Finance; liability mix and borrowing split are shown on page 28."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_03022026170438_BMOutcome_03022026_final.pdf",
+        "filed": "2026-02-03",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q4 FY26": {
+      "as_of": "2026-03-31",
+      "fields": {
+       "borrowing_total": "financial results filed 2026-04-29",
+       "as_of": "financial results filed 2026-04-29",
+       "instruments": "investor presentation filed 2026-04-29",
+       "cost_of_funds": "investor presentation filed 2026-04-29",
+       "finance_cost": "financial results filed 2026-04-29",
+       "investments_total": "financial results filed 2026-04-29"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_29042026172519_InvestorPresentation.pdf",
+        "filed": "2026-04-29",
+        "notes": "Standalone figures used where shown; borrowing mix on page 40 is standalone."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_29042026163247_BSENSEOUTCOME.pdf",
+        "filed": "2026-04-29",
+        "notes": "Standalone figures used; balance sheet as at 2026-03-31."
+       }
+      ]
+     },
+     "Q1 FY27": {
+      "as_of": "2026-06-30",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2026-07-30",
+       "as_of": "financial results filed 2026-07-30",
+       "instruments": "investor presentation filed 2026-07-30",
+       "lenders": "investor presentation filed 2026-07-30",
+       "cost_of_funds": "investor presentation filed 2026-07-30",
+       "finance_cost": "investor presentation filed 2026-07-30"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30072026153210_InvestorPPTIntimation.pdf",
+        "filed": "2026-07-30",
+        "notes": "Borrowings mix is shown on a consolidated basis; standalone cost of funds is 7.21% and standalone deposits contribute 20% of standalone borrowings."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30072026151503_Financials_set_Final.pdf",
+        "filed": "2026-07-30",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q2 FY27": {
+      "as_of": "2026-09-30",
+      "fields": {
+       "borrowing_total": "financial results filed 2026-10-19",
+       "as_of": "financial results filed 2026-10-19",
+       "instruments": "financial results filed 2026-10-19",
+       "finance_cost": "financial results filed 2026-10-19",
+       "investments_total": "financial results filed 2026-10-19"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf",
+        "filed": "2026-12-07",
+        "notes": "No borrowing, lender, maturity, or investment breakup figures are printed in this presentation."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_19102026172017_BMOutcome_19102026.pdf",
+        "filed": "2026-10-19",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     }
+    }
+   },
    "readouts": [
     {
      "area": "Borrowing book",
-     "text": "Total borrowings of ₹3,22,818 cr in FY26, up 17.3% on FY25; 26.4% a year (CAGR) since FY21 (₹99,854 cr).",
+     "text": "Total borrowings of ₹2,54,333 cr in FY26, up 173.9% on FY25; 20.6% a year (CAGR) since FY21 (₹99,854 cr).",
      "key": "readout:BFL:Borrowing book"
     },
     {
      "area": "Funding mix",
-     "text": "Largest sources in FY26: Deposits (21.2%), Subordinated debt (0.9%).",
+     "text": "Largest sources in FY26: Deposits (26.9%), Subordinated debt (0.0%).",
      "key": "readout:BFL:Funding mix"
     },
     {
      "area": "Mix shift",
-     "text": "Biggest changes since FY21: Deposits −4.6 pp, Subordinated debt −3.0 pp.",
+     "text": "Biggest changes since FY21: Subordinated debt −3.9 pp, Deposits +1.1 pp.",
      "key": "readout:BFL:Mix shift"
     },
     {
      "area": "Borrowing cost",
-     "text": "Average borrowing cost 7.16% in FY26 (−28 bps vs FY25).",
+     "text": "Average borrowing cost 12.34% in FY26 (+57 bps vs FY25).",
      "key": "readout:BFL:Borrowing cost"
     },
     {
      "area": "Investment book",
-     "text": "Investment book of ₹38,074 cr in FY26.",
+     "text": "Investment book of ₹38,074 cr in FY26; largest holding Other investments (100.0%).",
      "key": "readout:BFL:Investment book"
     },
     {
      "area": "Data notes",
-     "text": "FY21: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY21: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY22: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY22: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY23: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY23: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY24: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY24: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY25: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY25: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY26: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY26: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+     "text": "FY21: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY21: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY22: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY22: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY23: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY23: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY24: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY24: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
      "key": "readout:BFL:Data notes"
     }
    ]
@@ -447,16 +1019,12 @@
       "values": {
        "FY21": 15393.64,
        "FY22": 16610.55,
-       "FY24": 21738.39,
-       "FY25": 22974.56,
-       "FY26": 19305
+       "FY24": 21738.39
       },
       "pages": {
        "FY21": 140,
        "FY22": 140,
-       "FY24": 156,
-       "FY25": 156,
-       "FY26": 194
+       "FY24": 156
       }
      },
      {
@@ -465,16 +1033,12 @@
       "values": {
        "FY21": 596.66,
        "FY22": 795.82,
-       "FY24": 1076.52,
-       "FY25": 1076.79,
-       "FY26": 1077.09
+       "FY24": 1076.52
       },
       "pages": {
        "FY21": 140,
        "FY22": 140,
-       "FY24": 156,
-       "FY25": 156,
-       "FY26": 194
+       "FY24": 156
       }
      },
      {
@@ -484,17 +1048,13 @@
        "FY21": 494.52,
        "FY22": 496.56,
        "FY23": 3936,
-       "FY24": 4882.12,
-       "FY25": 2153.48,
-       "FY26": 6156.97
+       "FY24": 4882.12
       },
       "pages": {
        "FY21": 140,
        "FY22": 140,
        "FY23": 203,
-       "FY24": 156,
-       "FY25": 156,
-       "FY26": 194
+       "FY24": 156
       }
      },
      {
@@ -518,17 +1078,13 @@
        "FY21": 14292.9,
        "FY22": 15305.19,
        "FY23": 30622.15,
-       "FY24": 44788.39,
-       "FY25": 52998.12,
-       "FY26": 55718.1
+       "FY24": 44788.39
       },
       "pages": {
        "FY21": 141,
        "FY22": 141,
        "FY23": 204,
-       "FY24": 157,
-       "FY25": 157,
-       "FY26": 195
+       "FY24": 157
       }
      },
      {
@@ -538,17 +1094,13 @@
        "FY21": 3680.55,
        "FY22": 2177.52,
        "FY23": 2550.71,
-       "FY24": 2156.61,
-       "FY25": 7022.09,
-       "FY26": 5722.28
+       "FY24": 2156.61
       },
       "pages": {
        "FY21": 141,
        "FY22": 141,
        "FY23": 204,
-       "FY24": 157,
-       "FY25": 157,
-       "FY26": 195
+       "FY24": 157
       }
      },
      {
@@ -586,17 +1138,13 @@
        "FY21": 687.86,
        "FY22": 348.26,
        "FY23": 437,
-       "FY24": 63.96,
-       "FY25": 21.64,
-       "FY26": 0
+       "FY24": 63.96
       },
       "pages": {
        "FY21": 141,
        "FY22": 141,
        "FY23": 204,
-       "FY24": 157,
-       "FY25": 157,
-       "FY26": 195
+       "FY24": 157
       }
      },
      {
@@ -606,17 +1154,13 @@
        "FY21": 9450.66,
        "FY22": 8426.19,
        "FY23": 5524.6,
-       "FY24": 6109.41,
-       "FY25": 6947.62,
-       "FY26": 7175.75
+       "FY24": 6109.41
       },
       "pages": {
        "FY21": 143,
        "FY22": 143,
        "FY23": 206,
-       "FY24": 159,
-       "FY25": 159,
-       "FY26": 197
+       "FY24": 159
       }
      },
      {
@@ -625,14 +1169,12 @@
       "values": {
        "FY21": 686.82,
        "FY22": 719.08,
-       "FY24": 1652.29,
-       "FY25": 2967.3
+       "FY24": 1652.29
       },
       "pages": {
        "FY21": 143,
        "FY22": 143,
-       "FY24": 159,
-       "FY25": 159
+       "FY24": 159
       }
      },
      {
@@ -641,14 +1183,12 @@
       "values": {
        "FY21": 2462.55,
        "FY22": 2410.77,
-       "FY24": 2617.86,
-       "FY25": 2562.27
+       "FY24": 2617.86
       },
       "pages": {
        "FY21": 143,
        "FY22": 143,
-       "FY24": 159,
-       "FY25": 159
+       "FY24": 159
       }
      },
      {
@@ -676,13 +1216,11 @@
       "category": "Other borrowings",
       "values": {
        "FY23": 150.01,
-       "FY24": 150.82,
-       "FY25": 0
+       "FY24": 150.82
       },
       "pages": {
        "FY23": 204,
-       "FY24": 157,
-       "FY25": 157
+       "FY24": 157
       }
      },
      {
@@ -700,15 +1238,11 @@
       "category": "Deposits",
       "values": {
        "FY23": 500.62,
-       "FY24": 172.6,
-       "FY25": 8.84,
-       "FY26": 0
+       "FY24": 172.6
       },
       "pages": {
        "FY23": 204,
-       "FY24": 157,
-       "FY25": 157,
-       "FY26": 195
+       "FY24": 157
       }
      },
      {
@@ -735,81 +1269,169 @@
       "label": "Associated liabilities in respect of securitization transactions",
       "category": "Securitisation",
       "values": {
-       "FY24": 5597.66,
-       "FY25": 8684.41
+       "FY24": 5597.66
       },
       "pages": {
-       "FY24": 157,
-       "FY25": 157
+       "FY24": 157
       }
      },
      {
       "label": "Triparty repo dealing and settlement (TREPs) against Government",
       "category": "Repo, TREPS & CBLO",
       "values": {
-       "FY24": 1534.71,
-       "FY25": 999.82
+       "FY24": 1534.71
       },
       "pages": {
-       "FY24": 157,
-       "FY25": 157
+       "FY24": 157
       }
      },
      {
       "label": "WCDL from banks",
       "category": "Cash credit & WCDL",
       "values": {
-       "FY24": 2.47,
-       "FY25": 0
+       "FY24": 2.47
       },
       "pages": {
-       "FY24": 157,
-       "FY25": 157
+       "FY24": 157
       }
      },
      {
       "label": "Accepted from corporates",
       "category": "Deposits",
       "values": {
-       "FY24": 1434.77,
-       "FY25": 4456.53,
-       "FY26": 7020.28
+       "FY24": 1434.77
       },
       "pages": {
-       "FY24": 159,
-       "FY25": 159,
-       "FY26": 197
+       "FY24": 159
       }
      },
      {
-      "label": "Associated liabilities in respect of securitization",
+      "label": "Secured NCDs (Q4 FY26 financial results filed 2026-04-24)",
+      "category": "Secured NCDs",
+      "values": {
+       "FY26": 21391
+      },
+      "pages": {}
+     },
+     {
+      "label": "Commercial paper (Q4 FY26 financial results filed 2026-04-24)",
+      "category": "Commercial paper",
+      "values": {
+       "FY26": 6275
+      },
+      "pages": {}
+     },
+     {
+      "label": "Bank term loans (Q4 FY26 financial results filed 2026-04-24)",
+      "category": "Bank term loans",
+      "values": {
+       "FY26": 55640
+      },
+      "pages": {}
+     },
+     {
+      "label": "ECB loans (Q4 FY26 financial results filed 2026-04-24)",
+      "category": "ECB loans",
+      "values": {
+       "FY26": 5141
+      },
+      "pages": {}
+     },
+     {
+      "label": "Securitisation (Q4 FY26 financial results filed 2026-04-24)",
       "category": "Securitisation",
       "values": {
-       "FY26": 12799.65
+       "FY26": 12818
       },
-      "pages": {
-       "FY26": 195
-      }
+      "pages": {}
      },
      {
-      "label": "Triparty repo dealing and settlement (TREPs) against",
+      "label": "Deposits (Q4 FY26 financial results filed 2026-04-24)",
+      "category": "Deposits",
+      "values": {
+       "FY26": 13407
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY26 financial results filed 2026-04-24)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY26": 5662.860000000001
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY26 financial results filed 2026-04-24)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY26": 5662.860000000001
+      },
+      "pages": {}
+     },
+     {
+      "label": "Secured NCDs (Q4 FY25 investor presentation filed 2025-04-22)",
+      "category": "Secured NCDs",
+      "values": {
+       "FY25": 25067
+      },
+      "pages": {}
+     },
+     {
+      "label": "Commercial paper (Q4 FY25 investor presentation filed 2025-04-22)",
+      "category": "Commercial paper",
+      "values": {
+       "FY25": 3202
+      },
+      "pages": {}
+     },
+     {
+      "label": "Bank term loans (Q4 FY25 investor presentation filed 2025-04-22)",
+      "category": "Bank term loans",
+      "values": {
+       "FY25": 52904
+      },
+      "pages": {}
+     },
+     {
+      "label": "ECB loans (Q4 FY25 investor presentation filed 2025-04-22)",
+      "category": "ECB loans",
+      "values": {
+       "FY25": 7037
+      },
+      "pages": {}
+     },
+     {
+      "label": "Repo, TREPS & CBLO (Q4 FY25 investor presentation filed 2025-04-22)",
       "category": "Repo, TREPS & CBLO",
       "values": {
-       "FY26": 0
+       "FY25": 3202
       },
-      "pages": {
-       "FY26": 195
-      }
+      "pages": {}
      },
      {
-      "label": "Subordinated redeemable non-convertible debentures",
-      "category": "Subordinated debt",
+      "label": "Securitisation (Q4 FY25 investor presentation filed 2025-04-22)",
+      "category": "Securitisation",
       "values": {
-       "FY26": 5359.74
+       "FY25": 8721
       },
-      "pages": {
-       "FY26": 197
-      }
+      "pages": {}
+     },
+     {
+      "label": "Deposits (Q4 FY25 investor presentation filed 2025-04-22)",
+      "category": "Deposits",
+      "values": {
+       "FY25": 10926
+      },
+      "pages": {}
+     },
+     {
+      "label": "Other borrowings (Q4 FY25 investor presentation filed 2025-04-22)",
+      "category": "Other borrowings",
+      "values": {
+       "FY25": 111088
+      },
+      "pages": {}
      }
     ],
     "subtotals": [],
@@ -818,7 +1440,7 @@
      "FY22": 55813.92,
      "FY23": 74945.86,
      "FY24": 93978.58000000003,
-     "FY25": 112873.47000000002,
+     "FY25": 222147,
      "FY26": 120334.86
     },
     "mix": {
@@ -834,7 +1456,8 @@
       "Securitisation",
       "Deposits",
       "Subordinated debt",
-      "Other borrowings"
+      "Other borrowings",
+      "Borrowings (not split)"
      ],
      "amounts": {
       "Secured NCDs": {
@@ -842,32 +1465,32 @@
        "FY22": 16610.55,
        "FY23": 19464.32,
        "FY24": 21738.39,
-       "FY25": 22974.56,
-       "FY26": 19305
+       "FY25": 25067,
+       "FY26": 21391
       },
       "Unsecured NCDs": {
        "FY21": 596.66,
        "FY22": 795.82,
        "FY23": 994.95,
        "FY24": 1076.52,
-       "FY25": 1076.79,
-       "FY26": 1077.09
+       "FY25": 0,
+       "FY26": 0
       },
       "Commercial paper": {
        "FY21": 494.52,
        "FY22": 496.56,
        "FY23": 3936,
        "FY24": 4882.12,
-       "FY25": 2153.48,
-       "FY26": 6156.97
+       "FY25": 3202,
+       "FY26": 6275
       },
       "Bank term loans": {
        "FY21": 14382.9,
        "FY22": 15390.19,
        "FY23": 30707.15,
        "FY24": 44788.39,
-       "FY25": 52998.12,
-       "FY26": 55718.1
+       "FY25": 52904,
+       "FY26": 55640
       },
       "Cash credit & WCDL": {
        "FY21": 0,
@@ -882,8 +1505,8 @@
        "FY22": 2177.52,
        "FY23": 2550.71,
        "FY24": 2156.61,
-       "FY25": 7022.09,
-       "FY26": 5722.28
+       "FY25": 7037,
+       "FY26": 5141
       },
       "ECB bonds": {
        "FY21": 349.75,
@@ -898,7 +1521,7 @@
        "FY22": 0,
        "FY23": 0,
        "FY24": 1534.71,
-       "FY25": 999.82,
+       "FY25": 3202,
        "FY26": 0
       },
       "Securitisation": {
@@ -906,32 +1529,40 @@
        "FY22": 8089.2,
        "FY23": 6718.6,
        "FY24": 5597.66,
-       "FY25": 8684.41,
-       "FY26": 12799.65
+       "FY25": 8721,
+       "FY26": 12818
       },
       "Deposits": {
        "FY21": 10138.52,
        "FY22": 8774.45,
        "FY23": 6462.22,
        "FY24": 7780.74,
-       "FY25": 11434.630000000001,
-       "FY26": 14196.029999999999
+       "FY25": 10926,
+       "FY26": 13407
       },
       "Subordinated debt": {
        "FY21": 3149.3700000000003,
        "FY22": 3129.85,
        "FY23": 3442.13,
        "FY24": 4270.15,
-       "FY25": 5529.57,
-       "FY26": 5359.74
+       "FY25": 0,
+       "FY26": 0
       },
       "Other borrowings": {
        "FY21": 0,
        "FY22": 0,
        "FY23": 150.01,
        "FY24": 150.82,
-       "FY25": 0,
+       "FY25": 111088,
        "FY26": 0
+      },
+      "Borrowings (not split)": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 11325.720000000001
       }
      },
      "shares": {
@@ -940,32 +1571,32 @@
        "FY22": 0.29760586606351963,
        "FY23": 0.2597117439175426,
        "FY24": 0.2313121777324151,
-       "FY25": 0.20354260394404458,
-       "FY26": 0.16042732754249267
+       "FY25": 0.11283969623717628,
+       "FY26": 0.17776228766959135
       },
       "Unsecured NCDs": {
        "FY21": 0.010185964790083695,
        "FY22": 0.014258450221736801,
        "FY23": 0.013275583200993358,
        "FY24": 0.011454950691955545,
-       "FY25": 0.009539797084292702,
-       "FY26": 0.008950772868310978
+       "FY25": 0,
+       "FY26": 0
       },
       "Commercial paper": {
        "FY21": 0.008442267468897176,
        "FY22": 0.008896705338023203,
        "FY23": 0.05251791092930283,
        "FY24": 0.05194928461357895,
-       "FY25": 0.01907870822080689,
-       "FY26": 0.05116530654541834
+       "FY25": 0.014413879098074699,
+       "FY26": 0.052146152827202356
       },
       "Bank term loans": {
        "FY21": 0.2455396925875621,
        "FY22": 0.27574106961130845,
        "FY23": 0.4097244330774242,
        "FY24": 0.4765808336325148,
-       "FY25": 0.4695356667957492,
-       "FY26": 0.4630254275444372
+       "FY25": 0.23814861330560394,
+       "FY26": 0.46237640530765567
       },
       "Cash credit & WCDL": {
        "FY21": 0,
@@ -980,8 +1611,8 @@
        "FY22": 0.039013923408354044,
        "FY23": 0.03403403470185011,
        "FY24": 0.022947888763588463,
-       "FY25": 0.06221205036046114,
-       "FY26": 0.047552970103592586
+       "FY25": 0.031677222739897454,
+       "FY26": 0.042722449670860134
       },
       "ECB bonds": {
        "FY21": 0.005970806129674811,
@@ -996,7 +1627,7 @@
        "FY22": 0,
        "FY23": 0,
        "FY24": 0.016330423379455186,
-       "FY25": 0.008857883079168204,
+       "FY25": 0.014413879098074699,
        "FY26": 0
       },
       "Securitisation": {
@@ -1004,32 +1635,40 @@
        "FY22": 0.14493158695895217,
        "FY23": 0.08964604582561332,
        "FY24": 0.05956314726185476,
-       "FY25": 0.07693933747230415,
-       "FY26": 0.10636693307325906
+       "FY25": 0.039257788761495764,
+       "FY26": 0.10651942421339917
       },
       "Deposits": {
        "FY21": 0.17308116472288967,
        "FY22": 0.15720899015872744,
        "FY23": 0.08622517641401406,
        "FY24": 0.08279269595263088,
-       "FY25": 0.10130485046663312,
-       "FY26": 0.11797105178000787
+       "FY25": 0.049183648665073125,
+       "FY26": 0.11141409895686089
       },
       "Subordinated debt": {
        "FY21": 0.05376491122405708,
        "FY22": 0.05607651281257436,
        "FY23": 0.04592822071826249,
        "FY24": 0.04543748160485079,
-       "FY25": 0.0489891025765399,
-       "FY26": 0.0445402105424812
+       "FY25": 0,
+       "FY26": 0
       },
       "Other borrowings": {
        "FY21": 0,
        "FY22": 0,
        "FY23": 0.002001578205920914,
        "FY24": 0.0016048337823363573,
-       "FY25": 0,
+       "FY25": 0.500065272094604,
        "FY26": 0
+      },
+      "Borrowings (not split)": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0.09411836270886094
       }
      }
     },
@@ -1045,15 +1684,15 @@
      "FY22": 57195.3,
      "FY23": 65379.89,
      "FY24": 84462.22000000002,
-     "FY25": 103426.02500000002,
-     "FY26": 116604.16500000001
+     "FY25": 158062.79,
+     "FY26": 171240.93
     },
     "avg_cost": {
      "FY22": 0.06854024718814307,
      "FY23": 0.07000195319998244,
      "FY24": 0.07609248253242691,
-     "FY25": 0.07636665916533096,
-     "FY26": 0.07197041374980044
+     "FY25": 0.04996938242074558,
+     "FY26": 0.04900726712941818
     }
    },
    "investments": {
@@ -1065,19 +1704,56 @@
      "FY25",
      "FY26"
     ],
-    "rows": [],
+    "rows": [
+     {
+      "label": "Other investments (Q4 FY26 financial results filed 2026-04-24)",
+      "category": "Other investments",
+      "values": {
+       "FY26": 6820.37
+      },
+      "pages": {}
+     },
+     {
+      "label": "Other investments (Q4 FY25 investor presentation filed 2025-04-22)",
+      "category": "Other investments",
+      "values": {
+       "FY25": 10400
+      },
+      "pages": {}
+     }
+    ],
     "total": {
      "FY21": 11705.35,
      "FY22": 8440.27,
      "FY23": 9988.62,
      "FY24": 9650.82,
-     "FY25": 10400.48,
+     "FY25": 10400,
      "FY26": 6820.37
     },
     "mix": {
-     "categories": [],
-     "amounts": {},
-     "shares": {}
+     "categories": [
+      "Other investments"
+     ],
+     "amounts": {
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 10400,
+       "FY26": 6820.37
+      }
+     },
+     "shares": {
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 1,
+       "FY26": 1
+      }
+     }
     }
    },
    "sources": {
@@ -1142,10 +1818,10 @@
      }
     },
     "FY25": {
-     "report": "FY25",
-     "via": "NSE",
+     "report": "Q4 FY25",
+     "via": "quarterly filings",
      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26610_M&MFIN_2024_2025_A_26062025104048.pdf",
-     "column": "current year",
+     "column": "Q4 FY25 (borrowings and investments from Q4 FY25 investor presentation filed 2025-04-22)",
      "unit": "crore",
      "pages": {
       "investments": 139,
@@ -1157,10 +1833,10 @@
      }
     },
     "FY26": {
-     "report": "FY26",
-     "via": "NSE",
+     "report": "Q4 FY26",
+     "via": "quarterly filings",
      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
-     "column": "current year",
+     "column": "Q4 FY26 (borrowings and investments from Q4 FY26 financial results filed 2026-04-24)",
      "unit": "crore",
      "pages": {
       "investments": 177,
@@ -1173,30 +1849,943 @@
     }
    },
    "warnings": [],
+   "quarterly": {
+    "periods": [
+     "Q3 FY25",
+     "Q4 FY25",
+     "Q1 FY26",
+     "Q2 FY26",
+     "Q3 FY26",
+     "Q4 FY26",
+     "Q1 FY27",
+     "Q2 FY27"
+    ],
+    "borrowing": {
+     "periods": [
+      "Q4 FY25",
+      "Q1 FY26",
+      "Q2 FY26",
+      "Q3 FY26",
+      "Q4 FY26",
+      "Q1 FY27",
+      "Q2 FY27"
+     ],
+     "total": {
+      "Q4 FY25": 222147,
+      "Q1 FY26": 110870,
+      "Q2 FY26": 114786.57,
+      "Q3 FY26": 116039,
+      "Q4 FY26": 120334.86,
+      "Q1 FY27": 128305,
+      "Q2 FY27": 140070.4
+     },
+     "mix": {
+      "categories": [
+       "Secured NCDs",
+       "Unsecured NCDs",
+       "Commercial paper",
+       "Bank term loans",
+       "ECB loans",
+       "Repo, TREPS & CBLO",
+       "Securitisation",
+       "Deposits",
+       "Subordinated debt",
+       "Other borrowings",
+       "Borrowings (not split)",
+       "Borrowings (not split)"
+      ],
+      "amounts": {
+       "Secured NCDs": {
+        "Q4 FY25": 25067,
+        "Q1 FY26": 23367,
+        "Q2 FY26": 0,
+        "Q3 FY26": 22917,
+        "Q4 FY26": 21391,
+        "Q1 FY27": 0,
+        "Q2 FY27": 25722
+       },
+       "Unsecured NCDs": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 3230,
+        "Q2 FY26": 0,
+        "Q3 FY26": 3230,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 2297
+       },
+       "Commercial paper": {
+        "Q4 FY25": 3202,
+        "Q1 FY26": 600,
+        "Q2 FY26": 0,
+        "Q3 FY26": 3260,
+        "Q4 FY26": 6275,
+        "Q1 FY27": 3725,
+        "Q2 FY27": 5685
+       },
+       "Bank term loans": {
+        "Q4 FY25": 52904,
+        "Q1 FY26": 52045,
+        "Q2 FY26": 0,
+        "Q3 FY26": 52051,
+        "Q4 FY26": 55640,
+        "Q1 FY27": 64346,
+        "Q2 FY27": 70884
+       },
+       "ECB loans": {
+        "Q4 FY25": 7037,
+        "Q1 FY26": 6795,
+        "Q2 FY26": 0,
+        "Q3 FY26": 6795,
+        "Q4 FY26": 5141,
+        "Q1 FY27": 5141,
+        "Q2 FY27": 5141
+       },
+       "Repo, TREPS & CBLO": {
+        "Q4 FY25": 3202,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Securitisation": {
+        "Q4 FY25": 8721,
+        "Q1 FY26": 10539,
+        "Q2 FY26": 0,
+        "Q3 FY26": 11872,
+        "Q4 FY26": 12818,
+        "Q1 FY27": 11934,
+        "Q2 FY27": 14069
+       },
+       "Deposits": {
+        "Q4 FY25": 10926,
+        "Q1 FY26": 12609,
+        "Q2 FY26": 13816.21,
+        "Q3 FY26": 13440,
+        "Q4 FY26": 13407,
+        "Q1 FY27": 13719,
+        "Q2 FY27": 13845
+       },
+       "Subordinated debt": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 5430.39,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Other borrowings": {
+        "Q4 FY25": 111088,
+        "Q1 FY26": 0,
+        "Q2 FY26": 69815.35,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Borrowings (not split)": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 25724.619999999995,
+        "Q3 FY26": 2474,
+        "Q4 FY26": 5662.860000000001,
+        "Q1 FY27": 29440,
+        "Q2 FY27": 0
+       }
+      },
+      "shares": {
+       "Secured NCDs": {
+        "Q4 FY25": 0.11283969623717628,
+        "Q1 FY26": 0.21076034995941192,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.1974939460009135,
+        "Q4 FY26": 0.17776228766959135,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0.1836362286393128
+       },
+       "Unsecured NCDs": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0.02913321908541535,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.027835469109523524,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0.016398896554875263
+       },
+       "Commercial paper": {
+        "Q4 FY25": 0.014413879098074699,
+        "Q1 FY26": 0.005411743483358889,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.028094002878342628,
+        "Q4 FY26": 0.052146152827202356,
+        "Q1 FY27": 0.0290323837730408,
+        "Q2 FY27": 0.040586733528282924
+       },
+       "Bank term loans": {
+        "Q4 FY25": 0.23814861330560394,
+        "Q1 FY26": 0.46942364931902225,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.4485647066934393,
+        "Q4 FY26": 0.46237640530765567,
+        "Q1 FY27": 0.5015081251704921,
+        "Q2 FY27": 0.5060598099241524
+       },
+       "ECB loans": {
+        "Q4 FY25": 0.031677222739897454,
+        "Q1 FY26": 0.061287994949039415,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.058557898637527035,
+        "Q4 FY26": 0.042722449670860134,
+        "Q1 FY27": 0.040068586571061146,
+        "Q2 FY27": 0.03670297221968382
+       },
+       "Repo, TREPS & CBLO": {
+        "Q4 FY25": 0.014413879098074699,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Securitisation": {
+        "Q4 FY25": 0.039257788761495764,
+        "Q1 FY26": 0.09505727428519888,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.10231043011401339,
+        "Q4 FY26": 0.10651942421339917,
+        "Q1 FY27": 0.09301274307314603,
+        "Q2 FY27": 0.10044234899022206
+       },
+       "Deposits": {
+        "Q4 FY25": 0.049183648665073125,
+        "Q1 FY26": 0.11372778930278704,
+        "Q2 FY26": 0.12036434227453612,
+        "Q3 FY26": 0.11582312843095856,
+        "Q4 FY26": 0.11141409895686089,
+        "Q1 FY27": 0.10692490549861658,
+        "Q2 FY27": 0.09884315315726949
+       },
+       "Subordinated debt": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0.0473085832253721,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Other borrowings": {
+        "Q4 FY25": 0.500065272094604,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0.6082188012064478,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Borrowings (not split)": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0.22410827329364397,
+        "Q3 FY26": 0.021320418135282102,
+        "Q4 FY26": 0.04705918135443047,
+        "Q1 FY27": 0.22945325591364327,
+        "Q2 FY27": 0
+       }
+      }
+     },
+     "cost": {
+      "Q3 FY25": 0.064,
+      "Q4 FY25": 0.063,
+      "Q3 FY26": 0.06,
+      "Q1 FY27": 0.057999999999999996
+     },
+     "finance_cost": {
+      "Q3 FY25": 2045.88,
+      "Q4 FY25": 2090,
+      "Q1 FY26": 2152.41,
+      "Q3 FY26": 2102.62,
+      "Q4 FY26": 2070.73,
+      "Q1 FY27": 2208.11,
+      "Q2 FY27": 2341.04
+     }
+    },
+    "lenders": {
+     "periods": [
+      "Q4 FY25",
+      "Q1 FY26",
+      "Q2 FY26",
+      "Q3 FY26",
+      "Q4 FY26",
+      "Q1 FY27",
+      "Q2 FY27"
+     ],
+     "total": {
+      "Q4 FY25": 112874,
+      "Q1 FY26": 110870,
+      "Q2 FY26": 114786.57,
+      "Q3 FY26": 116039,
+      "Q4 FY26": 120334.86,
+      "Q1 FY27": 128305,
+      "Q2 FY27": 232647
+     },
+     "mix": {
+      "categories": [
+       "Banks",
+       "Mutual funds",
+       "Insurance companies",
+       "Financial institutions (NHB, SIDBI, NABARD)",
+       "Public deposits",
+       "Corporates & trusts",
+       "Foreign lenders & ECB",
+       "Others"
+      ],
+      "amounts": {
+       "Banks": {
+        "Q4 FY25": 70409,
+        "Q1 FY26": 69752,
+        "Q2 FY26": 0,
+        "Q3 FY26": 73145,
+        "Q4 FY26": 76100,
+        "Q1 FY27": 0,
+        "Q2 FY27": 95004
+       },
+       "Mutual funds": {
+        "Q4 FY25": 4374,
+        "Q1 FY26": 3848,
+        "Q2 FY26": 0,
+        "Q3 FY26": 5527,
+        "Q4 FY26": 7644,
+        "Q1 FY27": 8287,
+        "Q2 FY27": 8057
+       },
+       "Insurance companies": {
+        "Q4 FY25": 16131,
+        "Q1 FY26": 15079,
+        "Q2 FY26": 0,
+        "Q3 FY26": 14548,
+        "Q4 FY26": 14126,
+        "Q1 FY27": 13668,
+        "Q2 FY27": 13813
+       },
+       "Financial institutions (NHB, SIDBI, NABARD)": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 95004
+       },
+       "Public deposits": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 13816.21,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Corporates & trusts": {
+        "Q4 FY25": 11611,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 12723,
+        "Q4 FY26": 12452,
+        "Q1 FY27": 11947,
+        "Q2 FY27": 13136
+       },
+       "Foreign lenders & ECB": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 12461,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Others": {
+        "Q4 FY25": 8563,
+        "Q1 FY26": 8043,
+        "Q2 FY26": 100970.36000000002,
+        "Q3 FY26": 2473,
+        "Q4 FY26": 2433.8600000000006,
+        "Q1 FY27": 86956,
+        "Q2 FY27": 7633
+       }
+      },
+      "shares": {
+       "Banks": {
+        "Q4 FY25": 0.6237840423835427,
+        "Q1 FY26": 0.6291332190854153,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.6303484173424452,
+        "Q4 FY26": 0.6324019490279043,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0.4083611651987775
+       },
+       "Mutual funds": {
+        "Q4 FY25": 0.03875117387529457,
+        "Q1 FY26": 0.034707314873275004,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.04763053800877291,
+        "Q4 FY26": 0.06352273979460316,
+        "Q1 FY27": 0.0645882857254199,
+        "Q2 FY27": 0.034631867163556804
+       },
+       "Insurance companies": {
+        "Q4 FY25": 0.14291156510799652,
+        "Q1 FY26": 0.13600613330928113,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.12537164229267747,
+        "Q4 FY26": 0.11738909240431243,
+        "Q1 FY27": 0.10652741514360313,
+        "Q2 FY27": 0.05937321349512351
+       },
+       "Financial institutions (NHB, SIDBI, NABARD)": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0.4083611651987775
+       },
+       "Public deposits": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0.12036434227453612,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Corporates & trusts": {
+        "Q4 FY25": 0.1028669135496217,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.10964417135618197,
+        "Q4 FY26": 0.1034779115544739,
+        "Q1 FY27": 0.0931140641440318,
+        "Q2 FY27": 0.05646322540157406
+       },
+       "Foreign lenders & ECB": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0.11239289257689186,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0
+       },
+       "Others": {
+        "Q4 FY25": 0.07586335205627513,
+        "Q1 FY26": 0.0725444213944259,
+        "Q2 FY26": 0.8796356577254639,
+        "Q3 FY26": 0.021311800342988133,
+        "Q4 FY26": 0.02022572677609797,
+        "Q1 FY27": 0.6777288492264526,
+        "Q2 FY27": 0.03280936354219053
+       }
+      }
+     }
+    },
+    "investments": {
+     "periods": [
+      "Q4 FY25",
+      "Q1 FY26",
+      "Q2 FY26",
+      "Q3 FY26",
+      "Q4 FY26",
+      "Q1 FY27",
+      "Q2 FY27"
+     ],
+     "total": {
+      "Q4 FY25": 10400,
+      "Q1 FY26": 8596,
+      "Q2 FY26": 7429.59,
+      "Q3 FY26": 6482,
+      "Q4 FY26": 6820.37,
+      "Q1 FY27": 12012,
+      "Q2 FY27": 24451
+     },
+     "mix": {
+      "categories": [
+       "Mutual funds",
+       "TREPS & repo",
+       "Other investments"
+      ],
+      "amounts": {
+       "Mutual funds": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 7429.59,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 8057
+       },
+       "TREPS & repo": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 5685
+       },
+       "Other investments": {
+        "Q4 FY25": 10400,
+        "Q1 FY26": 8596,
+        "Q2 FY26": 0,
+        "Q3 FY26": 6482,
+        "Q4 FY26": 6820.37,
+        "Q1 FY27": 12012,
+        "Q2 FY27": 10709
+       }
+      },
+      "shares": {
+       "Mutual funds": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 1,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0.329516175207558
+       },
+       "TREPS & repo": {
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0,
+        "Q4 FY26": 0,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0.2325058279824956
+       },
+       "Other investments": {
+        "Q4 FY25": 1,
+        "Q1 FY26": 1,
+        "Q2 FY26": 0,
+        "Q3 FY26": 1,
+        "Q4 FY26": 1,
+        "Q1 FY27": 1,
+        "Q2 FY27": 0.4379779968099464
+       }
+      }
+     }
+    },
+    "detail": {
+     "Q3 FY26": {
+      "top_lenders": [],
+      "maturity": [
+       {
+        "bucket": "Upto 1 Month",
+        "amount": 3170,
+        "share": 0.027318401571885316
+       },
+       {
+        "bucket": "Upto 2 Month",
+        "amount": 5106,
+        "share": 0.04400244745301149
+       },
+       {
+        "bucket": "Upto 3 Month",
+        "amount": 7221,
+        "share": 0.06222907815475832
+       }
+      ],
+      "as_of": "2025-12-31"
+     },
+     "Q4 FY26": {
+      "top_lenders": [],
+      "maturity": [
+       {
+        "bucket": "Upto 1 Month",
+        "amount": 8816,
+        "share": 0.07326222841826549
+       },
+       {
+        "bucket": "Upto 2 Month",
+        "amount": 16124,
+        "share": 0.13399275987024872
+       },
+       {
+        "bucket": "Upto 3 Month",
+        "amount": 20307,
+        "share": 0.16875409170709135
+       },
+       {
+        "bucket": "Upto 6 Month",
+        "amount": 24174,
+        "share": 0.20088941807885097
+       },
+       {
+        "bucket": "Up to 1 Year",
+        "amount": 34756,
+        "share": 0.28882736058362474
+       },
+       {
+        "bucket": "Upto 3 Year",
+        "amount": 61896,
+        "share": 0.514364665401198
+       },
+       {
+        "bucket": "Upto 5 Year",
+        "amount": 63687,
+        "share": 0.5292481330846274
+       }
+      ],
+      "as_of": "2026-03-31"
+     },
+     "Q1 FY27": {
+      "top_lenders": [
+       {
+        "name": "Banks / Financial Institutions",
+        "instrument": "",
+        "amount": 84630,
+        "share": 0.672
+       },
+       {
+        "name": "Mutual Funds",
+        "instrument": "",
+        "amount": 8287,
+        "share": 0.066
+       },
+       {
+        "name": "Insurance & Pension Funds",
+        "instrument": "",
+        "amount": 13668,
+        "share": 0.10800000000000001
+       },
+       {
+        "name": "FIIs & Corporates",
+        "instrument": "",
+        "amount": 11947,
+        "share": 0.095
+       },
+       {
+        "name": "Others",
+        "instrument": "",
+        "amount": 7447,
+        "share": 0.059000000000000004
+       }
+      ],
+      "maturity": [
+       {
+        "bucket": "Upto 1 Month",
+        "amount": 2552,
+        "share": 0.01989010560773158
+       },
+       {
+        "bucket": "Upto 2 Month",
+        "amount": 2710,
+        "share": 0.02112154631542029
+       },
+       {
+        "bucket": "Upto 3 Month",
+        "amount": 5356,
+        "share": 0.04174428120494135
+       },
+       {
+        "bucket": "Upto 1 Year",
+        "amount": 10619,
+        "share": 0.0827637270566229
+       },
+       {
+        "bucket": "Upto 3 Year",
+        "amount": 5367,
+        "share": 0.04183001441876778
+       },
+       {
+        "bucket": "Upto 5 Year",
+        "amount": 2943,
+        "share": 0.022937531662834652
+       }
+      ],
+      "as_of": "2026-06-30"
+     },
+     "Q2 FY27": {
+      "top_lenders": [],
+      "maturity": [
+       {
+        "bucket": "Upto 1 Month",
+        "amount": 19866,
+        "share": 0.14182868043498129
+       },
+       {
+        "bucket": "Upto 2 Month",
+        "amount": 12893,
+        "share": 0.09204657086722105
+       },
+       {
+        "bucket": "Upto 3 Month",
+        "amount": 22877,
+        "share": 0.16332501370739286
+       },
+       {
+        "bucket": "Upto 6 Month",
+        "amount": 43216,
+        "share": 0.30853056748606417
+       },
+       {
+        "bucket": "Upto 1 Year",
+        "amount": 138331,
+        "share": 0.9875819587864388
+       },
+       {
+        "bucket": "Upto 3 Year",
+        "amount": 144395,
+        "share": 1.0308744745499407
+       },
+       {
+        "bucket": "Upto 5 Year",
+        "amount": 142254,
+        "share": 1.015589303664443
+       }
+      ],
+      "as_of": "2026-09-30"
+     }
+    },
+    "sources": {
+     "Q3 FY25": {
+      "as_of": "2024-12-31",
+      "fields": {
+       "as_of": "financial results filed 2025-01-28",
+       "instruments": "investor presentation filed 2025-01-28",
+       "lenders": "investor presentation filed 2025-01-28",
+       "cost_of_funds": "investor presentation filed 2025-01-28",
+       "finance_cost": "financial results filed 2025-01-28"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_28012025174936_Investor_Presentation_Merged_Fsigned.pdf",
+        "filed": "2025-01-28",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/20250128OutcomeofBMfinalsigned_28012025174148.pdf",
+        "filed": "2025-01-28",
+        "notes": "Standalone figures used where both standalone and consolidated are shown; the document does not print a borrowing breakdown or balance-sheet debt totals."
+       }
+      ]
+     },
+     "Q4 FY25": {
+      "as_of": "2025-03-31",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2025-04-22",
+       "as_of": "financial results filed 2025-04-22",
+       "instruments": "investor presentation filed 2025-04-22",
+       "lenders": "investor presentation filed 2025-04-22",
+       "cost_of_funds": "investor presentation filed 2025-04-22",
+       "finance_cost": "investor presentation filed 2025-04-22",
+       "investments_total": "investor presentation filed 2025-04-22"
+      },
+      "documents": [
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_22042025173600_OUTCOMEOFBMSIGNED.pdf",
+        "filed": "2025-04-22",
+        "notes": "This document does not print the standalone balance sheet/borrowing tables; only NCD issue proceeds utilization is shown."
+       },
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_22042025174302_EarningsPPTSigned.pdf",
+        "filed": "2025-04-22",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q1 FY26": {
+      "as_of": "2025-06-30",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2025-07-22",
+       "as_of": "financial results filed 2025-07-22",
+       "instruments": "investor presentation filed 2025-07-22",
+       "lenders": "investor presentation filed 2025-07-22",
+       "finance_cost": "financial results filed 2025-07-22",
+       "investments_total": "investor presentation filed 2025-07-22",
+       "investments": "investor presentation filed 2025-07-22"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_22072025150829_SELtrEarningPresentationsigned.pdf",
+        "filed": "2025-07-22",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_22072025143254_SELtrOutcomeResultssigned.pdf",
+        "filed": "2025-07-22",
+        "notes": "Standalone figures used; borrowing/debt break-up and treasury schedule are not printed in this document."
+       }
+      ]
+     },
+     "Q2 FY26": {
+      "as_of": "2025-09-30",
+      "fields": {
+       "borrowing_total": "financial results filed 2025-10-28",
+       "as_of": "financial results filed 2025-10-28",
+       "instruments": "financial results filed 2025-10-28",
+       "lenders": "financial results filed 2025-10-28",
+       "investments_total": "financial results filed 2025-10-28",
+       "investments": "financial results filed 2025-10-28"
+      },
+      "documents": [
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_28102025161618_OutcomeofBMsigned.pdf",
+        "filed": "2025-10-28",
+        "notes": ""
+       },
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_20112025091220_20251120MMFSLInvestorPresentationsigned.pdf",
+        "filed": "2025-11-20",
+        "notes": "No borrowing, balance-sheet, lender, maturity, cost of funds, finance cost, or investment figures are printed in this presentation."
+       }
+      ]
+     },
+     "Q3 FY26": {
+      "as_of": "2025-12-31",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2026-01-28",
+       "as_of": "financial results filed 2026-01-28",
+       "instruments": "investor presentation filed 2026-01-28",
+       "lenders": "investor presentation filed 2026-01-28",
+       "maturity": "investor presentation filed 2026-01-28",
+       "cost_of_funds": "investor presentation filed 2026-01-28",
+       "finance_cost": "financial results filed 2026-01-28",
+       "investments_total": "investor presentation filed 2026-01-28"
+      },
+      "documents": [
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_28012026162841_SELtrOutcomeResultssigned.pdf",
+        "filed": "2026-01-28",
+        "notes": "Standalone figures used; document does not print a borrowing/debt split or investment schedule."
+       },
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_28012026174843_EarningsPresentationsigned.pdf",
+        "filed": "2026-01-28",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q4 FY26": {
+      "as_of": "2026-03-31",
+      "fields": {
+       "borrowing_total": "financial results filed 2026-04-24",
+       "as_of": "financial results filed 2026-04-24",
+       "instruments": "investor presentation filed 2026-04-24",
+       "lenders": "investor presentation filed 2026-04-24",
+       "maturity": "investor presentation filed 2026-04-24",
+       "finance_cost": "financial results filed 2026-04-24",
+       "investments_total": "financial results filed 2026-04-24"
+      },
+      "documents": [
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_24042026170537_FinancialssignedFF.pdf",
+        "filed": "2026-04-24",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       },
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_24042026171722_EarningPresentationSIGNED.pdf",
+        "filed": "2026-04-24",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q1 FY27": {
+      "as_of": "2026-06-30",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2026-07-21",
+       "as_of": "financial results filed 2026-07-21",
+       "instruments": "investor presentation filed 2026-07-21",
+       "lenders": "investor presentation filed 2026-07-21",
+       "top_lenders": "investor presentation filed 2026-07-21",
+       "maturity": "investor presentation filed 2026-07-21",
+       "cost_of_funds": "investor presentation filed 2026-07-21",
+       "finance_cost": "financial results filed 2026-07-21",
+       "investments_total": "investor presentation filed 2026-07-21"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_21072026162245_EarningsPresentationsigned.pdf",
+        "filed": "2026-07-21",
+        "notes": ""
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_21072026144326_OutcomeofBMsigned.pdf",
+        "filed": "2026-07-21",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q2 FY27": {
+      "as_of": "2026-09-30",
+      "fields": {
+       "borrowing_total": "financial results filed 2026-10-21",
+       "as_of": "financial results filed 2026-10-21",
+       "instruments": "investor presentation filed 2026-10-21",
+       "lenders": "investor presentation filed 2026-10-21",
+       "maturity": "investor presentation filed 2026-10-21",
+       "finance_cost": "financial results filed 2026-10-21",
+       "investments_total": "financial results filed 2026-10-21",
+       "investments": "investor presentation filed 2026-10-21"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_21102026180302_EarningPresentationsigned.pdf",
+        "filed": "2026-10-21",
+        "notes": "Standalone figures used where presented; treasury mix is shown as of Sep'26 / Sep 30, 2026."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_21102026174237_OutcomeoofBoardMeetingsigned.pdf",
+        "filed": "2026-10-21",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     }
+    }
+   },
    "readouts": [
     {
      "area": "Borrowing book",
-     "text": "Total borrowings of ₹1,20,335 cr in FY26, up 6.6% on FY25; 15.5% a year (CAGR) since FY21 (₹58,577 cr).",
+     "text": "Total borrowings of ₹1,20,335 cr in FY26, down 45.8% on FY25; 15.5% a year (CAGR) since FY21 (₹58,577 cr).",
      "key": "readout:MAHINDRA:Borrowing book"
     },
     {
      "area": "Funding mix",
-     "text": "Largest sources in FY26: Bank term loans (46.3%), Secured NCDs (16.0%), Deposits (11.8%).",
+     "text": "Largest sources in FY26: Bank term loans (46.2%), Secured NCDs (17.8%), Deposits (11.1%).",
      "key": "readout:MAHINDRA:Funding mix"
     },
     {
      "area": "Mix shift",
-     "text": "Biggest changes since FY21: Bank term loans +21.7 pp, Secured NCDs −10.2 pp.",
+     "text": "Biggest changes since FY21: Bank term loans +21.7 pp, Secured NCDs −8.5 pp.",
      "key": "readout:MAHINDRA:Mix shift"
     },
     {
      "area": "Borrowing cost",
-     "text": "Average borrowing cost 7.20% in FY26 (−44 bps vs FY25).",
+     "text": "Average borrowing cost 4.90% in FY26 (−10 bps vs FY25).",
      "key": "readout:MAHINDRA:Borrowing cost"
     },
     {
      "area": "Investment book",
-     "text": "Investment book of ₹6,820 cr in FY26.",
+     "text": "Investment book of ₹6,820 cr in FY26; largest holding Other investments (100.0%).",
      "key": "readout:MAHINDRA:Investment book"
     }
    ]
@@ -1223,14 +2812,12 @@
       "values": {
        "FY21": 5776.24,
        "FY22": 2500.63,
-       "FY24": 1128.46,
-       "FY26": 737.72
+       "FY24": 1128.46
       },
       "pages": {
        "FY21": 143,
        "FY22": 143,
-       "FY24": 230,
-       "FY26": 140
+       "FY24": 230
       }
      },
      {
@@ -1240,15 +2827,13 @@
        "FY21": 15153.29,
        "FY22": 18768.05,
        "FY23": 27648.08,
-       "FY24": 30411.55,
-       "FY26": 38876.91
+       "FY24": 30411.55
       },
       "pages": {
        "FY21": 143,
        "FY22": 143,
        "FY23": 206,
-       "FY24": 230,
-       "FY26": 140
+       "FY24": 230
       }
      },
      {
@@ -1259,16 +2844,14 @@
        "FY22": 19011.29,
        "FY23": 12513.28,
        "FY24": 10948.31,
-       "FY25": 15851.97,
-       "FY26": 13258.56
+       "FY25": 15851.97
       },
       "pages": {
        "FY21": 143,
        "FY22": 143,
        "FY23": 206,
        "FY24": 230,
-       "FY25": 273,
-       "FY26": 140
+       "FY25": 273
       }
      },
      {
@@ -1437,16 +3020,14 @@
        "FY22": 4614.25,
        "FY23": 4523.85,
        "FY24": 4300.07,
-       "FY25": 2513.98,
-       "FY26": 2418.57
+       "FY25": 2513.98
       },
       "pages": {
        "FY21": 144,
        "FY22": 144,
        "FY23": 207,
        "FY24": 241,
-       "FY25": 283,
-       "FY26": 145
+       "FY25": 283
       }
      },
      {
@@ -1497,14 +3078,12 @@
       "values": {
        "FY23": 0,
        "FY24": 0,
-       "FY25": 0,
-       "FY26": 82.49
+       "FY25": 0
       },
       "pages": {
        "FY23": 207,
        "FY24": 241,
-       "FY25": 283,
-       "FY26": 144
+       "FY25": 283
       }
      },
      {
@@ -1534,13 +3113,11 @@
       "category": "Bank term loans",
       "values": {
        "FY24": 35232.49,
-       "FY25": 35347.15,
-       "FY26": 36880.41
+       "FY25": 35347.15
       },
       "pages": {
        "FY24": 236,
-       "FY25": 278,
-       "FY26": 142
+       "FY25": 278
       }
      },
      {
@@ -1568,13 +3145,11 @@
       "category": "Deposits",
       "values": {
        "FY24": 1641.38,
-       "FY25": 2633.18,
-       "FY26": 5345.08
+       "FY25": 2633.18
       },
       "pages": {
        "FY24": 241,
-       "FY25": 283,
-       "FY26": 144
+       "FY25": 283
       }
      },
      {
@@ -1601,72 +3176,60 @@
       "label": "Term loan from banks - FCNR",
       "category": "Bank term loans",
       "values": {
-       "FY25": 2702.01,
-       "FY26": 5230.03
+       "FY25": 2702.01
       },
       "pages": {
-       "FY25": 278,
-       "FY26": 142
+       "FY25": 278
       }
      },
      {
       "label": "Term loan from financial institutions/ corporates - INR",
       "category": "FI & NHB loans",
       "values": {
-       "FY25": 9864.34,
-       "FY26": 7495.37
+       "FY25": 9864.34
       },
       "pages": {
-       "FY25": 278,
-       "FY26": 142
+       "FY25": 278
       }
      },
      {
       "label": "Term loan from financial institutions/ corporates - FCNR",
       "category": "FI & NHB loans",
       "values": {
-       "FY25": 1425,
-       "FY26": 1597.09
+       "FY25": 1425
       },
       "pages": {
-       "FY25": 278,
-       "FY26": 142
+       "FY25": 278
       }
      },
      {
       "label": "Constituent's Subsidiary General Ledger loan (CSGL loan)",
       "category": "Repo, TREPS & CBLO",
       "values": {
-       "FY25": 402.97,
-       "FY26": 0
+       "FY25": 402.97
       },
       "pages": {
-       "FY25": 278,
-       "FY26": 142
+       "FY25": 278
       }
      },
      {
       "label": "External commercial borrowing",
       "category": "ECB loans",
       "values": {
-       "FY25": 33653.95,
-       "FY26": 36255.3
+       "FY25": 33653.95
       },
       "pages": {
-       "FY25": 278,
-       "FY26": 142
+       "FY25": 278
       }
      },
      {
       "label": "Other loans - Securitisation liabilities - INR",
       "category": "Securitisation",
       "values": {
-       "FY25": 38052.08,
-       "FY26": 38459.58
+       "FY25": 38052.08
       },
       "pages": {
-       "FY25": 278,
-       "FY26": 142
+       "FY25": 278
       }
      },
      {
@@ -1680,14 +3243,36 @@
       }
      },
      {
-      "label": "Unsecured i. Public deposits (Refer note 81)*",
-      "category": "Deposits",
+      "label": "Secured NCDs (Q4 FY26 investor presentation filed 2026-04-24)",
+      "category": "Secured NCDs",
       "values": {
-       "FY26": 64052.77
+       "FY26": 39614.63
       },
-      "pages": {
-       "FY26": 144
-      }
+      "pages": {}
+     },
+     {
+      "label": "Other borrowings (Q4 FY26 investor presentation filed 2026-04-24)",
+      "category": "Other borrowings",
+      "values": {
+       "FY26": 13258.56
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY26 investor presentation filed 2026-04-24)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY26": 197816.69
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY26 investor presentation filed 2026-04-24)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY26": 197816.69
+      },
+      "pages": {}
      }
     ],
     "subtotals": [],
@@ -1712,7 +3297,9 @@
       "Repo, TREPS & CBLO",
       "Securitisation",
       "Deposits",
-      "Subordinated debt"
+      "Subordinated debt",
+      "Other borrowings",
+      "Borrowings (not split)"
      ],
      "amounts": {
       "Secured NCDs": {
@@ -1721,7 +3308,7 @@
        "FY23": 30156.97,
        "FY24": 31540.01,
        "FY25": 38296.89,
-       "FY26": 39614.630000000005
+       "FY26": 39614.63
       },
       "Unsecured NCDs": {
        "FY21": 464.44,
@@ -1745,7 +3332,7 @@
        "FY23": 31900.26,
        "FY24": 35232.49,
        "FY25": 38049.16,
-       "FY26": 42110.44
+       "FY26": 0
       },
       "FI & NHB loans": {
        "FY21": 3783.2,
@@ -1753,7 +3340,7 @@
        "FY23": 9296.56,
        "FY24": 10405.19,
        "FY25": 11289.34,
-       "FY26": 9092.46
+       "FY26": 0
       },
       "Cash credit & WCDL": {
        "FY21": 667.38,
@@ -1769,7 +3356,7 @@
        "FY23": 9828.01,
        "FY24": 14467.05,
        "FY25": 33653.95,
-       "FY26": 36255.3
+       "FY26": 0
       },
       "ECB bonds": {
        "FY21": 18667.899999999998,
@@ -1777,7 +3364,7 @@
        "FY23": 13408.01,
        "FY24": 10948.31,
        "FY25": 15851.97,
-       "FY26": 13258.56
+       "FY26": 0
       },
       "Repo, TREPS & CBLO": {
        "FY21": 0,
@@ -1793,7 +3380,7 @@
        "FY23": 22106.09,
        "FY24": 29138.16,
        "FY25": 38052.08,
-       "FY26": 38459.58
+       "FY26": 0
       },
       "Deposits": {
        "FY21": 16232.41,
@@ -1801,7 +3388,7 @@
        "FY23": 36139.829999999994,
        "FY24": 44443.659999999996,
        "FY25": 56085.99,
-       "FY26": 69480.34
+       "FY26": 0
       },
       "Subordinated debt": {
        "FY21": 4620.76,
@@ -1809,7 +3396,23 @@
        "FY23": 4523.85,
        "FY24": 4300.07,
        "FY25": 2513.98,
-       "FY26": 2418.57
+       "FY26": 0
+      },
+      "Other borrowings": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 13258.56
+      },
+      "Borrowings (not split)": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 395633.38
       }
      },
      "shares": {
@@ -1819,7 +3422,7 @@
        "FY23": 0.1909801693143446,
        "FY24": 0.16971489735803383,
        "FY25": 0.16352408066277463,
-       "FY26": 0.1580224538780744
+       "FY26": 0.15802245387807437
       },
       "Unsecured NCDs": {
        "FY21": 0.004373405843003545,
@@ -1843,7 +3446,7 @@
        "FY23": 0.202020198182099,
        "FY24": 0.1895839102149287,
        "FY25": 0.16246629710639215,
-       "FY26": 0.16797822074030272
+       "FY26": 0
       },
       "FI & NHB loans": {
        "FY21": 0.03562455642332919,
@@ -1851,7 +3454,7 @@
        "FY23": 0.05887390552966572,
        "FY24": 0.055989701742036234,
        "FY25": 0.048204408890369116,
-       "FY26": 0.03626975289150084
+       "FY26": 0
       },
       "Cash credit & WCDL": {
        "FY21": 0.006284393229488644,
@@ -1867,7 +3470,7 @@
        "FY23": 0.06223950926844016,
        "FY24": 0.07784632616868363,
        "FY25": 0.14369916811576564,
-       "FY26": 0.1446221123884219
+       "FY26": 0
       },
       "ECB bonds": {
        "FY21": 0.17578654495006002,
@@ -1875,7 +3478,7 @@
        "FY23": 0.08491118371535421,
        "FY24": 0.05891219780507157,
        "FY25": 0.06768640536983248,
-       "FY26": 0.05288829369578062
+       "FY26": 0
       },
       "Repo, TREPS & CBLO": {
        "FY21": 0,
@@ -1891,7 +3494,7 @@
        "FY23": 0.1399949932330118,
        "FY24": 0.15679068692755543,
        "FY25": 0.1624787652288829,
-       "FY26": 0.15341496832660337
+       "FY26": 0
       },
       "Deposits": {
        "FY21": 0.1528527188442623,
@@ -1899,7 +3502,7 @@
        "FY23": 0.22886884366670887,
        "FY24": 0.23914866213153876,
        "FY25": 0.23948184703278963,
-       "FY26": 0.27715654098202924
+       "FY26": 0
       },
       "Subordinated debt": {
        "FY21": 0.04351145203496052,
@@ -1907,7 +3510,23 @@
        "FY23": 0.02864895375605367,
        "FY24": 0.023138418113448935,
        "FY25": 0.010734455677852748,
-       "FY26": 0.009647657097286896
+       "FY26": 0
+      },
+      "Other borrowings": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0.05288829369578062
+      },
+      "Borrowings (not split)": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 1.57817850485229
       }
      }
     },
@@ -2051,6 +3670,14 @@
       "pages": {
        "FY24": 222
       }
+     },
+     {
+      "label": "Other investments (Q4 FY26 investor presentation filed 2026-04-24)",
+      "category": "Other investments",
+      "values": {
+       "FY26": 14782.76
+      },
+      "pages": {}
      }
     ],
     "total": {
@@ -2099,7 +3726,7 @@
        "FY23": 0,
        "FY24": 8605.83,
        "FY25": 0,
-       "FY26": 0
+       "FY26": 14782.76
       }
      },
      "shares": {
@@ -2133,7 +3760,7 @@
        "FY23": 0,
        "FY24": 0.8075556648249355,
        "FY25": 0,
-       "FY26": 0
+       "FY26": 1
       }
      }
     }
@@ -2215,10 +3842,10 @@
      }
     },
     "FY26": {
-     "report": "FY26",
-     "via": "NSE",
+     "report": "Q4 FY26",
+     "via": "quarterly filings",
      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29401_SHRIRAMFIN_2025_2026_A_18605156_17062026163904.pdf",
-     "column": "current year",
+     "column": "Q4 FY26 (borrowings and investments from Q4 FY26 investor presentation filed 2026-04-24)",
      "unit": "crore",
      "pages": {
       "investments": 117,
@@ -2230,6 +3857,445 @@
     }
    },
    "warnings": [],
+   "quarterly": {
+    "periods": [
+     "Q4 FY26",
+     "Q1 FY27",
+     "Q2 FY27"
+    ],
+    "borrowing": {
+     "periods": [
+      "Q4 FY26",
+      "Q1 FY27",
+      "Q2 FY27"
+     ],
+     "total": {
+      "Q4 FY26": 250689.88,
+      "Q1 FY27": 48550.15,
+      "Q2 FY27": 236270.93
+     },
+     "mix": {
+      "categories": [
+       "Secured NCDs",
+       "Bank term loans",
+       "ECB loans",
+       "ECB bonds",
+       "Securitisation",
+       "Deposits",
+       "Subordinated debt",
+       "Other borrowings",
+       "Borrowings (not split)",
+       "Borrowings (not split)"
+      ],
+      "amounts": {
+       "Secured NCDs": {
+        "Q4 FY26": 39614.63,
+        "Q1 FY27": 330.2,
+        "Q2 FY27": 37113
+       },
+       "Bank term loans": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 450.5,
+        "Q2 FY27": 0
+       },
+       "ECB loans": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 338.6,
+        "Q2 FY27": 0
+       },
+       "ECB bonds": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 131.1,
+        "Q2 FY27": 0
+       },
+       "Securitisation": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 331.1,
+        "Q2 FY27": 0
+       },
+       "Deposits": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 720.7,
+        "Q2 FY27": 73598.46
+       },
+       "Subordinated debt": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 24.2,
+        "Q2 FY27": 2471.19
+       },
+       "Other borrowings": {
+        "Q4 FY26": 13258.56,
+        "Q1 FY27": 0,
+        "Q2 FY27": 115277.39
+       },
+       "Borrowings (not split)": {
+        "Q4 FY26": 197816.69,
+        "Q1 FY27": 46223.75,
+        "Q2 FY27": 7810.889999999956
+       }
+      },
+      "shares": {
+       "Secured NCDs": {
+        "Q4 FY26": 0.15802245387807437,
+        "Q1 FY27": 0.006801214826318765,
+        "Q2 FY27": 0.15707814753173402
+       },
+       "Bank term loans": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 0.009279065049232597,
+        "Q2 FY27": 0
+       },
+       "ECB loans": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 0.006974231799489806,
+        "Q2 FY27": 0
+       },
+       "ECB bonds": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 0.0027003006169908847,
+        "Q2 FY27": 0
+       },
+       "Securitisation": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 0.00681975235915852,
+        "Q2 FY27": 0
+       },
+       "Deposits": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 0.014844444352901073,
+        "Q2 FY27": 0.3115002763987936
+       },
+       "Subordinated debt": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 0.0004984536608022838,
+        "Q2 FY27": 0.010459136890010125
+       },
+       "Other borrowings": {
+        "Q4 FY26": 0.05288829369578062,
+        "Q1 FY27": 0,
+        "Q2 FY27": 0.48790339971150914
+       },
+       "Borrowings (not split)": {
+        "Q4 FY26": 0.789089252426145,
+        "Q1 FY27": 0.9520825373351061,
+        "Q2 FY27": 0.03305903946795298
+       }
+      }
+     },
+     "cost": {},
+     "finance_cost": {
+      "Q4 FY26": 5335.76,
+      "Q1 FY27": 5204.28,
+      "Q2 FY27": 4964.82
+     }
+    },
+    "lenders": {
+     "periods": [
+      "Q1 FY27"
+     ],
+     "total": {
+      "Q1 FY27": 48550.15
+     },
+     "mix": {
+      "categories": [
+       "Banks",
+       "Mutual funds",
+       "Financial institutions (NHB, SIDBI, NABARD)",
+       "Public deposits",
+       "Others"
+      ],
+      "amounts": {
+       "Banks": {
+        "Q1 FY27": 471.1
+       },
+       "Mutual funds": {
+        "Q1 FY27": 2320.7
+       },
+       "Financial institutions (NHB, SIDBI, NABARD)": {
+        "Q1 FY27": 44.4
+       },
+       "Public deposits": {
+        "Q1 FY27": 720.7
+       },
+       "Others": {
+        "Q1 FY27": 44993.25
+       }
+      },
+      "shares": {
+       "Banks": {
+        "Q1 FY27": 0.009703368578675865
+       },
+       "Mutual funds": {
+        "Q1 FY27": 0.04780005829024215
+       },
+       "Financial institutions (NHB, SIDBI, NABARD)": {
+        "Q1 FY27": 0.0009145182867612149
+       },
+       "Public deposits": {
+        "Q1 FY27": 0.014844444352901073
+       },
+       "Others": {
+        "Q1 FY27": 0.9267376104914197
+       }
+      }
+     }
+    },
+    "investments": {
+     "periods": [
+      "Q4 FY26",
+      "Q1 FY27",
+      "Q2 FY27"
+     ],
+     "total": {
+      "Q4 FY26": 14782.76,
+      "Q1 FY27": 218661.6,
+      "Q2 FY27": 19172.22
+     },
+     "mix": {
+      "categories": [
+       "Mutual funds",
+       "Other investments"
+      ],
+      "amounts": {
+       "Mutual funds": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 2166.76,
+        "Q2 FY27": 0
+       },
+       "Other investments": {
+        "Q4 FY26": 14782.76,
+        "Q1 FY27": 216494.84,
+        "Q2 FY27": 19172.22
+       }
+      },
+      "shares": {
+       "Mutual funds": {
+        "Q4 FY26": 0,
+        "Q1 FY27": 0.009909193017887001,
+        "Q2 FY27": 0
+       },
+       "Other investments": {
+        "Q4 FY26": 1,
+        "Q1 FY27": 0.9900908069821129,
+        "Q2 FY27": 1
+       }
+      }
+     }
+    },
+    "detail": {
+     "Q1 FY27": {
+      "top_lenders": [
+       {
+        "name": "MUFG Bank Ltd",
+        "instrument": "Bank",
+        "amount": 471.1,
+        "share": 0.2002
+       },
+       {
+        "name": "Government of Singapore",
+        "instrument": "",
+        "amount": 71.5,
+        "share": 0.0304
+       },
+       {
+        "name": "NPS Trust A/C - (Under Different Sub Accounts)",
+        "instrument": "",
+        "amount": 44.4,
+        "share": 0.0189
+       },
+       {
+        "name": "Kotak Mahindra Mutual Fund - (Under Different Sub Accounts)",
+        "instrument": "",
+        "amount": 40.3,
+        "share": 0.0171
+       },
+       {
+        "name": "SBI Mutual Fund - (Under Different Sub Accounts)",
+        "instrument": "",
+        "amount": 39,
+        "share": 0.0166
+       },
+       {
+        "name": "Motilal Oswal Mutual Fund - (Under Different Sub Accounts)",
+        "instrument": "",
+        "amount": 33.2,
+        "share": 0.0141
+       },
+       {
+        "name": "Government Pension Fund Global",
+        "instrument": "",
+        "amount": 28.9,
+        "share": 0.0123
+       },
+       {
+        "name": "New World Fund Inc",
+        "instrument": "",
+        "amount": 28.2,
+        "share": 0.012
+       }
+      ],
+      "maturity": [
+       {
+        "bucket": "Over one month",
+        "amount": 74815.3,
+        "share": 1.5409900896289712
+       },
+       {
+        "bucket": "Over 2 months to 2 months",
+        "amount": 49874.1,
+        "share": 1.027269740670214
+       },
+       {
+        "bucket": "Over 3 months to 6 months",
+        "amount": 96211.4,
+        "share": 1.9816910967319357
+       },
+       {
+        "bucket": "Over 3 to 5 months",
+        "amount": 152203.9,
+        "share": 3.1349831050985424
+       },
+       {
+        "bucket": "Over 6 months to one year",
+        "amount": 462061.7,
+        "share": 9.517204375269696
+       },
+       {
+        "bucket": "Over one to 3 years",
+        "amount": 1123182.3,
+        "share": 23.134476412534255
+       },
+       {
+        "bucket": "Over 3 years",
+        "amount": 288475.1,
+        "share": 5.941796266334912
+       },
+       {
+        "bucket": "Over 5 years",
+        "amount": 1261773.3,
+        "share": 25.98907109452803
+       }
+      ],
+      "as_of": "2026-06-30"
+     },
+     "Q2 FY27": {
+      "top_lenders": [],
+      "maturity": [
+       {
+        "bucket": "Over one month",
+        "amount": 107605.4,
+        "share": 0.45543224466928706
+       },
+       {
+        "bucket": "Over 2 months to 3 months",
+        "amount": 74767.2,
+        "share": 0.3164468857848911
+       },
+       {
+        "bucket": "Over 3 months to 6 months",
+        "amount": 186480.4,
+        "share": 0.7892651034132722
+       },
+       {
+        "bucket": "Over 6 months to year",
+        "amount": 425195.7,
+        "share": 1.7996107265502364
+       },
+       {
+        "bucket": "Over one year to 3 years",
+        "amount": 1177863.1,
+        "share": 4.985222261579112
+       },
+       {
+        "bucket": "Over 3 to 5 years",
+        "amount": 278841.2,
+        "share": 1.1801756568190596
+       },
+       {
+        "bucket": "Over 5 years",
+        "amount": 1293223.5,
+        "share": 5.4734769952444005
+       }
+      ],
+      "as_of": "2026-09-30"
+     }
+    },
+    "sources": {
+     "Q4 FY26": {
+      "as_of": "2026-03-31",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2026-04-24",
+       "as_of": "investor presentation filed 2026-04-24",
+       "instruments": "investor presentation filed 2026-04-24",
+       "finance_cost": "investor presentation filed 2026-04-24",
+       "investments_total": "investor presentation filed 2026-04-24",
+       "investments": "investor presentation filed 2026-04-24"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/Mathew_24042026155423_NSEBSEOUTCOMEOFBMAPRIL2026.pdf",
+        "filed": "2026-04-24",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q1 FY27": {
+      "as_of": "2026-06-30",
+      "fields": {
+       "borrowing_total": "financial results filed 2026-07-24",
+       "as_of": "financial results filed 2026-07-24",
+       "instruments": "investor presentation filed 2026-07-24",
+       "lenders": "investor presentation filed 2026-07-24",
+       "top_lenders": "investor presentation filed 2026-07-24",
+       "maturity": "investor presentation filed 2026-07-24",
+       "finance_cost": "financial results filed 2026-07-24",
+       "investments_total": "investor presentation filed 2026-07-24",
+       "investments": "investor presentation filed 2026-07-24"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/Mathew_24072026140729_OutcomeofBMNSEBSE.pdf",
+        "filed": "2026-07-24",
+        "notes": "Standalone figures used where both standalone and consolidated are shown; borrowing mix and ALM are from pages 58-59."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/Mathew_24072026134939_OutcomeofBMNSEBSE.pdf",
+        "filed": "2026-07-24",
+        "notes": "Standalone figures used where both standalone and consolidated are shown; security cover pages include amounts as at June 30, 2026."
+       }
+      ]
+     },
+     "Q2 FY27": {
+      "as_of": "2026-09-30",
+      "fields": {
+       "borrowing_total": "financial results filed 2026-10-23",
+       "as_of": "financial results filed 2026-10-23",
+       "instruments": "investor presentation filed 2026-10-23",
+       "maturity": "investor presentation filed 2026-10-23",
+       "finance_cost": "financial results filed 2026-10-23",
+       "investments_total": "financial results filed 2026-10-23",
+       "investments": "financial results filed 2026-10-23"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/Mathew_23102026152246_OutcomeofBoardMeetingOct23.pdf",
+        "filed": "2026-10-23",
+        "notes": "Use standalone figures where shown; borrowing_total is from the borrowing profile and balance_sheet from standalone financials."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/Mathew_23102026143441_OutcomeofBoardMeetingOct23.pdf",
+        "filed": "2026-10-23",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     }
+    }
+   },
    "readouts": [
     {
      "area": "Borrowing book",
@@ -2238,17 +4304,17 @@
     },
     {
      "area": "Funding mix",
-     "text": "Largest sources in FY26: Deposits (27.7%), Bank term loans (16.8%), Secured NCDs (15.8%).",
+     "text": "Largest sources in FY26: Secured NCDs (15.8%), Other borrowings (5.3%), Unsecured NCDs (0.0%).",
      "key": "readout:SHRIRAM:Funding mix"
     },
     {
      "area": "Mix shift",
-     "text": "Biggest changes since FY21: Deposits +12.4 pp, ECB bonds −12.3 pp.",
+     "text": "Biggest changes since FY21: Securitisation −22.0 pp, ECB bonds −17.6 pp.",
      "key": "readout:SHRIRAM:Mix shift"
     },
     {
      "area": "Investment book",
-     "text": "Investment book of ₹14,783 cr in FY26.",
+     "text": "Investment book of ₹14,783 cr in FY26; largest holding Other investments (100.0%).",
      "key": "readout:SHRIRAM:Investment book"
     }
    ]
@@ -2276,17 +4342,13 @@
        "FY21": 9342.630000000001,
        "FY22": 10529.95,
        "FY23": 15340.63,
-       "FY24": 19435.62,
-       "FY25": 24088.19,
-       "FY26": 29322.12
+       "FY24": 19435.62
       },
       "pages": {
        "FY21": 136,
        "FY22": 136,
        "FY23": 170,
-       "FY24": 172,
-       "FY25": 170,
-       "FY26": 190
+       "FY24": 172
       }
      },
      {
@@ -2312,17 +4374,13 @@
        "FY21": 3015.04,
        "FY22": 2766.15,
        "FY23": 4316.78,
-       "FY24": 3305.69,
-       "FY25": 3971.74,
-       "FY26": 10660.36
+       "FY24": 3305.69
       },
       "pages": {
        "FY21": 136,
        "FY22": 136,
        "FY23": 170,
-       "FY24": 172,
-       "FY25": 170,
-       "FY26": 190
+       "FY24": 172
       }
      },
      {
@@ -2332,17 +4390,13 @@
        "FY21": 37410.04,
        "FY22": 43412.670000000006,
        "FY23": 56967.380000000005,
-       "FY24": 71443.08,
-       "FY25": 89030.58,
-       "FY26": 104640.54
+       "FY24": 71443.08
       },
       "pages": {
        "FY21": 138,
        "FY22": 138,
        "FY23": 172,
-       "FY24": 176,
-       "FY25": 174,
-       "FY26": 194
+       "FY24": 176
       }
      },
      {
@@ -2368,17 +4422,13 @@
        "FY21": 3770.99,
        "FY22": 3388.28,
        "FY23": 2802.59,
-       "FY24": 5556.860000000001,
-       "FY25": 13226.36,
-       "FY26": 15515.890000000001
+       "FY24": 5556.860000000001
       },
       "pages": {
        "FY21": 138,
        "FY22": 138,
        "FY23": 172,
-       "FY24": 176,
-       "FY25": 174,
-       "FY26": 194
+       "FY24": 176
       }
      },
      {
@@ -2403,16 +4453,12 @@
       "values": {
        "FY21": 4344.52,
        "FY22": 3433.06,
-       "FY23": 9982.57,
-       "FY25": 26666.52,
-       "FY26": 31552.44
+       "FY23": 9982.57
       },
       "pages": {
        "FY21": 138,
        "FY22": 138,
-       "FY23": 172,
-       "FY25": 174,
-       "FY26": 194
+       "FY23": 172
       }
      },
      {
@@ -2422,17 +4468,13 @@
        "FY21": 1456.71,
        "FY22": 1154.74,
        "FY23": 2405.66,
-       "FY24": 3729.36,
-       "FY25": 4868.52,
-       "FY26": 4819.91
+       "FY24": 3729.36
       },
       "pages": {
        "FY21": 138,
        "FY22": 138,
        "FY23": 172,
-       "FY24": 176,
-       "FY25": 174,
-       "FY26": 194
+       "FY24": 176
       }
      },
      {
@@ -2442,17 +4484,13 @@
        "FY21": 1489.2,
        "FY22": 1328.99,
        "FY23": 1527.96,
-       "FY24": 1612.89,
-       "FY25": 2593.2,
-       "FY26": 2697.59
+       "FY24": 1612.89
       },
       "pages": {
        "FY21": 142,
        "FY22": 142,
        "FY23": 176,
-       "FY24": 180,
-       "FY25": 178,
-       "FY26": 198
+       "FY24": 180
       }
      },
      {
@@ -2462,17 +4500,13 @@
        "FY21": 406.84000000000003,
        "FY22": 407.36,
        "FY23": 407.94,
-       "FY24": 408.18,
-       "FY25": 408.32,
-       "FY26": 408.52
+       "FY24": 408.18
       },
       "pages": {
        "FY21": 142,
        "FY22": 142,
        "FY23": 176,
-       "FY24": 180,
-       "FY25": 178,
-       "FY26": 198
+       "FY24": 180
       }
      },
      {
@@ -2482,31 +4516,23 @@
        "FY21": 2294.02,
        "FY22": 2111.53,
        "FY23": 2551.56,
-       "FY24": 3128.62,
-       "FY25": 8018.62,
-       "FY26": 10595.62
+       "FY24": 3128.62
       },
       "pages": {
        "FY21": 142,
        "FY22": 142,
        "FY23": 176,
-       "FY24": 180,
-       "FY25": 178,
-       "FY26": 198
+       "FY24": 180
       }
      },
      {
       "label": "Compulsorily Convertible Debentures-Unsecured",
       "category": "Unsecured NCDs",
       "values": {
-       "FY24": 2071.45,
-       "FY25": 2074.06,
-       "FY26": 653.57
+       "FY24": 2071.45
       },
       "pages": {
-       "FY24": 172,
-       "FY25": 170,
-       "FY26": 190
+       "FY24": 172
       }
      },
      {
@@ -2518,6 +4544,38 @@
       "pages": {
        "FY24": 176
       }
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY26 financial results filed 2026-04-30)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY26": 210866.56
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY26 financial results filed 2026-04-30)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY26": 210866.56
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY25 investor presentation filed 2025-04-25)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY25": 174946
+      },
+      "pages": {}
+     },
+     {
+      "label": "Borrowings (not split) (Q4 FY25 investor presentation filed 2025-04-25)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY25": 174946
+      },
+      "pages": {}
      }
     ],
     "subtotals": [],
@@ -2526,7 +4584,7 @@
      "FY22": 69173.5,
      "FY23": 97356.06000000001,
      "FY24": 134473.58,
-     "FY25": 174946.11000000002,
+     "FY25": 174946,
      "FY26": 210866.56
     },
     "mix": {
@@ -2538,7 +4596,8 @@
       "ECB loans",
       "Securitisation",
       "Subordinated debt",
-      "Other borrowings"
+      "Other borrowings",
+      "Borrowings (not split)"
      ],
      "amounts": {
       "Secured NCDs": {
@@ -2546,24 +4605,24 @@
        "FY22": 10529.95,
        "FY23": 15340.63,
        "FY24": 19435.62,
-       "FY25": 24088.19,
-       "FY26": 29322.12
+       "FY25": 0,
+       "FY26": 0
       },
       "Unsecured NCDs": {
        "FY21": 0,
        "FY22": 25,
        "FY23": 25,
        "FY24": 2071.45,
-       "FY25": 2074.06,
-       "FY26": 653.57
+       "FY25": 0,
+       "FY26": 0
       },
       "Commercial paper": {
        "FY21": 3015.04,
        "FY22": 2766.15,
        "FY23": 4316.78,
        "FY24": 3305.69,
-       "FY25": 3971.74,
-       "FY26": 10660.36
+       "FY25": 0,
+       "FY26": 0
       },
       "Bank term loans": {
        "FY21": 200,
@@ -2578,32 +4637,40 @@
        "FY22": 3388.28,
        "FY23": 2802.59,
        "FY24": 5556.860000000001,
-       "FY25": 13226.36,
-       "FY26": 15515.890000000001
+       "FY25": 0,
+       "FY26": 0
       },
       "Securitisation": {
        "FY21": 4344.52,
        "FY22": 3433.06,
        "FY23": 9982.57,
        "FY24": 23781.83,
-       "FY25": 26666.52,
-       "FY26": 31552.44
+       "FY25": 0,
+       "FY26": 0
       },
       "Subordinated debt": {
        "FY21": 4190.0599999999995,
        "FY22": 3847.88,
        "FY23": 4487.46,
        "FY24": 5149.6900000000005,
-       "FY25": 11020.14,
-       "FY26": 13701.730000000001
+       "FY25": 0,
+       "FY26": 0
       },
       "Other borrowings": {
        "FY21": 38866.75,
        "FY22": 45183.18,
        "FY23": 60201.03,
        "FY24": 75172.44,
-       "FY25": 93899.1,
-       "FY26": 109460.45
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Borrowings (not split)": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 349892,
+       "FY26": 421733.12
       }
      },
      "shares": {
@@ -2612,24 +4679,24 @@
        "FY22": 0.15222520184752833,
        "FY23": 0.15757242024790236,
        "FY24": 0.144531141358771,
-       "FY25": 0.13768920040577065,
-       "FY26": 0.1390553343308678
+       "FY25": 0,
+       "FY26": 0
       },
       "Unsecured NCDs": {
        "FY21": 0,
        "FY22": 0.00036141007755860266,
        "FY23": 0.0002567893565125786,
        "FY24": 0.015404141095968443,
-       "FY25": 0.011855422221162848,
-       "FY26": 0.0030994482956425147
+       "FY25": 0,
+       "FY26": 0
       },
       "Commercial paper": {
        "FY21": 0.04730959474495445,
        "FY22": 0.03998857944154915,
        "FY23": 0.04434012633625477,
        "FY24": 0.024582449578571496,
-       "FY25": 0.02270264826122741,
-       "FY26": 0.0505550050230819
+       "FY25": 0,
+       "FY26": 0
       },
       "Bank term loans": {
        "FY21": 0.0031382399400972758,
@@ -2644,32 +4711,40 @@
        "FY22": 0.04898234150361049,
        "FY23": 0.028787011306743514,
        "FY24": 0.04132306137755833,
-       "FY25": 0.0756024812440814,
-       "FY26": 0.07358155792933693
+       "FY25": 0,
+       "FY26": 0
       },
       "Securitisation": {
        "FY21": 0.06817073092275709,
        "FY22": 0.049629699234533454,
        "FY23": 0.10253670906567089,
        "FY24": 0.1768513190472062,
-       "FY25": 0.1524270531079542,
-       "FY26": 0.1496322603261513
+       "FY25": 0,
+       "FY26": 0
       },
       "Subordinated debt": {
        "FY21": 0.06574706821701995,
        "FY22": 0.05562650436944784,
        "FY23": 0.046093278631037446,
        "FY24": 0.03829518036182275,
-       "FY25": 0.06299162639283605,
-       "FY26": 0.06497820232852473
+       "FY25": 0,
+       "FY26": 0
       },
       "Other borrowings": {
        "FY21": 0.609865935958879,
        "FY22": 0.6531862635257721,
        "FY23": 0.6183593502037776,
        "FY24": 0.5590127071801019,
-       "FY25": 0.5367315683669673,
-       "FY26": 0.5190981917663948
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Borrowings (not split)": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 2,
+       "FY26": 2
       }
      }
     },
@@ -2685,15 +4760,15 @@
      "FY22": 66451.745,
      "FY23": 83264.78,
      "FY24": 115914.82,
-     "FY25": 154709.845,
-     "FY26": 192906.33500000002
+     "FY25": 154709.78999999998,
+     "FY26": 192906.28
     },
     "avg_cost": {
      "FY22": 0.06469085198590345,
      "FY23": 0.06904179654350855,
      "FY24": 0.0796326992527789,
-     "FY25": 0.08069848431429816,
-     "FY26": 0.07451388260525503
+     "FY25": 0.08069851300295865,
+     "FY26": 0.07451390385009757
     }
    },
    "investments": {
@@ -2710,42 +4785,30 @@
       "label": "Government",
       "category": "Other investments",
       "values": {
-       "FY24": 1541.34,
-       "FY25": 1539.07,
-       "FY26": 3375.31
+       "FY24": 1541.34
       },
       "pages": {
-       "FY24": 168,
-       "FY25": 166,
-       "FY26": 186
+       "FY24": 168
       }
      },
      {
       "label": "Treasury Bill",
       "category": "Treasury bills",
       "values": {
-       "FY24": 1536.27,
-       "FY25": 1440.17,
-       "FY26": 1721.41
+       "FY24": 1536.27
       },
       "pages": {
-       "FY24": 168,
-       "FY25": 166,
-       "FY26": 186
+       "FY24": 168
       }
      },
      {
       "label": "STRIPS",
       "category": "STRIPS",
       "values": {
-       "FY24": 0,
-       "FY25": 599.25,
-       "FY26": 771.91
+       "FY24": 0
       },
       "pages": {
-       "FY24": 168,
-       "FY25": 166,
-       "FY26": 186
+       "FY24": 168
       }
      },
      {
@@ -2762,91 +4825,57 @@
       "label": "Subsidiaries",
       "category": "Subsidiaries, associates & JVs",
       "values": {
-       "FY24": 64.9,
-       "FY25": 64.9,
-       "FY26": 64.9
+       "FY24": 64.9
       },
       "pages": {
-       "FY24": 168,
-       "FY25": 166,
-       "FY26": 186
+       "FY24": 168
       }
      },
      {
       "label": "Associates",
       "category": "Subsidiaries, associates & JVs",
       "values": {
-       "FY24": 9.75,
-       "FY25": 9.75,
-       "FY26": 9.75
+       "FY24": 9.75
       },
       "pages": {
-       "FY24": 168,
-       "FY25": 166,
-       "FY26": 186
+       "FY24": 168
       }
      },
      {
       "label": "Joint",
       "category": "Other investments",
       "values": {
-       "FY24": 456.82,
-       "FY25": 456.82,
-       "FY26": 456.82
+       "FY24": 456.82
       },
       "pages": {
-       "FY24": 168,
-       "FY25": 166,
-       "FY26": 187
+       "FY24": 168
       }
      },
      {
       "label": "Other equity",
       "category": "Equity",
       "values": {
-       "FY24": 1.31,
-       "FY25": 1.31,
-       "FY26": 1.32
+       "FY24": 1.31
       },
       "pages": {
-       "FY24": 168,
-       "FY25": 166,
-       "FY26": 187
+       "FY24": 168
       }
      },
      {
-      "label": "value on acquistion",
+      "label": "Other investments (Q4 FY26 financial results filed 2026-04-30)",
       "category": "Other investments",
       "values": {
-       "FY25": 0,
-       "FY26": 0
+       "FY26": 6638.05
       },
-      "pages": {
-       "FY25": 166,
-       "FY26": 186
-      }
+      "pages": {}
      },
      {
-      "label": "Others",
+      "label": "Other investments (Q4 FY25 investor presentation filed 2025-04-25)",
       "category": "Other investments",
       "values": {
-       "FY25": 0,
-       "FY26": 0.01
+       "FY25": 6390
       },
-      "pages": {
-       "FY25": 166,
-       "FY26": 186
-      }
-     },
-     {
-      "label": "Note (Fair - - 0 - - - - -",
-      "category": "Other investments",
-      "values": {
-       "FY26": 0
-      },
-      "pages": {
-       "FY26": 186
-      }
+      "pages": {}
      }
     ],
     "total": {
@@ -2854,13 +4883,12 @@
      "FY22": 2076.16,
      "FY23": 3620.02,
      "FY24": 4100.23,
-     "FY25": 6390.39,
+     "FY25": 6390,
      "FY26": 6638.05
     },
     "mix": {
      "categories": [
       "Treasury bills",
-      "STRIPS",
       "Subsidiaries, associates & JVs",
       "Equity",
       "Other investments"
@@ -2871,40 +4899,32 @@
        "FY22": 0,
        "FY23": 0,
        "FY24": 1536.27,
-       "FY25": 1440.17,
-       "FY26": 1721.41
-      },
-      "STRIPS": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 599.25,
-       "FY26": 771.91
+       "FY25": 0,
+       "FY26": 0
       },
       "Subsidiaries, associates & JVs": {
        "FY21": 0,
        "FY22": 0,
        "FY23": 0,
        "FY24": 74.65,
-       "FY25": 74.65,
-       "FY26": 74.65
+       "FY25": 0,
+       "FY26": 0
       },
       "Equity": {
        "FY21": 0,
        "FY22": 0,
        "FY23": 0,
        "FY24": 1.31,
-       "FY25": 1.31,
-       "FY26": 1.32
+       "FY25": 0,
+       "FY26": 0
       },
       "Other investments": {
        "FY21": 0,
        "FY22": 0,
        "FY23": 0,
        "FY24": 2009.08,
-       "FY25": 1995.8899999999999,
-       "FY26": 3832.1400000000003
+       "FY25": 6390,
+       "FY26": 6638.05
       }
      },
      "shares": {
@@ -2913,40 +4933,32 @@
        "FY22": 0,
        "FY23": 0,
        "FY24": 0.3746789814229934,
-       "FY25": 0.22536496207586704,
-       "FY26": 0.2593246510646952
-      },
-      "STRIPS": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0.09377361945045606,
-       "FY26": 0.11628565617914899
+       "FY25": 0,
+       "FY26": 0
       },
       "Subsidiaries, associates & JVs": {
        "FY21": 0,
        "FY22": 0,
        "FY23": 0,
        "FY24": 0.018206295744385075,
-       "FY25": 0.011681603157240796,
-       "FY26": 0.011245772478363376
+       "FY25": 0,
+       "FY26": 0
       },
       "Equity": {
        "FY21": 0,
        "FY22": 0,
        "FY23": 0,
        "FY24": 0.0003194942722725311,
-       "FY25": 0.00020499531327508962,
-       "FY26": 0.00019885357898780516
+       "FY25": 0,
+       "FY26": 0
       },
       "Other investments": {
        "FY21": 0,
        "FY22": 0,
        "FY23": 0,
        "FY24": 0.4899920248376311,
-       "FY25": 0.3123267906966554,
-       "FY26": 0.5772990561987331
+       "FY25": 1,
+       "FY26": 1
       }
      }
     }
@@ -3009,10 +5021,10 @@
      }
     },
     "FY25": {
-     "report": "FY25",
-     "via": "company website",
+     "report": "Q4 FY25",
+     "via": "quarterly filings",
      "url": "https://files.cholamandalam.com/Annual_Report_for_FY_2024_25_6829876a3e.pdf",
-     "column": "current year",
+     "column": "Q4 FY25 (borrowings and investments from Q4 FY25 investor presentation filed 2025-04-25)",
      "unit": "crore",
      "pages": {
       "investments": 146,
@@ -3023,10 +5035,10 @@
      }
     },
     "FY26": {
-     "report": "FY26",
-     "via": "NSE",
+     "report": "Q4 FY26",
+     "via": "quarterly filings",
      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29596_CHOLAFIN_2025_2026_A_8171029_06072026201106.pdf",
-     "column": "current year",
+     "column": "Q4 FY26 (borrowings and investments from Q4 FY26 financial results filed 2026-04-30)",
      "unit": "crore",
      "pages": {
       "investments": 166,
@@ -3038,6 +5050,316 @@
     }
    },
    "warnings": [],
+   "quarterly": {
+    "periods": [
+     "Q3 FY25",
+     "Q4 FY25",
+     "Q1 FY26",
+     "Q2 FY26",
+     "Q3 FY26",
+     "Q4 FY26",
+     "Q1 FY27"
+    ],
+    "borrowing": {
+     "periods": [
+      "Q3 FY25",
+      "Q4 FY25",
+      "Q1 FY26",
+      "Q2 FY26",
+      "Q3 FY26",
+      "Q4 FY26"
+     ],
+     "total": {
+      "Q3 FY25": 167076,
+      "Q4 FY25": 174946,
+      "Q1 FY26": 24433.08,
+      "Q2 FY26": 187515,
+      "Q3 FY26": 24495.03,
+      "Q4 FY26": 210866.56
+     },
+     "mix": {
+      "categories": [
+       "Secured NCDs",
+       "Subordinated debt",
+       "Borrowings (not split)",
+       "Borrowings (not split)"
+      ],
+      "amounts": {
+       "Secured NCDs": {
+        "Q3 FY25": 22213.15,
+        "Q4 FY25": 0,
+        "Q1 FY26": 24433.08,
+        "Q2 FY26": 0,
+        "Q3 FY26": 24483.03,
+        "Q4 FY26": 0
+       },
+       "Subordinated debt": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 500,
+        "Q4 FY26": 0
+       },
+       "Borrowings (not split)": {
+        "Q3 FY25": 144862.85,
+        "Q4 FY25": 174946,
+        "Q1 FY26": 0,
+        "Q2 FY26": 187515,
+        "Q3 FY26": 0,
+        "Q4 FY26": 210866.56
+       }
+      },
+      "shares": {
+       "Secured NCDs": {
+        "Q3 FY25": 0.13295236898178076,
+        "Q4 FY25": 0,
+        "Q1 FY26": 1,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.9995101047028724,
+        "Q4 FY26": 0
+       },
+       "Subordinated debt": {
+        "Q3 FY25": 0,
+        "Q4 FY25": 0,
+        "Q1 FY26": 0,
+        "Q2 FY26": 0,
+        "Q3 FY26": 0.020412304046984225,
+        "Q4 FY26": 0
+       },
+       "Borrowings (not split)": {
+        "Q3 FY25": 0.8670476310182192,
+        "Q4 FY25": 1,
+        "Q1 FY26": 0,
+        "Q2 FY26": 1,
+        "Q3 FY26": 0,
+        "Q4 FY26": 1
+       }
+      }
+     },
+     "cost": {
+      "Q3 FY25": 0.071,
+      "Q4 FY25": 0.071,
+      "Q1 FY26": 0.07,
+      "Q2 FY26": 0.07,
+      "Q4 FY26": 0.068
+     },
+     "finance_cost": {
+      "Q3 FY25": 3271.78,
+      "Q4 FY25": 3362,
+      "Q1 FY26": 3466.25,
+      "Q2 FY26": 3466,
+      "Q3 FY26": 3643.02,
+      "Q4 FY26": 14374.2
+     }
+    },
+    "lenders": null,
+    "investments": {
+     "periods": [
+      "Q3 FY25",
+      "Q4 FY25",
+      "Q1 FY26",
+      "Q2 FY26",
+      "Q3 FY26",
+      "Q4 FY26",
+      "Q1 FY27"
+     ],
+     "total": {
+      "Q3 FY25": 6395,
+      "Q4 FY25": 6390,
+      "Q1 FY26": 6474,
+      "Q2 FY26": 7183,
+      "Q3 FY26": 7690,
+      "Q4 FY26": 6638.05,
+      "Q1 FY27": 6638
+     },
+     "mix": {
+      "categories": [
+       "Other investments"
+      ],
+      "amounts": {
+       "Other investments": {
+        "Q3 FY25": 6395,
+        "Q4 FY25": 6390,
+        "Q1 FY26": 6474,
+        "Q2 FY26": 7183,
+        "Q3 FY26": 7690,
+        "Q4 FY26": 6638.05,
+        "Q1 FY27": 6638
+       }
+      },
+      "shares": {
+       "Other investments": {
+        "Q3 FY25": 1,
+        "Q4 FY25": 1,
+        "Q1 FY26": 1,
+        "Q2 FY26": 1,
+        "Q3 FY26": 1,
+        "Q4 FY26": 1,
+        "Q1 FY27": 1
+       }
+      }
+     }
+    },
+    "detail": {},
+    "sources": {
+     "Q3 FY25": {
+      "as_of": "2024-12-31",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2025-01-31",
+       "as_of": "financial results filed 2025-01-31",
+       "instruments": "financial results filed 2025-01-31",
+       "cost_of_funds": "investor presentation filed 2025-01-31",
+       "finance_cost": "financial results filed 2025-01-31",
+       "investments_total": "investor presentation filed 2025-01-31"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_31012025141840_Investor_Presentation_31Jan2025.pdf",
+        "filed": "2025-01-31",
+        "notes": "Borrowings are shown only as a balance sheet line item; no instrument-wise borrowing table is printed."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/Outcome_of_Board_JAN2025_31012025140059.pdf",
+        "filed": "2025-01-31",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q4 FY25": {
+      "as_of": "2025-03-31",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2025-04-25",
+       "as_of": "investor presentation filed 2025-04-25",
+       "cost_of_funds": "investor presentation filed 2025-04-25",
+       "finance_cost": "investor presentation filed 2025-04-25",
+       "investments_total": "investor presentation filed 2025-04-25"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_25042025152401_Investor_Presentation_25Apr2025.pdf",
+        "filed": "2025-04-25",
+        "notes": "Standalone figures used where shown; borrowing and balance sheet are from Mar-25 standalone IND AS."
+       }
+      ]
+     },
+     "Q1 FY26": {
+      "as_of": "2025-06-30",
+      "fields": {
+       "borrowing_total": "financial results filed 2025-07-31",
+       "as_of": "financial results filed 2025-07-31",
+       "instruments": "financial results filed 2025-07-31",
+       "cost_of_funds": "investor presentation filed 2025-07-31",
+       "finance_cost": "financial results filed 2025-07-31",
+       "investments_total": "investor presentation filed 2025-07-31"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_31072025212534_Investors_Presentation_Jul2025.pdf",
+        "filed": "2025-07-31",
+        "notes": "Borrowings are taken from the standalone balance sheet on page 20."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_31072025211025_Outcome_BOARD_31Jul2025.pdf",
+        "filed": "2025-07-31",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q2 FY26": {
+      "as_of": "2025-09-30",
+      "fields": {
+       "borrowing_total": "investor presentation filed 2025-11-06",
+       "as_of": "financial results filed 2025-11-06",
+       "cost_of_funds": "investor presentation filed 2025-11-06",
+       "finance_cost": "investor presentation filed 2025-11-06",
+       "investments_total": "investor presentation filed 2025-11-06"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_06112025184001_InvestorPresentation_Sep2025.pdf",
+        "filed": "2025-11-06",
+        "notes": "Standalone figures used where shown; borrowing split/instrument details are not printed in this document."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_06112025163611_Press_Release_Submission_Sep2025.pdf",
+        "filed": "2025-11-06",
+        "notes": "Standalone figures are not separately shown in this document; only company-level results and selected metrics are printed."
+       }
+      ]
+     },
+     "Q3 FY26": {
+      "as_of": "2025-12-31",
+      "fields": {
+       "borrowing_total": "financial results filed 2026-01-30",
+       "as_of": "financial results filed 2026-01-30",
+       "instruments": "financial results filed 2026-01-30",
+       "finance_cost": "financial results filed 2026-01-30",
+       "investments_total": "investor presentation filed 2026-01-30"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_30012026204627_Investor_Presentation_30Jan2026.pdf",
+        "filed": "2026-01-30",
+        "notes": "Balance sheet figures are standalone as printed; no borrowing instrument break-up or lender break-up is printed in this document."
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_30012026170057_OUTCOME_BoardMeeting_30Jan2026.pdf",
+        "filed": "2026-01-30",
+        "notes": "Standalone figures used where available; debt securities note on page 11 is standalone."
+       }
+      ]
+     },
+     "Q4 FY26": {
+      "as_of": "2026-03-31",
+      "fields": {
+       "borrowing_total": "financial results filed 2026-04-30",
+       "as_of": "financial results filed 2026-04-30",
+       "cost_of_funds": "investor presentation filed 2026-04-30",
+       "finance_cost": "financial results filed 2026-04-30",
+       "investments_total": "financial results filed 2026-04-30"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_30042026195611_Investor_PresentationforMar2026.pdf",
+        "filed": "2026-04-30",
+        "notes": ""
+       },
+       {
+        "type": "financial results",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_30042026131723_OUTCOME_30APR2026.pdf",
+        "filed": "2026-04-30",
+        "notes": "Standalone figures used where both standalone and consolidated are shown."
+       }
+      ]
+     },
+     "Q1 FY27": {
+      "as_of": "2026-06-30",
+      "fields": {
+       "as_of": "investor presentation filed 2026-07-28",
+       "investments_total": "investor presentation filed 2026-07-28"
+      },
+      "documents": [
+       {
+        "type": "investor presentation",
+        "url": "https://nsearchives.nseindia.in/corporate/lakshmits_28072026152047_Investor_Presentation_Jun2026.pdf",
+        "filed": "2026-07-28",
+        "notes": "Standalone figures used where shown; balance sheet is on IND AS basis."
+       }
+      ]
+     }
+    }
+   },
    "readouts": [
     {
      "area": "Borrowing book",
@@ -3046,12 +5368,12 @@
     },
     {
      "area": "Funding mix",
-     "text": "Largest sources in FY26: Other borrowings (51.9%), Securitisation (15.0%), Secured NCDs (13.9%).",
+     "text": "Largest sources in FY26: Secured NCDs (0.0%), Unsecured NCDs (0.0%), Commercial paper (0.0%).",
      "key": "readout:CHOLA:Funding mix"
     },
     {
      "area": "Mix shift",
-     "text": "Biggest changes since FY21: Other borrowings −9.1 pp, Securitisation +8.1 pp.",
+     "text": "Biggest changes since FY21: Other borrowings −61.0 pp, Secured NCDs −14.7 pp.",
      "key": "readout:CHOLA:Mix shift"
     },
     {
@@ -3061,7 +5383,7 @@
     },
     {
      "area": "Investment book",
-     "text": "Investment book of ₹6,638 cr in FY26; largest holding Other investments (57.7%).",
+     "text": "Investment book of ₹6,638 cr in FY26; largest holding Other investments (100.0%).",
      "key": "readout:CHOLA:Investment book"
     }
    ]
@@ -7809,27 +10131,49 @@
    "rows": [
     {
      "metric": "Deposits",
-     "bfl": 0.21214884938866094,
-     "peer": 0.10433567140992661,
-     "gap": 0.10781317797873433,
-     "remark": "BFL has a larger share in Deposits than peers: 21.2% of borrowings vs 10.4% peer average (+10.8 pp).",
+     "bfl": 0.2694618595066213,
+     "peer": 0.04759297264889136,
+     "gap": 0.22186888685772996,
+     "remark": "BFL has a larger share in Deposits than peers: 26.9% of borrowings vs 4.8% peer average (+22.2 pp).",
      "key": "remark:borrowing:Deposits"
     },
     {
      "metric": "Subordinated debt",
-     "bfl": 0.008690056350259353,
-     "peer": 0.044451240857157945,
-     "gap": -0.035761184506898594,
-     "remark": "BFL has a smaller share in Subordinated debt than peers: 0.9% of borrowings vs 4.4% peer average (−3.6 pp); highest is IIFL at 9.7%.",
+     "bfl": 0,
+     "peer": 0.03253463386032866,
+     "gap": -0.03253463386032866,
+     "remark": "BFL has a smaller share in Subordinated debt than peers: 0.0% of borrowings vs 3.3% peer average (−3.3 pp); highest is IIFL at 9.7%.",
      "key": "remark:borrowing:Subordinated debt"
     },
     {
      "metric": "Average borrowing cost",
-     "bfl": 0.07162438501401897,
-     "peer": 0.07554893502757865,
-     "gap": -0.00392455001355968,
+     "bfl": 0.12337892545191455,
+     "peer": 0.07299747665251866,
+     "gap": 0.05038144879939589,
      "key": "remark:borrowing:cost",
-     "remark": "BFL's average borrowing cost of 7.16% is 39 bps below the peer average of 7.55%."
+     "remark": "BFL's average borrowing cost of 12.34% is 504 bps above the peer average of 7.30%."
+    }
+   ]
+  },
+  {
+   "title": "Investment instrument mix, FY26",
+   "kind": "investment",
+   "fy": "FY26",
+   "columns": [
+    "Metric",
+    "BFL",
+    "Peer Avg",
+    "Gap vs Peer Avg",
+    "Remarks"
+   ],
+   "rows": [
+    {
+     "metric": "Other investments",
+     "bfl": 1,
+     "peer": 0.45640489125300276,
+     "gap": 0.5435951087469972,
+     "remark": "BFL has a larger share in Other investments than peers: 100.0% of investments vs 45.6% peer average (+54.4 pp).",
+     "key": "remark:investments:Other investments"
     }
    ]
   }
