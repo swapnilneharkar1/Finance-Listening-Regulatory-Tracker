@@ -1345,7 +1345,7 @@ auth = st.session_state.auth
 _all_users = get_users()
 _me = _all_users.get(auth.get("username", ""))
 if _me and _me.get("disabled"):  # disabled by an admin while signed in
-    for _k in ("auth", "data", "data_version", "treasury", "tpb_notes", "tpb_edit"):
+    for _k in ("auth", "data", "data_version", "treasury", "tpb_notes", "tpb_edit", "tpb_overrides", "tpb_fix"):
         st.session_state.pop(_k, None)
     st.session_state.view = "login"
     st.rerun()
@@ -1603,6 +1603,189 @@ def view_tpb_edit(data: dict):
             st.error(store_error_text("Couldn't save the commentary."))
     if back:
         st.session_state.pop("tpb_edit", None)
+        st.rerun()
+    st.stop()
+
+
+# ── Treasury corrections: figures typed in by Treasury win over the automatic extraction ──
+# Stored in the portal store as {KEY: {period: {"borrowing:<category>"|"borrowing:total"|
+# "investments:<category>"|"investments:total"|"lenders:<category>"|"cost": {v, by, at, note}}}}.
+# scraper/treasury.js applies the same corrections on its next run (summaries, commentary);
+# here they're applied straight away so the dashboards show them at once.
+TPB_PARTS = {
+    "borrowing": "Borrowings by instrument (₹ crore)",
+    "lenders": "Borrowings by lender category (₹ crore)",
+    "investments": "Investments by category (₹ crore)",
+    "cost": "Cost of funds / average borrowing cost (%)",
+}
+
+
+def treasury_overrides() -> dict:
+    if "tpb_overrides" not in st.session_state:
+        try:
+            doc, _ = load_store()
+            st.session_state.tpb_overrides = doc.get("treasury_overrides", {}) or {}
+        except (requests.RequestException, ValueError, KeyError, TypeError):
+            st.session_state.tpb_overrides = {}
+    return st.session_state.tpb_overrides
+
+
+def _qkey(p: str) -> int:
+    m = re.search(r"(?:Q([1-4])\s*)?FY\s?(\d{2})", str(p), re.I)
+    return int(m.group(2)) * 10 + (int(m.group(1)) if m.group(1) else 5) if m else 0
+
+
+def with_overrides(data: dict, ov: dict) -> dict:
+    """Copy of the benchmark with Treasury's corrections applied (amounts, totals, shares)."""
+    if not ov or not data.get("companies"):
+        return data
+    data = json.loads(json.dumps(data))
+    for c in data["companies"]:
+        for period, fields in (ov.get(c.get("key")) or {}).items():
+            quarter = str(period).startswith("Q")
+            for field, o in (fields or {}).items():
+                try:
+                    v = float((o or {}).get("v"))
+                except (TypeError, ValueError):
+                    continue
+                part, _, cat = field.partition(":")
+                if quarter:
+                    q = c.get("quarterly")
+                    if not q:
+                        continue
+                    if part == "cost":
+                        q["borrowing"].setdefault("cost", {})[period] = v
+                        continue
+                    book = q.get(part)
+                    years_key = "periods"
+                else:
+                    if part == "cost":
+                        c["borrowing"].setdefault("avg_cost", {})[period] = v
+                        continue
+                    if part == "lenders":
+                        continue
+                    book = c.get("borrowing") if part == "borrowing" else c.get("investments")
+                    years_key = "years"
+                if not book or not book.get("mix"):
+                    continue
+                mix = book["mix"]
+                if period not in book[years_key]:
+                    book[years_key] = sorted(set(book[years_key]) | {period}, key=_qkey)
+                total = book.setdefault("total", {})
+                if cat == "total":
+                    total[period] = v
+                else:
+                    amts = mix["amounts"].setdefault(cat, {})
+                    old = amts.get(period) or 0
+                    amts[period] = v
+                    if cat not in mix["categories"]:
+                        mix["categories"].append(cat)
+                        mix["shares"][cat] = {}
+                    if f"{part}:total" not in fields:
+                        total[period] = (total.get(period) or 0) + (v - old)
+                for k in mix["categories"]:
+                    a = mix["amounts"].setdefault(k, {}).get(period) or 0
+                    mix["shares"].setdefault(k, {})[period] = (a / total[period]) if total.get(period) else None
+            if fields:
+                c["validated"] = sorted(set(c.get("validated") or []) | {f"{period} {f}" for f in fields})
+    return data
+
+
+def view_tpb_fix(data: dict):
+    """Correct a figure on the Treasury dashboards."""
+    brand("Treasury Peer Benchmarking · Correct figures")
+    st.markdown("""<style>
+  .block-container, [data-testid="stMainBlockContainer"] {max-width: 980px !important; padding-top: 4vh !important;}
+</style>""", unsafe_allow_html=True)
+    flash()
+    comps = [c for c in data.get("companies", []) or []]
+    if not comps:
+        st.info("There is no benchmark data yet, so there is nothing to correct.")
+    ov = treasury_overrides()
+    st.caption("Use this when a figure on the dashboards doesn't match the company's financial results, investor "
+               "presentation or annual report. Your figure replaces the automatic one everywhere (charts, peer "
+               "averages, commentary) and is kept when the data is refreshed. Amounts in ₹ crore. Correcting one "
+               "instrument also moves the total by the same amount, unless you correct the total too.")
+    names = {c["key"]: c.get("name", c["key"]) for c in comps}
+    lend_cats = data.get("lender_categories") or []
+    cats = {"borrowing": (data.get("borrowing_categories") or []), "investments": (data.get("investment_categories") or []),
+            "lenders": lend_cats}
+    c1, c2 = st.columns(2)
+    key = c1.selectbox("Company", list(names), format_func=lambda k: names[k])
+    periods = sorted(set(data.get("years") or []) | set(data.get("quarters") or []), key=_qkey, reverse=True)
+    period = c2.selectbox("Period (financial year or quarter)", periods)
+    part = st.radio("What to correct", list(TPB_PARTS), format_func=lambda k: TPB_PARTS[k], horizontal=True)
+    company = next((c for c in comps if c["key"] == key), {})
+    current = None
+    if part == "cost":
+        field = "cost"
+        book = (company.get("quarterly") or {}).get("borrowing", {}) if period.startswith("Q") else company.get("borrowing") or {}
+        current = (book.get("cost") if period.startswith("Q") else book.get("avg_cost") or {}).get(period) if book else None
+        val = st.number_input("Cost of funds, % a year", min_value=0.0, max_value=40.0, step=0.01, format="%.2f",
+                              value=round(current * 100, 2) if current is not None else 0.0)
+        value = val / 100
+    else:
+        if part == "lenders" and not period.startswith("Q"):
+            st.info("Lender categories are kept per quarter: pick a quarter (the March quarter is the year-end position).")
+        cat = st.selectbox("Instrument / category", ["total"] + [c for c in cats[part] if c],
+                           format_func=lambda k: "Total" if k == "total" else k)
+        field = f"{part}:{cat}"
+        q = period.startswith("Q")
+        book = ((company.get("quarterly") or {}).get(part) if q else
+                (company.get("borrowing") if part == "borrowing" else company.get("investments"))) or {}
+        if book:
+            current = (book.get("total") or {}).get(period) if cat == "total" else \
+                ((book.get("mix") or {}).get("amounts") or {}).get(cat, {}).get(period)
+        value = st.number_input("Correct amount, ₹ crore", min_value=0.0, step=1.0, format="%.2f",
+                                value=float(round(current, 2)) if current else 0.0)
+    st.caption(f"Currently on the dashboard: {'—' if current is None else (f'{current * 100:.2f}%' if part == 'cost' else f'₹{current:,.2f} cr')}")
+    note = st.text_input("Source / note (e.g. 'Q2 FY27 investor presentation, slide 14')", max_chars=200)
+    b1, b2 = st.columns(2)
+    save = b1.button("Save correction", type="primary", use_container_width=True)
+    back = b2.button("Back to portal", use_container_width=True)
+    if save:
+        user, stamp = auth_user(), now_iso()
+
+        def change(doc):
+            doc.setdefault("treasury_overrides", {}).setdefault(key, {}).setdefault(period, {})[field] = {
+                "v": round(float(value), 6), "by": user, "at": stamp, "note": note.strip()}
+
+        if update_store(change, f"Treasury figure corrected by {user}"):
+            st.session_state.pop("tpb_overrides", None)
+            st.session_state.flash = "Correction saved. It shows on the dashboards straight away."
+            st.rerun()
+        else:
+            st.error(store_error_text("Couldn't save the correction."))
+    # existing corrections
+    rows = [(k, p, f, o) for k, per in ov.items() for p, fs in (per or {}).items() for f, o in (fs or {}).items()]
+    if rows:
+        st.markdown("**Corrections in place**")
+        labels = {f"{names.get(k, k)} · {p} · {f.replace(':', ' · ')} = "
+                  f"{(o.get('v', 0) * 100):.2f}%" if f == "cost" else
+                  f"{names.get(k, k)} · {p} · {f.replace(':', ' · ')} = ₹{o.get('v', 0):,.2f} cr": (k, p, f)
+                  for k, p, f, o in rows}
+        for lab, (k, p, f) in labels.items():
+            o = ov[k][p][f]
+            st.write(f"• {lab}  —  by {o.get('by', '')} on {str(o.get('at', ''))[:10]}" + (f" · {o['note']}" if o.get("note") else ""))
+        drop = st.multiselect("Remove corrections (go back to the automatic figure)", list(labels))
+        if drop and st.button("Remove selected"):
+            def change(doc):
+                t = doc.setdefault("treasury_overrides", {})
+                for lab in drop:
+                    k, p, f = labels[lab]
+                    t.get(k, {}).get(p, {}).pop(f, None)
+                    if not t.get(k, {}).get(p):
+                        t.get(k, {}).pop(p, None)
+                    if not t.get(k):
+                        t.pop(k, None)
+            if update_store(change, f"Treasury corrections removed by {auth_user()}"):
+                st.session_state.pop("tpb_overrides", None)
+                st.session_state.flash = "Removed."
+                st.rerun()
+            else:
+                st.error(store_error_text("Couldn't remove the corrections."))
+    if back:
+        st.session_state.pop("tpb_fix", None)
         st.rerun()
     st.stop()
 
@@ -1869,6 +2052,12 @@ if st.session_state.get("tpb_edit"):
             st.session_state.treasury = fetch_treasury()
         view_tpb_edit(st.session_state.treasury)
     st.session_state.pop("tpb_edit", None)
+if st.session_state.get("tpb_fix"):
+    if "TREASURY" in auth["regulators"] and can_edit_treasury(auth_user(), get_users()):
+        if "treasury" not in st.session_state:
+            st.session_state.treasury = fetch_treasury()
+        view_tpb_fix(with_overrides(st.session_state.treasury, treasury_overrides()))
+    st.session_state.pop("tpb_fix", None)
 
 # Opened through the wrapper page (docs/index.html: embed mode, Cloud badges hidden)? That page
 # clips a 44px strip at the bottom, so the portal is made 44px shorter to keep everything reachable.
@@ -1881,7 +2070,7 @@ st.markdown(
     <style>
       .block-container {padding: 0 !important; max-width: 100% !important;}
       [data-testid="stMainBlockContainer"] {padding: 0 !important;}
-      .st-key-signout, .st-key-reload, .st-key-adminopen, .st-key-tpbedit {display: none !important;}
+      .st-key-signout, .st-key-reload, .st-key-adminopen, .st-key-tpbedit, .st-key-tpbfix {display: none !important;}
       iframe {display: block; height: __PORTAL_H__ !important; border: 0;}
       [data-testid="stVerticalBlock"] {gap: 0 !important;}
       /* One scroll bar only: the portal scrolls inside itself, the Streamlit page around it never scrolls */
@@ -1897,7 +2086,7 @@ st.markdown(
 # Hidden buttons clicked by the portal's own "Sign out" and "Refresh"
 if st.button("Sign out", key="signout"):
     st.session_state.view = "login"
-    for k in ("auth", "data", "data_version", "treasury", "tpb_notes", "tpb_edit"):
+    for k in ("auth", "data", "data_version", "treasury", "tpb_notes", "tpb_edit", "tpb_overrides", "tpb_fix"):
         st.session_state.pop(k, None)
     st.rerun()
 
@@ -1910,6 +2099,10 @@ if st.button("Admin", key="adminopen"):
 
 if st.button("Edit commentary", key="tpbedit"):
     st.session_state.tpb_edit = True
+    st.rerun()
+
+if st.button("Correct figures", key="tpbfix"):
+    st.session_state.tpb_fix = True
     st.rerun()
 
 admin_pending = None
@@ -1930,6 +2123,7 @@ if refresh_clicked or "data" not in st.session_state:
     if "TREASURY" in auth["regulators"]:
         st.session_state.treasury = fetch_treasury()
         st.session_state.pop("tpb_notes", None)
+        st.session_state.pop("tpb_overrides", None)
     st.session_state.loads = st.session_state.get("loads", 0) + 1  # forces the page to re-render
     if refresh_clicked:
         if version != old_version:
@@ -1943,7 +2137,7 @@ if "TREASURY" in auth["regulators"] and not {"TREASURY", "ALL"} & set(st.session
     if "treasury" not in st.session_state:
         st.session_state.treasury = fetch_treasury()
     can_edit = can_edit_treasury(auth_user(), _users_now)
-    treasury_view = with_notes(st.session_state.treasury, treasury_notes())
+    treasury_view = with_notes(with_overrides(st.session_state.treasury, treasury_overrides()), treasury_notes())
 
 # One hidden button per tab: the portal clicks it to load that tab (only one tab is sent at a time)
 st.markdown('<style>[class*="st-key-v_"]{display:none!important}</style>', unsafe_allow_html=True)
