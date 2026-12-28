@@ -9,18 +9,27 @@
   const AUTO = T.method === 'auto';
   const CAN_EDIT = !!window.__TPB_CAN_EDIT__;
 
-  const COLORS = ['#2a78d6', '#eb6834', '#1baf7a', '#eda100', '#e87ba4', '#008300'];
+  // 12 peers: distinct hues first, then darker variants
+  const COLORS = ['#2a78d6', '#eb6834', '#1baf7a', '#eda100', '#e87ba4', '#008300', '#6250d6', '#0e7490', '#b45309', '#be123c', '#4d7c0f', '#7c3aed'];
   const companies = T.companies.map((c, i) => Object.assign(c, { color: COLORS[i % COLORS.length] }));
   const base = companies.find(c => c.base) || companies.find(c => /bajaj/i.test(c.name));
   const NO_BASE = companies.length > 0 && !base;   // peers collected, Bajaj Finance not read yet
   const peers = companies.filter(c => c !== base);
   const studies = T.studies || [];
+  // Quarterly figures (results, investor presentations, KIDs) — see scraper/treasury-quarterly.js
+  const QUARTERS = (T.quarters || []).slice();
+  const HAS_Q = companies.some(c => c.quarterly && c.quarterly.borrowing && c.quarterly.borrowing.periods.length);
+  const HAS_LENDERS = companies.some(c => c.quarterly && c.quarterly.lenders);
+  const HAS_DETAIL = companies.some(c => c.quarterly && Object.keys(c.quarterly.detail || {}).length);
 
   const TABS = (!companies.length || NO_BASE) ? [{ label: 'Overview', kind: 'empty' }] : [
     { label: 'Overview', kind: 'overview' },
     { label: 'Borrowing Mix', kind: 'mix', part: 'borrowing' },
     { label: 'Investment Mix', kind: 'mix', part: 'investments' },
     { label: 'Cost & KPIs', kind: 'kpi' },
+    ...(HAS_Q ? [{ label: 'Quarterly View', kind: 'quarterly' }] : []),
+    ...(HAS_LENDERS ? [{ label: 'Lender Mix', kind: 'lenders' }] : []),
+    ...(HAS_DETAIL ? [{ label: 'Borrowing Detail (KID)', kind: 'detail' }] : []),
     ...(peers.length ? [{ label: `${base.short} vs Peers`, kind: 'compare' }] : []),
     ...companies.map(c => ({ label: c.name, kind: 'company', company: c })),
     ...(studies.length ? [{ label: 'Insights', kind: 'insights' }] : []),
@@ -314,7 +323,8 @@
     const tab = TABS[currentTabIdx] || TABS[0];
     view.replaceChildren();
     try {
-      ({ overview: renderOverview, mix: renderMix, kpi: renderKpi, compare: renderCompare, company: renderCompany, insights: renderInsights, empty: renderEmpty })[tab.kind](tab);
+      ({ overview: renderOverview, mix: renderMix, kpi: renderKpi, compare: renderCompare, company: renderCompany, insights: renderInsights, empty: renderEmpty,
+         quarterly: renderQuarterly, lenders: renderLenders, detail: renderDetail })[tab.kind](tab);
     } catch (e) {
       console.error(e);
       view.replaceChildren(h('div', { class: 'tpb-empty', text: 'Could not draw this dashboard: ' + e.message }));
@@ -587,11 +597,16 @@
       'Source: each NBFC\'s published annual report (standalone financial statements), downloaded automatically from NSE, the company website or BSE every Monday.',
       'Figures are read from the standalone balance sheet and the notes to it; each breakdown must add up to its balance-sheet line (±1.5%), otherwise only the balance-sheet total is used and marked "(not split)".',
       'All amounts are converted to ₹ crore. Each year uses that year\'s own report; if it is missing, the previous-year column of the next report is used.',
+      'Where a March-quarter investor presentation or financial results give the borrowing / investment split, that split is used for the financial year instead of the annual report (it is closer to how each company reports its funding mix). Figures marked "Treasury-corrected" were entered by the Treasury team and override everything else.',
       `Peer average = simple (unweighted) average of the peers, excluding ${base ? base.short : 'the base company'}.`,
     ],
     mix: ['Share = instrument ÷ the company\'s total borrowings (or investments) at year end.',
       'Instrument groups: Secured NCDs = public issue + private placement; Bank term loans exclude cash credit / WCDL; Deposits = public, corporate and inter-corporate deposits; Subordinated debt includes perpetual debt.',
       'Top-3 concentration = combined share of the three largest instruments (lower = more diversified).'],
+    quarterly: ['Quarterly figures are read from each NBFC\'s quarterly financial results, investor presentations and debt Key Information Documents (KIDs), collected daily from NSE (BSE as a fallback) and read with Azure OpenAI on the Treasury VM.',
+      'A figure is kept only if the number is printed in the document; the documents used are linked in each table. Totals: financial results first, then the presentation. Instrument split: presentation first, then the KID. Lender groups, top lenders and maturity profile: KID first.',
+      'Where only percentages are disclosed, amounts = percentage × total borrowings. Any part of the total that the filings do not break down is shown as "not split".',
+      'Cost of funds is the figure each company reports for the quarter (definitions can differ slightly between companies).'],
     cost: ['Average borrowing cost = finance cost for the year ÷ average of opening and closing total borrowings.',
       'Total borrowings = debt securities + borrowings (other than debt securities) + deposits + subordinated liabilities.',
       'Ranks: 1 = lowest cost / largest book.'],
@@ -1024,6 +1039,13 @@
       try { const b = window.parent.document.querySelector('.st-key-tpbedit button'); if (b) b.click(); } catch (e) {}
     }, text: '✎ Edit commentary' });
   }
+  // Correct figures (Treasury users): opens the portal's corrections screen
+  function fixButton() {
+    if (!CAN_EDIT) return null;
+    return h('button', { type: 'button', class: 'tpb-edit', onclick: () => {
+      try { const b = window.parent.document.querySelector('.st-key-tpbfix button'); if (b) b.click(); } catch (e) {}
+    }, text: '✎ Correct figures' });
+  }
   const edited = r => !r ? null
     : r.edited ? h('span', { class: 'chip', title: `Edited by ${r.edited.by} on ${String(r.edited.at || '').slice(0, 10)}`, text: 'edited' })
     : r.ai ? h('span', { class: 'chip tpb-ai', title: 'Drafted by AI from the extracted figures', text: 'AI draft' }) : null;
@@ -1033,6 +1055,191 @@
       view.append(card(st.title, st.questions.length ? 'Questions covered: ' + st.questions.join(' · ') : '',
         table(st.columns.map((col, i) => ({ label: col, get: r => r[i] || '' })), st.rows, { open: true })));
     });
+  }
+
+  /* ══ Quarterly figures: results, investor presentations and debt KIDs ══ */
+  const qKey = p => { const m = String(p).match(/(?:Q([1-4])\s*)?FY\s?(\d{2})/i); return m ? +m[2] * 10 + (m[1] ? +m[1] : 5) : 0; };
+  const qPrev = (p, n = 1) => { const k = qKey(p); let fy = Math.floor(k / 10), q = k % 10 - n; while (q < 1) { q += 4; fy -= 1; } return `Q${q} FY${String(fy).padStart(2, '0')}`; };
+  const Q = c => c.quarterly || null;
+  const qBook = (c, part) => { const q = Q(c); return q ? (part === 'lenders' ? q.lenders : part === 'investments' ? q.investments : q.borrowing) : null; };
+  const qShares = (c, part, p) => { const b = qBook(c, part); if (!b || !b.periods.includes(p)) return null; const o = {}; b.mix.categories.forEach(k => { o[k] = (b.mix.shares[k] || {})[p]; }); return o; };
+  const qPeriodsFor = part => [...new Set(companies.flatMap(c => (qBook(c, part) || { periods: [] }).periods))].sort((a, b) => qKey(a) - qKey(b));
+  const latestQ = part => { const ps = qPeriodsFor(part); const withBase = ps.filter(p => (qBook(base, part) || { periods: [] }).periods.includes(p)); return (withBase.length ? withBase : ps).slice(-1)[0]; };
+  const qFigCount = () => companies.filter(c => Q(c)).length;
+  const sourceLine = (c, p) => {
+    const s = Q(c) && Q(c).sources[p]; if (!s) return '';
+    return (s.documents || []).map(d => `${d.type}${d.filed ? ' (' + d.filed + ')' : ''}`).join(', ');
+  };
+  const docLinks = (c, p) => {
+    const s = Q(c) && Q(c).sources[p]; if (!s || !(s.documents || []).length) return null;
+    return h('span', { class: 'tpb-q-src' }, ...s.documents.map((d, i) => [i ? ' · ' : '', h('a', { href: d.url, target: '_blank', rel: 'noopener', text: d.type + (d.filed ? ' ' + d.filed : '') })]).flat());
+  };
+  function validatedNote(c) {
+    return (c.validated || []).length ? h('span', { class: 'chip', title: c.validated.join(', '), text: 'Treasury-corrected' }) : null;
+  }
+
+  function renderQuarterly() {
+    const part = state.qPart || 'borrowing';
+    const periods = qPeriodsFor(part === 'cost' ? 'borrowing' : part);
+    const p = periods.includes(state.qPeriod) ? state.qPeriod : latestQ('borrowing');
+    if (!p) { view.append(card('No quarterly figures yet', '', h('div', { class: 'tpb-empty', text: 'Quarterly results, investor presentations and KIDs are collected daily and read on the VM by ai-treasury-extract.js. Figures appear here after its first run.' }))); return; }
+    const pq = qPrev(p), py = qPrev(p, 4);
+    const tot = (c, per) => (Q(c) && Q(c).borrowing.total[per]) ?? null;
+    const cof = (c, per) => (Q(c) && Q(c).borrowing.cost[per]) ?? null;
+    const invT = (c, per) => (Q(c) && Q(c).investments && Q(c).investments.total[per]) ?? null;
+    const g = (a, b) => a != null && b ? a / b - 1 : null;
+    const gTxt = v => v == null ? '—' : (v >= 0 ? '+' : '−') + Math.abs(v * 100).toFixed(1) + '%';
+    const peerCost = peers.map(c => cof(c, p)).filter(v => v != null);
+    const peerAvgCost = peerCost.length ? peerCost.reduce((a, v) => a + v, 0) / peerCost.length : null;
+
+    view.append(hero(`Quarterly View · ${p}`, `Borrowings, funding mix, cost of funds and investments from quarterly results, investor presentations and KIDs · ${qFigCount()} NBFCs · ${periods[0]}–${periods[periods.length - 1]}`, [
+      tot(base, p) != null ? heroKpi(`${base.short} borrowings`, cr(tot(base, p)), [h('b', { text: gTxt(g(tot(base, p), tot(base, pq))) }), ` QoQ · `, h('b', { text: gTxt(g(tot(base, p), tot(base, py))) }), ' YoY'], null,
+        sparkline(periods.map(x => ({ y: x, v: tot(base, x) })), { fmt: cr })) : null,
+      cof(base, p) != null ? heroKpi(`${base.short} cost of funds`, pct(cof(base, p), 2), cof(base, pq) != null ? [h('b', { text: bps(cof(base, p) - cof(base, pq)) }), ` vs ${pq}`] : '', null,
+        sparkline(periods.map(x => ({ y: x, v: cof(base, x) })), { fmt: v => pct(v, 2) })) : null,
+      peerAvgCost != null ? heroKpi('Peer average cost of funds', pct(peerAvgCost, 2), cof(base, p) != null ? [`${base.short} `, h('b', { text: bps(cof(base, p) - peerAvgCost) }), ' vs peers'] : '', null, null) : null,
+      invT(base, p) != null ? heroKpi(`${base.short} investment book`, cr(invT(base, p)), [h('b', { text: gTxt(g(invT(base, p), invT(base, pq))) }), ' QoQ'], null, null) : null,
+    ], null, h('div', { class: 'tpb-hero-pick' }, ...yearSelect(qPeriodsFor('borrowing'), p, v => { state.qPeriod = v; render(); }, 'Quarter'), fixButton())));
+
+    // League table for the quarter
+    const rows = companies.filter(c => Q(c)).map(c => ({ c, tot: tot(c, p), qoq: g(tot(c, p), tot(c, pq)), yoy: g(tot(c, p), tot(c, py)), cost: cof(c, p), inv: invT(c, p) }))
+      .sort((a, b) => (b.tot || 0) - (a.tot || 0));
+    const baseCost = cof(base, p);
+    view.append(card(`Peer league table, ${p}`, 'Totals from the quarter\u2019s financial results (balance sheet, where published) or investor presentation; cost of funds as reported by each company.',
+      h('div', { class: 'tpb-table-wrap' }, h('table', { class: 'tpb-league' },
+        h('thead', {}, h('tr', {}, ['NBFC', `Total borrowings, ${p}`, 'QoQ', 'YoY', 'Cost of funds', `vs ${base.short}`, 'Investment book', 'Source'].map((t, i) => h('th', { class: i && i < 7 ? 'n' : '', text: t })))),
+        h('tbody', {}, rows.map(r => h('tr', { class: r.c === base ? 'is-base' : '' },
+          h('td', {}, h('span', { class: 'tpb-dot', style: `background:${r.c.color}` }), h('b', { text: r.c.short }), validatedNote(r.c)),
+          h('td', { class: 'n', text: r.tot != null ? cr(r.tot) : '—' }),
+          h('td', { class: 'n ' + (r.qoq == null ? '' : r.qoq >= 0 ? 'pos' : 'neg'), text: gTxt(r.qoq) }),
+          h('td', { class: 'n ' + (r.yoy == null ? '' : r.yoy >= 0 ? 'pos' : 'neg'), text: gTxt(r.yoy) }),
+          h('td', { class: 'n', text: pct(r.cost, 2) }),
+          h('td', { class: 'n', text: r.c === base || r.cost == null || baseCost == null ? '—' : bps(r.cost - baseCost) }),
+          h('td', { class: 'n', text: r.inv != null ? cr(r.inv) : '—' }),
+          h('td', { class: 'tpb-q-srccell' }, docLinks(r.c, p) || '—'))))))));
+
+    // Mix for the quarter
+    const segBar = filters(h('label', { text: 'Show' }), seg([{ value: 'borrowing', label: 'Borrowing mix' }, { value: 'investments', label: 'Investment mix' }], part === 'investments' ? 'investments' : 'borrowing', v => { state.qPart = v; render(); }));
+    const mp = part === 'investments' ? 'investments' : 'borrowing';
+    const holder = h('div', { class: 'tpb-chart' });
+    const lgHolder = h('div');
+    view.append(card(`${mp === 'borrowing' ? 'Funding' : 'Investment'} mix at a glance, ${p}`, `Share of each ${mp === 'borrowing' ? 'instrument in total borrowings' : 'category in the investment book'}; hover for ₹ crore. "Not split" = part of the total the filings don\u2019t break down.`, segBar, lgHolder, holder));
+    requestAnimationFrame(() => {
+      const keys = stackRows(holder, companies.filter(c => Q(c)).map(c => {
+        const b = qBook(c, mp);
+        return { label: c.short, bold: c === base, title: `${c.name} · ${p}`, m: qShares(c, mp, p), amount: k => b && b.mix.amounts[k] && b.mix.amounts[k][p], missing: `not available for ${p}` };
+      }), mp);
+      lgHolder.replaceChildren(legend(keys));
+    });
+
+    // Heatmap of instrument shares for the quarter
+    const cats = [...new Set(companies.flatMap(c => (qBook(c, mp) || { mix: { categories: [] } }).mix.categories))];
+    const vals = companies.filter(c => Q(c)).map(c => ({ c, m: qShares(c, mp, p) }));
+    const avgOf = k => { const v = vals.filter(x => x.c !== base && x.m).map(x => x.m[k] || 0); return v.length ? v.reduce((a, z) => a + z, 0) / v.length : null; };
+    const maxV = Math.max(0.0001, ...vals.flatMap(({ m }) => m ? cats.map(k => m[k] || 0) : []));
+    const cell = v => {
+      if (v == null) return h('td', { class: 'n tpb-heat', text: '—' });
+      const i = Math.min(BLUES.length - 1, Math.round(Math.sqrt(v / maxV) * (BLUES.length - 1)));
+      return h('td', { class: 'n tpb-heat', style: `background:${v > 0.0005 ? BLUES[i] : '#fafbfc'};color:${i >= 7 ? '#fff' : '#1a2030'}`, text: v > 0.0005 ? pct(v) : '–' });
+    };
+    view.append(card(`${mp === 'borrowing' ? 'Instrument' : 'Investment'} heatmap, ${p}`, 'Darker = larger share. Peer avg excludes ' + base.short + '.',
+      h('div', { class: 'tpb-table-wrap' }, h('table', { class: 'tpb-heatmap' },
+        h('thead', {}, h('tr', {}, h('th', { text: mp === 'borrowing' ? 'Instrument' : 'Category' }), ...vals.map(({ c }) => h('th', { class: 'n' + (c === base ? ' is-base' : ''), text: c.short })), h('th', { class: 'n', text: 'Peer avg' }))),
+        h('tbody', {}, cats.filter(k => vals.some(({ m }) => m && (m[k] || 0) > 0.0005)).map(k => h('tr', {}, h('td', { text: k }),
+          ...vals.map(({ c, m }) => { const td = cell(m ? (m[k] || 0) : null); if (c === base) td.classList.add('is-base'); return td; }),
+          h('td', { class: 'n tpb-heat-avg', text: avgOf(k) != null ? pct(avgOf(k)) : '—' }))))))));
+
+    // Trends over the quarters
+    view.append(h('h4', { class: 'tpb-section', text: `Quarterly trends, ${periods[0]}–${periods[periods.length - 1]}` }));
+    const withQ = companies.filter(c => Q(c));
+    const mk = get => withQ.map(c => ({ name: c.short, color: c.color, values: Object.fromEntries(periods.map(x => [x, get(c, x)])) }));
+    const pick = state.qInst && cats.includes(state.qInst) ? state.qInst : cats.filter(k => !/not split/.test(k))[0];
+    const instSel = h('select', { 'aria-label': 'Instrument', onchange: e => { state.qInst = e.target.value; render(); } }, cats.map(k => h('option', { value: k, text: k })));
+    if (pick) instSel.value = pick;
+    const lg = legend(withQ.map(c => ({ color: c.color, label: c.short, kind: 'line' })));
+    const grid = h('div', { class: 'tpb-grid2 tpb-wide' });
+    [
+      ['Cost of funds', 'As reported by each company for the quarter.', mk(cof), v => pct(v, 2), v => +(v * 100).toFixed(1) + '%', false, null],
+      ['Total borrowings', 'Outstanding at quarter end, ₹ crore.', mk(tot), cr, crAxis, true, null],
+      [`Share of ${pick || 'instrument'} in ${mp === 'borrowing' ? 'borrowings' : 'investments'}`, 'Pick another instrument:', mk((c, x) => { const m = qShares(c, mp, x); return m ? (m[pick] || 0) : null; }), v => pct(v), v => +(v * 100).toFixed(0) + '%', true, instSel],
+      ['Investment book', 'Total investments at quarter end, ₹ crore.', mk(invT), cr, crAxis, true, null],
+    ].forEach(([title, sub, series, fmt, axisFmt, zero, extra]) => {
+      const ch = h('div', { class: 'tpb-chart' });
+      grid.append(card(title, sub, extra, lg.cloneNode(true), ch,
+        table([{ label: 'Company', get: r => r.name }, ...periods.map(x => ({ label: x, num: 1, get: r => fmt(r.values[x]) }))], series)));
+      requestAnimationFrame(() => lineChart(ch, { years: periods, series, fmt, axisFmt, minZero: zero }));
+    });
+    view.append(grid);
+    view.append(howCard('quarterly'));
+  }
+
+  function renderLenders() {
+    const periods = qPeriodsFor('lenders');
+    const p = periods.includes(state.lPeriod) ? state.lPeriod : latestQ('lenders');
+    if (!p) { view.append(card('No lender break-up yet', '', h('div', { class: 'tpb-empty', text: 'Lender categories come from KIDs and investor presentations once they have been read.' }))); return; }
+    const with_ = companies.filter(c => Q(c) && Q(c).lenders);
+    const bl = qBook(base, 'lenders');
+    const top = bl && bl.periods.includes(p) ? bl.mix.categories.slice().sort((a, b) => (bl.mix.shares[b][p] || 0) - (bl.mix.shares[a][p] || 0))[0] : null;
+    view.append(hero(`Lender Mix · ${p}`, `Who lends to each NBFC: banks, mutual funds, insurance companies, financial institutions, retail / HNI, foreign lenders · from KIDs and investor presentations`, [
+      top ? heroKpi(`${base.short} largest lender group`, top, [h('b', { text: pct(bl.mix.shares[top][p]) }), ' of borrowings'], null, null) : null,
+      bl && bl.mix.shares.Banks && bl.mix.shares.Banks[p] != null ? heroKpi(`${base.short} bank funding`, pct(bl.mix.shares.Banks[p]), (() => {
+        const pv = with_.filter(c => c !== base).map(c => qShares(c, 'lenders', p)).filter(Boolean).map(m => m.Banks || 0);
+        return pv.length ? ['peers ', h('b', { text: pct(pv.reduce((a, v) => a + v, 0) / pv.length) })] : '';
+      })(), null, null) : null,
+    ], null, h('div', { class: 'tpb-hero-pick' }, ...yearSelect(periods, p, v => { state.lPeriod = v; render(); }, 'Quarter'), fixButton())));
+    const holder = h('div', { class: 'tpb-chart' }), lg = h('div');
+    view.append(card(`Borrowings by lender category, ${p}`, 'Share of total borrowings; hover for ₹ crore. Categories as disclosed in each company\u2019s KID or presentation.', lg, holder));
+    requestAnimationFrame(() => {
+      const keys = stackRows(holder, with_.map(c => {
+        const b = qBook(c, 'lenders');
+        return { label: c.short, bold: c === base, title: `${c.name} · ${p}`, m: qShares(c, 'lenders', p), amount: k => b.mix.amounts[k] && b.mix.amounts[k][p], missing: `not disclosed for ${p}` };
+      }), 'borrowing');
+      lg.replaceChildren(legend(keys));
+    });
+    const cats = [...new Set(with_.flatMap(c => qBook(c, 'lenders').mix.categories))];
+    view.append(card(`Lender categories, ${p}`, 'Share of total borrowings by lender group.',
+      table([{ label: 'Lender category', get: r => r.k }, ...with_.map(c => ({ label: c.short, num: 1, get: r => { const m = qShares(c, 'lenders', p); return m ? pct(m[r.k] || 0) : '—'; } }))],
+        cats.map(k => ({ k })), { open: true })));
+    const trendHolder = h('div', { class: 'tpb-chart' });
+    const series = with_.map(c => ({ name: c.short, color: c.color, values: Object.fromEntries(periods.map(x => { const m = qShares(c, 'lenders', x); return [x, m ? (m.Banks || 0) : null]; })) }));
+    view.append(card('Share of bank funding over the quarters', '', legend(with_.map(c => ({ color: c.color, label: c.short, kind: 'line' }))), trendHolder));
+    requestAnimationFrame(() => lineChart(trendHolder, { years: periods, series, fmt: v => pct(v), axisFmt: v => +(v * 100).toFixed(0) + '%', minZero: true }));
+    view.append(howCard('quarterly'));
+  }
+
+  function renderDetail() {
+    const list = companies.filter(c => Q(c) && Object.keys(Q(c).detail || {}).length);
+    const c = list.includes(state.dCompany) ? state.dCompany : (list.includes(base) ? base : list[0]);
+    const ps = Object.keys(Q(c).detail).sort((a, b) => qKey(a) - qKey(b));
+    const p = ps.includes(state.dPeriod) ? state.dPeriod : ps[ps.length - 1];
+    const d = Q(c).detail[p];
+    const coSel = h('select', { 'aria-label': 'Company', onchange: e => { state.dCompany = list.find(x => x.key === e.target.value); render(); } }, list.map(x => h('option', { value: x.key, text: x.name })));
+    coSel.value = c.key;
+    view.append(hero(`Borrowing Detail · ${c.short} · ${p}`, `Top lenders and maturity profile from the latest Key Information Document (KID) / information memorandum${d.as_of ? ' · as on ' + d.as_of : ''}`, [
+      d.top_lenders.length ? heroKpi('Top lender', d.top_lenders[0].name, d.top_lenders[0].share != null ? [h('b', { text: pct(d.top_lenders[0].share) }), ' of borrowings'] : (d.top_lenders[0].amount ? cr(d.top_lenders[0].amount) : ''), null, null) : null,
+      d.top_lenders.length ? heroKpi(`Top ${Math.min(10, d.top_lenders.length)} lenders`, pct(d.top_lenders.reduce((a, t) => a + (t.share || 0), 0)), 'of total borrowings', null, null) : null,
+      d.maturity.length ? heroKpi('Due within 1 year', (() => { const m = d.maturity.filter(x => /(?:up\s*to|within|<|less than|0\s*-\s*)\s*(?:1|12)\s*(?:year|yr|month)|^\s*(?:1|one)\s*year/i.test(x.bucket)); return m.length ? pct(m.reduce((a, x) => a + (x.share || 0), 0)) : '—'; })(), 'of borrowings, as bucketed in the KID', null, null) : null,
+    ], null, h('div', { class: 'tpb-hero-pick' }, h('label', { text: 'Company' }), coSel, ...(ps.length > 1 ? yearSelect(ps, p, v => { state.dPeriod = v; render(); }, 'As on') : []))));
+    const grid = h('div', { class: 'tpb-grid2' });
+    if (d.top_lenders.length) grid.append(card('Top lenders', 'As listed in the document (amount or share as disclosed).',
+      table([{ label: '#', get: r => r.i }, { label: 'Lender', get: r => r.name }, { label: 'Instrument', get: r => r.instrument || '' }, { label: '₹ crore', num: 1, get: r => r.amount != null ? cr(r.amount) : '—' }, { label: 'Share', num: 1, get: r => r.share != null ? pct(r.share) : '—' }],
+        d.top_lenders.map((t, i) => ({ ...t, i: i + 1 })), { open: true })));
+    if (d.maturity.length) {
+      const holder = h('div', { class: 'tpb-chart' });
+      grid.append(card('Maturity profile of borrowings', 'Share of borrowings falling due in each bucket, as disclosed.', holder,
+        table([{ label: 'Bucket', get: r => r.bucket }, { label: '₹ crore', num: 1, get: r => r.amount != null ? cr(r.amount) : '—' }, { label: 'Share', num: 1, get: r => r.share != null ? pct(r.share) : '—' }], d.maturity)));
+      requestAnimationFrame(() => groupedBars(holder, { categories: d.maturity.map(m => m.bucket), series: [{ name: c.short, color: c.color, values: Object.fromEntries(d.maturity.map(m => [m.bucket, m.share || 0])) }], fmt: v => pct(v), axisFmt: v => +(v * 100).toFixed(0) + '%' }));
+    }
+    view.append(grid);
+    const inst = qBook(c, 'borrowing');
+    if (inst && inst.periods.includes(p)) {
+      view.append(card(`Instrument-wise outstanding, ${p}`, 'From the same quarter\u2019s filings.',
+        table([{ label: 'Instrument', get: r => r.k }, { label: '₹ crore', num: 1, get: r => cr(inst.mix.amounts[r.k][p]) }, { label: 'Share', num: 1, get: r => pct(inst.mix.shares[r.k][p]) }],
+          inst.mix.categories.filter(k => inst.mix.amounts[k][p]).sort((a, b) => inst.mix.amounts[b][p] - inst.mix.amounts[a][p]).map(k => ({ k })), { open: true })));
+    }
+    const src = docLinks(c, p);
+    if (src) view.append(h('div', { class: 'foot tpb-q-foot' }, 'Documents read: ', src));
+    view.append(howCard('quarterly'));
   }
 
   function prevYear(years, y) { const i = years.indexOf(y); return i > 0 ? years[i - 1] : null; }
