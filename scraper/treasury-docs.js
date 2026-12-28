@@ -89,27 +89,39 @@ function periodFromText(t) {
 function periodFromFiling(d) { return d ? periodOf(quarterEndOnOrBefore(new Date(d.getTime() - 86400000 * 12))) : null; }
 
 /* ── Browser session for NSE (NSE refuses plain requests from cloud servers) ── */
-let _browser = null, _page = null;
+// NSE's site now answers on www.nseindia.in (nseindia.com redirects there). API calls are
+// made from inside the page, to the page's own address, so cookies and origin match.
+let _browser = null, _page = null, _origin = 'https://www.nseindia.in';
+const NSE_API_RE = /nseindia\.(?:com|in)\/api\//i;
 async function nsePage() {
   if (_page) return _page;
   const puppeteer = require('puppeteer');
   _browser = await puppeteer.launch({ headless: 'new', executablePath: process.env.PUPPETEER_EXECUTABLE_PATH || undefined, args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'] });
   _page = await _browser.newPage();
   await _page.setUserAgent(UA);
-  await _page.goto('https://www.nseindia.com/companies-listing/corporate-filings-announcements', { waitUntil: 'networkidle2', timeout: 60000 }).catch(() => {});
+  for (const start of ['https://www.nseindia.in/companies-listing/corporate-filings-announcements', 'https://www.nseindia.com/companies-listing/corporate-filings-announcements']) {
+    const resp = await _page.goto(start, { waitUntil: 'networkidle2', timeout: 60000 }).catch(e => { log.nse = (log.nse || []).concat(`open ${start}: ${e.message}`); return null; });
+    const status = resp ? resp.status() : 0;
+    log.nse = (log.nse || []).concat(`open ${start}: HTTP ${status} -> ${_page.url()}`);
+    if (status && status < 400) { _origin = new URL(_page.url()).origin; break; }
+  }
+  console.log(`NSE session: ${_origin} (${(log.nse || []).slice(-1)[0]})`);
   return _page;
 }
 async function nseJson(apiPath) {
-  const url = apiPath.startsWith('http') ? apiPath : 'https://www.nseindia.com' + apiPath;
   const page = await nsePage();
+  const rel = apiPath.startsWith('http') ? (() => { const u = new URL(apiPath); return u.pathname + u.search; })() : apiPath;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
-      return await page.evaluate(async u => {
+      const j = await page.evaluate(async u => {
         const r = await fetch(u, { credentials: 'include', headers: { Accept: 'application/json' } });
         if (!r.ok) return { __status: r.status };
-        return r.json();
-      }, url);
-    } catch (e) { await sleep(3000); }
+        const t = await r.text();
+        try { return JSON.parse(t); } catch (e) { return { __status: 'not JSON: ' + t.slice(0, 80) }; }
+      }, rel);
+      if (j && j.__status) { log.nseApi = (log.nseApi || []).concat(`${rel.slice(0, 90)} -> ${j.__status}`).slice(-40); if (attempt < 3) { await sleep(2500); continue; } }
+      return j;
+    } catch (e) { log.nseApi = (log.nseApi || []).concat(`${rel.slice(0, 90)} -> ${e.message.slice(0, 80)}`).slice(-40); await sleep(3000); }
   }
   return null;
 }
@@ -127,6 +139,7 @@ async function nseAnnouncements(symbol, from, to) {
     const start = new Date(Math.max(from.getTime(), end.getTime() - 364 * 86400000));
     const j = await nseJson(`/api/corporate-announcements?index=equities&symbol=${encodeURIComponent(symbol)}&from_date=${ddmmyyyy(start)}&to_date=${ddmmyyyy(end)}`);
     const rows = Array.isArray(j) ? j : Array.isArray(j && j.data) ? j.data : [];
+    if (!rows.length && j && j.__status) console.log(`   NSE announcements: ${j.__status}`);
     for (const r of rows) {
       const url = r.attchmntFile || r.attachment || '';
       if (!/^https?:/.test(url)) continue;
@@ -145,8 +158,8 @@ async function bseAnnouncements(code, from, to) {
     let j = null;
     try {
       const r = await fetch(api, { headers: { 'User-Agent': UA, Accept: 'application/json', Referer: 'https://www.bseindia.com/', Origin: 'https://www.bseindia.com' }, signal: AbortSignal.timeout(30000) });
-      if (r.ok) j = await r.json();
-    } catch (e) { /* stop */ }
+      if (r.ok) j = await r.json(); else if (pageNo === 1) console.log(`   BSE announcements: HTTP ${r.status}`);
+    } catch (e) { if (pageNo === 1) console.log(`   BSE announcements: ${e.message}`); }
     const rows = (j && j.Table) || [];
     if (!rows.length) break;
     for (const r of rows) {
@@ -177,14 +190,16 @@ async function offerDocs() {
     const grab = async resp => {
       try {
         const u = resp.url();
-        if (!/nseindia\.com\/api\//.test(u) || !/json/i.test(resp.headers()['content-type'] || '')) return;
+        if (!NSE_API_RE.test(u)) return;
+        log.offerApis = (log.offerApis || []).concat(`${u.slice(0, 160)} -> ${resp.status()}`).slice(-30);
+        if (!/json/i.test(resp.headers()['content-type'] || '')) return;
         const j = await resp.json();
         const found = docsFromJson(j);
         if (found.length) { apis.add(u); docs.push(...found); }
       } catch (e) { /* not JSON */ }
     };
     page.on('response', grab);
-    await page.goto('https://www.nseindia.com/companies-listing/corporate-filings-offer-documents', { waitUntil: 'networkidle2', timeout: 60000 }).catch(() => {});
+    await page.goto(`${_origin}/companies-listing/corporate-filings-offer-documents`, { waitUntil: 'networkidle2', timeout: 60000 }).catch(() => {});
     await sleep(2500);
     // switch to "Debt"
     const clicked = await page.evaluate(() => {
@@ -234,8 +249,8 @@ function docsFromJson(j) {
 async function download(url) {
   const asPdfs = buf => {
     if (!buf || buf.length < 5) return null;
-    if (buf.slice(0, 5).toString() === '%PDF-') return [buf];
-    if (buf.slice(0, 2).toString() === 'PK') { const p = unzipPdfs(buf).map(x => x.pdf); return p.length ? p : null; }
+    if (buf.slice(0, 5).toString() === '%PDF-') return [{ name: url.split('/').pop(), pdf: buf }];
+    if (buf.slice(0, 2).toString() === 'PK') { const p = unzipPdfs(buf); return p.length ? p : null; }
     return null;
   };
   try {
@@ -257,18 +272,37 @@ async function download(url) {
 
 // KIDs run to hundreds of pages: keep only the pages about borrowings, lenders, maturities
 const KID_PAGE_RE = /borrowing|lender|debenture|\bNCDs?\b|commercial\s*paper|term\s*loan|cash\s*credit|working\s*capital\s*demand|\bECBs?\b|external\s*commercial|sub-?ordinated|perpetual|maturity\s*(?:profile|pattern)|asset\s*liability|\bALM\b|outstanding|securiti[sz]ation|top\s*(?:ten|10)\s*(?:lenders|holders|debt)|cost\s*of\s*(?:funds|borrowing)|investments?/i;
+// A debt filing on NSE is a zip of several PDFs, e.g. "BFL ALM Sept 2026", "BFL Q2 Unaudited
+// Financials", "BFL CP Disclosure Document", "BFL_GID Series 291 with Annexure", "CP Reval".
+// Most useful first, each with its own page budget, so a 500-page GID can't crowd out the ALM.
+const FILE_PRIORITY = [
+  [/\balm\b|asset[\s_-]*liability/i, 30],
+  [/financ|result|balance[\s_-]*sheet|unaudited|audited/i, 40],
+  [/disclosure|kid|key[\s_-]*info|placement|memorandum|\bim\b|shelf|tranche/i, 40],
+  [/gid|general[\s_-]*info/i, 45],
+  [/./, 15],                              // anything else (e.g. CP revaluation), a little
+];
 async function toText(pdfs, type) {
-  const pages = [];
-  for (const pdf of pdfs) for (const lines of await pdfToPages(pdf)) pages.push(lines);
-  const keep = [];
-  pages.forEach((lines, i) => {
-    const t = (Array.isArray(lines) ? lines.join('\n') : String(lines || '')).replace(/[ \t]+/g, ' ').trim();
-    if (!t) return;
-    if (type === 'kid' && !KID_PAGE_RE.test(t)) return;
-    keep.push({ page: i + 1, text: t });
-  });
-  const cap = type === 'kid' ? 90 : type === 'presentation' ? 70 : 45;
-  return { pages: pages.length, kept: keep.slice(0, cap) };
+  const files = pdfs.map(f => ({ ...f, rank: FILE_PRIORITY.findIndex(([re]) => re.test(f.name || '')) }))
+    .sort((a, b) => a.rank - b.rank);
+  const keep = []; let total = 0, n = 0;
+  for (const f of files) {
+    let pages;
+    try { pages = await pdfToPages(f.pdf); } catch (e) { keep.push({ page: ++n, text: `[${f.name}: could not be read: ${e.message.slice(0, 80)}]`, file: f.name }); continue; }
+    total += pages.length;
+    const budget = type === 'kid' ? FILE_PRIORITY[f.rank][1] : type === 'presentation' ? 70 : 45;
+    let used = 0;
+    pages.forEach((lines, i) => {
+      n++;
+      const t = (Array.isArray(lines) ? lines.join('\n') : String(lines || '')).replace(/[ \t]+/g, ' ').trim();
+      if (!t || used >= budget) return;
+      // ALM and results files are short and all relevant; long documents: borrowing pages only
+      if (type === 'kid' && f.rank >= 2 && !KID_PAGE_RE.test(t)) return;
+      keep.push({ page: n, text: (i === 0 ? `[File: ${f.name}]\n` : '') + t, file: f.name });
+      used++;
+    });
+  }
+  return { pages: total, kept: keep, files: files.map(f => f.name) };
 }
 
 /* ── Main ── */
@@ -322,7 +356,7 @@ async function main() {
       const id = sha(d.url);
       const rel = `${co.key}/${period.replace(' ', '_')}__${d.type}__${id}.txt`;
       fs.mkdirSync(path.join(OUT, co.key), { recursive: true });
-      const header = `Company: ${co.name}\nType: ${d.type}\nPeriod: ${period}\nFiled: ${d.date ? d.date.toISOString().slice(0, 10) : ''}\nSource: ${d.url}\nTitle: ${d.text.slice(0, 300)}\nPages in document: ${txt.pages}\n`;
+      const header = `Company: ${co.name}\nType: ${d.type}\nPeriod: ${period}\nFiled: ${d.date ? d.date.toISOString().slice(0, 10) : ''}\nSource: ${d.url}\nTitle: ${d.text.slice(0, 300)}\nFiles: ${(txt.files || []).join(' | ')}\nPages in document: ${txt.pages}\n`;
       fs.writeFileSync(path.join(OUT, rel), header + txt.kept.map(p => `\n=== Page ${p.page} ===\n${p.text}`).join('\n'));
       index.docs.push({ key: co.key, type: d.type, period, filed: d.date ? d.date.toISOString().slice(0, 10) : null, url: d.url, via: d.via, title: d.text.slice(0, 200), file: rel, id, pages: txt.pages, kept: txt.kept.length, added: new Date().toISOString() });
       have.add(d.url); L.new++;
