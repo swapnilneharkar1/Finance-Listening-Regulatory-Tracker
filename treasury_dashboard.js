@@ -27,7 +27,7 @@
     { label: 'Borrowing Mix', kind: 'mix', part: 'borrowing' },
     { label: 'Investment Mix', kind: 'mix', part: 'investments' },
     { label: 'Cost & KPIs', kind: 'kpi' },
-    ...(HAS_Q ? [{ label: 'Quarterly View', kind: 'quarterly' }] : []),
+    { label: 'Quarterly View', kind: 'quarterly' },   // always shown: says what it is waiting for until figures arrive
     ...(HAS_LENDERS ? [{ label: 'Lender Mix', kind: 'lenders' }] : []),
     ...(HAS_DETAIL ? [{ label: 'Borrowing Detail (KID)', kind: 'detail' }] : []),
     ...(peers.length ? [{ label: `${base.short} vs Peers`, kind: 'compare' }] : []),
@@ -1082,7 +1082,16 @@
     const part = state.qPart || 'borrowing';
     const periods = qPeriodsFor(part === 'cost' ? 'borrowing' : part);
     const p = periods.includes(state.qPeriod) ? state.qPeriod : latestQ('borrowing');
-    if (!p) { view.append(card('No quarterly figures yet', '', h('div', { class: 'tpb-empty', text: 'Quarterly results, investor presentations and KIDs are collected daily and read on the VM by ai-treasury-extract.js. Figures appear here after its first run.' }))); return; }
+    if (!p) {
+      const st = T.quarterly_status || {};
+      view.append(card('Quarterly figures are on their way', '', h('div', { class: 'tpb-empty' },
+        h('p', { text: 'This view fills in three steps:' }),
+        h('ol', {},
+          h('li', { text: `GitHub collects each NBFC\u2019s quarterly results, investor presentations and debt KIDs from NSE (daily). ${st.documents != null ? 'Documents collected so far: ' + st.documents + '.' : 'Nothing collected yet.'}` }),
+          h('li', { text: `The Treasury VM reads them with Azure OpenAI (run-ai-treasury.bat). ${st.extracted_at ? 'Last read: ' + String(st.extracted_at).slice(0, 16).replace('T', ' ') + '.' : 'Not run yet.'}` }),
+          h('li', { text: 'The next "Treasury Peer Benchmarking" run puts the figures on these dashboards.' })))));
+      return;
+    }
     const pq = qPrev(p), py = qPrev(p, 4);
     const tot = (c, per) => (Q(c) && Q(c).borrowing.total[per]) ?? null;
     const cof = (c, per) => (Q(c) && Q(c).borrowing.cost[per]) ?? null;
