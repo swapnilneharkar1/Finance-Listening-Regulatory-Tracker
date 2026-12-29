@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-29T04:24:28.091Z",
-  "benchmark_generated_at": "2026-12-28T12:08:26.832Z",
+  "generated_at": "2026-12-29T05:18:11.279Z",
+  "benchmark_generated_at": "2026-12-29T05:01:39.611Z",
   "items": {
     "remark:borrowing:Deposits": {
-      "text": "BFL has a larger share in Deposits than peers in FY26: 26.9% of borrowings vs 4.8% peer average (+22.2 pp). Over FY21-FY24, BFL stayed in the 24.6%-27.5% range, spiked to 76.9% in FY25, and then moved back to 26.9% in FY26; the closest peer in FY26 is Sundaram at 11.9%, while several peers are at 0.0% or near-zero levels.",
-      "basis": "0908885d0d8f03d4",
-      "at": "2026-12-29T04:22:19.626Z",
+      "text": "BFL has a larger share in Deposits than peers in FY26: 21.2% of borrowings versus 10.3% peer average, a gap of +10.9 pp. Among peers with reported data, Shriram stands out at 27.7%, while BFL’s Deposits share has moved from 25.8% in FY21, to 27.5% in FY23, and down to 21.2% in FY26.",
+      "basis": "fa4ec93641029e2a",
+      "at": "2026-12-29T05:16:37.225Z",
       "model": "gpt-5.4-mini"
     },
     "remark:borrowing:Subordinated debt": {
-      "text": "BFL is below peers on Subordinated debt in FY26 at 0.0% of borrowings versus the 3.3% peer average, and the highest peer is IIFL at 9.7%. For BFL, the share has stepped down from 3.9% in FY21 to 3.1% in FY22, 2.2% in FY23 and 1.6% in FY24, before reaching 0.0% in FY25 and FY26, so Treasury could look at whether this is now a structural position relative to peers.",
-      "basis": "b717e0aaece393e8",
-      "at": "2026-12-29T04:22:21.198Z",
+      "text": "BFL has a smaller share in Subordinated debt than peers in FY26: 0.9% of borrowings versus 3.6% peer average (−2.7 pp), with IIFL standing out at 9.7%. BFL has also trended down steadily from 3.9% in FY21 to 0.9% in FY26, while most peers are higher in FY26, though Muthoot is also low at 0.2% and Mahindra is at 0.0%.",
+      "basis": "a75f9490d5a25d48",
+      "at": "2026-12-29T05:16:38.640Z",
       "model": "gpt-5.4-mini"
     },
     "remark:borrowing:cost": {
-      "text": "BFL’s average borrowing cost in FY26 is 12.34%, 504 bps above the peer average of 7.30%, and it is the highest among the peers shown. BFL has also moved up from 6.80% in FY22 and 6.52% in FY23 to 7.25% in FY24, then 11.77% in FY25 and 12.34% in FY26, while the next highest FY26 peer is IIFL at 10.28%.",
-      "basis": "2179839fafc69417",
-      "at": "2026-12-29T04:22:22.662Z",
+      "text": "BFL’s average borrowing cost in FY26 is 7.16%, 43 bps below the peer average of 7.59%. It is below Mahindra at 7.20%, HDB at 7.30%, Chola at 7.45%, Poonawalla at 7.48% and ABFL at 7.65%, while only L&T Finance stands out materially lower at 6.65% and IIFL stands out materially higher at 10.28%.\nFor BFL, the metric moved from 6.80% in FY22 to 6.52% in FY23, then rose to 7.25% in FY24 and 7.44% in FY25 before easing to 7.16% in FY26.",
+      "basis": "09f1f729afd00108",
+      "at": "2026-12-29T05:16:40.343Z",
       "model": "gpt-5.4-mini"
     },
     "readout:BFL:Borrowing book": {
-      "text": "Total borrowings of ₹2,54,333 cr in FY26, up 173.9% on FY25 and 20.6% a year (CAGR) since FY21 (₹99,854 cr). The borrowing mix also shows a sharp shift versus FY25, with deposits at 26.9%, debt securities and subordinated debt at 0.0%, and borrowings (not split) at 146.1%; Treasury could look at the mix alongside finance cost of ₹21,417 cr and average borrowing cost of 12.34%.",
-      "basis": "ba533e0abcb98c6b",
-      "at": "2026-12-29T04:22:25.649Z",
+      "text": "Total borrowings of ₹3,22,818 cr in FY26, up 17.3% on FY25; 26.4% a year (CAGR) since FY21 (₹99,854 cr). The mix has shifted further toward borrowings not split at 36.6% and away from deposits at 21.2%, while finance cost rose to ₹21,417 cr and average borrowing cost was 7.16%; Treasury could watch the funding mix alongside the cost trend.",
+      "basis": "618a618e56ebea41",
+      "at": "2026-12-29T05:16:42.005Z",
       "model": "gpt-5.4-mini"
     },
     "readout:BFL:Funding mix": {
-      "text": "Largest sources in FY26 are Deposits at 26.9% and Borrowings (not split) at 146.1%, while Subordinated debt is 0.0%. Treasury may want to watch the mix shift alongside the jump in Total borrowings to ₹2,54,333 cr and Finance cost to ₹21,417 cr.",
-      "basis": "873d482f986d5354",
-      "at": "2026-12-29T04:22:26.985Z",
+      "text": "Largest sources in FY26: Deposits (21.2%), Subordinated debt (0.9%). The mix shows deposits have come down from 25.9% in FY25, while borrowings (not split) at 36.6% and debt securities (not split) at 41.4% remain the larger funding buckets.",
+      "basis": "3d7aa413fd43ba53",
+      "at": "2026-12-29T05:16:43.546Z",
       "model": "gpt-5.4-mini"
     },
     "readout:BFL:Mix shift": {
-      "text": "Biggest changes since FY21: Subordinated debt down 3.9 pp, Deposits up 1.1 pp. The mix also shows Debt securities moving from 43.1% in FY21 to 0.0% in FY25 and FY26, while Borrowings (not split) increased from 27.1% to 146.1% in FY26, so Treasury could look at how the funding profile has shifted across buckets.",
-      "basis": "062ce19dfd60fd09",
-      "at": "2026-12-29T04:22:28.473Z",
+      "text": "Biggest changes since FY21 are Deposits down by 4.6 pp to 21.2% and Subordinated debt down by 3.0 pp to 0.9%. The mix has shifted more toward Borrowings (not split) at 36.6% from 27.1%, while Debt securities (not split) stayed broadly range-bound at 41.4% versus 43.1%.",
+      "basis": "5e148a9fbfee713f",
+      "at": "2026-12-29T05:16:44.942Z",
       "model": "gpt-5.4-mini"
     },
     "readout:BFL:Borrowing cost": {
-      "text": "Average borrowing cost was 12.34% in FY26, up 57 bps from FY25. Treasury may want to track this alongside the FY26 borrowing mix shift, as borrowings (not split) are shown at 146.1% of total while deposits are 26.9%.",
-      "basis": "7499fe94672ce2d3",
-      "at": "2026-12-29T04:22:29.775Z",
+      "text": "Average borrowing cost was 7.16% in FY26, down 28 bps versus FY25. With total borrowings at ₹3,22,818 cr and the mix shifting further toward borrowings (not split) at 36.6% while deposits eased to 21.2%, Treasury could watch how the funding mix is flowing through to cost.",
+      "basis": "36ac8e6240303db2",
+      "at": "2026-12-29T05:16:46.434Z",
       "model": "gpt-5.4-mini"
     },
     "readout:BFL:Investment book": {
-      "text": "Investment book stood at ₹38,074 cr in FY26, with Other investments forming 100.0% of the mix. Treasury may want to keep an eye on this concentrated composition as the book size remains below FY25’s ₹41,716 cr.",
-      "basis": "48a4810f3aa43b3e",
-      "at": "2026-12-29T04:22:30.942Z",
+      "text": "Investment book of ₹38,074 cr in FY26, down from ₹41,716 cr in FY25 but still well above ₹37,153 cr in FY24. Treasury may look at the movement alongside the funding mix, where deposits eased to 21.2% and borrowings (not split) rose to 36.6% of total.",
+      "basis": "1e33c631f0f82a49",
+      "at": "2026-12-29T05:16:47.927Z",
       "model": "gpt-5.4-mini"
     },
     "readout:BFL:Data notes": {
-      "text": "FY21-FY24: Debt securities shown as a balance-sheet total (note breakdown could not be read) and borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read). The mix and average borrowing cost should be read with caution, as FY25 shows deposits at 76.9% and borrowings (not split) at 46.2%, while FY26 shows borrowings (not split) at 146.1% and other investments at 100.0%.",
-      "basis": "4e0b1ec3aa62ab62",
-      "at": "2026-12-29T04:22:32.500Z",
+      "text": "FY21-FY26: Debt securities and borrowings (other than debt securities) are shown as balance-sheet totals, so the note-level split could not be read for any year. Treasury may want to treat the borrowing mix as indicative only, with debt securities at 43.1%, 48.0%, 40.6%, 39.7%, 40.3% and 41.4% and borrowings (not split) at 27.1%, 24.3%, 29.6%, 31.4%, 32.6% and 36.6% across FY21-FY26.",
+      "basis": "e1ec3efc80ce8e98",
+      "at": "2026-12-29T05:16:49.631Z",
       "model": "gpt-5.4-mini"
     },
     "readout:MAHINDRA:Borrowing book": {
-      "text": "Total borrowings of ₹1,20,335 cr in FY26, down 45.8% on FY25; 15.5% a year (CAGR) since FY21 (₹58,577 cr). The mix in FY26 was led by bank term loans at 46.2%, followed by secured NCDs at 17.8%, deposits at 11.1% and securitisation at 10.7%, while average borrowing cost was 4.90% versus 5.00% in FY25.",
-      "basis": "8204ebe563b0c2a5",
-      "at": "2026-12-29T04:22:33.983Z",
+      "text": "Total borrowings were ₹1,20,335 cr in FY26, up 6.6% on FY25 and 15.5% a year (CAGR) since FY21 (₹58,577 cr). The mix shows bank term loans at 46.2% in FY26, with securitisation at 10.7%, deposits at 11.1%, secured NCDs at 17.8% and unsecured NCDs at 0.0%; Treasury could also look at the shift in average borrowing cost, which was 7.20% in FY26 versus 7.64% in FY25.",
+      "basis": "172033460ecd1137",
+      "at": "2026-12-29T05:16:51.225Z",
       "model": "gpt-5.4-mini"
     },
     "readout:MAHINDRA:Funding mix": {
@@ -75,15 +75,15 @@
       "model": "gpt-5.4-mini"
     },
     "readout:MAHINDRA:Borrowing cost": {
-      "text": "Average borrowing cost was 4.90% in FY26, down 10 bps vs FY25, while total borrowings were ₹1,20,335 cr versus ₹2,22,147 cr in FY25. The mix shows higher bank term loans at 46.2%, with secured NCDs at 17.8%, deposits at 11.1% and securitisation at 10.7%; Treasury could look at how this mix shift aligns with the cost trend.",
-      "basis": "048206150e4f14f1",
-      "at": "2026-12-29T04:22:39.452Z",
+      "text": "Average borrowing cost was 7.20% in FY26, down 44 bps versus FY25. Total borrowings were ₹1,20,335 cr, with bank term loans at 46.2%, secured NCDs at 17.8% and securitisation at 10.7%, so Treasury may want to track how the mix is influencing funding cost.",
+      "basis": "dfb67ae1fe51cb92",
+      "at": "2026-12-29T05:16:52.737Z",
       "model": "gpt-5.4-mini"
     },
     "readout:MAHINDRA:Investment book": {
-      "text": "Investment book was ₹6,820 cr in FY26, down from ₹10,400 cr in FY25 and ₹11,705 cr in FY21. Other investments remained the entire book at 100.0%, so Treasury could look at how concentrated the portfolio is within this bucket.",
-      "basis": "bb8f75fa3100bdea",
-      "at": "2026-12-29T04:22:40.878Z",
+      "text": "Investment book was ₹6,820 cr in FY26, down from ₹10,400 cr in FY25. Treasury may want to note the reduced investment book alongside the FY26 funding mix, where bank term loans were 46.2% and securitisation was 10.7%.",
+      "basis": "8924795b2b39492c",
+      "at": "2026-12-29T05:16:53.980Z",
       "model": "gpt-5.4-mini"
     },
     "readout:SHRIRAM:Borrowing book": {
@@ -93,21 +93,21 @@
       "model": "gpt-5.4-mini"
     },
     "readout:SHRIRAM:Funding mix": {
-      "text": "In FY26, the funding mix was led by Secured NCDs at 15.8%, followed by Other borrowings at 5.3%, while Unsecured NCDs were 0.0%. Treasury may want to note the shift away from the previously larger bank, ECB, securitisation and deposit buckets, all at 0.0% in FY26.",
-      "basis": "1654bef80f57ac21",
-      "at": "2026-12-29T04:22:42.244Z",
+      "text": "Largest sources in FY26 are Deposits (27.7%), Bank term loans (16.8%) and Secured NCDs (15.8%). Deposits have risen from 23.9% in FY24 and FY25, while ECB loans at 14.5% and securitisation at 15.3% remain meaningful parts of the mix, so Treasury could track how the liability stack is evolving across these funding lines.",
+      "basis": "a3c367326f13ab94",
+      "at": "2026-12-29T05:16:55.443Z",
       "model": "gpt-5.4-mini"
     },
     "readout:SHRIRAM:Mix shift": {
-      "text": "Biggest changes since FY21: Securitisation is down 22.0 pp to 0.0%, and ECB bonds are down 17.6 pp to 0.0%. Treasury may want to watch how the funding mix has shifted alongside this, with deposits at 23.9% and ECB loans at 14.4% in FY25.",
-      "basis": "c24155d567bbb125",
-      "at": "2026-12-29T04:22:43.850Z",
+      "text": "Biggest changes since FY21: Deposits +12.4 pp to 27.7%, while ECB bonds −12.3 pp to 5.3%; ECB loans also moved up from 3.9% to 14.5% over the period. Treasury could watch how the mix continues to shift between deposits, ECB loans and ECB bonds.",
+      "basis": "66ba968af9b220e2",
+      "at": "2026-12-29T05:16:56.684Z",
       "model": "gpt-5.4-mini"
     },
     "readout:SHRIRAM:Investment book": {
-      "text": "Investment book of ₹14,783 cr in FY26, down from ₹15,599 cr in FY25. Other investments remained the only holding at 100.0%, so Treasury may want to watch the continued concentration in the book.",
-      "basis": "0c3aaeb6ff23e116",
-      "at": "2026-12-29T04:22:45.189Z",
+      "text": "Investment book stood at ₹14,783 cr in FY26, down from ₹15,599 cr in FY25 after a steady build-up through FY24. The FY26 investment mix shows no contribution from commercial paper, subsidiaries, associates & JVs, equity or other investments, so Treasury may want to track what is driving the book composition.",
+      "basis": "28bb500fe952ae39",
+      "at": "2026-12-29T05:16:57.980Z",
       "model": "gpt-5.4-mini"
     },
     "readout:CHOLA:Borrowing book": {
@@ -117,15 +117,15 @@
       "model": "gpt-5.4-mini"
     },
     "readout:CHOLA:Funding mix": {
-      "text": "Largest sources in FY26: Secured NCDs (0.0%), Unsecured NCDs (0.0%), Commercial paper (0.0%). The FY26 mix is fully concentrated in “Other borrowings” at 0.0%, so Treasury may want to track how this compares with the prior mix, where secured NCDs, commercial paper and securitisation had visible shares.",
-      "basis": "56ed87ffb3b3ed5f",
-      "at": "2026-12-29T04:22:46.571Z",
+      "text": "Largest sources in FY26 remain Other borrowings (51.9%), Securitisation (15.0%) and Secured NCDs (13.9%). The mix shows Other borrowings still above half of total borrowings, while Securitisation and Secured NCDs are the next largest buckets for Treasury to monitor.",
+      "basis": "c716702ece7630f8",
+      "at": "2026-12-29T05:16:59.372Z",
       "model": "gpt-5.4-mini"
     },
     "readout:CHOLA:Mix shift": {
-      "text": "Biggest changes since FY21: Other borrowings −61.0 pp, Secured NCDs −14.7 pp. The mix has also shifted into securitisation, which rose to 17.7% in FY24 from 6.8% in FY21, while Commercial paper and ECB loans moved down over the period.",
-      "basis": "45fc387407155b1a",
-      "at": "2026-12-29T04:22:47.993Z",
+      "text": "Biggest changes since FY21: Other borrowings fell from 61.0% to 51.9% (−9.1 pp), while Securitisation rose from 6.8% to 15.0% (+8.1 pp). Treasury could also note ECB loans at 7.4% and Commercial paper at 5.1% in FY26, versus 5.9% and 4.7% in FY21.",
+      "basis": "ac9688fa685d59e8",
+      "at": "2026-12-29T05:17:00.921Z",
       "model": "gpt-5.4-mini"
     },
     "readout:CHOLA:Borrowing cost": {
@@ -135,9 +135,9 @@
       "model": "gpt-5.4-mini"
     },
     "readout:CHOLA:Investment book": {
-      "text": "Investment book of ₹6,638 cr in FY26, up from ₹6,390 cr in FY25. Other investments remained the entire book at 100.0%, so Treasury may want to track how concentrated the portfolio stays over time.",
-      "basis": "e530d1b04c90c4d0",
-      "at": "2026-12-29T04:22:49.311Z",
+      "text": "Investment book was ₹6,638 cr in FY26, with Other investments as the largest holding at 57.7%. Treasury may want to note the shift in mix versus FY25, where Other investments were 31.2% and Treasury bills were 22.5%.",
+      "basis": "f27b9e6b6abf20bd",
+      "at": "2026-12-29T05:17:02.281Z",
       "model": "gpt-5.4-mini"
     },
     "readout:HDB:Borrowing book": {
@@ -213,131 +213,119 @@
       "model": "gpt-5.4-mini"
     },
     "summary:overview": {
-      "text": "BFL stands out most on borrowing cost, with an average borrowing cost of 12.34% versus the peer average of 7.30%, a gap of 504 bps. On borrowing mix, BFL has a larger share in Deposits than peers at 26.9% of borrowings versus 4.8% peer average, while its share in Subordinated debt is 0.0% versus 3.3% peer average; IIFL is the highest at 9.7%. On investments, BFL is fully concentrated in Other investments at 100.0% of investments, well above the peer average of 45.6%. The combination of a high borrowing cost and a more deposit-heavy funding mix than peers suggests Treasury could look closely at the funding stack alongside the investment profile.",
-      "basis": "12d764ad8173b4b3",
-      "at": "2026-12-29T04:23:37.660Z",
+      "text": "BFL’s average borrowing cost of 7.16% is 43 bps below the peer average of 7.59%, so it sits in the better half of the group on cost. On borrowing mix, BFL has a larger share in Deposits than peers at 21.2% of borrowings versus 10.3% peer average, a gap of +10.9 pp. BFL also has a smaller share in Subordinated debt at 0.9% of borrowings versus 3.6% peer average, with IIFL the highest at 9.7%. Within the peer set, BFL’s borrowing cost is below Mahindra at 7.20%, HDB at 7.30%, Chola at 7.45%, ABFL at 7.65% and IIFL at 10.28%, and slightly above Sundaram and Mahindra’s lower-cost names such as L&T Finance at 6.65%. On the investment mix, Treasury may want to look at how BFL’s mix compares with peers to confirm whether the deposit-heavy funding profile is being matched by the intended asset deployment.",
+      "basis": "73e22807b2fe1ef8",
+      "at": "2026-12-29T05:17:20.559Z",
       "model": "gpt-5.4-mini"
     },
     "summary:borrowing_mix": {
-      "text": "Across the peer set, NBFCs fund themselves through a mix of deposits, subordinated debt, debt securities, borrowings, secured NCDs, commercial paper, bank term loans, ECB loans, securitisation and FI & NHB loans. BFL differs most from the peer average in deposits at 26.9% versus a peer avg of 4.8% (+22.2 pp), while it is lower in subordinated debt at 0.0% versus 3.3% (−3.3 pp) and debt securities at 0.0% versus 20.6% (−20.6 pp). BFL’s borrowing mix also shows “Borrowings (not split)” at 146.1% versus 106.6% for peers (+39.5 pp), which suggests the dashboard is capturing a very different mix/format versus peers. On concentration, BFL’s top-3 instruments are 173.1% of borrowings, above Mahindra at 75.2%, HDB at 89.8%, Tata Capital at 89.7%, ABFL at 100.0%, L&T Finance at 83.5%, Poonawalla at 86.0%, Sundaram at 83.3% and IIFL at 74.6%, while Chola is 200.0% and Shriram is 178.9%.",
-      "basis": "201736e4ee3d571e",
-      "at": "2026-12-29T04:23:39.812Z",
+      "text": "Across the peer set, funding mixes range from deposit-led and bank-funded names to market-debt-heavy names, with some peers also using securitisation, ECB loans and FI & NHB loans. BFL differs most from the peer average in deposits at 21.2% vs peer avg 10.3% (+10.9 pp), debt securities at 41.4% vs 17.2% (+24.2 pp), and borrowings (not split) at 36.6% vs 16.8% (+19.8 pp); it is below peers in subordinated debt at 0.9% vs 3.6% (−2.7 pp). BFL is highly concentrated, with top-3 instruments at 99.1% of borrowings (FY25: 98.9%), while peer concentration is more mixed, from 60.3% for Shriram to 100.0% for ABFL. Among peers, some bases are also concentrated at 89.8% for HDB, 89.7% for Tata Capital and 93.8% for Muthoot, while others are more diversified such as 72.0% for L&T Finance, 74.6% for IIFL and 75.2% for Mahindra.",
+      "basis": "578927cbc1c9806d",
+      "at": "2026-12-29T05:17:22.552Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:investment_mix": {
-      "text": "BFL’s investment book is entirely in “Other investments” at 100.0%, versus a peer average of 45.6%, so this is the clearest difference versus peers. The peer mix is more spread across Government securities at 39.1%, Treasury bills at 27.3%, Bonds & NCDs at 21.1%, Equity at 10.8%, and Subsidiaries, associates & JVs at 7.7%, with some peers also showing large concentrations in specific instruments like Poonawalla at 98.6% in Government securities and ABFL at 54.2% in Equity. BFL has 0.0% in Fixed deposits and no reported exposure in the other shown buckets, so the dashboard suggests Treasury may want to track whether the current concentration in “Other investments” remains the intended mix relative to the broader peer pattern.",
-      "basis": "d7c9ea03ef23352b",
-      "at": "2026-12-29T04:23:41.738Z",
+      "text": "BFL’s investment mix is highly concentrated in the instruments shown as 0.0% for its top-3 instruments, with total investments of ₹38,074 cr. Among peers, mixes vary widely: Chola has 95.3% in its top-3 instruments, ABFL 97.2%, Poonawalla 109.5% and IIFL 105.5%, while HDB is at 55.0% and L&T Finance at 1.6%. Peers also show meaningful allocation to government securities, treasury bills, bonds & NCDs and other investments, with peer averages of 39.1%, 40.2%, 21.1% and 17.6% respectively. The biggest difference versus the peer average appears to be BFL’s 0.0% concentration in the top-3 instruments, while many peers hold sizeable shares in those categories.",
+      "basis": "85c1b206fe16da24",
+      "at": "2026-12-29T05:17:24.421Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:cost_kpis": {
-      "text": "BFL is ranked 10th on borrowing cost at 12.34%, well above the peer average cost of 7.30% and +504 bps versus the peer average. On size, BFL has total borrowings of ₹2,54,333 cr, the highest in the set, and its investment book is ₹38,074 cr, also the highest. Versus FY25, BFL’s average cost moved up by +57 bps and total borrowings grew 173.9%. Among peers, IIFL stands out on cost at 10.28% with a +203 bps change versus FY25, while Mahindra is the lowest-cost borrower at 4.90%.",
-      "basis": "2558161d38c7c5d7",
-      "at": "2026-12-29T04:23:43.906Z",
+      "text": "BFL ranks 3rd on borrowing cost at 7.16%, behind L&T Finance at 6.65% and Tata Capital at 7.14%, and sits 43 bps below the peer average of 7.59%. On size, BFL is the largest in the set with total borrowings of ₹3,22,818 cr, ahead of Shriram at ₹2,50,690 cr and Chola at ₹2,10,867 cr. BFL’s average borrowing cost improved by 28 bps vs FY25, while peers also mostly saw lower costs, including Chola at −62 bps, HDB at −57 bps, and L&T Finance at −46 bps. IIFL stands out on cost at 10.28% and +203 bps vs FY25, while Poonawalla also moved up to 7.48% with +8 bps vs FY25.",
+      "basis": "9379ffbd9f5f520c",
+      "at": "2026-12-29T05:17:26.195Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:BFL": {
-      "text": "Bajaj Finance’s borrowing book stood at ₹2,54,333 cr in FY26, up from ₹2,20,379 cr in FY24 and ₹1,61,685 cr in FY23, making it the largest among the 11 NBFCs and well above the FY26 peer average of ₹1,23,251 cr. The average borrowing cost was 12.34% in FY26, versus the FY26 peer average of 7.30%, and it ranked 10 of 10 on borrowing cost. The funding mix in FY26 was led by borrowings (not split) at 146.1% and deposits at 26.9%, with subordinated debt at 0.0% and debt securities at 0.0%; the pattern suggests Treasury could look at the composition closely, especially where shares are materially different from the total. The finance cost rose from ₹13,843 cr in FY24 to ₹21,417 cr in FY26, while the investment book was ₹38,074 cr in FY26.",
-      "basis": "f017f572680297d5",
-      "at": "2026-12-29T04:23:45.854Z",
+      "text": "Bajaj Finance’s borrowing book increased from ₹99,854 cr in FY21 to ₹3,22,818 cr in FY26, with a steady build-up through the period and a further rise in FY26. Its average borrowing cost was 7.16% in FY26, which ranked 3 of 10 on the peer set and was below the FY26 peer average of 7.59%. The funding mix in FY26 was led by borrowings (not split) at 36.6% and debt securities (not split) at 41.4%, while deposits were 21.2% and subordinated debt 0.9%. The mix has shifted over time toward borrowings (not split) and away from deposits and subordinated debt, which may be worth Treasury watching for funding concentration and flexibility.",
+      "basis": "10ede2da927b1a1b",
+      "at": "2026-12-29T05:17:27.974Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:MAHINDRA": {
-      "text": "Mahindra Finance’s total borrowings moved from ₹58,577 cr in FY21 to ₹1,20,335 cr in FY26, after peaking at ₹2,22,147 cr in FY25, so the book remains large but has come down sharply from that peak. Its average borrowing cost was 4.90% in FY26, which ranked 1 of 10 and was below the FY26 peer average borrowing cost of 8.13%. The funding mix in FY26 was led by bank term loans at 46.2%, with secured NCDs at 17.8%, deposits at 11.1%, securitisation at 10.7%, and borrowings (not split) at 9.4%, while commercial paper was 5.2% and ECB loans were 4.3%. Compared with earlier years, the mix looks more concentrated in bank term loans, so Treasury could watch how stable that concentration remains alongside the smaller share of securitisation and deposits.",
-      "basis": "fd29ab54730c1c69",
-      "at": "2026-12-29T04:23:47.633Z",
+      "text": "Mahindra’s total borrowings have increased from ₹58,577 cr in FY21 to ₹1,20,335 cr in FY26, after moving through ₹55,814 cr in FY22, ₹74,946 cr in FY23, ₹93,979 cr in FY24 and ₹1,12,873 cr in FY25. Its average borrowing cost was 7.20% in FY26 versus a peer average of 7.59%, and it ranks 4 of 10 on borrowing cost; the trend was 6.85% in FY22, 7.00% in FY23, 7.61% in FY24 and 7.64% in FY25. The funding mix is dominated by bank term loans at 46.2% in FY26, with secured NCDs at 17.8%, securitisation at 10.7%, deposits at 11.1% and ECB loans at 4.3%. Compared with earlier years, bank term loans have become the largest share while secured NCDs and deposits are lower, and Treasury could look at the shifting contribution from securitisation, commercial paper and ECB loans.",
+      "basis": "e40a1839f1cabccd",
+      "at": "2026-12-29T05:17:29.800Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:MAHINDRA": {
-      "text": "BFL is larger than Mahindra on total borrowings at ₹2,54,333 cr versus ₹1,20,335 cr, and its borrowings also show much faster growth versus FY25 at 173.9% compared with -45.8% for Mahindra. The average borrowing cost is materially higher for BFL at 12.34% versus 4.90% for Mahindra, a gap of +744 bps. The funding mix is also very different: BFL has 146.1% under borrowings not split and 26.9% in deposits, while Mahindra has 46.2% in bank term loans, 17.8% in secured NCDs, 10.7% in securitisation and 5.2% in commercial paper. Top-3 concentration is much higher for BFL at 173.1% versus 75.2%, which suggests Treasury could look closely at how the mix is being classified and how concentrated the funding stack is. On investments, BFL’s book is ₹38,074 cr versus ₹6,820 cr for Mahindra, while the reported mix is identical at 100.0% other investments and 0.0% fixed deposits.",
-      "basis": "797308065157cafb",
-      "at": "2026-12-29T04:23:49.586Z",
+      "text": "BFL’s total borrowings are ₹3,22,818 cr versus Mahindra’s ₹1,20,335 cr, so BFL is 2.7x Mahindra, and BFL also grew faster at 17.3% versus 6.6% in FY26. The average borrowing cost is very close, with BFL at 7.16% and Mahindra at 7.20%, a difference of −3 bps. The biggest funding-mix gaps are clear: BFL has 41.4% in debt securities and 36.6% in borrowings, while Mahindra has 46.2% in bank term loans, 17.8% in secured NCDs and 10.7% in securitisation; BFL has 0.0% in those three Mahindra-heavy buckets. BFL also has a higher deposits share at 21.2% versus 11.1%, and its top-3 concentration is much higher at 99.1% versus 75.2%. On investments, BFL’s book is ₹38,074 cr versus Mahindra’s ₹6,820 cr, so Treasury could look at how the funding and investment profiles move together at BFL versus a more diversified peer mix.",
+      "basis": "e0ba13bd01d5c99b",
+      "at": "2026-12-29T05:17:31.879Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:SHRIRAM": {
-      "text": "Shriram Finance’s total borrowings rose from ₹1,06,196 cr in FY21 to ₹2,50,690 cr in FY26, with steady expansion across the period. On FY26 size, it ranks 2 of 11 peers, and the latest peer average total borrowings is ₹1,23,615 cr. The average borrowing cost was 8.79% in FY25 versus the FY26 peer average of 7.80%, so its cost sits above the peer average; the FY26 cost rank is n/a. Its funding mix looks diversified, with deposits at 23.9% in FY24 and FY25, securitisation at 16.2% in FY25, secured NCDs at 15.8% in FY26, and ECB loans having risen to 14.4% in FY25 before dropping to 0.0% in FY26, which Treasury may want to track for mix stability.",
-      "basis": "6c62b1e80952419f",
-      "at": "2026-12-29T04:23:51.584Z",
+      "text": "Shriram Finance’s borrowing book rose from ₹1,06,196 cr in FY21 to ₹2,50,690 cr in FY26, and by FY26 it was the 2 of 12 among peers on size versus the peer average of ₹1,31,189 cr. Its average borrowing cost was 8.82% in FY22, 9.21% in FY23, 8.61% in FY24 and 8.79% in FY25, versus the FY26 peer average of 7.55%; the FY26 cost rank is n/a. The funding mix is fairly diversified, with deposits at 27.7%, securitisation at 15.3%, ECB loans at 14.5%, bank term loans at 16.8% and secured NCDs at 15.8% in FY26. Unsecured NCDs, commercial paper, cash credit & WCDL and repo, TREPS & CBLO are negligible or zero, so Treasury could look at the reliance on deposits and ECB loans as the main moving parts.",
+      "basis": "9fb45b24b340ff4f",
+      "at": "2026-12-29T05:17:33.748Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:SHRIRAM": {
-      "text": "BFL and Shriram are similar in total borrowings at ₹2,54,333 cr versus ₹2,50,690 cr, with BFL at 1.0x Shriram, but BFL’s borrowing growth vs FY25 is much faster at 173.9% versus 7.0%. BFL’s average borrowing cost is 12.34%, while Shriram is n/a, so the cost gap cannot be read directly from the dashboard. The clearest funding-mix gap is deposits, at 26.9% for BFL and 0.0% for Shriram, while Shriram has 15.8% in secured NCDs and 5.3% in other borrowings versus 0.0% for BFL; “borrowings (not split)” is also 146.1% for BFL and 157.8% for Shriram. Top-3 concentration is high for both, at 173.1% for BFL and 178.9% for Shriram, suggesting Treasury could look at how concentrated each mix remains despite the different instruments used. On investments, BFL’s book is ₹38,074 cr versus ₹14,783 cr for Shriram, and the mix shown is identical across the listed buckets, so the main difference is scale rather than composition.",
-      "basis": "9157d1c9d16d9aeb",
-      "at": "2026-12-29T04:23:53.700Z",
+      "text": "BFL is larger than Shriram in total borrowings at ₹3,22,818 cr versus ₹2,50,690 cr, and its borrowings grew faster at 17.3% versus 7.0% in FY25. The average borrowing cost is 7.16% for BFL, while Shriram is n/a, so the borrowing-cost gap cannot be read from the figures given. The funding mix is very different: BFL has 41.4% in debt securities and 36.6% in borrowings, while Shriram has 16.8% bank term loans, 15.8% secured NCDs, 15.3% securitisation and 14.5% ECB loans, with BFL at 0.0% in each of those lines. That shows up in concentration too, with BFL’s top-3 at 99.1% versus Shriram’s 60.3%, suggesting Treasury could look at how much diversification versus concentration is being used in the funding stack. In investments, BFL’s book is larger at ₹38,074 cr versus ₹14,783 cr, while the listed investment-mix items are all 0.0% for both, so the pattern suggests Treasury may want to look deeper into the remaining investment composition.",
+      "basis": "1eb4df8ee99c073e",
+      "at": "2026-12-29T05:17:36.129Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:CHOLA": {
-      "text": "Chola’s borrowing book has expanded from ₹63,730 cr in FY21 to ₹2,10,867 cr in FY26, with a particularly sharp rise from ₹1,34,474 cr in FY24 to ₹1,74,946 cr in FY25 and then to ₹2,10,867 cr in FY26. Its average borrowing cost was 7.45% in FY26, below the peer average of 7.84%, and it ranked 7 of 10 on borrowing cost, suggesting Treasury may want to keep an eye on room for further improvement versus peers. The funding mix has been weighted largely to Other borrowings at 61.0% in FY21, 65.3% in FY22, 61.8% in FY23 and 55.9% in FY24, with securitisation rising to 17.7% in FY24 and secured NCDs at 15.2% in FY22 and 15.8% in FY23 before dropping to 0.0% in FY25 and FY26. The latest borrowing mix is shown as Borrowings (not split) at 200.0% in FY25 and FY26, so Treasury may want to check the reporting basis before using the mix for comparison.",
-      "basis": "1b1c9fe24e6d2406",
-      "at": "2026-12-29T04:23:55.915Z",
+      "text": "Cholamandalam Finance’s borrowing book has grown from ₹63,730 cr in FY21 to ₹2,10,867 cr in FY26, with steady expansion through the period. Its average borrowing cost was 7.45% in FY26, which ranks 7 of 10 and is below the FY26 peer average of 7.56%. The funding mix is led by Other borrowings at 51.9%, with Securitisation at 15.0%, Secured NCDs at 13.9%, ECB loans at 7.4% and Subordinated debt at 6.5%; Commercial paper is 5.1% and unsecured NCDs are only 0.3%. Treasury could also note that the investment book is ₹6,638 cr in FY26, with Other investments at 57.7% and Treasury bills at 25.9%.",
+      "basis": "b621553f98af8198",
+      "at": "2026-12-29T05:17:37.957Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:CHOLA": {
-      "text": "BFL’s total borrowings are ₹2,54,333 cr versus Chola’s ₹2,10,867 cr, so BFL is 1.2x Chola, but borrowing growth is far higher at 173.9% against 20.5% in FY25. The average borrowing cost is also much higher for BFL at 12.34% versus 7.45% for Chola, a gap of +489 bps. In funding mix, the biggest gap is deposits: BFL has 26.9% while Chola has 0.0%, and the other visible difference is borrowings (not split), where BFL is 146.1% versus Chola’s 200.0%, with top-3 concentration at 173.1% for BFL and 200.0% for Chola. The investment book is also much larger for BFL at ₹38,074 cr compared with Chola’s ₹6,638 cr. The pattern suggests Treasury could look at the cost and mix implications of BFL’s higher deposit share and the much higher borrowing-cost gap, alongside the scale of the investment book.",
-      "basis": "b8d3f6f158a20e9d",
-      "at": "2026-12-29T04:23:57.665Z",
+      "text": "BFL is larger than Chola on total borrowings at ₹3,22,818 cr versus ₹2,10,867 cr, or 1.5x Chola, while borrowing growth vs FY25 is 17.3% for BFL and 20.5% for Chola. The average borrowing cost is lower for BFL at 7.16% versus 7.45% for Chola, a gap of −29 bps. The funding mix is very different: BFL has 41.4% debt securities, 36.6% borrowings and 21.2% deposits, while Chola has 51.9% other borrowings, 15.0% securitisation and 13.9% secured NCDs, with top-3 concentration at 99.1% for BFL versus 80.8% for Chola. On the investment book, BFL is much larger at ₹38,074 cr versus ₹6,638 cr, and Chola’s mix is led by other investments at 57.7%, treasury bills at 25.9% and STRIPS at 11.6%, while BFL shows 0.0% across these categories. Treasury could look at whether the current mix and concentration profile are aligned with funding flexibility and investment book positioning relative to Chola.",
+      "basis": "a54017e29f791622",
+      "at": "2026-12-29T05:17:39.840Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:HDB": {
-      "text": "HDB’s total borrowings rose from ₹87,721 cr in FY25 to ₹99,061 cr in FY26, after moving up from ₹50,400 cr in FY21 and ₹74,573 cr in FY24. Its average borrowing cost was 7.30% in FY26, below the peer average of 7.86%, and it ranked 6 of 10 on borrowing cost. The funding mix in FY26 looks bank-led, with bank term loans at 44.7%, debt securities at 32.7%, ECB loans at 12.4% and subordinated debt at 7.0%; secured NCDs were 0.0% in FY26 after being 41.3% in FY25, which suggests Treasury may want to track the shift in mix closely.",
-      "basis": "5c321fea4d02d6f7",
-      "at": "2026-12-29T04:23:59.324Z",
+      "text": "HDB’s total borrowings rose from ₹50,400 cr in FY21 to ₹99,061 cr in FY26, with a clear step-up through FY24–FY26. Its average borrowing cost was 7.30% in FY26, below the peer average of 7.58%, and it ranked 6 of 10 on borrowing cost, so Treasury could look at how it is funded relative to peers. The funding mix is still fairly diversified: bank term loans were 44.7% in FY26, debt securities were 32.7%, ECB loans were 12.4%, and subordinated debt was 7.0%. Secured NCDs were 0.0% in FY26 after being 49.5% in FY23 and 41.3% in FY25, while securitisation was 3.1% and commercial paper was 0.0%.",
+      "basis": "daf93fcbf3cf0653",
+      "at": "2026-12-29T05:17:41.677Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:HDB": {
-      "text": "BFL’s total borrowings are ₹2,54,333 cr versus HDB’s ₹99,061 cr, so BFL is 2.6x HDB, but BFL’s borrowing growth vs FY25 is much higher at 173.9% compared with 12.9%. The average borrowing cost is 12.34% for BFL and 7.30% for HDB, a gap of +504 bps. The biggest funding-mix differences are that BFL shows 146.1% in borrowings (not split) and 26.9% in deposits, while HDB shows 44.7% in bank term loans, 32.7% in debt securities (not split), 12.4% in ECB loans and 7.0% in subordinated debt; top-3 concentration is also higher for BFL at 173.1% versus 89.8%. On the investment side, BFL’s book is ₹38,074 cr versus HDB’s ₹3,748 cr, with BFL at 100.0% in other investments while HDB has 54.5% in treasury bills. The pattern suggests Treasury could look at the mix of liabilities and the investment-book structure alongside the borrowing-cost gap.",
-      "basis": "46d8d6917b8c64b0",
-      "at": "2026-12-29T04:24:01.194Z",
+      "text": "BFL is much larger than HDB on borrowings at ₹3,22,818 cr versus ₹99,061 cr, or 3.3x HDB, and it also grew faster at 17.3% vs 12.9% in FY26. The borrowing-cost gap is small but in BFL’s favour, with average borrowing cost at 7.16% versus 7.30% for HDB, a difference of −14 bps. The funding mix is where the biggest contrast sits: HDB has 44.7% bank term loans and 12.4% ECB loans, while BFL has 0.0% in both and instead carries 36.6% borrowings (not split), 21.2% deposits and 41.4% debt securities (not split). Top-3 concentration is 99.1% for BFL versus 89.8% for HDB, so BFL looks more concentrated in its main funding buckets. On investments, BFL’s book is ₹38,074 cr versus HDB’s ₹3,748 cr, and HDB has 54.5% in treasury bills while BFL has 0.0%, which suggests Treasury could look at how the investment book is positioned relative to funding needs and liquidity buffers.",
+      "basis": "a7b23e5546684c05",
+      "at": "2026-12-29T05:17:43.790Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:TATACAP": {
-      "text": "Tata Capital’s total borrowings rose from ₹3,448 cr in FY21 to ₹1,61,568 cr in FY26, with the book at ₹1,47,338 cr in FY25, so the balance sheet has expanded sharply over the period shown. Its average borrowing cost was 7.14% in FY26, lower than the peer average of 7.88%, and it ranked 3 of 10 on borrowing cost. On size, it ranked 4 of 11 in FY26, with borrowings above the peer average of ₹1,32,527 cr. The funding mix in FY26 was mainly bank term loans at 40.6% and debt securities at 34.9%, followed by ECB loans at 14.1%, with subordinated debt at 4.6%, cash credit & WCDL at 5.0% and deposits at 0.6%, suggesting Treasury could watch the mix between secured bank funding, market borrowings and foreign currency lines.",
-      "basis": "05d76e41447eaf9b",
-      "at": "2026-12-29T04:24:03.284Z",
+      "text": "Tata Capital’s total borrowings rose from ₹3,448 cr in FY21 to ₹4,394 cr in FY23, then stepped up to ₹1,47,338 cr in FY25 and ₹1,61,568 cr in FY26. Its average borrowing cost eased from 7.69% in FY22 to 7.19% in FY23 and 7.14% in FY26, which ranks 2 of 10 on borrowing cost versus a peer average of 7.60%. On size, it ranks 4 of 12 and sits above the peer average total borrowings of ₹1,39,291 cr. The funding mix in FY26 is led by bank term loans at 40.6% and debt securities at 34.9%, with ECB loans at 14.1%, cash credit & WCDL at 5.0%, subordinated debt at 4.6% and deposits at 0.6%; Treasury may want to watch the mix shift against the earlier FY21–FY23 profile where debt securities and subordinated debt were the dominant shares.",
+      "basis": "b4219c6afd8e5548",
+      "at": "2026-12-29T05:17:45.759Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:TATACAP": {
-      "text": "BFL is larger than Tata Capital on total borrowings at ₹2,54,333 cr versus ₹1,61,568 cr, or 1.6x Tata Capital, and BFL’s borrowing growth versus FY25 is 173.9% versus 9.7% for Tata Capital. The average borrowing cost is also higher for BFL at 12.34% versus 7.14% for Tata Capital, a gap of +520 bps. The biggest funding-mix differences are that BFL shows Borrowings (not split) at 146.1% and Deposits at 26.9%, while Tata Capital shows Bank term loans at 40.6%, Debt securities (not split) at 34.9%, and ECB loans at 14.1%; the top-3 concentration is 173.1% for BFL versus 89.7% for Tata Capital. On the investment side, BFL’s investment book is ₹38,074 cr versus ₹11,240 cr for Tata Capital, and the mix is entirely Other investments at 100.0% for BFL compared with 0.0% for Tata Capital. The pattern suggests Treasury could look closely at the funding mix, concentration, and the gap between borrowing cost and investment book scale.",
-      "basis": "7b9211b9eab537dc",
-      "at": "2026-12-29T04:24:05.272Z",
+      "text": "BFL’s total borrowings are ₹3,22,818 cr versus Tata Capital’s ₹1,61,568 cr, so BFL is 2.0x Tata Capital, and BFL’s borrowing growth at 17.3% is ahead of Tata Capital’s 9.7%. The average borrowing cost is very close, with BFL at 7.16% and Tata Capital at 7.14%, a gap of +3 bps for BFL. The biggest funding-mix differences are that BFL has 41.4% in debt securities (not split), 36.6% in borrowings (not split), and 21.2% in deposits, while Tata Capital has 40.6% in bank term loans, 14.1% in ECB loans, and 5.0% in cash credit & WCDL; the top-3 concentration is 99.1% for BFL versus 89.7% for Tata Capital. On the investment book, BFL is at ₹38,074 cr versus Tata Capital at ₹11,240 cr. The pattern suggests Treasury could look at why the cost is almost the same despite very different funding mixes, and whether the higher concentration in BFL’s top funding buckets and larger investment book deserve closer monitoring.",
+      "basis": "aaa91f89be314e69",
+      "at": "2026-12-29T05:17:47.798Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
-    },
-    "remark:investments:Other investments": {
-      "text": "BFL is at 100.0% in FY26, above the 45.6% peer average by +54.4 pp, and only Mahindra, Shriram and Chola are also at 100.0%. Over the years shown, BFL moved from 0.0% in FY21-FY25 to 100.0% in FY26, while most peers stayed low to moderate; IIFL stands out with 50.9% in FY26 after 68.5% in FY25.",
-      "basis": "855d5a42f3542729",
-      "at": "2026-12-29T04:22:24.204Z",
-      "model": "gpt-5.4-mini"
+      "fp": "83bfa273ec138d7c"
     },
     "readout:MUTHOOT:Borrowing book": {
-      "text": "Total borrowings of ₹89,820 cr in FY25, up 52.8% on FY24; 18.2% a year (CAGR) since FY21 (₹45,946 cr). Finance cost rose to ₹6,429 cr in FY25 from ₹4,655 cr in FY24, while average borrowing cost moved to 8.65% from 8.58%; Treasury could watch the shift in funding mix, with borrowings at 73.8% and debt securities at 26.2% of the book in FY25.",
-      "basis": "cf32ad0fd15914c7",
-      "at": "2026-12-29T04:22:50.657Z",
+      "text": "Total borrowings of ₹1,38,443 cr in FY26, up 54.1% on FY25, with a 24.7% a year CAGR since FY21 (₹45,946 cr). The mix in FY26 was led by bank term loans at 48.9%, secured NCDs at 26.1% and ECB loans at 18.8%, while Treasury may also want to watch the shift from FY25’s 13.3% ECB bonds into ECB loans.",
+      "basis": "bc91ced6fc7c1e0d",
+      "at": "2026-12-29T05:17:03.824Z",
       "model": "gpt-5.4-mini"
     },
     "readout:MUTHOOT:Funding mix": {
-      "text": "Largest sources in FY25: Subordinated debt (0.0%). The funding mix is concentrated in borrowings (not split) at 73.8% and debt securities (not split) at 26.2%, with subordinated debt at 0.0%; Treasury could continue to track this mix alongside the rise in total borrowings to ₹89,820 cr in FY25.",
-      "basis": "c83444f863a71cf0",
-      "at": "2026-12-29T04:22:52.092Z",
-      "model": "gpt-5.4-mini"
-    },
-    "readout:MUTHOOT:Borrowing cost": {
-      "text": "Average borrowing cost was 8.65% in FY25, up 7 bps vs FY24. Treasury may want to track this alongside the jump in total borrowings to ₹89,820 cr and the shift in borrowing mix, where borrowings stood at 73.8% and debt securities at 26.2% in FY25.",
-      "basis": "6dbff2e0b3e72754",
-      "at": "2026-12-29T04:22:53.388Z",
+      "text": "Largest sources in FY26: Bank term loans (48.9%), Secured NCDs (26.1%), ECB loans (18.8%). The mix shows bank term loans still dominating, while ECB loans have emerged as a sizeable third source and secured NCDs remain broadly stable at 26.1%; Treasury could watch how this mix shifts alongside total borrowings of ₹1,38,443 cr.",
+      "basis": "301a1680395213c5",
+      "at": "2026-12-29T05:17:05.342Z",
       "model": "gpt-5.4-mini"
     },
     "readout:MUTHOOT:Investment book": {
@@ -347,33 +335,33 @@
       "model": "gpt-5.4-mini"
     },
     "readout:MUTHOOT:Data notes": {
-      "text": "FY21 to FY25, debt securities and borrowings (other than debt securities) are shown as balance-sheet totals, so the note breakdown could not be read for any year. Treasury may want to keep the FY21–FY25 mix in mind alongside total borrowings of ₹45,946 cr, ₹49,811 cr, ₹49,734 cr, ₹58,783 cr and ₹89,820 cr, with finance cost at ₹3,692 cr, ₹3,836 cr, ₹3,699 cr, ₹4,655 cr and ₹6,429 cr.",
-      "basis": "b682d806894f4c46",
-      "at": "2026-12-29T04:22:56.127Z",
+      "text": "FY21 to FY24, debt securities are shown as a balance-sheet total and the note breakdown could not be read; borrowings (other than debt securities) are also shown as a balance-sheet total and the note breakdown could not be read. Treasury should treat the funding mix around FY21 to FY24 with caution, as the split into secured NCDs, bank term loans, ECBs and other lines is not available from the note readout.",
+      "basis": "4e0b1ec3aa62ab62",
+      "at": "2026-12-29T05:17:08.421Z",
       "model": "gpt-5.4-mini"
     },
     "readout:ABFL:Borrowing book": {
-      "text": "Total borrowings increased to ₹1,38,415 cr in FY26 from ₹1,11,136 cr in FY25, up 24.5%. The mix also shifted modestly, with subordinated debt at 5.1% and debt securities at 35.6% in FY26 versus 3.8% and 33.4% in FY25; Treasury could also track the ₹9,112 cr finance cost and 7.30% average borrowing cost alongside the larger book.",
-      "basis": "53f1356625878375",
-      "at": "2026-12-29T04:22:57.707Z",
+      "text": "Total borrowings of ₹1,38,415 cr in FY26, up 38.5% on FY25. Finance cost rose to ₹9,112 cr from ₹7,981 cr, while the FY26 average borrowing cost was 7.65%; the FY26 mix is now led by borrowings (not split) at 59.3% and debt securities at 35.6%, with bank term loans, FI & NHB loans and cash credit & WCDL at 0.0%.",
+      "basis": "7a0c974049c621e2",
+      "at": "2026-12-29T05:17:09.924Z",
       "model": "gpt-5.4-mini"
     },
     "readout:ABFL:Funding mix": {
-      "text": "Largest source in FY26 is Subordinated debt (5.1%), up from 3.8% in FY25. Debt securities (not split) at 35.6% and Borrowings (not split) at 59.3% still make up most of the mix, so Treasury may want to watch how the funding profile shifts as Total borrowings move to ₹1,38,415 cr from ₹1,11,136 cr.",
-      "basis": "80a36d7e5dfa0051",
-      "at": "2026-12-29T04:22:59.020Z",
+      "text": "Largest sources in FY26: Subordinated debt (5.1%), Bank term loans (0.0%), FI & NHB loans (0.0%). The mix also shows Debt securities (not split) at 35.6% and Borrowings (not split) at 59.3%, so Treasury may want to watch how the funding profile is being classified across buckets.",
+      "basis": "4263abb93580c5f7",
+      "at": "2026-12-29T05:17:11.208Z",
       "model": "gpt-5.4-mini"
     },
     "readout:ABFL:Mix shift": {
-      "text": "Biggest changes since FY25: Subordinated debt rose from 3.8% to 5.1%, a +1.3 pp shift in the borrowing mix. Debt securities also moved up from 33.4% to 35.6%, while borrowings eased from 62.9% to 59.3%; Treasury may want to track how this mix evolves alongside the FY26 average borrowing cost of 7.30%.",
-      "basis": "2dd5d08cd81b2d11",
-      "at": "2026-12-29T04:23:00.567Z",
+      "text": "Biggest changes since FY25: Cash credit & WCDL fell by 45.3 pp and Bank term loans fell by 28.6 pp, while FY26 borrowings also show 59.3% in Borrowings (not split) and 35.6% in Debt securities (not split). Treasury could look at how this mix shift sits alongside total borrowings of ₹99,924 cr to ₹1,38,415 cr and finance cost of ₹7,981 cr to ₹9,112 cr, with average borrowing cost at 7.65% in FY26.",
+      "basis": "af06a637a1b1dab2",
+      "at": "2026-12-29T05:17:12.712Z",
       "model": "gpt-5.4-mini"
     },
     "readout:ABFL:Borrowing cost": {
-      "text": "Average borrowing cost 7.30% in FY26. Total borrowings rose from ₹1,11,136 cr in FY25 to ₹1,38,415 cr in FY26, while finance cost increased from ₹7,981 cr to ₹9,112 cr; Treasury could also note the borrowings mix shift, with subordinated debt at 5.1% in FY26 versus 3.8% in FY25 and debt securities at 35.6% versus 33.4%.",
-      "basis": "4ffed24513721708",
-      "at": "2026-12-29T04:23:01.990Z",
+      "text": "Average borrowing cost was 7.65% in FY26. With total borrowings at ₹1,38,415 cr and finance cost at ₹9,112 cr, Treasury may want to watch the shift in mix toward borrowing lines reported as 59.3% under borrowings (not split) and 35.6% under debt securities (not split).",
+      "basis": "08000c78dcd673ea",
+      "at": "2026-12-29T05:17:14.201Z",
       "model": "gpt-5.4-mini"
     },
     "readout:ABFL:Investment book": {
@@ -383,9 +371,9 @@
       "model": "gpt-5.4-mini"
     },
     "readout:ABFL:Data notes": {
-      "text": "FY25 and FY26 both show debt securities and borrowings (other than debt securities) only as balance-sheet totals, so the note breakdown could not be read. Treasury may want to track the shift in mix alongside the move in total borrowings from ₹1,11,136 cr to ₹1,38,415 cr and finance cost from ₹7,981 cr to ₹9,112 cr, with average borrowing cost at 7.30% in FY26.",
-      "basis": "9aa65a7002147942",
-      "at": "2026-12-29T04:23:04.864Z",
+      "text": "FY26 note disclosure for ABCL does not allow a line-by-line split: debt securities are shown as a balance-sheet total and borrowings (other than debt securities) are also shown as a balance-sheet total, so the note breakdown could not be read. Treasury could treat the FY26 borrowing mix as partly opaque, with debt securities at 35.6% and borrowings (not split) at 59.3%, alongside an average borrowing cost of 7.65%.",
+      "basis": "a293ff22d05927f9",
+      "at": "2026-12-29T05:17:15.775Z",
       "model": "gpt-5.4-mini"
     },
     "readout:LTF:Borrowing book": {
@@ -395,15 +383,15 @@
       "model": "gpt-5.4-mini"
     },
     "readout:LTF:Funding mix": {
-      "text": "Largest sources in FY26: Bank term loans (54.2%), Secured NCDs (21.8%), ECB loans (7.5%). The mix is led by bank term loans, with secured NCDs and ECB loans as the next largest pockets; Treasury could watch how concentrated funding remains across these three sources.",
-      "basis": "b7848dc3f6120775",
-      "at": "2026-12-29T04:23:07.549Z",
+      "text": "L&T Finance’s FY26 funding mix is led by Bank term loans at 31.0%, followed by FI & NHB loans at 24.0% and Secured NCDs at 17.0%. Treasury may want to track the shift away from the FY25 concentration in Bank term loans at 53.2% and the rise in Unsecured NCDs at 10.0% and ECB bonds at 4.0% in FY26.",
+      "basis": "d5fce7f17f65120b",
+      "at": "2026-12-29T05:17:17.093Z",
       "model": "gpt-5.4-mini"
     },
     "readout:LTF:Mix shift": {
-      "text": "Biggest changes since FY21: Subordinated debt moved from 63.2% to 0.6% and Bank term loans rose from 0.0% to 54.2%. Treasury could look at the mix shift from a subordinated-debt-led book to one dominated by bank term loans, with Secured NCDs at 21.8% and Commercial paper at 7.3% in FY26.",
-      "basis": "6d5b7969e6350068",
-      "at": "2026-12-29T04:23:09.023Z",
+      "text": "Biggest changes since FY21: Subordinated debt fell from 63.2% to 0.0%, while Bank term loans rose from 0.0% to 31.0%. Treasury could look at the mix as having moved away from subordinated funding toward more bank term loan reliance, with FI & NHB loans also at 24.0% in FY26.",
+      "basis": "0c3c5470630833be",
+      "at": "2026-12-29T05:17:18.457Z",
       "model": "gpt-5.4-mini"
     },
     "readout:LTF:Borrowing cost": {
@@ -521,88 +509,94 @@
       "model": "gpt-5.4-mini"
     },
     "summary:company:MUTHOOT": {
-      "text": "Muthoot Finance’s total borrowings increased from ₹45,946 cr in FY21 to ₹89,820 cr in FY25, with the book broadly steady around ₹49,734 cr–₹58,783 cr before a sharp step-up in FY25. Its average borrowing cost moved from 8.01% in FY22 to 7.43% in FY23, then rose to 8.58% in FY24 and 8.65% in FY25; this sits above the FY26 peer average borrowing cost of 7.80%. The funding mix is dominated by borrowings, at 73.8% in FY25, with debt securities at 26.2% and subordinated debt at 0.0%, so Treasury could look at a fairly concentrated liability structure. The investment book also grew to ₹4,499 cr in FY25, with subsidiaries, associates & JVs at 50.2%, mutual funds at 41.2%, government securities at 4.1%, and other investments at 4.5%.",
-      "basis": "1eb5c03f01f28267",
-      "at": "2026-12-29T04:24:07.234Z",
+      "text": "Muthoot’s borrowing book increased from ₹45,946 cr in FY21 to ₹1,38,443 cr in FY26, with a clear step-up in FY25 and FY26 after a relatively flatter FY21–FY24 run. Its average borrowing cost was 8.01% in FY22, 7.43% in FY23, 8.58% in FY24 and 8.65% in FY25, which was above the FY26 peer average of 7.55% on the latest available company figure. The FY26 funding mix is concentrated in bank term loans at 48.9%, secured NCDs at 26.1% and ECB loans at 18.8%, with commercial paper at 5.3% and only small residual shares in subordinated debt at 0.2% and other borrowings at 0.7%. On size, it ranks 5 of 12 in FY26, so Treasury could look at the mix shift and the relatively higher borrowing cost alongside peers.",
+      "basis": "deb9653bd8f3cc94",
+      "at": "2026-12-29T05:17:49.571Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:MUTHOOT": {
-      "text": "BFL is much larger on the available numbers, with borrowing growth vs FY25 at 173.9%, while Muthoot is n/a, so the direct size-and-growth comparison is limited to BFL’s sharp increase. The average borrowing cost is 12.34% for BFL, while Muthoot is n/a, so the borrowing-cost gap cannot be quantified from the given figures. The biggest funding-mix differences and the investment-book differences are also n/a in the data provided, so no exact peer gap can be stated. For Treasury, the pattern suggests looking at where BFL’s funding mix and investment book differ most versus peer once those lines are available, alongside the impact of the 12.34% borrowing cost.",
-      "basis": "03b4e23aa2725822",
-      "at": "2026-12-29T04:24:08.906Z",
+      "text": "BFL’s total borrowings are ₹3,22,818 cr versus Muthoot’s ₹1,38,443 cr, so BFL is 2.3x Muthoot. Borrowing growth vs FY25 is 17.3% for BFL and 54.1% for Muthoot. BFL’s average borrowing cost is 7.16%, while Muthoot is n/a. The biggest funding-mix gaps are bank term loans at 0.0% for BFL versus 48.9% for Muthoot, debt securities at 41.4% versus 0.0%, borrowings at 36.6% versus 0.0%, secured NCDs at 0.0% versus 26.1%, deposits at 21.2% versus 0.0%, and ECB loans at 0.0% versus 18.8%. The top-3 concentration is 99.1% for BFL and 93.8% for Muthoot, so Treasury could look at how concentrated each book is and how much room there is to shift the mix across instruments.",
+      "basis": "8cf31135c1de717a",
+      "at": "2026-12-29T05:17:51.379Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:ABFL": {
-      "text": "ABCL’s total borrowings increased from ₹1,11,136 cr in FY25 to ₹1,38,415 cr in FY26, which places it at ₹1,34,842 cr peer average and rank 5 of 11 on borrowing book size. Its average borrowing cost in FY26 was 7.30%, below the peer average of 7.86%, and it ranked 5 of 10 on borrowing cost among the peers. The funding mix is led by borrowings at 59.3% and debt securities at 35.6%, with subordinated debt at 5.1%; compared with FY25, borrowings eased from 62.9% while debt securities rose from 33.4% and subordinated debt from 3.8%. Treasury could also look at the investment book, which expanded from ₹12,829 cr to ₹16,691 cr and in FY26 was mainly equity at 54.2% and bonds & NCDs at 24.5%, with government securities at 18.5%.",
-      "basis": "e2a1543062717a0a",
-      "at": "2026-12-29T04:24:10.704Z",
+      "text": "ABCL’s total borrowings rose from ₹99,924 cr in FY25 to ₹1,38,415 cr in FY26, and its borrowing book ranked 6 of 12 in FY26. Its average borrowing cost was 7.65% in FY26, above the peer average of 7.54%, and it ranked 9 of 10 on borrowing cost, suggesting Treasury may want to watch where it sits versus peers on funding cost. The funding mix in FY26 looks much more concentrated than FY25, with 59.3% under “Borrowings (not split)” and 35.6% under “Debt securities (not split),” while the FY25 mix was spread across bank term loans, FI & NHB loans, and cash credit & WCDL. The reported investment book also increased from ₹12,829 cr to ₹16,691 cr, with FY26 mix mainly in equity at 54.2%, bonds & NCDs at 24.5%, and government securities at 18.5%.",
+      "basis": "843bd8237f4d0d06",
+      "at": "2026-12-29T05:17:53.271Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:ABFL": {
-      "text": "BFL is larger than ABFL on total borrowings at ₹2,54,333 cr versus ₹1,38,415 cr, or 1.8x ABFL, and its borrowing growth versus FY25 is much faster at 173.9% compared with 24.5%. The average borrowing cost is higher for BFL at 12.34% versus 7.30% for ABFL, a gap of +504 bps. The biggest funding-mix differences are in borrowings (not split) at 146.1% for BFL versus 59.3% for ABFL, debt securities at 0.0% versus 35.6%, and deposits at 26.9% versus 0.0%; top-3 concentration is also higher for BFL at 173.1% versus 100.0%. On the investment book, BFL is larger at ₹38,074 cr versus ₹16,691 cr, with BFL showing 100.0% other investments and 0.0% in equity, bonds & NCDs, and government securities, while ABFL has 3.0%, 54.2%, 24.5%, and 18.5% respectively. The pattern suggests Treasury could look at how the funding mix and investment-book composition line up with the cost gap and the much higher concentration shown for BFL.",
-      "basis": "48d056477ee16fa9",
-      "at": "2026-12-29T04:24:12.646Z",
+      "text": "BFL is larger than ABFL on total borrowings at ₹3,22,818 cr versus ₹1,38,415 cr, or 2.3x ABFL, though ABFL’s borrowing growth vs FY25 is faster at 38.5% compared with BFL’s 17.3%. BFL’s average borrowing cost is 7.16% versus 7.65% for ABFL, a difference of −48 bps in BFL’s favour. The biggest funding-mix gaps are BFL’s lower share of borrowings (not split) at 36.6% versus 59.3% for ABFL, BFL’s deposits at 21.2% versus 0.0% for ABFL, and BFL’s higher debt securities (not split) at 41.4% versus 35.6%, while ABFL has subordinated debt at 5.1% versus BFL’s 0.9%. The top-3 concentration is 99.1% for BFL and 100.0% for ABFL, so both are tightly concentrated in their main funding lines. On investments, BFL’s book is larger at ₹38,074 cr versus ₹16,691 cr, and the mix is very different: BFL shows 0.0% in equity, bonds & NCDs, government securities and other investments, while ABFL has 54.2% equity, 24.5% bonds & NCDs, and 18.5% government securities. This pattern suggests Treasury could look at how funding mix lines up with cost and how the investment book is structured versus peers.",
+      "basis": "7d989eff8c7e1917",
+      "at": "2026-12-29T05:17:55.548Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:LTF": {
-      "text": "L&T Finance’s total borrowings rose from ₹76,541 cr in FY24 to ₹92,247 cr in FY25 and ₹1,09,888 cr in FY26, making it a mid-sized borrower versus peers and ranked 7 of 11 on borrowing book size in FY26. Its average borrowing cost eased from 7.11% in FY25 to 6.65% in FY26, which is below the peer average of 7.93% and ranked 2 of 10 on borrowing cost. The funding mix in FY26 was led by bank term loans at 54.2%, followed by secured NCDs at 21.8% and ECB loans at 7.5%, with smaller shares from commercial paper at 7.3%, FI & NHB loans at 5.3%, securitisation at 2.8%, subordinated debt at 0.6% and other borrowings at 0.5%. Treasury could also note the shift away from debt securities, which were 38.6% in FY24 and 0.0% in FY25 and FY26.",
-      "basis": "08c14c65d94e62ba",
-      "at": "2026-12-29T04:24:14.553Z",
+      "text": "L&T Finance’s total borrowings rose from ₹76,541 cr in FY24 to ₹92,247 cr in FY25 and ₹1,09,888 cr in FY26, after much smaller levels in FY21–FY23. Its average borrowing cost eased from 14.05% in FY24 to 7.11% in FY25 and 6.65% in FY26, versus the FY26 peer average of 7.65%, and it ranks 1 of 10 on borrowing cost. The funding mix in FY26 is led by bank term loans at 31.0%, followed by FI & NHB loans at 24.0%, secured NCDs at 17.0%, unsecured NCDs at 10.0%, other borrowings at 6.0% and ECB bonds at 4.0%, with the rest split across smaller lines. The mix looks fairly diversified, with a noticeable shift away from bank term loans in FY26 and a higher share of FI & NHB loans, which Treasury could track for funding concentration.",
+      "basis": "3e6039d62d6ec186",
+      "at": "2026-12-29T05:17:57.513Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:LTF": {
-      "text": "BFL is larger than L&T Finance on total borrowings at ₹2,54,333 cr versus ₹1,09,888 cr, or 2.3x, and BFL’s borrowing growth vs FY25 at 173.9% is far above L&T Finance’s 19.1%. The average borrowing cost gap is wide, with BFL at 12.34% versus L&T Finance at 6.65%, a difference of +569 bps. The funding mix is very different: BFL shows borrowings (not split) at 146.1% and deposits at 26.9%, while L&T Finance is concentrated in bank term loans at 54.2% and secured NCDs at 21.8%, with ECB loans at 7.5% and commercial paper at 7.3%; top-3 concentration is 173.1% for BFL versus 83.5% for L&T Finance. On the investment book, BFL is also larger at ₹38,074 cr versus ₹10,633 cr, and the mix is almost entirely other investments at 100.0% for BFL, while L&T Finance has 1.6% in subsidiaries, associates & JVs. The pattern suggests Treasury could look at funding concentration, instrument mix, and the linkage between the borrowings profile and the borrowing-cost gap.",
-      "basis": "4c28a13cdede5c07",
-      "at": "2026-12-29T04:24:16.469Z",
+      "text": "BFL’s total borrowings are ₹3,22,818 cr versus ₹1,09,888 cr for L&T Finance, so BFL is 2.9x larger, while borrowing growth is 17.3% for BFL and 19.1% for L&T Finance. The average borrowing cost is 7.16% for BFL versus 6.65% for L&T Finance, a gap of +51 bps for BFL. The funding mix is very different: BFL has 41.4% in debt securities, 36.6% in borrowings and 21.2% in deposits, while L&T Finance has 31.0% bank term loans, 24.0% FI & NHB loans and 17.0% secured NCDs, with 0.0% in debt securities and deposits. Top-3 concentration is 99.1% for BFL versus 72.0% for L&T Finance, suggesting Treasury could look at the scope to diversify funding sources and reduce reliance on the current top buckets. The investment book is also larger for BFL at ₹38,074 cr versus ₹10,633 cr for L&T Finance, and the only stated mix difference is subsidiaries, associates & JVs at 0.0% for BFL versus 1.6% for L&T Finance.",
+      "basis": "38f694e38b0b34a9",
+      "at": "2026-12-29T05:17:59.403Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:POONAWALLA": {
-      "text": "Poonawalla’s total borrowings rose to ₹48,098 cr in FY26 from ₹25,881 cr in FY25, after ₹15,080 cr in FY24 and ₹11,120 cr in FY23. Its FY26 average borrowing cost was 7.48%, below the peer average of 7.84%, and it ranked 8 of 10 on borrowing cost. The funding mix is still led by bank term loans at 46.9%, with secured NCDs rising to 30.7%, while commercial paper at 6.5%, ECB loans at 6.4% and FI & NHB loans at 8.3% add diversification. Treasury could also note the shift away from earlier mixes such as cash credit & WCDL, securitisation and debt securities.",
-      "basis": "4b812239031ab6aa",
-      "at": "2026-12-29T04:24:18.210Z",
+      "text": "Poonawalla’s total borrowings rose from ₹25,881 cr in FY25 to ₹48,098 cr in FY26, though it is still the smallest borrowing book in the peer set at 11 of 12 and well below the FY26 peer average of ₹1,49,606 cr. Its average borrowing cost was 7.48% in FY26, slightly below the peer average of 7.56%, and it ranked 8 of 10 on borrowing cost. The funding mix in FY26 was led by bank term loans at 46.9% and secured NCDs at 30.7%, with smaller shares in commercial paper at 6.5%, ECB loans at 6.4%, FI & NHB loans at 8.3%, and only 0.8% in subordinated debt.",
+      "basis": "5a6437944d6bda9b",
+      "at": "2026-12-29T05:18:01.089Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:POONAWALLA": {
-      "text": "BFL is much larger than Poonawalla on borrowings at ₹2,54,333 cr versus ₹48,098 cr, or 5.3x, and it also grew faster at 173.9% vs 85.8% in FY26. The borrowing-cost gap is wide too, with BFL at 12.34% and Poonawalla at 7.48%, a difference of +486 bps. The biggest funding-mix differences are that BFL shows borrowings (not split) at 146.1% and deposits at 26.9%, while Poonawalla is led by bank term loans at 46.9% and secured NCDs at 30.7%, with BFL at 0.0% in both; BFL’s top-3 concentration is 173.1% versus 86.0%. On the investment book, BFL is at ₹38,074 cr versus ₹2,490 cr for Poonawalla, and the mix is very different: BFL is 100.0% other investments, while Poonawalla is 98.6% government securities. The pattern suggests Treasury could look at how funding mix and investment-book composition line up with the cost gap and the much higher concentration shown in BFL’s figures.",
-      "basis": "df4832fb468509f0",
-      "at": "2026-12-29T04:24:20.117Z",
+      "text": "BFL remains much larger, with total borrowings of ₹3,22,818 cr versus ₹48,098 cr for Poonawalla, and it grew 17.3% vs 85.8% in FY26. The average borrowing cost is lower for BFL at 7.16% versus 7.48% for Poonawalla, a gap of −32 bps. The funding mix is very different: BFL has 41.4% debt securities, 36.6% borrowings and 21.2% deposits, while Poonawalla has 46.9% bank term loans and 30.7% secured NCDs, with 8.3% FI & NHB loans. Top-3 concentration is higher for BFL at 99.1% than Poonawalla at 86.0%, suggesting Treasury could look at diversification in the mix. The investment book also contrasts sharply, with BFL at ₹38,074 cr and Poonawalla at ₹2,490 cr, and Poonawalla’s book is dominated by government securities at 98.6% while BFL shows 0.0% government securities.",
+      "basis": "12f55f23b35334bd",
+      "at": "2026-12-29T05:18:03.100Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:SUNDARAM": {
-      "text": "Sundaram Finance’s borrowing book has grown from ₹28,213 cr in FY21 to ₹54,590 cr in FY26, with steady expansion through FY24-FY26 after a small dip in FY22. Its average borrowing cost was 7.20% in FY26, lower than the peer average of 7.87%, and it ranked 4 of 10 on borrowing cost. The funding mix is led by bank term loans at 40.4% and secured NCDs at 31.1%, with deposits at 11.9%, subordinated debt at 4.7%, and cash credit & WCDL at 5.4%. The mix has shifted over time away from deposits and subordinated debt, while bank term loans have become a larger share and secured NCDs have recovered from FY25.",
-      "basis": "c30cd0fb91282a70",
-      "at": "2026-12-29T04:24:21.908Z",
+      "text": "Sundaram’s borrowing book has increased from ₹28,213 cr in FY21 to ₹54,590 cr in FY26, with steady growth in the last three years after a dip in FY22. Its average borrowing cost was 7.20% in FY26, below the peer average of 7.59%, and it ranked 5 of 10 on borrowing cost. On funding mix, bank term loans have become the largest source at 40.4% in FY26, with secured NCDs at 31.1%; deposits have eased to 11.9%, subordinated debt to 4.7%, and commercial paper remains a smaller, more variable share at 6.6%. The mix suggests Treasury could watch the balance between bank-led funding and market instruments, alongside the movement in deposits and secured NCDs.",
+      "basis": "7b238a72a47e5fe0",
+      "at": "2026-12-29T05:18:04.988Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:SUNDARAM": {
-      "text": "BFL is much larger than Sundaram in total borrowings at ₹2,54,333 cr versus ₹54,590 cr, or 4.7x, and BFL’s borrowing growth vs FY25 is also far higher at 173.9% versus 15.4%. The average borrowing cost is 12.34% for BFL and 7.20% for Sundaram, a gap of +514 bps in BFL’s favor? Actually BFL minus Sundaram is +514 bps. The funding mix is very different: BFL shows 146.1% under Borrowings (not split) and 26.9% in Deposits, while Sundaram has 40.4% Bank term loans, 31.1% Secured NCDs, 11.9% Deposits, 6.6% Commercial paper, and 5.4% Cash credit & WCDL. Top-3 concentration is 173.1% for BFL versus 83.3% for Sundaram, suggesting Treasury may want to look at the very different mix structure and how much of BFL’s borrowings sit in the unsplit bucket. On investments, BFL’s book is ₹38,074 cr versus ₹9,408 cr for Sundaram, and the biggest mix gap is Other investments at 100.0% for BFL versus 0.0% for Sundaram.",
-      "basis": "df1e14c6d969264a",
-      "at": "2026-12-29T04:24:24.064Z",
+      "text": "BFL is much larger than Sundaram on borrowings at ₹3,22,818 cr versus ₹54,590 cr, or 5.9x, while borrowing growth is broadly similar at 17.3% for BFL and 15.4% for Sundaram. The average borrowing cost is very close, with BFL at 7.16% and Sundaram at 7.20%, a gap of −4 bps in BFL’s favour. The biggest funding-mix differences are in debt securities at 41.4% for BFL versus 0.0% for Sundaram, bank term loans at 0.0% versus 40.4%, and borrowings at 36.6% versus 0.0%; deposits are also higher for BFL at 21.2% versus 11.9%. Top-3 concentration is higher for BFL at 99.1% than Sundaram at 83.3%, suggesting Treasury could look closely at mix concentration and funding channel breadth. The investment book is also larger for BFL at ₹38,074 cr versus ₹9,408 cr, while the only investment-mix figure shown is fixed deposits at 0.0% for both.",
+      "basis": "00fd021ecbea3f67",
+      "at": "2026-12-29T05:18:06.898Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "summary:company:IIFL": {
-      "text": "IIFL Finance’s total borrowings rose from ₹16,315 cr in FY22 to ₹38,993 cr in FY26, with the book expanding sharply in FY26 after ₹24,713 cr in FY25. Its average borrowing cost was 10.28% in FY26, above the peer average of 7.53%, and it ranked 9 of 10 on borrowing cost, suggesting a relatively higher-cost liability profile versus peers. The funding mix is fairly diversified, with FI & NHB loans at 34.8% and secured NCDs at 25.1% in FY26, alongside commercial paper at 14.7%, securitisation at 13.3% and subordinated debt at 9.7%. The mix has moved around over time, so Treasury may want to watch the balance between the larger term funding lines and shorter-tenor sources.",
-      "basis": "c1ae737c1df32619",
-      "at": "2026-12-29T04:24:25.946Z",
+      "text": "IIFL Finance’s total borrowings rose from ₹16,315 cr in FY22 to ₹38,993 cr in FY26, with the borrowing book at the smallest end of the peer set in FY26 at 12 of 12. Its average borrowing cost moved from 8.63% in FY23 to 10.28% in FY26, versus the FY26 peer average of 7.25%, and it ranked 10 of 10 on borrowing cost among the peers tracked. The funding mix in FY26 was led by FI & NHB loans at 34.8% and secured NCDs at 25.1%, with securitisation at 13.3%, commercial paper at 14.7%, subordinated debt at 9.7% and cash credit & WCDL at 2.1%. Treasury could also note the mix has been fairly varied over time, with FI & NHB loans, secured NCDs and securitisation shifting materially across the last five years.",
+      "basis": "293b801de1d8898d",
+      "at": "2026-12-29T05:18:08.729Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
     },
     "compare:IIFL": {
-      "text": "BFL is much larger than IIFL, with total borrowings at ₹2,54,333 cr versus ₹38,993 cr, or 6.5x IIFL, and borrowing growth versus FY25 at 173.9% compared with 57.8%. The average borrowing cost is higher for BFL at 12.34% versus 10.28% for IIFL, a gap of +206 bps. The biggest funding-mix differences are BFL’s 146.1% in borrowings (not split) and 26.9% in deposits, versus IIFL’s 34.8% in FI & NHB loans, 25.1% in secured NCDs, 14.7% in commercial paper and 13.3% in securitisation; top-3 concentration is also higher for BFL at 173.1% versus 74.6%. On the investment book, BFL is at ₹38,074 cr versus ₹5,844 cr for IIFL, with BFL entirely in other investments at 100.0% while IIFL has 50.9% other investments, 37.0% subsidiaries, associates & JVs and 17.7% bonds & NCDs. The pattern suggests Treasury could look at the mix of funding channels and the investment-book composition alongside the higher borrowing-cost gap.",
-      "basis": "d88afdb5cd332753",
-      "at": "2026-12-29T04:24:27.790Z",
+      "text": "BFL is much larger than IIFL in FY26, with total borrowings of ₹3,22,818 cr versus ₹38,993 cr, or 8.3x IIFL, while borrowing growth was 17.3% for BFL compared with 57.8% for IIFL. The borrowing-cost gap is material, with BFL at 7.16% versus IIFL at 10.28%, a difference of −311 bps. The biggest funding-mix differences are that BFL has 41.4% in debt securities, 36.6% in borrowings, and 21.2% in deposits, while IIFL has 34.8% in FI & NHB loans, 25.1% in secured NCDs, and 14.7% in commercial paper; top-3 concentration is 99.1% for BFL versus 74.6% for IIFL. On the investment book, BFL is larger at ₹38,074 cr versus ₹5,844 cr, while IIFL’s mix is led by other investments at 50.9%, subsidiaries, associates & JVs at 37.0%, and bonds & NCDs at 17.7%, all of which are 0.0% for BFL. The pattern suggests Treasury could look at how mix, concentration, and the investment-book composition line up with the lower borrowing cost for BFL.",
+      "basis": "f380d2271fc557fa",
+      "at": "2026-12-29T05:18:10.965Z",
       "model": "gpt-5.4-mini",
-      "fp": "7313abdd40c075c7"
+      "fp": "83bfa273ec138d7c"
+    },
+    "readout:MUTHOOT:Mix shift": {
+      "text": "Biggest changes since FY21: Bank term loans +48.9 pp, Secured NCDs +26.1 pp. By FY26, the mix also includes ECB loans at 18.8%, while ECB bonds have moved to 0.0% and Commercial paper is at 5.3%, so Treasury could look at how the funding stack has shifted across instruments.",
+      "basis": "79bf6e3de362ae83",
+      "at": "2026-12-29T05:17:06.872Z",
+      "model": "gpt-5.4-mini"
     }
   }
 }
