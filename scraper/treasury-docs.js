@@ -29,6 +29,8 @@ const LOG = path.join(OUT, 'run-log.json');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 const ONLY = (process.env.TREASURY_ONLY || '').split(',').map(s => s.trim().toUpperCase()).filter(Boolean);
 const MAX_NEW = +(process.env.TREASURY_DOCS_MAX || 60);
+const MAX_KID_NEW = +(process.env.TREASURY_KIDS_MAX || 15);   // KID zips are large (up to ~40 MB): a batch per run
+const YEARS = CONFIG.years || 5;
 const QUARTERS = CONFIG.quarters || 8;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const sha = s => crypto.createHash('sha256').update(String(s)).digest('hex').slice(0, 12);
@@ -187,9 +189,19 @@ async function offerDocs() {
   const docs = [], apis = new Set();
   // NSE's own data address for the Debt tab (seen in the run log: /api/corporates/offerdocs?index=…)
   try {
-    const to = new Date();
-    for (let i = 0; i < 4; i++) {      // last 12 months, 3 months at a time
-      const end = new Date(to.getTime() - i * 91 * 86400000), start = new Date(end.getTime() - 90 * 86400000);
+    const to = new Date(), windows = [];
+    // every quarter in the quarter window (their KIDs give each quarter-end's borrowing split) …
+    for (let i = 0; i < Math.ceil(QUARTERS * 92 / 91) + 1; i++) {
+      const end = new Date(to.getTime() - i * 91 * 86400000);
+      windows.push([new Date(end.getTime() - 90 * 86400000), end]);
+    }
+    // … and, for older financial years, the months after each 31 March (KIDs then carry year-end figures)
+    for (let y = 1; y <= YEARS; y++) {
+      const fyEnd = to.getUTCFullYear() - y + (to.getUTCMonth() >= 3 ? 1 : 0);
+      const a = new Date(Date.UTC(fyEnd, 3, 15)), b = new Date(Date.UTC(fyEnd, 8, 30));
+      if (b < new Date(to.getTime() - (QUARTERS * 92 + 92) * 86400000)) windows.push([a, b]);
+    }
+    for (const [start, end] of windows) {
       const api = `/api/corporates/offerdocs?index=debt&from_date=${ddmmyyyy(start)}&to_date=${ddmmyyyy(end)}`;
       const found = docsFromJson(await nseJson(api));
       if (found.length) { apis.add(api); docs.push(...found); }
@@ -296,7 +308,7 @@ const FILE_PRIORITY = [
   [/\balm\b|asset[\s_-]*liability/i, 30],
   [/financ|result|balance[\s_-]*sheet|unaudited|audited/i, 40],
   [/disclosure|kid|key[\s_-]*info|placement|memorandum|\bim\b|shelf|tranche/i, 40],
-  [/gid|general[\s_-]*info/i, 45],
+  [/gid|general[\s_-]*info/i, 80],         // lender and facility tables can run over many pages
   [/./, 15],                              // anything else (e.g. CP revaluation), a little
 ];
 async function toText(pdfs, type) {
@@ -330,7 +342,7 @@ async function main() {
   const window = recentPeriods(QUARTERS);         // newest first
   const oldestKey = periodKey(window[window.length - 1]);
   const from = new Date(Date.now() - (QUARTERS * 92 + 75) * 86400000), to = new Date();
-  let downloaded = 0;
+  let downloaded = 0, kidsDownloaded = 0;
 
   const companies = CONFIG.companies.filter(c => !ONLY.length || ONLY.includes(c.key));
   const offer = await offerDocs();
@@ -351,19 +363,28 @@ async function main() {
       if (!period || periodKey(period) < oldestKey) continue;
       wanted.set(`${type}|${period}`, { ...a, type, period });
     }
-    // KIDs for this issuer: the 2 latest
+    // KIDs for this issuer: one per quarter filed in (its borrowing tables are "as on" the quarter
+    // before), so every quarter and every year-end gets an instrument split. NCD / GID documents
+    // first: they carry the full borrowing and lender tables; CP documents otherwise.
     if (co.issuer) {
       const re = new RegExp(co.issuer, 'i');
-      const mine = offer.filter(d => re.test(d.text) && !/housing/i.test(d.text)).sort((a, b) => (b.date || 0) - (a.date || 0)).slice(0, 2);
-      for (const d of mine) wanted.set(`kid|${d.url}`, { ...d, type: 'kid', period: periodFromFiling(d.date) });
+      const mine = offer.filter(d => re.test(d.text) && !/housing/i.test(d.text) && d.date);
+      const rank = d => /\bNCD|GID|general\s+info|debenture|bond/i.test(d.text + ' ' + d.url) ? 0 : /\bCP\b|commercial/i.test(d.text + ' ' + d.url) ? 1 : 2;
+      const bySlot = new Map();
+      for (const d of mine) {
+        const slot = periodFromFiling(d.date);
+        const cur = bySlot.get(slot);
+        if (!cur || rank(d) < rank(cur) || (rank(d) === rank(cur) && d.date > cur.date)) bySlot.set(slot, d);
+      }
+      for (const [slot, d] of bySlot) wanted.set(`kid|${d.url}`, { ...d, type: 'kid', period: slot });
     }
 
     for (const d of wanted.values()) {
       L[d.type === 'kid' ? 'kids' : d.type === 'results' ? 'results' : 'presentations']++;
       if (have.has(d.url)) continue;
-      if (downloaded >= MAX_NEW) { L.notes.push('download limit reached; rest next run'); break; }
+      if (d.type === 'kid' ? kidsDownloaded >= MAX_KID_NEW : downloaded >= MAX_NEW) { if (!L.notes.includes('download limit reached; rest next run')) L.notes.push('download limit reached; rest next run'); continue; }
       const pdfs = await download(d.url);
-      downloaded++;
+      if (d.type === 'kid') kidsDownloaded++; else downloaded++;
       if (!pdfs) { L.notes.push(`could not download ${d.type} ${d.period}: ${d.url}`); continue; }
       let txt;
       try { txt = await toText(pdfs, d.type); } catch (e) { L.notes.push(`could not read ${d.type} ${d.period}: ${e.message}`); continue; }
@@ -388,8 +409,9 @@ async function main() {
   const isDebt = d => /\/content\/debt\/|(?:^|[_\/])(?:CP|NCD|CD)_|INE\w{5}[0-9A-Z]\w{3}/i.test(d.url) && !/prospectus|DRHP|RHP|\/FP_/i.test(d.url + ' ' + d.title);
   for (const d of index.docs.filter(x => x.type !== 'kid' || isDebt(x))) {
     if (d.type === 'kid') {
-      const kids = index.docs.filter(x => x.key === d.key && x.type === 'kid' && isDebt(x)).sort((a, b) => String(b.filed).localeCompare(String(a.filed)));
-      if (kids.indexOf(d) < 2) keepDocs.push(d); else fs.rmSync(path.join(OUT, d.file), { force: true });
+      const samePeriod = index.docs.filter(x => x.key === d.key && x.type === 'kid' && isDebt(x) && x.period === d.period).sort((a, b) => String(b.filed).localeCompare(String(a.filed)));
+      const inWindow = periodKey(d.period) >= oldestKey || (/^Q4 /.test(d.period) && periodKey(d.period) >= periodKey(window[0]) - YEARS * 10 - 1);
+      if (inWindow && samePeriod[0] === d) keepDocs.push(d); else fs.rmSync(path.join(OUT, d.file), { force: true });
     } else if (periodKey(d.period) >= oldestKey) keepDocs.push(d);
     else fs.rmSync(path.join(OUT, d.file), { force: true });
   }
