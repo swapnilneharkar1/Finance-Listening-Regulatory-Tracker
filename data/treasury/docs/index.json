@@ -492,6 +492,20 @@
     },
     {
       "key": "CHOLA",
+      "type": "kid",
+      "period": "Q1 FY27",
+      "filed": "2026-08-27",
+      "url": "https://nsearchives.nseindia.in/content/debt/DPP_NI_INE121A08QA7_01042026.zip",
+      "via": "NSE offer documents",
+      "title": "Cholamandalam Investment and Finance Company Limited | Term Sheet - INE121A08QA7 CIFCL 9.87% 2036 Sr PDI43 | 27-Aug-2026 | INE121A08QA7 | NCD-New Issue | PP",
+      "file": "CHOLA/Q1_FY27__kid__72a76f062fda.txt",
+      "id": "72a76f062fda",
+      "pages": 121,
+      "kept": 40,
+      "added": "2026-12-29T08:55:18.443Z"
+    },
+    {
+      "key": "CHOLA",
       "type": "presentation",
       "period": "Q4 FY26",
       "filed": "2026-04-30",
@@ -2143,6 +2157,20 @@
       "added": "2026-12-28T11:54:11.944Z"
     },
     {
+      "key": "SHRIRAM",
+      "type": "kid",
+      "period": "Q4 FY23",
+      "filed": "2023-09-21",
+      "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_SFL_INE721A14DL7_210923.zip",
+      "via": "NSE offer documents",
+      "title": "Shriram Finance Limited | CP-NI-Disclosure Document-INE721A14DL7 STFCL CP 14/12/23 Sr 05 | 21-Sep-2023 | INE721A14DL7 | CP -  New issue | PP",
+      "file": "SHRIRAM/Q4_FY23__kid__941b27044217.txt",
+      "id": "941b27044217",
+      "pages": 117,
+      "kept": 15,
+      "added": "2026-12-29T08:55:09.308Z"
+    },
+    {
       "key": "SUNDARAM",
       "type": "presentation",
       "period": "Q2 FY27",
@@ -2395,7 +2423,7 @@
       "added": "2026-12-29T05:02:54.361Z"
     }
   ],
-  "generated_at": "2026-12-29T05:30:23.732Z",
+  "generated_at": "2026-12-29T08:55:58.599Z",
   "quarters": [
     "Q2 FY27",
     "Q1 FY27",

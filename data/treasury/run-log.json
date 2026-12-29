@@ -1,5 +1,5 @@
 {
- "started": "2026-12-29T05:23:06.224Z",
+ "started": "2026-12-29T08:50:12.778Z",
  "companies": {
   "BFL": {
    "reports": [
@@ -361,10 +361,9 @@
   }
  },
  "quarterly": [
+  "HDB FY26: borrowing split from Q4 FY26",
   "MUTHOOT FY26: borrowing split from Q4 FY26",
-  "MUTHOOT FY25: borrowing split from Q4 FY25",
-  "ABFL FY26: borrowing split from Q4 FY26",
-  "ABFL FY25: borrowing split from Q4 FY25"
+  "MUTHOOT FY25: borrowing split from Q4 FY25"
  ],
- "finished": "2026-12-29T05:28:22.566Z"
+ "finished": "2026-12-29T08:53:39.383Z"
 }
