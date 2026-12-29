@@ -28,7 +28,9 @@ function mixOf(amounts, periods, total, cats) {
 function settle(amounts, reported, notSplit) {
   const sum = Object.values(amounts).reduce((x, v) => x + (v || 0), 0);
   if (reported == null) return { amounts, total: sum || null };
-  if (sum > reported * 1.02) return { amounts, total: sum };     // parts larger than the stated total: trust the parts
+  // parts far larger than the stated total = a unit mix-up (₹ lakh vs crore) or double counting: keep the total only
+  if (sum > reported * 1.15) return { amounts: notSplit ? { [notSplit]: reported } : {}, total: reported, rejected: true };
+  if (sum > reported * 1.02) return { amounts, total: sum };     // a little larger: trust the parts
   const rest = reported - sum;
   if (rest > reported * 0.02 && notSplit) amounts = { ...amounts, [notSplit]: rest };
   return { amounts, total: reported };
@@ -67,9 +69,9 @@ function buildQuarterly(qc, cats, limit) {
   const bp = periods.filter(p => b.total[p] != null), lp = periods.filter(p => l.total[p] != null), ip = periods.filter(p => i.total[p] != null);
   return {
     periods,
-    borrowing: { periods: bp, total: b.total, mix: mixOf(b.amounts, bp, b.total, [...cats.borrowing, 'Borrowings (not split)']), cost: b.cost, finance_cost: b.finance_cost },
+    borrowing: { periods: bp, total: b.total, mix: mixOf(b.amounts, bp, b.total, [...new Set([...cats.borrowing, 'Borrowings (not split)'])]), cost: b.cost, finance_cost: b.finance_cost },
     lenders: lp.length ? { periods: lp, total: l.total, mix: mixOf(l.amounts, lp, l.total, cats.lenders) } : null,
-    investments: ip.length ? { periods: ip, total: i.total, mix: mixOf(i.amounts, ip, i.total, cats.investments) } : null,
+    investments: ip.length ? { periods: ip, total: i.total, mix: mixOf(i.amounts, ip, i.total, [...new Set([...cats.investments, 'Other investments'])]) } : null,
     detail, sources,
   };
 }
@@ -79,8 +81,11 @@ function overlayYear(c, fy, q, part, cats, mixFn, label) {
   const src = part === 'borrowing' ? q.borrowing : q.investments;
   const qp = fy.replace(/^FY/, 'Q4 FY');
   if (!src || src.total[qp] == null) return false;
+  if ((c.validated_years || {})[part] && c.validated_years[part].includes(fy)) return false;   // Treasury's workbook wins
   const cs = src.mix.categories.filter(k => src.mix.amounts[k][qp]);
-  if (!cs.length || (cs.length === 1 && /not split/.test(cs[0]))) return false;   // nothing better than the annual report
+  // use the March quarter only if it is properly split: at least 3 instruments and under 10% "not split"
+  const notSplit = cs.filter(k => /not split|^Other /.test(k)).reduce((a, k) => a + src.mix.amounts[k][qp], 0);
+  if (cs.length < 3 || notSplit > 0.10 * src.total[qp]) return false;
   let book = part === 'borrowing' ? c.borrowing : c.investments;
   if (!book) { book = c.investments = { years: [], rows: [], total: {}, mix: null }; }
   book.rows = book.rows.map(r => { const v = { ...r.values }, pg = { ...r.pages }; delete v[fy]; delete pg[fy]; return { ...r, values: v, pages: pg }; }).filter(r => Object.keys(r.values).length);
@@ -179,4 +184,65 @@ function applyQuarterly(companies, config, quarterly, overrides, cats, mixFn) {
   return notes;
 }
 
-module.exports = { applyQuarterly, periodKey, buildQuarterly, settle };
+/* ── Treasury's validated workbook (data/treasury/validated.json or uploaded in the portal) ──
+   Replaces the automatic figures for every year the workbook has; rows keep the workbook's own
+   labels and sections, so the dashboards' detailed tables read exactly like the workbook. */
+const SECTION_OF = cat => /NCDs|Commercial paper|ECB bonds|Debt securities/.test(cat) ? 'Debt Securities'
+  : cat === 'Deposits' ? 'Deposits' : cat === 'Subordinated debt' ? 'Subordinated Liabilities' : 'Borrowings (other than debt securities)';
+
+function applyValidated(companies, config, wb, cats, mixFn) {
+  const notes = [];
+  if (!wb || !wb.companies) return notes;
+  const label = `Treasury workbook${wb.uploaded_at ? ' (' + String(wb.uploaded_at).slice(0, 10) + ')' : ''}`;
+  for (const co of config.companies) {
+    const w = wb.companies[co.key]; if (!w) continue;
+    let c = companies.find(x => x.key === co.key);
+    if (!c) {
+      c = { key: co.key, name: co.name, short: co.short, sheet: 'Treasury workbook', base: !!co.base,
+            borrowing: { years: [], rows: [], subtotals: [], total: {}, mix: { categories: [], amounts: {}, shares: {} }, finance_cost: {}, avg_borrowing: {}, avg_cost: {} },
+            investments: null, sources: {}, warnings: [] };
+      companies.push(c);
+    }
+    c.validated_years = c.validated_years || {};
+    c.excel = { readouts: w.readouts || [], sheet: w.sheet, title: w.title, source: label };
+    const apply = (part, src) => {
+      if (!src) return;
+      const totalRow = src.rows.find(r => r.kind === 'total');
+      const years = src.years.filter(fy => totalRow && totalRow.values[fy] != null);
+      if (!years.length) return;
+      let book = part === 'borrowing' ? c.borrowing : c.investments;
+      if (!book) book = c.investments = { years: [], rows: [], total: {}, mix: null };
+      book.rows = book.rows.map(r => ({ ...r, values: Object.fromEntries(Object.entries(r.values).filter(([y]) => !years.includes(y))),
+                                             pages: Object.fromEntries(Object.entries(r.pages || {}).filter(([y]) => !years.includes(y))) }))
+                           .filter(r => Object.keys(r.values).length);
+      for (const r of src.rows.filter(x => x.kind === 'item')) {
+        const values = Object.fromEntries(years.filter(y => r.values[y] != null).map(y => [y, r.values[y]]));
+        if (Object.keys(values).length) book.rows.push({ label: r.label, category: r.category, section: r.section || (part === 'borrowing' ? SECTION_OF(r.category) : ''), values, pages: {}, src: 'workbook' });
+      }
+      for (const y of years) book.total[y] = totalRow.values[y];
+      book.years = [...new Set([...(book.years || []), ...years])].sort((a, b) => periodKey(a) - periodKey(b));
+      book.mix = mixFn(book.rows, book.years, book.total, part === 'borrowing' ? cats.borrowing : [...new Set([...cats.investments, 'Other investments'])]);
+      if (part === 'investments') {
+        const net = src.rows.find(r => r.kind === 'net');
+        if (net) book.net = Object.fromEntries(years.map(y => [y, net.values[y]]));
+      }
+      if (part === 'borrowing') {
+        for (const y of years) {
+          if (src.finance_cost && src.finance_cost[y] != null) book.finance_cost[y] = src.finance_cost[y];
+          if (src.avg_borrowing && src.avg_borrowing[y] != null) book.avg_borrowing[y] = src.avg_borrowing[y];
+          if (src.avg_cost && src.avg_cost[y] != null) book.avg_cost[y] = src.avg_cost[y];
+        }
+      }
+      c.validated_years[part] = years;
+      c.excel[part] = { years: src.years, rows: src.rows, finance_cost: src.finance_cost, avg_borrowing: src.avg_borrowing, avg_cost: src.avg_cost };
+      for (const y of years) c.sources[y] = { ...(c.sources[y] || {}), validated: true, via: label };
+      c.warnings = (c.warnings || []).filter(wn => !years.some(y => wn.startsWith(y + ':')));
+    };
+    apply('borrowing', w.borrowing);
+    apply('investments', w.investments);
+    notes.push(`${co.key}: workbook figures for ${[...(c.validated_years.borrowing || []), ...(c.validated_years.investments || [])].filter((v, i, a) => a.indexOf(v) === i).join(', ')}`);
+  }
+  return notes;
+}
+
+module.exports = { applyQuarterly, applyValidated, periodKey, buildQuarterly, settle };
