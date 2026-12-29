@@ -185,6 +185,22 @@ let _offerDocs = null;
 async function offerDocs() {
   if (_offerDocs) return _offerDocs;
   const docs = [], apis = new Set();
+  // NSE's own data address for the Debt tab (seen in the run log: /api/corporates/offerdocs?index=…)
+  try {
+    const to = new Date();
+    for (let i = 0; i < 4; i++) {      // last 12 months, 3 months at a time
+      const end = new Date(to.getTime() - i * 91 * 86400000), start = new Date(end.getTime() - 90 * 86400000);
+      const api = `/api/corporates/offerdocs?index=debt&from_date=${ddmmyyyy(start)}&to_date=${ddmmyyyy(end)}`;
+      const found = docsFromJson(await nseJson(api));
+      if (found.length) { apis.add(api); docs.push(...found); }
+      await sleep(1000);
+    }
+  } catch (e) { log.offerDocsDirect = e.message; }
+  if (docs.length) {
+    log.offerDocs = { direct: true, apis: [...apis], documents: docs.length };
+    const seen = new Set();
+    return (_offerDocs = docs.filter(d => !seen.has(d.url) && seen.add(d.url)));
+  }
   try {
     const page = await nsePage();
     const grab = async resp => {
@@ -194,6 +210,7 @@ async function offerDocs() {
         log.offerApis = (log.offerApis || []).concat(`${u.slice(0, 160)} -> ${resp.status()}`).slice(-30);
         if (!/json/i.test(resp.headers()['content-type'] || '')) return;
         const j = await resp.json();
+        if (/index=(equities|sme)\b/i.test(u)) return;           // equity / SME prospectuses are not KIDs
         const found = docsFromJson(j);
         if (found.length) { apis.add(u); docs.push(...found); }
       } catch (e) { /* not JSON */ }
@@ -212,7 +229,7 @@ async function offerDocs() {
     // widen the date range of every captured API call to the quarter window
     const from = new Date(Date.now() - (QUARTERS * 92 + 30) * 86400000), to = new Date();
     for (const u of [...apis]) {
-      if (!/from_?date|fromDate/i.test(u)) continue;
+      if (!/from_?date|fromDate/i.test(u) || /index=(equities|sme)\b/i.test(u)) continue;
       const wide = u.replace(/(from_?date|fromDate)=[^&]*/i, `$1=${ddmmyyyy(from)}`).replace(/(to_?date|toDate)=[^&]*/i, `$1=${ddmmyyyy(to)}`);
       const j = await nseJson(wide);
       const found = docsFromJson(j);
@@ -367,13 +384,16 @@ async function main() {
 
   // keep the quarter window only; KIDs: the 2 latest per company
   const keepDocs = [];
-  for (const d of index.docs) {
+  // equity prospectuses picked up by mistake earlier (equity ISINs end in 01…, debt docs live under /content/debt/)
+  const isDebt = d => /\/content\/debt\/|(?:^|[_\/])(?:CP|NCD|CD)_|INE\w{5}[0-9A-Z]\w{3}/i.test(d.url) && !/prospectus|DRHP|RHP|\/FP_/i.test(d.url + ' ' + d.title);
+  for (const d of index.docs.filter(x => x.type !== 'kid' || isDebt(x))) {
     if (d.type === 'kid') {
-      const kids = index.docs.filter(x => x.key === d.key && x.type === 'kid').sort((a, b) => String(b.filed).localeCompare(String(a.filed)));
+      const kids = index.docs.filter(x => x.key === d.key && x.type === 'kid' && isDebt(x)).sort((a, b) => String(b.filed).localeCompare(String(a.filed)));
       if (kids.indexOf(d) < 2) keepDocs.push(d); else fs.rmSync(path.join(OUT, d.file), { force: true });
     } else if (periodKey(d.period) >= oldestKey) keepDocs.push(d);
     else fs.rmSync(path.join(OUT, d.file), { force: true });
   }
+  for (const d of index.docs) if (d.type === 'kid' && !isDebt(d)) fs.rmSync(path.join(OUT, d.file), { force: true });
   index.docs = keepDocs.sort((a, b) => a.key.localeCompare(b.key) || periodKey(b.period) - periodKey(a.period));
   index.generated_at = new Date().toISOString();
   index.quarters = window;
