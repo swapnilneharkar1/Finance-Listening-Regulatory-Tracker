@@ -490,25 +490,275 @@
   }
 
   // League table: size, growth, cost and investment book of every NBFC, bars inline
+  const prevFY = y => 'FY' + String(+String(y).slice(2) - 1).padStart(2, '0');
+  const isValidated = (c, part, y) => ((c.validated_years || {})[part] || []).includes(y);
   function leagueTable(year) {
-    const prev = y => 'FY' + String(+y.slice(2) - 1).padStart(2, '0');
+    const prev = prevFY(year);
+    const lq = (typeof latestQ === 'function') ? latestQ('borrowing') : null;
+    const g = (a, b) => a != null && b ? a / b - 1 : null;
     const rows = companies.map(c => {
-      const b = c.borrowing, tot = b.total[year], pv = b.total[prev(year)];
-      return { c, tot, growth: tot != null && pv ? tot / pv - 1 : null, cost: b.avg_cost && b.avg_cost[year], inv: c.investments && c.investments.total[year] };
+      const b = c.borrowing, inv = c.investments, q = c.quarterly;
+      return { c, tot: b.total[year], totP: b.total[prev], growth: g(b.total[year], b.total[prev]), cost: b.avg_cost && b.avg_cost[year],
+               inv: inv && inv.total[year], invP: inv && inv.total[prev], invG: inv ? g(inv.total[year], inv.total[prev]) : null,
+               qTot: q && lq ? q.borrowing.total[lq] : null, qInv: q && lq && q.investments ? q.investments.total[lq] : null };
     }).sort((a, b) => (b.tot || 0) - (a.tot || 0));
-    const maxTot = Math.max(...rows.map(r => r.tot || 0)) || 1, costs = rows.map(r => r.cost).filter(v => v != null);
-    const maxCost = Math.max(...costs, 0) || 1, baseCost = rows.find(r => r.c === base)?.cost;
-    const bar = (v, max, color) => v == null ? h('span', { class: 'tpb-na', text: '—' }) : h('div', { class: 'tpb-inbar' }, h('i', { style: `width:${Math.max(2, v / max * 100)}%;background:${color}` }));
-    const head = ['NBFC', `Total borrowings, ${year}`, 'Growth YoY', `Avg borrowing cost, ${year}`, `vs ${base.short}`, `Investment book, ${year}`];
+    const baseCost = rows.find(r => r.c === base)?.cost;
+    const tick = (c, part, y) => (c.validated || []).some(v => v.startsWith(y + ' ' + part)) ? h('span', { class: 'tpb-ok', title: 'Corrected by Treasury', text: '✔' }) : null;
+    const gCell = v => h('td', { class: 'n ' + (v == null ? '' : v >= 0 ? 'pos' : 'neg'), text: v == null ? '—' : (v >= 0 ? '+' : '−') + Math.abs(v * 100).toFixed(1) + '%' });
+    const amt = (v, c, part, y) => h('td', { class: 'n' }, v != null ? cr(v) : '—', v != null ? tick(c, part, y) : null);
+    const head = [['NBFC', ''], [`Borrowings ${year}`, 'n'], [`Borrowings ${prev}`, 'n'], ['YoY', 'n'], ...(lq ? [[`Borrowings ${lq}`, 'n']] : []),
+                  [`Avg cost ${year}`, 'n'], [`vs ${base.short}`, 'n'], [`Investments ${year}`, 'n'], [`Investments ${prev}`, 'n'], ['YoY', 'n'], ...(lq ? [[`Investments ${lq}`, 'n']] : [])];
     return h('div', { class: 'tpb-table-wrap' }, h('table', { class: 'tpb-league' },
-      h('thead', {}, h('tr', {}, head.map((t, i) => h('th', { class: i ? 'n' : '', text: t })))),
+      h('thead', {}, h('tr', {}, head.map(([t, cl]) => h('th', { class: cl, text: t })))),
       h('tbody', {}, rows.map(r => h('tr', { class: r.c === base ? 'is-base' : '' },
         h('td', {}, h('span', { class: 'tpb-dot', style: `background:${r.c.color}` }), h('b', { text: r.c.short }), r.c === base ? h('span', { class: 'tpb-basetag', text: 'base' }) : null),
-        h('td', { class: 'n' }, h('div', { class: 'tpb-cellbar' }, bar(r.tot, maxTot, r.c === base ? '#0f2d52' : '#9ec5f4'), h('span', { text: r.tot != null ? cr(r.tot) : '' }))),
-        h('td', { class: 'n ' + (r.growth == null ? '' : r.growth >= 0 ? 'pos' : 'neg'), text: r.growth == null ? '—' : (r.growth >= 0 ? '+' : '−') + Math.abs(r.growth * 100).toFixed(1) + '%' }),
-        h('td', { class: 'n' }, h('div', { class: 'tpb-cellbar' }, bar(r.cost, maxCost, r.c === base ? '#0f2d52' : '#9ec5f4'), h('span', { text: pct(r.cost, 2) }))),
+        amt(r.tot, r.c, 'borrowing', year), amt(r.totP, r.c, 'borrowing', prev), gCell(r.growth),
+        ...(lq ? [h('td', { class: 'n', text: r.qTot != null ? cr(r.qTot) : '—' })] : []),
+        h('td', { class: 'n', text: pct(r.cost, 2) }),
         h('td', { class: 'n', text: r.c === base || r.cost == null || baseCost == null ? '—' : bps(r.cost - baseCost) }),
-        h('td', { class: 'n', text: r.inv != null ? cr(r.inv) : '—' }))))));
+        amt(r.inv, r.c, 'investments', year), amt(r.invP, r.c, 'investments', prev), gCell(r.invG),
+        ...(lq ? [h('td', { class: 'n', text: r.qInv != null ? cr(r.qInv) : '—' })] : []))))));
+  }
+
+  // BFL vs peer average for any year (the collector drafts this only for the default year)
+  function summaryFor(part, yr) {
+    const book = c => part === 'borrowing' ? c.borrowing : c.investments;
+    const cats = [...new Set(companies.flatMap(c => book(c) ? book(c).mix.categories : []))].filter(k => !/not split/.test(k));
+    const share = (c, k) => { const b = book(c); return b && b.mix.shares[k] ? b.mix.shares[k][yr] : null; };
+    const rows = cats.map(k => {
+      const bv = share(base, k), pv = peers.map(c => share(c, k)).filter(v => v != null);
+      const peer = pv.length ? pv.reduce((a, v) => a + v, 0) / pv.length : null;
+      return { metric: k, bfl: bv, peer, gap: bv != null && peer != null ? bv - peer : null };
+    }).filter(r => (r.bfl || 0) > 0.0005 || (r.peer || 0) > 0.0005);
+    if (part === 'borrowing') {
+      const pc = peers.map(c => c.borrowing.avg_cost && c.borrowing.avg_cost[yr]).filter(v => v != null);
+      const bc = base.borrowing.avg_cost && base.borrowing.avg_cost[yr];
+      if (bc != null && pc.length) rows.push({ metric: 'Average borrowing cost', bfl: bc, peer: pc.reduce((a, v) => a + v, 0) / pc.length, gap: bc - pc.reduce((a, v) => a + v, 0) / pc.length });
+    }
+    return rows.length ? { kind: part === 'borrowing' ? 'borrowing' : 'investment', fy: yr, rows } : null;
+  }
+
+  /* ══ Detailed tables, laid out like the Treasury workbook ══
+     Sections with subtotals, ₹ crore and % of total for every year, finance cost and average
+     cost, and where each year's figures come from. Click an instrument for its lenders (KID). */
+  const SECTIONS_ORDER = ['Debt Securities', 'Borrowings (other than debt securities)', 'Deposits', 'Subordinated Liabilities'];
+  const sectionOf = r => {
+    const s0 = String(r.section || '').toLowerCase();
+    if (/borrow|other\s+than/.test(s0)) return SECTIONS_ORDER[1];      // "Borrowings (other than debt securities)" first
+    if (/debt\s*secur/.test(s0)) return SECTIONS_ORDER[0];
+    if (/deposit/.test(s0)) return SECTIONS_ORDER[2];
+    if (/subordinat/.test(s0)) return SECTIONS_ORDER[3];
+    const k = r.category || '';
+    if (/NCDs|Commercial paper|ECB bonds|Debt securities/.test(k)) return SECTIONS_ORDER[0];
+    if (k === 'Deposits') return SECTIONS_ORDER[2];
+    if (k === 'Subordinated debt') return SECTIONS_ORDER[3];
+    return SECTIONS_ORDER[1];
+  };
+  const LENDER_INST = { 'Secured NCDs': /ncd|debenture|bond/i, 'Unsecured NCDs': /ncd|debenture|bond/i, 'Commercial paper': /\bcp\b|commercial/i,
+    'Bank term loans': /term\s*loan|bank|\btl\b/i, 'FI & NHB loans': /nhb|sidbi|nabard|refinance|institution/i, 'Cash credit & WCDL': /cash\s*credit|wcdl|overdraft|working/i,
+    'ECB loans': /ecb|external/i, 'ECB bonds': /ecb|external|bond|note/i, 'Securitisation': /securiti|ptc|assignment/i, 'Subordinated debt': /sub-?ord|tier/i };
+  function lenderPanel(c, cat) {
+    const q = c.quarterly, ps = q ? Object.keys(q.detail || {}).sort((a, b) => qKey(a) - qKey(b)) : [];
+    const p = ps[ps.length - 1], d = p && q.detail[p];
+    const re = LENDER_INST[cat];
+    const list = d && re ? d.top_lenders.filter(t => re.test(t.instrument || '') || (!t.instrument && cat === 'Bank term loans')) : [];
+    if (!list.length) return h('div', { class: 'tpb-xl-lenders' }, `No lender-wise detail for ${cat} in ${c.short}'s latest Key Information Document yet. It appears here once a KID with a lender table has been read.`);
+    const tot = list.reduce((a, t) => a + (t.amount || 0), 0);
+    return h('div', { class: 'tpb-xl-lenders' }, h('b', { text: `${cat}: lenders as disclosed in the KID (${p}${d.as_of ? ', as on ' + d.as_of : ''}) — share of ${c.short}'s ${cat.toLowerCase()} adds to 100% of the lenders listed` }),
+      table([{ label: 'Lender', get: t => t.name }, { label: '₹ crore', num: 1, get: t => t.amount != null ? cr(t.amount) : '—' }, { label: `% of listed ${cat}`, num: 1, get: t => tot && t.amount != null ? pct(t.amount / tot) : (t.share != null ? pct(t.share) + ' of total' : '—') }], list, { open: true }));
+  }
+  function sourceCell(c, part, y) {
+    const s0 = c.sources && c.sources[y];
+    if (!s0) return '—';
+    const what = s0.via === 'quarterly filings' ? s0.report + ' filing' : 'Annual report' + (s0.pages && (s0.pages[part === 'borrowing' ? 'borrowings' : 'investments']) ? ' p.' + s0.pages[part === 'borrowing' ? 'borrowings' : 'investments'] : '');
+    return s0.url ? h('a', { href: s0.url, target: '_blank', rel: 'noopener', text: what }) : what;
+  }
+  function excelTable(c, part) {
+    const book = part === 'borrowing' ? c.borrowing : c.investments;
+    if (!book || !book.years.length) return h('div', { class: 'tpb-empty', text: `No ${part === 'borrowing' ? 'borrowing' : 'investment'} figures for ${c.short} yet.` });
+    const years = book.years.slice();
+    const tot = y => book.total[y];
+    const num = v => v == null ? '' : Math.abs(v) < 0.005 ? '–' : v.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const shr = (v, y) => v == null || !tot(y) ? '' : Math.abs(v) < 0.005 ? '–' : (v / tot(y) * 100).toFixed(1) + '%';
+    const first = years[0], last = years[years.length - 1];
+    const head = h('tr', {}, h('th', { text: part === 'borrowing' ? 'Instrument' : 'Instrument / bucket' }),
+      ...years.map(y => h('th', { class: 'n', text: y })),
+      h('th', { class: 'tpb-xl-gap' }), ...years.map(y => h('th', { class: 'n', text: y + ' %' })),
+      h('th', { class: 'n', text: `${last} vs ${first} (share)` }));
+    const tr = (label, vals, cls, onclick) => {
+      const row = h('tr', { class: cls || '' }, h('td', { class: 'tpb-xl-label' + (onclick ? ' tpb-xl-click' : ''), title: onclick ? 'Show lenders' : '', onclick }, label),
+        ...years.map(y => h('td', { class: 'n', text: num(vals[y]) })), h('td', { class: 'tpb-xl-gap' }),
+        ...years.map(y => h('td', { class: 'n', text: shr(vals[y], y) })),
+        h('td', { class: 'n', text: vals[first] != null && vals[last] != null && tot(first) && tot(last) ? pp(vals[last] / tot(last) - vals[first] / tot(first)) : '' }));
+      return row;
+    };
+    const body = h('tbody');
+    const rowsBySec = new Map();
+    const items = book.rows.filter(r => Object.keys(r.values || {}).length);
+    if (part === 'borrowing') {
+      for (const r of items) { const k = sectionOf(r); if (!rowsBySec.has(k)) rowsBySec.set(k, []); rowsBySec.get(k).push(r); }
+      const secSum = {};
+      for (const sec of SECTIONS_ORDER) {
+        const list = rowsBySec.get(sec); if (!list) continue;
+        body.append(h('tr', { class: 'tpb-xl-sec' }, h('td', { colspan: String(years.length * 2 + 3), text: sec })));
+        const sum = {};
+        for (const r of list) {
+          for (const y of years) if (r.values[y] != null) sum[y] = (sum[y] || 0) + r.values[y];
+          const row = tr(r.label, r.values, '',
+            r.category && LENDER_INST[r.category] ? e => {
+              const nx = row.nextElementSibling;
+              if (nx && nx.classList.contains('tpb-xl-drill')) { nx.remove(); return; }
+              row.after(h('tr', { class: 'tpb-xl-drill' }, h('td', { colspan: String(years.length * 2 + 3) }, lenderPanel(c, r.category))));
+            } : null);
+          body.append(row);
+        }
+        secSum[sec] = sum;
+        body.append(tr('Total ' + sec, sum, 'tpb-xl-sub'));
+      }
+      const diff = {};
+      for (const y of years) { const s1 = Object.values(secSum).reduce((a, o) => a + (o[y] || 0), 0); if (tot(y) != null && Math.abs(tot(y) - s1) > Math.max(1, tot(y) * 0.001)) diff[y] = tot(y) - s1; }
+      if (Object.keys(diff).length) body.append(tr('Difference to reported total (not split)', diff, 'tpb-xl-diff'));
+      body.append(tr('Total borrowings', Object.fromEntries(years.map(y => [y, tot(y)])), 'tpb-xl-total'));
+      const extra = (label, obj, fmt) => body.append(h('tr', { class: 'tpb-xl-extra' }, h('td', { class: 'tpb-xl-label', text: label }),
+        ...years.map(y => h('td', { class: 'n', text: obj && obj[y] != null ? fmt(obj[y]) : '' })), h('td', { colspan: String(years.length + 2) })));
+      extra('Finance cost', book.finance_cost, num);
+      extra('Average borrowing', book.avg_borrowing, num);
+      extra('Average borrowing cost (%)', book.avg_cost, v => (v * 100).toFixed(2) + '%');
+    } else {
+      for (const r of items) body.append(tr(r.label, r.values, ''));
+      const s1 = {}; for (const y of years) s1[y] = items.reduce((a, r) => a + (r.values[y] || 0), 0);
+      const diff = {}; for (const y of years) if (tot(y) != null && Math.abs(tot(y) - s1[y]) > Math.max(1, tot(y) * 0.001)) diff[y] = tot(y) - s1[y];
+      if (Object.keys(diff).length) body.append(tr('Difference to reported total (not split)', diff, 'tpb-xl-diff'));
+      body.append(tr('Total investments', Object.fromEntries(years.map(y => [y, tot(y)])), 'tpb-xl-total'));
+      if (book.net) body.append(tr('Total net investments (after impairment allowance)', book.net, 'tpb-xl-extra'));
+    }
+    const srcRow = h('tr', { class: 'tpb-xl-src' }, h('td', { class: 'tpb-xl-label', text: 'Source' }), ...years.map(y => h('td', { class: 'n' }, sourceCell(c, part, y))), h('td', { colspan: String(years.length + 2) }));
+    body.append(srcRow);
+    return h('div', { class: 'tpb-table-wrap tpb-xl-wrap' }, h('table', { class: 'tpb-xl' }, h('thead', {}, head), body));
+  }
+  /* ══ Download as Excel ══
+     The detailed tables (and summary / league table) as a real .xlsx, built in the browser. */
+  // Minimal .xlsx writer (no outside library, so it works on any network): sheets of
+  // strings / numbers, number formats for ₹ and %, bold title row, column widths.
+  const _crcT = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  const crc32 = u8 => { let c = 0xFFFFFFFF; for (let i = 0; i < u8.length; i++) c = _crcT[(c ^ u8[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+  function zipStore(files) {          // files: [{name, data: string}] -> Blob (ZIP, stored)
+    const enc = new TextEncoder(), parts = [], central = []; let off = 0;
+    const u16 = v => [v & 255, (v >>> 8) & 255], u32 = v => [v & 255, (v >>> 8) & 255, (v >>> 16) & 255, (v >>> 24) & 255];
+    for (const f of files) {
+      const name = enc.encode(f.name), data = enc.encode(f.data), crc = crc32(data);
+      const head = [...u32(0x04034b50), ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(crc), ...u32(data.length), ...u32(data.length), ...u16(name.length), ...u16(0)];
+      parts.push(new Uint8Array(head), name, data);
+      central.push(new Uint8Array([...u32(0x02014b50), ...u16(20), ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(crc), ...u32(data.length), ...u32(data.length), ...u16(name.length), ...u16(0), ...u16(0), ...u16(0), ...u16(0), ...u32(0), ...u32(off)]), name);
+      off += head.length + name.length + data.length;
+    }
+    const csize = central.reduce((a, x) => a + x.length, 0);
+    const end = new Uint8Array([...u32(0x06054b50), ...u16(0), ...u16(0), ...u16(files.length), ...u16(files.length), ...u32(csize), ...u32(off), ...u16(0)]);
+    return new Blob([...parts, ...central, end], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+  }
+  const xmlEsc = v => String(v).replace(/&/g, '&amp;').replace(/\x3c/g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '');
+  const colName = i => { let s0 = ''; i++; while (i) { const m = (i - 1) % 26; s0 = String.fromCharCode(65 + m) + s0; i = Math.floor((i - 1) / 26); } return s0; };
+  function buildXlsx(sheets) {        // sheets: [{name, rows: [[cell]]}]; cell = string | {v, z}
+    const STY = { '#,##0.00': 1, '0.0%': 2, '0.00%': 3 };   // style ids (0 = default, 4 = bold)
+    const sheetXml = sh => {
+      const width = Math.max(1, ...sh.rows.map(r => r.length));
+      const cols = `<cols><col min="1" max="1" width="50" customWidth="1"/>${width > 1 ? `<col min="2" max="${width}" width="15" customWidth="1"/>` : ''}</cols>`;
+      const rows = sh.rows.map((r, ri) => `<row r="${ri + 1}">` + r.map((c, ci) => {
+        const ref = colName(ci) + (ri + 1);
+        if (c && typeof c === 'object') return Number.isFinite(c.v) ? `<c r="${ref}" s="${STY[c.z] || 0}"><v>${c.v}</v></c>` : '';
+        if (c === '' || c == null) return '';
+        return `<c r="${ref}" t="inlineStr"${ri === 0 ? ' s="4"' : ''}><is><t xml:space="preserve">${xmlEsc(c)}</t></is></c>`;
+      }).join('') + '</row>').join('');
+      return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">${cols}<sheetData>${rows}</sheetData></worksheet>`;
+    };
+    const files = [
+      { name: '[Content_Types].xml', data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>` },
+      { name: '_rels/.rels', data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>` },
+      { name: 'xl/workbook.xml', data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>${sheets.map((sh, i) => `<sheet name="${xmlEsc(sh.name)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('')}</sheets></workbook>` },
+      { name: 'xl/_rels/workbook.xml.rels', data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${sheets.map((_, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join('')}<Relationship Id="rId${sheets.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>` },
+      { name: 'xl/styles.xml', data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="2"><numFmt numFmtId="164" formatCode="#,##0.00"/><numFmt numFmtId="165" formatCode="0.0%"/></numFmts><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="12"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="5"><xf/><xf numFmtId="164" applyNumberFormat="1"/><xf numFmtId="165" applyNumberFormat="1"/><xf numFmtId="10" applyNumberFormat="1"/><xf fontId="1" applyFont="1"/></cellXfs></styleSheet>` },
+      ...sheets.map((sh, i) => ({ name: `xl/worksheets/sheet${i + 1}.xml`, data: sheetXml(sh) })),
+    ];
+    return zipStore(files);
+  }
+  // a rendered table -> rows of cells (numbers as numbers, % as fractions)
+  function tableToAoa(tbl) {
+    const out = [];
+    for (const tr of tbl.querySelectorAll('tr')) {
+      const row = [];
+      for (const cell of tr.children) {
+        let t = (cell.textContent || '').replace(/\s+/g, ' ').trim().replace(/ \(auto\)$/, '');
+        const span = +(cell.getAttribute('colspan') || 1);
+        let v = t;
+        const n = t.replace(/[₹,\s]|cr$/g, '').replace(/^−/, '-').replace(/✔$/, '');
+        if (/^[+-]?\d+(\.\d+)?%$/.test(n)) v = { v: parseFloat(n) / 100, t: 'n', z: '0.0%' };
+        else if (/^[+-]?\d+(\.\d+)?$/.test(n) && !/^FY|^Q\d/.test(t)) v = { v: parseFloat(n), t: 'n', z: '#,##0.00' };
+        else if (t === '–') v = { v: 0, t: 'n', z: '#,##0.00' };
+        row.push(v);
+        for (let i = 1; i < span && span < 6; i++) row.push('');
+      }
+      out.push(row);
+    }
+    return out;
+  }
+  const safeName = (n, used) => { let s0 = String(n).replace(/[\[\]\*\?\/\\:]/g, ' ').slice(0, 31); let i = 2; while (used.has(s0)) s0 = s0.slice(0, 28) + ' ' + i++; used.add(s0); return s0; };
+  function download(fileName, sheets) {   // sheets: [{name, title, table: <table> | rows}]
+    const used = new Set();
+    const blob = buildXlsx(sheets.map(sh => ({ name: safeName(sh.name, used), rows: [[sh.title], [], ...(Array.isArray(sh.table) ? sh.table : tableToAoa(sh.table))] })));
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = fileName + '.xlsx';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  }
+  const dlButton = (label, fn) => h('button', { type: 'button', class: 'tpb-edit tpb-dl', onclick: async e => {
+    const b = e.currentTarget, old = b.textContent; b.disabled = true; b.textContent = 'Preparing…';
+    try { await fn(); } finally { b.disabled = false; b.textContent = old; }
+  }, text: label });
+  const stamp = () => new Date().toISOString().slice(0, 10);
+  // the full benchmarking workbook: summary, league table, then each NBFC's borrowing and investment tables
+  async function downloadAll() {
+    const yr = (T.summary.find(t => t.kind === 'borrowing') || {}).fy || T.default_year;
+    const sheets = [];
+    const sm = [['Metric', `${base.short} ${yr}`, `Peer avg ${yr}`, 'Gap vs peer avg', 'Remarks']];
+    for (const part of ['borrowing', 'investments']) {
+      const t = T.summary.find(x => x.kind === (part === 'borrowing' ? 'borrowing' : 'investment') && x.fy === yr) || summaryFor(part, yr);
+      if (!t) continue;
+      sm.push([], [part === 'borrowing' ? 'Borrowing instrument contribution mix' : 'Investment instrument contribution mix']);
+      for (const r of t.rows) sm.push([r.metric, { v: r.bfl ?? 0, t: 'n', z: '0.00%' }, { v: r.peer ?? 0, t: 'n', z: '0.00%' }, { v: r.gap ?? 0, t: 'n', z: '0.00%' }, r.remark || '']);
+    }
+    sheets.push({ name: 'Summary', title: `${base.name} vs peers, ${yr} (peer average excludes ${base.short})`, table: sm });
+    sheets.push({ name: 'League table', title: `Peer league table, ${yr}`, table: leagueTable(yr).querySelector('table') });
+    for (const c of companies) {
+      const parts = [['borrowing', 'Borrowings'], ['investments', 'Investments']].filter(([p]) => p === 'borrowing' ? c.borrowing.years.length : c.investments && c.investments.years.length);
+      if (!parts.length) continue;
+      const aoa = [];
+      for (const [p, label] of parts) {
+        const tbl = excelTable(c, p).querySelector('table');
+        if (!tbl) continue;
+        if (aoa.length) aoa.push([], []);
+        aoa.push([`${c.name} – ${label} (₹ crore, standalone)`], ...tableToAoa(tbl));
+      }
+      sheets.push({ name: c.short, title: `${c.name} – detailed tables`, table: aoa });
+    }
+    await download(`Treasury_Peer_Benchmarking_${stamp()}`, sheets);
+  }
+  function excelCard(c, part) {
+    const name = part === 'borrowing' ? 'borrowing' : 'investment';
+    const tbl = excelTable(c, part);
+    return card(`${c.name}: detailed ${name} table (₹ crore, standalone)`,
+      `Every line as reported in the company's filings, grouped like the balance sheet, with the document each year comes from (click to open it at the source) so each figure can be ticked against the report.${part === 'borrowing' ? ' Click an instrument to see its lenders from the latest KID.' : ''}`,
+      h('div', { class: 'tpb-dl-row' },
+        dlButton('⬇ Download this table (Excel)', () => download(`${c.short}_${name}_table_${stamp()}`, [{ name: `${c.short} ${name}`, title: `${c.name} – ${name} (₹ crore, standalone)`, table: tbl.querySelector('table') || [] }])),
+        dlButton('⬇ Download all NBFCs (Excel)', downloadAll)),
+      tbl);
+  }
+  function excelPicker(part) {
+    const list = companies.filter(c => part === 'borrowing' ? c.borrowing.years.length : c.investments && c.investments.years.length);
+    const c = list.includes(state.xlCompany) ? state.xlCompany : base;
+    const wrap = h('div');
+    wrap.append(filters(h('label', { text: 'Company' }), seg(list.map(x => ({ value: x.key, label: x.short })), c.key, v => { state.xlCompany = list.find(x => x.key === v); render(); })));
+    wrap.append(excelCard(c, part));
+    return wrap;
   }
 
   // Sequential blue ramp (light -> dark) for the heatmap cells
@@ -732,8 +982,12 @@
   }
 
   function renderOverview() {
-    const bt = T.summary.find(t => t.kind === 'borrowing'), it = T.summary.find(t => t.kind === 'investment');
-    const yr = (bt && bt.fy) || T.default_year;
+    const ovYears = (T.years || []).filter(y => companies.some(c => c.borrowing.total[y] != null));
+    const defYr = ((T.summary.find(t => t.kind === 'borrowing') || {}).fy) || T.default_year;
+    const yr = ovYears.includes(state.ovYear) ? state.ovYear : defYr;
+    // the drafted summary tables are for the default year; other years are worked out here
+    const bt = (T.summary.find(t => t.kind === 'borrowing' && t.fy === yr)) || summaryFor('borrowing', yr);
+    const it = (T.summary.find(t => t.kind === 'investment' && t.fy === yr)) || summaryFor('investments', yr);
     const costRow = bt && bt.rows.find(r => /cost/i.test(r.metric));
     const b = base.borrowing, inv = base.investments;
     const py = prevYear(b.years, yr);
@@ -751,7 +1005,7 @@
           gRank ? (gRank.n === 1 ? 'Fastest' : `${ord(gRank.n)} fastest`) + ` of ${gRank.of}` : null, null) : null,
        inv ? heroKpi('Investment book', cr(inv.total[yr]), inv.total[prevYear(inv.years, yr)] ? [h('b', { text: growth(inv.total[yr], inv.total[prevYear(inv.years, yr)]) }), ` vs ${prevYear(inv.years, yr)}`] : '',
           null, sparkline(series(inv.total, inv.years), { fmt: cr })) : null],
-      null, editButton()));
+      null, h('div', { class: 'tpb-hero-pick' }, ...yearSelect(ovYears, yr, v => { state.ovYear = v; render(); }), editButton(), fixButton(), dlButton('⬇ Download (Excel)', downloadAll))));
     const missing = Object.entries(T.missing || {}).filter(([, v]) => v && v.length);
     if (missing.length) {
       const names = Object.fromEntries((T.companies || []).map(c => [c.key, c.short]));
@@ -772,7 +1026,8 @@
         companies.map(c => ({ c })))));
     requestAnimationFrame(() => stackLegend.replaceChildren(legend(mixStack(stackHolder, 'borrowing', yr))));
 
-    view.append(card('Peer league table', `Sorted by size of borrowing book. ${base.short} highlighted; "vs ${base.short}" is each peer's borrowing cost minus ${base.short}'s.`, leagueTable(yr)));
+    view.append(card('Peer league table', `Sorted by size of borrowing book, ${yr} vs ${prevFY(yr)}${latestQ('borrowing') ? ' and the latest quarter (' + latestQ('borrowing') + ')' : ''}. Figures are read from each company's filings; Treasury corrections are marked ✔.`,
+      (() => { const lt = leagueTable(yr); return h('div', {}, h('div', { class: 'tpb-dl-row' }, dlButton('⬇ Download league table (Excel)', () => download(`League_table_${yr}_${stamp()}`, [{ name: 'League table', title: `Peer league table, ${yr}`, table: lt.querySelector('table') }]))), lt); })()));
 
     view.append(h('h4', { class: 'tpb-section', text: `Where ${base.short} differs from the peer average` }));
     const grid2 = h('div', { class: 'tpb-grid2' });
@@ -852,6 +1107,8 @@
         + `Shares are of each company's own total. Source: ${AUTO ? 'annual reports (standalone)' : T.source}.` })));
     requestAnimationFrame(() => groupedBars(chart, { categories: cats, series, fmt, axisFmt, avg: peers.length ? avg : null, labelSeries: bs }));
     view.append(howCard('mix'));
+    view.append(h('h4', { class: 'tpb-section', text: 'Detailed table (as reported)' }));
+    view.append(excelPicker(tab.part === 'investments' ? 'investments' : 'borrowing'));
   }
 
   function renderKpi() {
@@ -932,6 +1189,9 @@
     ], c.color, yearPick));
 
     view.append(aiCard(`summary:company:${c.key}`, `${c.short}: summary`, ruleCompany(c, year), `${c.short}'s annual reports`));
+    view.append(excelCard(c, 'borrowing'));
+    if (c.investments && c.investments.years.length) view.append(excelCard(c, 'investments'));
+
     if (c !== base) {
       const f = compareFacts(c, year);
       view.append(h('div', { class: 'tpb-card tpb-cmp' },
