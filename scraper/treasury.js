@@ -453,8 +453,11 @@ const qKey = p => { const m = String(p).match(/(?:Q([1-4])\s*)?FY\s?(\d{2})/i); 
 function recomputeCost(c) {
   const b = c.borrowing; if (!b) return;
   b.years = [...new Set(b.years)].filter(y => b.total[y] != null).sort((x, y) => fyNum(x) - fyNum(y));
+  for (const fy of Object.keys(b.avg_cost || {})) if (b.total[fy] == null) delete b.avg_cost[fy];   // no total, no cost
   for (const fy of b.years) {
     const prev = fyOf(fyNum(fy) - 1);
+    const fromWorkbook = ((c.validated_years || {}).borrowing || []).includes(fy) && b.avg_cost[fy] != null;
+    if (fromWorkbook) continue;                                   // Treasury's own figure
     if (b.total[prev] != null) b.avg_borrowing[fy] = (b.total[fy] + b.total[prev]) / 2;
     if (b.finance_cost[fy] != null && b.avg_borrowing[fy] && !(c.validated || []).includes(`${fy} cost`)) b.avg_cost[fy] = b.finance_cost[fy] / b.avg_borrowing[fy];
   }
@@ -469,7 +472,7 @@ async function loadOverrides() {
       { headers: { Authorization: `Bearer ${PORTAL_AUTH_TOKEN}`, Accept: 'application/vnd.github+json' }, signal: AbortSignal.timeout(30000) });
     if (!r.ok) { console.log(`  (could not read Treasury corrections: HTTP ${r.status})`); return null; }
     const doc = JSON.parse(Buffer.from((await r.json()).content, 'base64').toString('utf8') || '{}');
-    return doc.treasury_overrides || null;
+    return { treasury_overrides: doc.treasury_overrides || null };
   } catch (e) { console.log('  (could not read Treasury corrections: ' + e.message + ')'); return null; }
 }
 
@@ -538,7 +541,8 @@ async function main() {
   // Quarterly figures (VM: ai-treasury-extract.js) and Treasury's corrections (portal store)
   const qPath = path.join(OUT_DIR, 'quarterly.json');
   const quarterly = fs.existsSync(qPath) ? (() => { try { return JSON.parse(fs.readFileSync(qPath, 'utf8')); } catch (e) { return null; } })() : null;
-  const overrides = await loadOverrides();
+  const store = await loadOverrides();
+  const overrides = store && store.treasury_overrides;
   const cfgNow = { ...CONFIG, companies: CONFIG.companies.filter(c => !ONLY.length || ONLY.includes(c.key)) };
   const qNotes = applyQuarterly(companies, cfgNow, quarterly, overrides,
     { borrowing: BORROWING_CATEGORIES, investments: INVESTMENT_CATEGORIES, lenders: LENDER_CATEGORIES }, mix);
