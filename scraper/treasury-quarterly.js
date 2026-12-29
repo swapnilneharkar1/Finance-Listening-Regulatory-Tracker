@@ -77,20 +77,29 @@ function buildQuarterly(qc, cats, limit) {
 }
 
 // Replace a financial year's annual-report split with the March-quarter split
+// Fill a financial year's split from the March quarter's documents (results, presentation, KID).
+// The annual report's audited total stays; only the split is taken from the quarterly documents,
+// and only when it explains more of the total than the annual report's own notes did. Anything
+// still unexplained stays visible as "not split".
 function overlayYear(c, fy, q, part, cats, mixFn, label) {
   const src = part === 'borrowing' ? q.borrowing : q.investments;
   const qp = fy.replace(/^FY/, 'Q4 FY');
   if (!src || src.total[qp] == null) return false;
-  if ((c.validated_years || {})[part] && c.validated_years[part].includes(fy)) return false;   // Treasury's workbook wins
-  const cs = src.mix.categories.filter(k => src.mix.amounts[k][qp]);
-  // use the March quarter only if it is properly split: at least 3 instruments and under 10% "not split"
-  const notSplit = cs.filter(k => /not split|^Other /.test(k)).reduce((a, k) => a + src.mix.amounts[k][qp], 0);
-  if (cs.length < 3 || notSplit > 0.10 * src.total[qp]) return false;
+  const isNS = k => /not split|^Other /.test(k);
+  const cs = src.mix.categories.filter(k => src.mix.amounts[k][qp] && !isNS(k));
+  if (cs.length < 2) return false;
   let book = part === 'borrowing' ? c.borrowing : c.investments;
   if (!book) { book = c.investments = { years: [], rows: [], total: {}, mix: null }; }
-  book.rows = book.rows.map(r => { const v = { ...r.values }, pg = { ...r.pages }; delete v[fy]; delete pg[fy]; return { ...r, values: v, pages: pg }; }).filter(r => Object.keys(r.values).length);
+  const total = book.total[fy] != null ? book.total[fy] : src.total[qp];
+  const qSplit = cs.reduce((a, k) => a + src.mix.amounts[k][qp], 0);
+  if (qSplit > total * 1.05) return false;                              // doesn't fit the audited total
+  const arSplit = book.rows.filter(r => r.values[fy] != null && !isNS(r.category || '')).reduce((a, r) => a + r.values[fy], 0);
+  if (book.total[fy] != null && qSplit <= arSplit + total * 0.02) return false;   // annual report already as good
+  book.rows = book.rows.map(r => { const v = { ...r.values }, pg = { ...(r.pages || {}) }; delete v[fy]; delete pg[fy]; return { ...r, values: v, pages: pg }; }).filter(r => Object.keys(r.values).length);
   for (const k of cs) book.rows.push({ label: `${k} (${label})`, category: k, values: { [fy]: src.mix.amounts[k][qp] }, pages: {} });
-  book.total[fy] = src.total[qp];
+  const rest = total - qSplit;
+  if (rest > total * 0.005) book.rows.push({ label: `${part === 'borrowing' ? 'Borrowings' : 'Investments'} not split in the filings`, category: part === 'borrowing' ? 'Borrowings (not split)' : 'Other investments', values: { [fy]: rest }, pages: {} });
+  book.total[fy] = total;
   if (!book.years.includes(fy)) book.years = [...book.years, fy].sort((a, b) => periodKey(a) - periodKey(b));
   book.mix = mixFn(book.rows, book.years, book.total, cats);
   return true;
@@ -163,11 +172,12 @@ function applyQuarterly(companies, config, quarterly, overrides, cats, mixFn) {
     }
     if (qc) {
       c.quarterly = buildQuarterly(qc, cats, config.quarters || 8);
+      const allQ = buildQuarterly(qc, cats, 99);          // year-ends older than the quarter window too
       for (const p of Object.keys(qc.periods || {})) {
         const fy = fyOfQ4(p); if (!fy) continue;
-        const label = `${p} ${Object.values(c.quarterly.sources[p] ? c.quarterly.sources[p].fields : {})[0] || 'filing'}`;
-        const b = overlayYear(c, fy, c.quarterly, 'borrowing', cats.borrowing, mixFn, label);
-        const i = overlayYear(c, fy, c.quarterly, 'investments', cats.investments, mixFn, label);
+        const label = `${p} ${Object.values(allQ.sources[p] ? allQ.sources[p].fields : {})[0] || 'filing'}`;
+        const b = overlayYear(c, fy, allQ, 'borrowing', cats.borrowing, mixFn, label);
+        const i = overlayYear(c, fy, allQ, 'investments', [...new Set([...cats.investments, 'Other investments'])], mixFn, label);
         if (b || i) {
           c.sources[fy] = { ...(c.sources[fy] || {}), report: p, via: 'quarterly filings', column: `${p} (${[b && 'borrowings', i && 'investments'].filter(Boolean).join(' and ')} from ${label})`, unit: 'crore' };
           c.warnings = (c.warnings || []).filter(w => !w.startsWith(fy + ':') || !(b && /Debt securities|Borrowings/.test(w)));
