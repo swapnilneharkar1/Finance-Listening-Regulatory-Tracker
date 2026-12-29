@@ -44,20 +44,6 @@
     },
     {
       "key": "ABFL",
-      "type": "kid",
-      "period": "Q2 FY27",
-      "filed": "2026-12-24",
-      "url": "https://nsearchives.nseindia.in/content/debt/CP_RI_ABCL_INE674K14DZ7_241226.zip",
-      "via": "NSE offer documents",
-      "title": "Aditya Birla Capital Limited | CP-RI-Disclosure Document-INE674K14DZ7 ABCL CP 10/06/27 Sr 194 | 24-Dec-2026 | INE674K14DZ7 | CP -  Re-issue | PP",
-      "file": "ABFL/Q2_FY27__kid__433211437a1f.txt",
-      "id": "433211437a1f",
-      "pages": 152,
-      "kept": 40,
-      "added": "2026-12-29T05:03:33.140Z"
-    },
-    {
-      "key": "ABFL",
       "type": "presentation",
       "period": "Q1 FY27",
       "filed": "2026-07-31",
@@ -702,20 +688,6 @@
     },
     {
       "key": "HDB",
-      "type": "kid",
-      "period": "Q2 FY27",
-      "filed": "2026-12-24",
-      "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_HFSL_INE756I14HG7_241226.zip",
-      "via": "NSE offer documents",
-      "title": "HDB Financial Services Ltd | CP-NI-Disclosure Document-INE756I14HG7 HFSL CP 27/01/27 Sr 404 | 24-Dec-2026 | INE756I14HG7 | CP -  New issue | PP",
-      "file": "HDB/Q2_FY27__kid__2e221214e350.txt",
-      "id": "2e221214e350",
-      "pages": 46,
-      "kept": 40,
-      "added": "2026-12-29T05:02:38.968Z"
-    },
-    {
-      "key": "HDB",
       "type": "presentation",
       "period": "Q1 FY27",
       "filed": "2026-07-15",
@@ -853,6 +825,34 @@
       "pages": 47,
       "kept": 47,
       "added": "2026-12-28T12:09:17.723Z"
+    },
+    {
+      "key": "IIFL",
+      "type": "presentation",
+      "period": "Q2 FY27",
+      "filed": "2026-10-15",
+      "url": "https://nsearchives.nseindia.in/corporate/IIFL_15102026160833_SEIntimation.pdf",
+      "via": "NSE",
+      "title": "Investor Presentation IIFL Finance Limited has informed the Exchange about Investor Presentation",
+      "file": "IIFL/Q2_FY27__presentation__66088e1ff591.txt",
+      "id": "66088e1ff591",
+      "pages": 53,
+      "kept": 53,
+      "added": "2026-12-29T05:30:22.919Z"
+    },
+    {
+      "key": "IIFL",
+      "type": "presentation",
+      "period": "Q1 FY27",
+      "filed": "2026-08-18",
+      "url": "https://nsearchives.nseindia.in/corporate/IIFL_18082026175203_SE_intimation_-_investor_presentation.pdf",
+      "via": "NSE",
+      "title": "Investor Presentation IIFL Finance Limited has informed the Exchange about Investor Presentation",
+      "file": "IIFL/Q1_FY27__presentation__b4b61442ca0c.txt",
+      "id": "b4b61442ca0c",
+      "pages": 1,
+      "kept": 1,
+      "added": "2026-12-29T05:30:19.789Z"
     },
     {
       "key": "IIFL",
@@ -1346,6 +1346,20 @@
     },
     {
       "key": "MAHINDRA",
+      "type": "kid",
+      "period": "Q2 FY26",
+      "filed": "2026-01-09",
+      "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_M&MFSL_INE774D14TH4_090126.zip",
+      "via": "NSE offer documents",
+      "title": "Mahindra & Mahindra Financial Services Limited | CP-NI-Disclosure Document-INE774D14TH4 MMFSL CP 03/02/26 Sr 873 | 09-Jan-2026 | INE774D14TH4 | CP -  New issue | PP",
+      "file": "MAHINDRA/Q2_FY26__kid__72ba9ea3e355.txt",
+      "id": "72ba9ea3e355",
+      "pages": 59,
+      "kept": 24,
+      "added": "2026-12-29T05:29:06.001Z"
+    },
+    {
+      "key": "MAHINDRA",
       "type": "presentation",
       "period": "Q1 FY26",
       "filed": "2025-07-22",
@@ -1371,6 +1385,20 @@
       "pages": 16,
       "kept": 16,
       "added": "2026-12-28T11:53:47.776Z"
+    },
+    {
+      "key": "MAHINDRA",
+      "type": "kid",
+      "period": "Q1 FY26",
+      "filed": "2025-09-17",
+      "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_M&MFSL_INE774D14TD3_170925.zip",
+      "via": "NSE offer documents",
+      "title": "Mahindra & Mahindra Financial Services Limited | CP-NI-Disclosure Document-INE774D14TD3 MMFSL CP 17/12/25 Sr 867 | 17-Sep-2025 | INE774D14TD3 | CP -  New issue | PP",
+      "file": "MAHINDRA/Q1_FY26__kid__c6232b65057f.txt",
+      "id": "c6232b65057f",
+      "pages": 49,
+      "kept": 18,
+      "added": "2026-12-29T05:29:07.725Z"
     },
     {
       "key": "MAHINDRA",
@@ -1416,20 +1444,6 @@
     },
     {
       "key": "MAHINDRA",
-      "type": "kid",
-      "period": "Q4 FY25",
-      "filed": "2026-07-24",
-      "url": "https://nsearchives.nseindia.in/content/debt/CP_RI_M&MFSL_INE774D14TV5_240726.zip",
-      "via": "NSE offer documents",
-      "title": "Mahindra & Mahindra Financial Services Limited | CP-RI-Disclosure Document-INE774D14TV5 MMFSL CP 25/01/27 Sr 17 | 24-Jul-2026 | INE774D14TV5 | CP -  Re-issue | PP",
-      "file": "MAHINDRA/Q4_FY25__kid__565522f1f9ca.txt",
-      "id": "565522f1f9ca",
-      "pages": 52,
-      "kept": 14,
-      "added": "2026-12-29T05:02:10.650Z"
-    },
-    {
-      "key": "MAHINDRA",
       "type": "presentation",
       "period": "Q3 FY25",
       "filed": "2025-01-28",
@@ -1455,6 +1469,34 @@
       "pages": 16,
       "kept": 16,
       "added": "2026-12-28T11:53:41.168Z"
+    },
+    {
+      "key": "MAHINDRA",
+      "type": "kid",
+      "period": "Q4 FY23",
+      "filed": "2023-06-28",
+      "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_M&MFSL_INE774D14RV9_280623.zip",
+      "via": "NSE offer documents",
+      "title": "Mahindra & Mahindra Financial Services Limited | CP-NI-Disclosure Document-INE774D14RV9 MMFSL CP 28/07/23 | 28-Jun-2023 | INE774D14RV9 | CP -  New issue | PP",
+      "file": "MAHINDRA/Q4_FY23__kid__2e5db6489ce2.txt",
+      "id": "2e5db6489ce2",
+      "pages": 57,
+      "kept": 15,
+      "added": "2026-12-29T05:29:20.583Z"
+    },
+    {
+      "key": "MAHINDRA",
+      "type": "kid",
+      "period": "Q4 FY22",
+      "filed": "2022-06-23",
+      "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_M&MFSL_INE774D14RF2_230622.zip",
+      "via": "NSE offer documents",
+      "title": "Mahindra & Mahindra Financial Services Limited | CP-NI-Disclosure Document-INE774D14RF2 MMFSL CP 16/12/22 Sr. 22 | 23-Jun-2022 | INE774D14RF2 | CP -  New issue | PP",
+      "file": "MAHINDRA/Q4_FY22__kid__d718e44e09d2.txt",
+      "id": "d718e44e09d2",
+      "pages": 88,
+      "kept": 15,
+      "added": "2026-12-29T05:29:25.902Z"
     },
     {
       "key": "MUTHOOT",
@@ -1497,20 +1539,6 @@
       "pages": 14,
       "kept": 5,
       "added": "2026-12-29T05:03:10.709Z"
-    },
-    {
-      "key": "MUTHOOT",
-      "type": "kid",
-      "period": "Q2 FY27",
-      "filed": "2026-12-07",
-      "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_MFL_INE414G14VU9_071226.zip",
-      "via": "NSE offer documents",
-      "title": "Muthoot Finance Limited | CP-NI-Disclosure Document-INE414G14VU9 MFL CP 05/03/27 | 07-Dec-2026 | INE414G14VU9 | CP -  New issue | PP",
-      "file": "MUTHOOT/Q2_FY27__kid__bf6edd8883e6.txt",
-      "id": "bf6edd8883e6",
-      "pages": 14,
-      "kept": 5,
-      "added": "2026-12-29T05:03:12.258Z"
     },
     {
       "key": "MUTHOOT",
@@ -2365,23 +2393,9 @@
       "pages": 734,
       "kept": 40,
       "added": "2026-12-29T05:02:54.361Z"
-    },
-    {
-      "key": "TATACAP",
-      "type": "kid",
-      "period": "Q2 FY27",
-      "filed": "2026-12-24",
-      "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_TCL_INE976I14SL8_241226.zip",
-      "via": "NSE offer documents",
-      "title": "Tata Capital Limited | CP-NI-Disclosure Document-INE976I14SL8 TCL CP 19/03/27 | 24-Dec-2026 | INE976I14SL8 | CP -  New issue | PP",
-      "file": "TATACAP/Q2_FY27__kid__786d142a539f.txt",
-      "id": "786d142a539f",
-      "pages": 734,
-      "kept": 40,
-      "added": "2026-12-29T05:03:03.993Z"
     }
   ],
-  "generated_at": "2026-12-29T05:05:24.751Z",
+  "generated_at": "2026-12-29T05:30:23.732Z",
   "quarters": [
     "Q2 FY27",
     "Q1 FY27",
