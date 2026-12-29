@@ -1,5 +1,5 @@
 {
- "started": "2026-12-28T12:04:01.752Z",
+ "started": "2026-12-29T04:58:02.253Z",
  "companies": {
   "BFL": {
    "reports": [
@@ -361,13 +361,11 @@
   }
  },
  "quarterly": [
-  "BFL FY26: borrowing + investment split from Q4 FY26",
-  "BFL FY25: borrowing split from Q4 FY25",
-  "MAHINDRA FY26: borrowing + investment split from Q4 FY26",
-  "MAHINDRA FY25: borrowing + investment split from Q4 FY25",
-  "SHRIRAM FY26: borrowing + investment split from Q4 FY26",
-  "CHOLA FY26: borrowing + investment split from Q4 FY26",
-  "CHOLA FY25: borrowing + investment split from Q4 FY25"
+  "MAHINDRA FY26: borrowing split from Q4 FY26",
+  "MUTHOOT FY26: borrowing split from Q4 FY26",
+  "MUTHOOT FY25: borrowing split from Q4 FY25",
+  "ABFL FY25: borrowing split from Q4 FY25",
+  "LTF FY26: borrowing split from Q4 FY26"
  ],
- "finished": "2026-12-28T12:08:26.835Z"
+ "finished": "2026-12-29T05:01:39.617Z"
 }
