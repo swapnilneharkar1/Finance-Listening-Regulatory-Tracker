@@ -192,3 +192,32 @@
 .tpb-q-srccell { max-width: 220px; }
 .tpb-q-foot { margin: 8px 2px 14px; font-size: 12px; color: #5a6474; }
 .tpb-hero-pick .tpb-edit { margin-left: 8px; }
+
+/* Detailed tables laid out like the Treasury workbook */
+.tpb-xl-wrap { overflow-x: auto; }
+.tpb-xl { border-collapse: collapse; width: 100%; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.tpb-xl th { background: #1f3b63; color: #fff; font-weight: 600; padding: 7px 9px; white-space: nowrap; position: sticky; top: 0; }
+.tpb-xl th.tpb-xl-ok::after { content: ' ✔'; color: #8fe3b0; }
+.tpb-xl td { padding: 5px 9px; border-bottom: 1px solid #e8edf3; white-space: nowrap; }
+.tpb-xl td.n, .tpb-xl th.n { text-align: right; }
+.tpb-xl .tpb-xl-label { white-space: normal; min-width: 260px; max-width: 380px; }
+.tpb-xl .tpb-xl-gap { width: 14px; background: #fff !important; border: 0; padding: 0; }
+.tpb-xl tr.tpb-xl-sec td { background: #eef3fa; font-weight: 700; color: #1f3b63; padding-top: 8px; }
+.tpb-xl tr.tpb-xl-sub td { font-weight: 700; background: #f7f9fc; border-top: 1px solid #c9d4e3; }
+.tpb-xl tr.tpb-xl-total td { font-weight: 800; background: #dce7f5; border-top: 2px solid #1f3b63; }
+.tpb-xl tr.tpb-xl-diff td { color: #b45309; font-style: italic; }
+.tpb-xl tr.tpb-xl-extra td { color: #334155; background: #fbfcfe; }
+.tpb-xl tr.tpb-xl-src td { font-size: 11px; color: #5a6474; background: #fafbfc; }
+.tpb-xl tr.tpb-xl-auto td { color: #6b7280; }
+.tpb-xl tr.tpb-xl-auto td.tpb-xl-label::after { content: ' (auto)'; font-size: 10.5px; color: #9aa3b0; }
+.tpb-xl .tpb-xl-click { cursor: pointer; color: #1a56db; text-decoration: underline dotted; }
+.tpb-xl tr.tpb-xl-drill td { background: #f8fbff; white-space: normal; }
+.tpb-xl-lenders { padding: 6px 4px; font-size: 12.5px; color: #334155; }
+.tpb-xl-lenders b { display: block; margin-bottom: 6px; }
+.tpb-ok { color: #15803d; font-size: 11px; margin-left: 4px; white-space: nowrap; }
+
+/* Download buttons */
+.tpb-dl-row { display: flex; gap: 8px; justify-content: flex-end; margin: -4px 0 8px; flex-wrap: wrap; }
+.tpb-card .tpb-dl { background: #fff; color: #1a56db; border: 1px solid #c7d7f5; }
+.tpb-card .tpb-dl:hover { background: #eef4ff; }
+.tpb-dl[disabled] { opacity: .6; cursor: wait; }
