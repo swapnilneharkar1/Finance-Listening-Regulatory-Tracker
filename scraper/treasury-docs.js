@@ -300,7 +300,7 @@ async function download(url) {
 }
 
 // KIDs run to hundreds of pages: keep only the pages about borrowings, lenders, maturities
-const KID_PAGE_RE = /borrowing|lender|debenture|\bNCDs?\b|commercial\s*paper|term\s*loan|cash\s*credit|working\s*capital\s*demand|\bECBs?\b|external\s*commercial|sub-?ordinated|perpetual|maturity\s*(?:profile|pattern)|asset\s*liability|\bALM\b|outstanding|securiti[sz]ation|top\s*(?:ten|10)\s*(?:lenders|holders|debt)|cost\s*of\s*(?:funds|borrowing)|investments?/i;
+const KID_PAGE_RE = /\bISIN\b|INE[0-9A-Z]{9}|holders?|foreign\s+portfolio|\bFPI\b|\bFII\b|borrowing|lender|debenture|\bNCDs?\b|commercial\s*paper|term\s*loan|cash\s*credit|working\s*capital\s*demand|\bECBs?\b|external\s*commercial|sub-?ordinated|perpetual|maturity\s*(?:profile|pattern)|asset\s*liability|\bALM\b|outstanding|securiti[sz]ation|top\s*(?:ten|10)\s*(?:lenders|holders|debt)|cost\s*of\s*(?:funds|borrowing)|investments?/i;
 // A debt filing on NSE is a zip of several PDFs, e.g. "BFL ALM Sept 2026", "BFL Q2 Unaudited
 // Financials", "BFL CP Disclosure Document", "BFL_GID Series 291 with Annexure", "CP Reval".
 // Most useful first, each with its own page budget, so a 500-page GID can't crowd out the ALM.
@@ -308,7 +308,7 @@ const FILE_PRIORITY = [
   [/\balm\b|asset[\s_-]*liability/i, 30],
   [/financ|result|balance[\s_-]*sheet|unaudited|audited/i, 40],
   [/disclosure|kid|key[\s_-]*info|placement|memorandum|\bim\b|shelf|tranche/i, 40],
-  [/gid|general[\s_-]*info/i, 80],         // lender and facility tables can run over many pages
+  [/gid|general[\s_-]*info/i, 130],         // lender and facility tables can run over many pages
   [/./, 15],                              // anything else (e.g. CP revaluation), a little
 ];
 async function toText(pdfs, type) {
@@ -412,7 +412,8 @@ async function main() {
       const samePeriod = index.docs.filter(x => x.key === d.key && x.type === 'kid' && isDebt(x) && x.period === d.period).sort((a, b) => String(b.filed).localeCompare(String(a.filed)));
       const inWindow = periodKey(d.period) >= oldestKey || (/^Q4 /.test(d.period) && periodKey(d.period) >= periodKey(window[0]) - YEARS * 10 - 1);
       if (inWindow && samePeriod[0] === d) keepDocs.push(d); else fs.rmSync(path.join(OUT, d.file), { force: true });
-    } else if (periodKey(d.period) >= oldestKey) keepDocs.push(d);
+    } else if (d.type === 'annual') keepDocs.push(d);          // annual-report notes: kept with their year (treasury.js manages them)
+    else if (periodKey(d.period) >= oldestKey) keepDocs.push(d);
     else fs.rmSync(path.join(OUT, d.file), { force: true });
   }
   for (const d of index.docs) if (d.type === 'kid' && !isDebt(d)) fs.rmSync(path.join(OUT, d.file), { force: true });
