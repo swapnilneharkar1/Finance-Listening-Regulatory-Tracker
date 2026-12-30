@@ -1,0 +1,976 @@
+Company: Cholamandalam Finance
+Type: annual report (standalone notes to accounts)
+Period: FY23
+Source: https://nsearchives.nseindia.com/annual_reports/AR_22274_CHOLAFIN_2022_2023_10072023223519_07112023070000.zip
+Pages in document: 330
+
+=== Page 147 ===
+Corporate Overview Management Reports Financial Statements
+Standalone Cash Flow Statement for the year ended March 31, 2023
+` in crores
+Particulars Year ended Year ended
+March 31, 2023 March 31, 2022
+Investment in Treasury Bill (1,536.27) -
+Investment in Convertible Notes (10.00) -
+Investment in Bank Fixed Deposits (net of withdrawals) (493.78) 2,203.05
+Net Cash Used in Investing Activities (B) (2,160.12) 1,666.68
+Cash Flow from Financing Activities
+Proceeds from issue of Share Capital (Including Securities Premium) 24.27 23.08
+Payment of Lease liabilities (58.65) (54.11)
+Proceeds from issue of Debt securities 23,257.67 9,501.40
+Redemption of Debt securities (17,192.30) (8,434.26)
+Proceeds from Borrowing other than debt securities 83,475.01 25,274.81
+Repayment of Borrowings other than debt securities (62,534.27) (20,668.18)
+Proceeds from issue of subordinated liabilities 1,020.00 545.00
+Repayment of subordinated liabilities (378.00) (872.70)
+27,648.11 5,346.07
+Dividends Paid (164.31) (164.17)
+Net Cash From Financing Activities (C) 27,449.42 5,150.87
+Net Increase/(Decrease) in Cash and Cash Equivalents (A+B+C) (1,747.59) 1,210.03
+Cash and Cash Equivalents at the Beginning of the year 2,657.88 1,447.85
+Cash and Cash Equivalents at the End of the year 910.29 2,657.88
+The components of cash and cash equivalents can be referred in Note 5
+The accompanying notes are an integral part of the Standalone financial statements
+As per our report of even date
+For Price Waterhouse LLP For Sundaram and Srinivasan For and on behalf of the Board of Directors
+Chartered Accountants Chartered Accountants
+ICAI Firm Regn No. : 301112E/E300264 ICAI Firm Regn No. : 004207S
+A.J. Shaikh S. Usha Ravindra Kumar Kundu Vellayan Subbiah
+Partner Partner Executive Director Chairman
+Membership No. : 203637 Membership No. : 211785
+Date : May 3, 2023 P. Sujatha D. Arul Selvan
+Place : Chennai Company Secretary President & Chief Financial Officer
+133
+
+=== Page 148 ===
+Cholamandalam Investment and Finance Company Limited Annual Report 2022-2023
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+1. Corporate information 2.2 Presentation of financial statements
+Cholamandalam Investment and Finance Company Limited Financial assets and financial liabilities are generally
+(“the Company”) (CIN L65993TN1978PLC007576) is a reported on a gross basis in the balance sheet. They are
+public limited Company domiciled in India. The Company only offset and reported net when, in addition to having
+is listed on Bombay Stock Exchange and National Stock an unconditional legally enforceable right to offset the
+recognised amounts without being contingent on a future
+Exchange. The Company is one of the premier diversified
+event, the parties also intend to settle on a net basis in all
+non-banking finance companies in India, engaged in
+the following circumstances:
+providing vehicle finance, home loans, Loan against
+property, SME loans and Unsecured Loans. • The normal course of business
+The standalone financial statements are presented in INR • The event of default
+which is also functional currency of the Company.
+• The event of insolvency or bankruptcy of the Company
+2.1 Basis of preparation and/or its counterparties
+The standalone financial statements of the Company have 3 Significant accounting policies
+been prepared in all material aspects to comply Indian
+3.1 Financial instruments – initial recognition
+Accounting Standards (Ind AS) notified under Section 133
+3.1.1 Date of recognition
+of the Companies Act ,2013 (“the Act”)[Companies (Indian
+Accounting Standards) Rules, 2015 (as amended from time Financial assets and liabilities, with the exception of loans,
+to time)] and other relevant provisions of the Act. debt securities, and borrowings are initially recognised on
+the trade date, i.e., the date that the Company becomes
+The standalone financial statements have been prepared
+a party to the contractual provisions of the instrument.
+on a historical cost basis, except for fair value through other
+Loans are recognised when fund transfers are initiated
+comprehensive income (FVOCI) instruments, fair value
+to the customers’ account or cheques for disbursement
+through Profit and Loss (FVTPL) instruments, derivative
+have been prepared by the Company (as per the terms
+financial instruments and certain other financial assets and
+of the agreement with the borrowers) or when the
+financial liabilities measured at fair value (refer accounting
+Company assumes unconditional obligations to release the
+policy regarding financial instruments)
+disbursement amount to third party on the direction of the
+In the preparation of the financial statements, Management borrower, whichever is earlier. The Company recognises debt
+makes estimates, judgements and assumptions that affect securities and borrowings when funds reach the Company.
+the application of accounting policies and the reported 3.1.2 Initial measurement of financial instruments
+amounts of assets and liabilities (including contingent
+The classification of financial instruments at initial
+liabilities) as of the date of the financial statements and the
+recognition depends on their contractual terms and the
+reported income and expenses during the year. Although
+business model for managing the instruments. Financial
+these estimates are based on the management’s best
+instruments are initially measured at their fair value
+knowledge of current events and actions, uncertainty
+adjusted for transaction costs/fees which are directly
+about these judgements,assumptions and estimates could
+attributable to acquisition of financial assets or financial
+result in the outcomes requiring a material adjustment
+liabilities, except in the case of financial assets and financial
+to the carrying amounts of assets or liabilities in future
+liabilities recorded at FVTPL in which case transaction
+periods
+costs/fees are recognised immediately in statement of
+The standalone financial statements are presented in profit and loss
+Indian Rupees (INR) and all values are rounded to the 3.1.3 Measurement categories of financial assets and liabilities
+nearest crores, except when otherwise indicated.
+The Company classifies all of its financial assets and
+The regulatory disclosures as required by Master Directions financial liabilities based on the business model for
+for Non-Banking Financial Company - Systemically managing the assets and the asset’s contractual terms,
+Important Non-Deposit taking Company Directions, measured at either:
+2016 issued by the RBI (‘RBI Master Directions’) and other
+• Amortised cost
+relevant circulars/ directions included as a part of the Notes
+• Fair Value through Profit and Loss (“FVTPL”)
+to Accounts are prepared as per the Ind AS framework,
+pursuant to the RBI notification on Implementation of • Fair Value through Other Comprehensive Income
+Indian Accounting Standards, dated March 13,2020.. (“FVOCI”)
+134
+
+=== Page 149 ===
+Corporate Overview Management Reports Financial Statements
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+3.2 Financial assets and liabilities 3.2.1.2 The SPPI test
+3.2.1 Bank balances, Loans, Trade receivables and financial As a second step of its classification process the Company
+assesses the contractual terms of financial instruments to
+investments at amortised cost
+identify whether they meet the SPPI test.
+The Company measures financial assets at amortised cost
+‘Principal’ for the purpose of this test is defined as the fair
+if both of the following conditions are met:
+value of the financial asset at initial recognition and may
+• The financial asset is held within a business model with change over the life of the financial asset (for example, if
+the objective to hold financial assets in order to collect there are repayments of principal or amortisation of the
+contractual cash flows and premium/discount).
+• The contractual terms of the financial asset give rise on The most significant elements of interest within a
+specified dates to cash flows that are solely payments lending arrangement are typically the consideration
+of principal and interest (SPPI) on the principal amount for the time value of money and credit risk. To make the
+outstanding. SPPI assessment, the Company applies judgement and
+considers relevant factors such as the currency in which
+The details of these conditions are outlined below.
+the financial asset is denominated, and the period for
+3.2.1.1 Business model assessment which the interest rate is set.
+The Company determines its business model at the level Contractual terms that introduce exposure to risk or
+that best reflects how it manages Company’s financial volatility in contractual cashflow that are unrelated to a
+assets to achieve its business objective. basic lending arrangement do not give to contractual
+cashflows that are SPPI, such financial assets are either
+The Company's business model is not assessed on an
+classified as FVTPL /FVOCI
+instrument-by-instrument basis, but at a higher level of
+3.2.2 Investment in Mutual funds
+aggregated portfolios and is based on observable factors
+such as: The Company recognises the investment in mutual funds
+on trade date and is classified and measured, at fair
+• How the performance of the business model and
+value through profit or loss. Any gain/losses on disposal
+the financial assets held within that business model
+or subsequent re-measurement is recognised in the
+are evaluated and reported to the entity's key
+statement of Profit and Loss.
+management personnel
+Investment in Convertible Notes are classified and
+• The risks that affect the performance of the business
+measured in accordance with the requirements of Ind AS
+model (and the financial assets held within that
+109 through FVTPL.
+business model) and, in particular, the way those risks
+3.2.3 Equity instruments
+are managed
+Investment in Subsidiaries and Joint Ventures are carried
+• How managers of the business are compensated (for
+at Cost in the Separate Financial Statements as permitted
+example, whether the compensation is based on the
+under Ind AS 27.
+fair value of the assets managed or on the contractual
+cash flows collected) The Company subsequently measures all equity
+investments other than investment in subsidiaries and
+• The expected frequency, value and timing of sales are
+associates, Joint Ventures,x` at fair value through profit
+also important aspects of the Company’s assessment
+or loss, unless the Company ’s management has elected
+The business model assessment is based on reasonably to classify irrevocably some of its equity investments as
+expected scenarios without taking 'worst case' or 'stress equity instruments at FVOCI, when such instruments
+case’ scenarios into account. If cash flows after initial meet the definition of Equity under Ind AS 32 Financial
+recognition are realised in a way that is different from Instruments: Presentation and are not held for trading.
+the Company's original expectations, the Company does Such classification is determined on an instrument-by-
+instrument basis.
+not change the classification of the remaining financial
+assets held in that business model, but incorporates such Gains and losses on these equity instruments are never
+information when assessing newly originated or newly recycled to profit or loss. Dividends are recognised in profit
+purchased financial assets going forward.. or loss as dividend income when the right of the payment
+135
+
+=== Page 150 ===
+Cholamandalam Investment and Finance Company Limited Annual Report 2022-2023
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+has been established, except when the Company benefits and after the modification and accounts for the same in
+from such proceeds as a recovery of part of the cost of the Statement of Profit and Loss.
+the instrument, in which case, such gains are recorded in
+3.4.1A Derecognition of financial assets
+OCI (Other Comprehensive Income).Equity instruments at
+FVOCI are not subject to an impairment assessment. A financial asset (or, where applicable, a part of a financial
+asset or part of a group of similar financial assets) is
+3.2.4 Debt securities and other borrowed funds
+derecognised when the rights to receive cash flows
+After initial measurement, debt issued and other borrowed
+from the financial asset have expired. The Company also
+funds are subsequently measured at amortised cost.
+derecognises the financial asset if it has both transferred the
+Amortised cost is calculated by taking into account any
+financial asset and the transfer qualifies for derecognition.
+discount or premium on issue funds, and costs that are an
+The Company has transferred the financial asset if, and
+integral part of the Effective Interest Rate (“EIR”).
+only if, either:
+3.2.5 Undrawn loan commitments
+• The Company has transferred its contractual rights to
+Undrawn loan commitments are commitments under
+receive cash flows from the financial asset
+which, over the duration of the commitment, the Company
+Or
+is required to provide a loan with pre-specified terms to the
+customer. Undrawn loan commitments are in the scope of • It retains the rights to the cash flows, but has assumed
+the Expected Credit Losses (“ECL”) requirements. an obligation to pay the received cash flows in full
+without material delay to a third party under a ‘pass–
+The nominal contractual value of undrawn loan
+through’ arrangement.
+commitments, where the loan agreed to be provided is on
+market terms, are not recorded in the balance sheet. The Pass-through arrangements are transactions whereby the
+nominal values of these commitments together with the Company retains the contractual rights to receive the cash
+corresponding ECLs are disclosed in notes.
+flows of a financial asset (the 'original asset'), but assumes
+3.3 Modification and Derecognition of financial a contractual obligation to pay those cash flows to one or
+more entities, when all of the following three conditions
+assets and liabilities
+are met:
+3.4.1 Modification of financial assets
+• The Company has no obligation to pay amounts to the
+A modification of a financial asset occurs when the
+eventual recipients unless it has collected equivalent
+contractual terms governing the cash flows of a financial
+amounts from the original asset, excluding short-term
+asset are renegotiated or otherwise modified between
+advances with the right to full recovery of the amount
+the initial recognition and maturity of the financial asset.
+lent plus accrued interest at market rates
+A modification affects the amount and/or timing of the
+contractual cash flows either immediately or at a future • The Company cannot sell or pledge the original asset
+date. The company renegotiates loans to customers in other than as security to the eventual recipients
+financial difficulty to maximise collection and minimise
+• The Company has to remit any cash flows it collects
+the risk of default. Modification of loan terms is granted in
+on behalf of the eventual recipients without material
+cases where although the borrower made all reasonable
+delay. In addition, the Company is not entitled to
+efforts to pay under the original contractual terms, there is
+reinvest such cash flows, except for investments in
+a risk of default or default has already happened and the
+cash or cash equivalents including interest earned,
+borrower is expected to be able to meet the revised terms.
+during the period between the collection date and the
+The revised terms in most of the cases include an extension
+date of required remittance to the eventual recipients.
+of the maturity of the loan, changes to the timing of the
+cash flows of the loan (principal and interest repayment). A transfer only qualifies for derecognition if either:
+When a financial asset is modified the company assesses • The Company has transferred substantially all the risks
+whether this modification results in derecognition. In
+and rewards of the asset
+accordance with the company’s policy, a modification
+Or
+results in derecognition when it gives rise to substantially
+different terms. Where a modification does not lead to • The Company has neither transferred nor retained
+derecognition, the company calculates the modification substantially all the risks and rewards of the asset, but
+gain/loss comparing the gross carrying amount before has transferred control of the asset
+136
+
+=== Page 170 ===
+Cholamandalam Investment and Finance Company Limited Annual Report 2022-2023
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+Note : 15 INTANGIBLE ASSETS (Contd.)
+` in crores
+Particulars Computer
+Software
+Amortization for the year 11.06
+Amortization on disposals -
+Balance as at March 31, 2023 80.85
+Net Carrying amount
+As at March 31, 2022 14.55
+As at March 31, 2023 26.43
+Useful Life of the asset (In Years) 3
+Method of depreciation Straight line method
+` in crores
+Particulars As at As at
+March 31, 2023 March 31, 2022
+Note : 16 OTHER NON FINANCIAL ASSETS
+Prepaid expenses 30.59 24.31
+Capital advances 21.12 1.43
+GST Input Credit 12.00 9.93
+Others 41.72 33.12
+Total 105.43 68.79
+` in crores
+Particulars As at As at
+March 31, 2023 March 31, 2022
+Note : 17 DEBT SECURITIES (at amortised cost)
+Redeemable Non-Convertible Debentures
+Medium-Term - Secured 15,340.63 10,529.95
+Medium-Term - Unsecured 25.00 25.00
+Commercial Papers - Unsecured 4,316.78 2,766.15
+Total 19,682.41 13,321.10
+All debt securities have been contracted in India
+17.1 Security
+(i) Redeemable Non-Convertible Debentures - Medium-term is secured by way of specific charge against identified loan receivables
+and pari passu charge on immovable property which are owned assets of the Company situated at Chennai.
+(ii) The Company has not defaulted in the repayment of dues to its lenders.
+156
+
+=== Page 171 ===
+Corporate Overview Management Reports Financial Statements
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+Note : 17 DEBT SECURITIES (at amortised cost) (Contd.)
+17.2 Details of Debentures - Contractual principal repayment value
+(i) Secured Redeemable Non-Convertible Debentures - Redeemable at par - No put call option
+No. of Debentures Face Value ` Balance as at Due date of Rate of interest %
+redemption
+March 31, 2023 March 31, 2022
+` in crores
+4,550 10,00,000 455.00 - May-27 7.95
+2,750 10,00,000 275.00 270.00 Apr-27 7.50
+2,700 10,00,000 270.00 25.00 Mar-27 7.30
+250 10,00,000 25.00 - Nov-26 8.55
+7,000 10,00,000 700.00 - Apr-26 7.32
+60,200 1,00,000 602.00 - Mar-26 8.50
+8,000 10,00,000 800.00 - Jan-26 7.9217
+6,050 10,00,000 605.00 - Dec-25 8.30
+5,000 10,00,000 500.00 - Nov-25 8.45
+5,000 10,00,000 500.00 500.00 Jul-25 7.92
+4,974 10,00,000 497.40 497.40 Mar-25 7.08
+2,000 10,00,000 200.00 200.00 Feb-25 5.85
+13,600 10,00,000 1,360.00 860.00 Dec-24 5.57 to 6.30
+3,500 10,00,000 350.00 150.00 Oct-24 6.80
+4,000 10,00,000 400.00 400.00 Aug-24 5.53 to 5.58
+16,000 10,00,000 1,600.00 600.00 Jul-24 5.46 to 7.38
+11,500 10,00,000 1,150.00 150.00 Apr-24 8.6179
+10,050 10,00,000 1,005.00 685.00 Feb-24 6.25 to 7.31
+5,500 10,00,000 550.00 550.00 Dec-23 6.10
+6,023 10,00,000 602.30 602.30 Sep-23 5.58 to 8.80
+1,990 10,00,000 199.00 199.00 Aug-23 9.06
+9,000 10,00,000 900.00 900.00 May-23 5.70 to 7.50
+3,250 10,00,000 325.00 325.00 Apr-23 6.26
+8,000 10,00,000 - 800.00 Mar-23 5.85 to 5.68
+3,350 10,00,000 - 335.00 Feb-23 5.70 to 7.41
+5,900 10,00,000 - 590.00 Dec-22 5.48 to 7.98
+6,150 10,00,000 - 615.00 Nov-22 5.45 to 8.00
+3,523 10,00,000 - 352.30 Sep-22 8.70
+2,000 10,00,000 - 200.00 Jun-22 7.20
+13,870.70 9,806.00
+157
+
+=== Page 172 ===
+Cholamandalam Investment and Finance Company Limited Annual Report 2022-2023
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+17.2 Details of Debentures - Contractual principal repayment value (Contd.)
+(ii) Secured Redeemable Non-Convertible Debentures - Redeemable at premium - No put call option
+No. of Debentures Face Value ` Balance as at Due date of Redemption Premium `
+redemption price `
+March 31, 2023 March 31, 2022
+` in crores
+1000 10,00,000 100.00 100.00 Mar-27 14,22,599 4,22,599
+1250 10,00,000 125.00 125.00 Jul-25 14,61,481 4,61,481
+850 10,00,000 85.00 85.00 Jul-25 13,53,045 3,53,045
+5000 10,00,000 500.00 - Jun-25 12,56,740 2,56,740
+500 10,00,000 - 50.00 Jan-23 12,54,470 2,54,470
+250 10,00,000 25.00 25.00 Dec-24 12,93,960 2,93,960
+350 10,00,000 35.00 35.00 Oct-24 13,01,025 3,01,025
+870.00 420.00
+(iii) Secured Redeemable Non-Convertible Debentures - Redeemable at par - with Put option
+No. of Debentures Face Value ` Balance as at Due date of Put option Rate of
+redemption date interest %
+March 31, 2023 March 31, 2022
+` in crores
+10 10,00,000 1.00 1.00 Aug-23 Jul-21 9.06
+1.00 1.00
+(iv) UnSecured Redeemable Non-Convertible Debentures - Redeemable at par - No put call option
+No. of Debentures Face Value ` Balance as at Due date of Put option Rate of
+redemption date interest %
+March 31, 2023 March 31, 2022
+` in crores
+250 10,00,000 25.00 25.00 Jul-23 - 5.12
+25.00 25.00 -
+` in crores
+Particulars As at As at
+March 31, 2023 March 31, 2022
+Note : 18 BORROWINGS (Other than Debt Securities) at amortised cost
+A) Term Loans
+i) (a)From Banks - Secured
+- Rupee Loans 52,660.23 41,873.73
+- Foreign currency Loans 827.99 615.77
+- External Commercial Borrowings 1,525.88 1,945.43
+(b)From Banks - Unsecured
+- Short term loans 200.00 -
+ii) From Other Parties - Secured
+- Financial Institutions - Rupee Loans
+- Rupee Loans 4,307.15 1,538.94
+- External Commercial Borrowings 1,276.71 1,442.85
+- Securitisation - Rupee Loans 9,982.57 3,433.06
+B) Loan repayable on demand - Secured 2,405.66 1,154.74
+from Banks - Rupee Loans (Refer Note 6)
+- Unsecured
+Total 73,186.19 52,004.52
+Borrowings within India 70,383.60 48,616.24
+Borrowings Outside India 2,802.59 3,388.28
+158
+
+=== Page 176 ===
+Cholamandalam Investment and Finance Company Limited Annual Report 2022-2023
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+Particulars As at As at
+March 31, 2023 March 31, 2022
+Note : 19 SUBORDINATED LIABILITIES (at amortised cost)
+Perpetual Debt - Unsecured 1,527.96 1,328.99
+Subordinated Debt - Unsecured
+a) Rupee Denominated Bonds 407.94 407.36
+b) Other Subordinated Debts 2,551.56 2,111.53
+Total 4,487.46 3,847.88
+i) All Subordinated liabilities have been contracted in India except for Rupee denominated bonds.
+ii) The Company has not defaulted in the repayment of dues to its lenders.
+19.1 Details of Subordinated Liabilities - Contractual principal repayment value
+(i) Unsecured Redeemable Non-Convertible Debentures - Subordinated debt - Redeemable at par - No put call option
+No. of Debentures Face Value ` Balance as at Due date of Rate of interest %
+redemption
+March 31, 2023 March 31, 2022
+` in crores
+290 1,00,00,000 290.00 - Dec-32 8.65
+150 1,00,00,000 150.00 150.00 Feb-32 8.10
+200 1,00,00,000 200.00 200.00 Oct-31 7.90
+400 1,00,00,000 400.00 400.00 Jan-30 9.25
+4000 5,00,000 200.00 - Oct-29 9.00
+3000 10,00,000 300.00 300.00 Aug-28 9.75
+5300 10,00,000 530.00 530.00 Mar-28 9.05
+1500 10,00,000 150.00 150.00 Aug-27 8.53
+2500 10,00,000 250.00 250.00 Jun-27 8.78 to 8.80
+100 10,00,000 10.00 10.00 Nov-26 9.20
+150 10,00,000 15.00 15.00 Jun-24 11.00
+50 10,00,000 5.00 5.00 May-24 11.00
+250 10,00,000 25.00 25.00 Apr-24 11.00
+250 10,00,000 25.00 25.00 Mar-24 11.00
+200 10,00,000 20.00 20.00 Feb-24 11.00
+250 10,00,000 25.00 25.00 Jan-24 11.00
+2,000 10,00,000 200.00 200.00 Nov-23 9.08 to 9.20
+500 10,00,000 50.00 50.00 Oct-23 9.08
+150 10,00,000 15.00 15.00 Sep-23 11.00
+600 10,00,000 - 60.00 Dec-22 11.05 to 11.25
+2,860.00 2,430.00
+(ii) Unsecured Redeemable Non-Convertible Debentures - Subordinated debt -Redeemable at premium - No put call option
+No. of Debentures Face Value ` Balance as at Due date of Redemption Premium `
+redemption price `
+March 31, 2023 March 31, 2022
+` in crores
+150 10,00,000 15.00 15.00 Nov-23 17,57,947 7,57,947
+15.00 15.00
+162
+
+=== Page 177 ===
+Corporate Overview Management Reports Financial Statements
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+19.1 Details of Subordinated Liabilities - Contractual principal repayment value (Contd.)
+(iii) Unsecured Redeemable Non-Convertible Debentures - Perpetual debt
+No. of Debentures Face Value ` Balance as at Maturity Date Rate of interest %
+- Perpetual# (increase by 100 bps
+March 31, 2023 March 31, 2022 if call option is not
+` in crores exercised on the due date)
+340 5,00,000 17.00 - Mar-33 9.40
+460 5,00,000 23.00 - Mar-33 9.40
+6000 5,00,000 300.00 - Mar-33 9.45
+400 5,00,000 20.00 - Jan-33 9.15
+400 5,00,000 20.00 - Dec-32 9.15
+21 1,00,00,000 21.00 - Oct-32 9.15
+480 5,00,000 24.00 - Sep-32 9.15
+1200 5,00,000 60.00 - Aug-32 9.15
+45 1,00,00,000 45.00 - May-32 9.20
+25 1,00,00,000 25.00 25.00 Mar-32 9.10
+30 1,00,00,000 30.00 30.00 Sep-31 8.98
+40 1,00,00,000 40.00 40.00 Jul-31 9.05
+100 1,00,00,000 100.00 100.00 May-31 9.20
+2000 5,00,000 100.00 100.00 Mar-31 9.25
+900 5,00,000 45.00 45.00 Nov-30 9.30
+1000 5,00,000 50.00 50.00 Dec-29 10.75
+1,120 5,00,000 56.00 56.00 Mar-29 10.83
+5000 5,00,000 250.00 250.00 Feb-29 10.88
+500 5,00,000 25.00 25.00 Aug-24 12.80
+174 10,00,000 17.00 17.00 Jul-24 12.90
+500 5,00,000 25.00 25.00 Jun-24 12.90
+500 5,00,000 25.00 25.00 Feb-24 12.90
+50 10,00,000 5.00 5.00 Jan-24 12.60
+1,031 10,00,000 103.00 103.00 Dec-23 12.50 to 12.60
+245 10,00,000 25.00 25.00 Oct-23 12.60
+1,000 5,00,000 50.00 50.00 Oct-23 12.90
+300 10,00,000 - 30.00 Feb-23 12.80
+1,450 10,00,000 - 145.00 Dec-22 12.70 to 12.80
+860 5,00,000 - 43.00 Sep-22 12.75
+2,000 5,00,000 - 100.00 Aug-22 12.90
+1,501.00 1,289.00
+# Company can redeem using Call option on the maturity date with prior approval of RBI.
+` in crores
+Particulars As at As at
+March 31, 2023 March 31, 2022
+Note : 20 OTHER FINANCIAL LIABILITIES
+Unpaid dividend 0.76 0.71
+Advance from customers 37.53 29.63
+Security deposits received 4.83 3.43
+Collections towards derecognised assets pending remittance 111.00 178.37
+Lease liability (Refer note 48) 166.89 109.98
+Other liabilities 33.10 11.31
+Total 354.11 333.43
+163
+
+=== Page 185 ===
+Corporate Overview Management Reports Financial Statements
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+` in crores
+Particulars Year ended Year ended
+March 31, 2023 March 31, 2022
+REVENUE FROM OPERATIONS
+Note : 24A
+(i) Interest - on financial assets measured at amortised cost
+(a) Loans
+- Bills Discounting 69.37 17.51
+- Term loans 11,738.98 9,307.62
+(b) Term Deposits With Banks - -
+- under lien 26.88 15.44
+- free of lien 106.05 117.53
+(C) Others - -
+- Deposits with Financial Institutions - 13.59
+- Investment in Government Securities 95.00 95.12
+- Investment in Treasury Bill 45.90 -
+Total (A) 12,082.18 9,566.81
+Note : 24B
+(i) Fee Income*
+- Term loans 524.37 383.74
+Total (B) 524.37 383.74
+*Services are rendered at a point in time
+Note : 24C
+Net gain on fair value changes on FVTPL - Realised
+Investment in mutual funds 68.48 12.99
+Net gain on fair value changes on FVTPL - Un-realised
+Convertible Note 0.92 -
+Total (C) 69.40 12.99
+Note : 24D
+(i) Sale of Services
+(a) Servicing and Collection fee on Assignment 3.09 5.04
+(b) Other Service Income 78.00 79.71
+Total (D) 81.09 84.75
+Note: Timing of revenue recognition
+Services rendered at a point in time 75.09 78.75
+Services rendered over a time 6.00 6.00
+Total 81.09 84.75
+` in crores
+Particulars Year ended Year ended
+March 31, 2023 March 31, 2022
+Note : 25 OTHER INCOME
+Recovery of Bad debts 220.43 83.35
+Interest on Income tax refund - 6.62
+Rent 0.51 0.51
+Total 220.94 90.48
+` in crores
+Particulars Year ended Year ended
+March 31, 2023 March 31, 2022
+Note : 26 FINANCE COST
+Interest on financial liabilities measured at amortised cost
+- Debt securities 1,264.66 788.86
+- Borrowings other than debt securities 4,082.29 3,073.83
+- Subordinated liabilities 374.89 396.62
+Others
+- Bank charges 14.51 18.91
+- Interest on lease liability 12.40 8.70
+- Interest on income tax - 11.90
+Total 5,748.75 4,298.82
+171
+
+=== Page 188 ===
+Cholamandalam Investment and Finance Company Limited Annual Report 2022-2023
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+Note : 31 TRANSFER OF FINANCIAL ASSETS (Contd.)
+` in crores
+Particulars As at As at
+March 31, 2023 March 31, 2022
+Securitisations
+Carrying amount of transferred assets measured at amortised cost 10,433.01 3,750.13
+Carrying amount of associated liabilities (Debt securities - measured at amortised cost) 10,711.01 3,672.47
+Fair value of assets 10,379.49 3,805.13
+Fair value of associated liabilities 9,957.39 3,668.82
+Net position at Fair Value 422.10 136.31
+B) Direct bilateral assignment
+The Company has transferred certain loans (measured at amortised cost) by way of direct bilateral assignment, as a source of finance.
+As per the terms of these deals, since substantial risk and rewards related to these assets were transferred to the buyer, the assets have
+been de-recognised from the Company’s balance sheet.
+The table below summarises the carrying amount of the derecognised financial assets measured at amortised cost and the gain/(loss) on
+derecognition, per type of asset.
+` in crores
+Particulars As at As at
+March 31, 2023 March 31, 2022
+Assignment
+Carrying amount of de-recognised financial asset 1,762.48 2,764.99
+Carrying amount of Retained Assets at amortised cost 203.51 317.34
+` in crores
+Particulars Year ended Year ended
+March 31, 2023 March 31, 2022
+Assignment
+Gain on sale of the de-recognised financial asset - -
+31.2 The Company has not transferred any assets that are derecognised in their entirety where the Company continues to have continuing
+involvement.
+` in crores
+Particulars Year ended Year ended
+March 31, 2023 March 31, 2022
+Note : 32 AUDITORS’ REMUNERATION
+Statutory Audit 0.52 0.52 0.04
+Limited Review 0.24 0.16 0.05
+Tax Audit - -
+Other Services 0.05 0.01 0.11
+Reimbursement of Expenses (incl. input tax credit expensed) 0.10 0.03 0.02
+Total 0.91 0.72 0.22*
+* Represents the amount paid to the previous auditor during the year ended 31st March 2022
+Note : 33 MICRO, SMALL & MEDIUM ENTERPRISES
+Based on and to the extent of the information received by the Company from the suppliers during the year regarding their status under
+the Micro, Small and Medium Enterprises Development Act, 2006 (MSMED Act), the relevant particulars are furnished below:
+` in crores
+Particulars As at As at
+March 31, 2023 March 31, 2022
+Principal amount due to suppliers under MSMED Act, as at the year end 3.40 3.06
+Interest accrued and due to suppliers under MSMED Act, on the above amount as at the year end - -
+Payment made to suppliers (other than interest) beyond the appointed day, during the year - -
+Interest paid to suppliers under MSMED Act (other than Section 16) - -
+Interest paid to suppliers under MSMED Act (Section 16) - -
+Interest due and payable to suppliers under MSMED Act, for payments already made - -
+Interest accrued and remaining unpaid at the year end to suppliers under MSMED Act - -
+174
+
+=== Page 196 ===
+Cholamandalam Investment and Finance Company Limited Annual Report 2022-2023
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+Note : 37 RELATED PARTY DISCLOSURES (Contd.)
+b) Balances Outstanding at the year end. ` in crores
+Particulars As at As at
+March 31, 2023 March 31, 2022
+Loans - Receivable
+a) Cholamandalam Securities Limited 12.50 4.50
+b) White Data Systems India Private Limited - 3.00
+c) Medall Healthcare Private Limited# 12.95 17.32
+Debt Securities – Payable
+a) Cholamandalam MS General Insurance Company Limited (319.21) (147.93)
+b) Debentures held by promoter and promoter group (59.16) -
+Other Receivable / (Payable)
+a) Cholamandalam Financial Holdings Limited - -
+b) Paytail Commerce Private Limited 0.28 4.37
+c) Cholamandalam Securities Limited (0.33) 0.14
+d) Cholamandalam Home Finance Limited 10.62 5.99
+e) Cholamandalam MS General Insurance Company Limited 0.01 -
+f ) White Data Systems India Private Limited - (0.10)
+g) Parry Enterprises India Limited (0.26) (0.44)
+h) Cholamandalam MS Risk Services Limited - (0.01)
+i) Coromandel International Limited** 0.02 -
+j) Chola Business Services Limited** (50.97) -
+k) Payswiff Solutions Private Limited (0.09) -
+l) Murugappa Management services Private Limited** (0.11) -
+m) EID Parry India Limited** (0.77) -
+n) Net access India Limited** (4.75) -
+c) Remuneration & other transactions with Key Managerial Personnel (KMP)
+` in crores
+Nature of Transaction Year ended Year ended
+March 31, 2023 March 31, 2022
+Gross Salary Including Perquisites 7.18 5.57
+Other – Contribution to funds 0.82 0.84
+Dividend Payments 0.11 0.08
+Share based payments 4.09 2.71
+Sale of Vehicle(s) - 0.04
+Sale of Asset - *
+Dividend payments to Relatives of KMP & Directors 0.11 0.11
+1. * Represents amounts less than ₹ 1 crore.
+2. # Represents entities/parties included as per Companies Act , 2013
+3. ** Represents entities/parties identified as per SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for the year ended
+March 31, 2023.
+182
+
+=== Page 208 ===
+Cholamandalam Investment and Finance Company Limited Annual Report 2022-2023
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+Note : 42 CAPITAL MANAGEMENT (Contd.)
+As at March 31, 2021
+Change in the value of Hedging Hedge Effectiveness Amount reclassified from Line item affected in
+Instrument recognised in recognised in Cash Flow Hedge Statement of Profit and
+Other Comprehensive profit and loss Reserve to Profit Loss because of
+Income (` in crore) (` in crore) or Loss (` in crore) the Reclassification
+Foreign exchange risk 161.97 - - NA
+and Interest rate risk
+Note : 43 EVENTS AFTER REPORTING DATE
+On April 25, 2023, the company made a public issue of secured, rated, listed redeemable non‐convertible debentures of the face value of
+` 1,000 each (“NCDs”) with a base Issue size of ` 500 crores with an option to retain any oversubscription up to ` 500 crores, aggregating up to
+` 1,000 crores within the shelf limit of ` 5,000 crore (“Tranche I Issue”).
+There have been no other events after the reporting date apart from above that require disclosure in the financial statements
+Note : 44
+44.1 - Fair value of financial instruments not measured at fair value
+Set out below is a comparison, by class, of the carrying amounts and fair values of the Company ’s financial instruments that are not carried at fair
+value in the balance sheet. This table does not include the fair values of non–financial assets and non–financial liabilities.
+` in crores
+March 31, 2023 March 31, 2022
+Carrying Fair Carrying Fair
+Value Value Value Value
+Financial Assets
+Cash and Cash Equivalents 910.29 910.29 2,657.88 2,657.88
+Bank balances Other than Cash and Cash Equivalents 2,051.13 2,051.13 1,562.20 1,562.20
+Receivables
+i) Trade Receivables 77.18 77.18 32.47 32.47
+ii) Other Receivables 113.88 113.88 95.54 95.54
+Loans 1,04,748.32 1,04,908.01 74,149.21 75,169.03
+Investments in Government Securities 1,541.34 1,396.97 1,543.48 1,426.65
+Investment in Treasury Bill 1,536.27 1,532.99 - -
+Investment in Convertible notes 10.92 10.92 - -
+Other Financial Assets 273.77 273.77 320.88 320.88
+Total Financial Assets 1,11,263.10 1,11,275.14 80,361.66 81,264.65
+Financial Liabilities
+Payables
+i) Trade Payables - Due to MSME 3.40 3.40 3.06 3.06
+ii) Trade Payables - Other than MSME 119.93 119.93 79.84 79.84
+iii) Other Payables 1,064.69 1,064.69 719.90 719.90
+Debt Securities 19,682.41 19,740.72 13,321.10 13,325.60
+Borrowings(Other than Debt Securities) 73,186.19 73,532.82 52,004.52 52,484.54
+Subordinated Liabilities 4,487.46 4,504.43 3,847.88 3,868.58
+Other Financial Liabilities 354.11 354.11 333.43 333.43
+Total Financial Liabilities 98,898.19 99,320.10 70,309.73 70,814.95
+The Management assessed that cash and cash equivalents, bank balance other than Cash and cash equivalents, receivable, other financial assets,
+payables and other financial liabilities approximates their carrying amount largely due to short term maturities of these instruments.
+Note : 44.2 Fair value hierarchy
+The fair value of the financial assets and liabilities is included at the amount at which the instrument could be exchanged in a current transaction
+between willing parties, other than in a forced or liquidation sale. The following methods and assumptions were used to estimate the fair values of
+financial assets or liabilities disclosed under level 2 category.
+i) The fair value of loans have estimated by discounting expected future cash flows using discount rate equal to the rate near to the
+reporting date of the comparable product.
+ii) The fair value of debt securities, borrowings other than debt securities and subordinated liabilities have estimated by discounting
+expected future cash flows discounting rate.
+194
+
+=== Page 209 ===
+Corporate Overview Management Reports Financial Statements
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+Note : 44.2 Fair value hierarchy (Contd.)
+iii) Derivatives are fair valued using observable inputs / rates.
+iv) The fair value of investment in Government securities are derived from rate equal to the rate near to the reporting date of the
+comparable product.
+The following table provides the fair value measurement hierarchy of the Company's financial assets and financial liabilities
+Quantitative disclosure fair value measurement hierarchy of assets as at March 31, 2023 ` in crores
+Fair value measurement using
+Carrying Quoted price in Significant observable Significant unobservable
+Value active markets (Level 1) inputs (Level 2) inputs (Level 3)
+Assets measured at Fair value
+FVOCI Equity Instruments - - - -
+Derivative financial instruments 272.86 - 272.86 -
+Assets for which fair values are disclosed
+Loans 1,04,748.32 - - 1,04,908.01
+Investments in Government securities 1,541.34 1,396.97 - -
+Investment in Treasury Bill 1,536.27 1,532.99 - -
+Investment in Convertible notes* 10.92 - - 10.92
+There have been no transfers between different levels during the period.
+* Fair value of investment in convertible note is calculated based on valuation given by external independent valuer.
+Quantitative disclosure fair value measurement hierarchy of liabilities as at March 31, 2023 ` in crores
+Fair value measurement using
+Carrying Quoted price in Significant observable Significant unobservable
+Value active markets (Level 1) inputs (Level 2) inputs (Level 3)
+Liabilities measured at Fair value
+Derivative financial instruments 134.27 - 134.27 -
+Liabilities for which fair values are disclosed
+Debt Securities 19,682.41 - 19,740.72 -
+Borrowings(Other than Debt Securities) 73,186.19 - 73,532.82 -
+Subordinated Liabilities 4,487.46 - 4,504.43 -
+There have been no transfers between the level 1 and level 2 during the period.
+Quantitative disclosure fair value measurement hierarchy of assets as at March 31, 2022 ` in crores
+Fair value measurement using
+Carrying Quoted price in Significant observable Significant unobservable
+Value active markets (Level 1) inputs (Level 2) inputs (Level 3)
+Assets measured at Fair value
+FVOCI Equity Instruments - - - -
+Derivative financial instruments 186.53 - 186.53 -
+Assets for which fair values are disclosed
+Loans 74,149.21 - - 75,169.03
+Invesrment in Government securities 1,543.48 1,426.65 - -
+There have been no transfers between different levels during the period.
+195
+
+=== Page 210 ===
+Cholamandalam Investment and Finance Company Limited Annual Report 2022-2023
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+Note : 44.2 - Fair value hierarchy (Contd.)
+Quantitative disclosure fair value measurement hierarchy of liabilities as at March 31, 2022
+Fair value measurement using
+Carrying Quoted price in Significant observable Significant unobservable
+Value active markets (Level 1) inputs (Level 2) inputs (Level 3)
+Liabilities measured at Fair value
+Derivative financial instruments 169.56 - 169.56 -
+Liabilities for which fair values are disclosed
+Debt Securities 13,321.10 - 13,325.60 -
+Borrowings (Other than Debt Securities) 52,004.52 - 52,484.54 -
+Subordinated Liabilities 3,847.88 - 3,868.58 -
+There have been no transfers between different levels during the period.
+44.3 Summary of Financial assets and liabilities which are recognised at amortised cost
+` in crores
+Particulars March 31, 2023 March 31, 2022
+Financial Assets
+Cash and Cash Equivalents 910.29 2,657.88
+Bank balances other than Cash and Cash Equivalents 2,051.13 1,562.20
+Loans 1,04,748.32 74,149.21
+Other Financial Assets 273.77 320.88
+Investments in Government Securities 1,541.34 1,543.48
+Investment in Treasury Bill 1,536.27 -
+Financial Liabilities
+Debt Securities 19,682.41 13,321.10
+Borrowings (Other than Debt Securities) 73,186.19 52,004.52
+Subordinated Liabilities 4,487.46 3,847.88
+Other Financial liabilities 354.11 333.43
+44.4 Refer Note 13 for sensitivity analysis for investment property, whose fair value is disclosed under the level 3 category.
+44.5 Investment in convertible note was made during the year. The sensitivity of the instrument is not material to the financial position
+of the company.
+Note : 45 MATURITY ANALYSIS
+The table below shows an analysis of assets and liabilities analysed according to when they are expected to be recovered or settled.
+` in crores
+Maturity
+Amount Within 12 After 12
+months months
+As on March 31, 2023
+Financial Assets
+Cash and Cash Equivalents 910.29 910.29 -
+Bank balances Other than Cash and Cash Equivalents 2,051.13 1,134.75 916.38
+Derivative financial instruments 272.86 13.73 259.13
+Receivables -
+i) Trade Receivables 77.18 77.18 -
+ii) Other Receivables 113.88 113.88 -
+Loans 1,04,748.32 27,849.72 76,898.60
+Investments 3,620.02 1,545.33 2,074.69
+Other Financial Assets 273.77 57.72 216.05
+Total Financial Assets 1,12,067.45 31,702.60 80,364.85
+196
+
+=== Page 213 ===
+Corporate Overview Management Reports Financial Statements
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+Note : 47 ANALYSIS OF FINANCIAL LIABILITIES BY REMAINING CONTRACTUAL MATURITIES
+As at March 31, 2023 ` in crores
+Particulars Upto 1 to 3 3 to 6 6 to 12 1 to 3 3 to 5 More than Total
+1 month months months months years years 5 years
+Financial Liabilities
+Derivative financial instruments - 3.80 4.24 9.58 48.90 55.30 12.45 134.27
+Payables
+(I) Trade Payables
+i) Total outstanding dues of 3.40 3.40
+micro and small enterprises
+ii) Total outstanding dues of 119.93 - - - - - - 119.93
+creditors other than micro
+and small enterprises
+(II) Other Payables
+i) Total outstanding dues of -
+micro and small enterprises
+ii) Total outstanding dues of 1,064.69 - - - - - - 1,064.69
+creditors other than micro
+and small enterprises
+Debt Securities 698.83 2,582.24 3,909.11 2,305.45 10,795.73 2,062.44 - 22,353.80
+Borrowings (Other than 3,823.85 4,790.80 8,681.40 12,577.35 40,659.09 12,613.03 518.87 83,664.39
+Debt Securities)
+Subordinated Liabilities 5.40 83.46 157.27 924.69 997.14 1,818.53 18,549.02 22,535.51
+Other Financial Liabilities 163.52 11.97 17.90 33.89 86.71 28.18 29.47 371.64
+Total Undiscounted 5,879.62 7,472.27 12,769.92 15,850.96 52,587.57 16,577.48 19,109.81 1,30,247.63
+financial liabilities
+As at March 31, 2022 ` in crores
+Particulars Upto 1 to 3 3 to 6 6 to 12 1 to 3 3 to 5 More than Total
+1 month months months months years years 5 years
+Financial Liabilities
+Derivative financial instruments - 4.81 5.93 10.93 55.41 58.62 33.86 169.56
+Payables
+(I) Trade Payables
+i) Total outstanding dues of 3.06 3.06
+micro and small enterprises
+ii) Total outstanding dues of 79.84 - - - - - - 79.84
+creditors other than micro
+and small enterprises
+(II) Other Payables
+i) Total outstanding dues of -
+micro and small enterprises
+ii) Total outstanding dues of 719.90 - - - - - - 719.90
+creditors other than micro
+and small enterprises
+Debt Securities 833.27 1,356.20 1,485.33 2,744.80 6,851.41 1,188.28 - 14,459.29
+Borrowings (Other than Debt Securities) 1,628.33 4,286.48 6,073.71 8,856.78 26,256.80 9,793.35 704.01 57,599.46
+Subordinated Liabilities 2.74 67.88 240.79 446.04 1,375.11 675.62 14,370.12 17,178.30
+Other Financial Liabilities 228.34 9.54 12.56 22.94 62.12 14.56 - 350.06
+Total Undiscounted 3,495.48 5,724.91 7,818.32 12,081.49 34,600.85 11,730.43 15,107.99 90,559.47
+financial liabilities
+Note : 48 DISCLOSURES IN CONNECTION WITH IND AS 116 - LEASES
+The Company has taken office premises on lease for its operations.
+The Company’s obligations under its leases are secured by the lessor’s title to the leased assets. Generally, the Company is restricted from assigning
+and subleasing the leased assets and some contracts require the Company to maintain certain financial ratios. There are several lease contracts
+that include extension and termination options and variable lease payments, which are further discussed below.
+The Company also has certain leases of machinery with lease terms of 12 months or less. The Company applies the ‘short-term lease’ recognition
+exemptions for these leases.
+Set out below are the carrying amounts of lease liabilities included under financial liabilities and right to use asset included in Property, Plant and
+Equipment and the movements during the period:
+199
+
+=== Page 230 ===
+Cholamandalam Investment and Finance Company Limited Annual Report 2022-2023
+Notes forming part of the Standalone Financial Statements (Contd.)
+For the year ended March 31, 2023
+Note : 56.2 LIQUIDITY COVERAGE RATIO
+The Liquidity Coverage Ratio (LCR) is a key compliance requirement for a resilient and stable financial sector. Its objective is the promotion of
+short-term resilience of the liquidity risk profile of financial institutions by ensuring that it has sufficient High Quality Liquid Assets (HQLA) to
+survive a significant stress scenario lasting for one month. The Liquidity Coverage Ratio is expected to improve the financial sector’s ability to
+absorb shocks arising from financial and economic stress, whatever the source, thus reducing the risk of spill over from the financial sector to the
+real economy.
+Liquidity Management of the company is supervised by the Asset Liability Committee. The management is of the view that the company has in
+place robust processes to monitor and manage liquidity risks and sufficient liquidity cover to meet its likely future short-term requirements.
+The company has a diversified mix of borrowings with respect to the source, type of instrument, tenor and nature of security. The Asset Liability
+Committee constantly reviews and monitors the funding mix and ensures the optimum mix of funds based on the cash flow requirements, market
+conditions and keeping the interest rate view in consideration. Additionally, the Company has lines of credit that it can access to meet liquidity
+needs.
+These are reviewed by the Asset Liability Committee (ALCO) on a monthly basis. The Asset Liability Committee provides strategic direction and
+guidance on liquidity risk management. A sub-committee of the Asset Liability Committee, comprising members from the Treasury and Risk
+functions, monitor liquidity risks on a weekly basis and decisions are taken on the funding plan and levels of investible surplus, from the Asset
+Liability Management perspective. This sets the boundaries for daily cash flow management.
+In line with RBI regulations, the cash outflows and inflows have been stressed by 115% and 75% of their respective original values for computing
+LCR. The key drivers on the inflow side are the expected collections from the performing assets of the company and on the outflow side the
+scheduled maturities. The High Quality Liquid Assets are entirely held in Government Securities which are classified as Level 1 assets with no
+haircut.
+` in crores
+Particulars Q1 FY23-Avg Q2 FY23-Avg Q3 FY23-Avg Q4 FY23-Avg
+High Quality Liquid Assets 1,568.74 1,770.26 2,995.69 2,929.96
+Cash Outflows:
+Deposits - -
+Un-Secured wholesale funding 1,063.12 1,134.13 1,055.94 2,411.81
+Secured wholesale funding 1620.56 1,366.17 2,280.56 2,480.51
+Additional Requirements, of which - -
+(i) Outflows related to derivatives exposures - - - -
+and other collateral requirements.
+(ii) Outflows related to loss of funding on debt products - - - -
+(iii) Credit and Liquidity facilities - - - -
+Other Contractual funding obligations 2,434.63 2,749.19 2,987.17 3,180.99
+Other Contingent funding obligations 173.76 183.78 177.66 172.00
+Total Cash Outflows 5292.07 5,433.27 6,501.32 8,245.31
+Cash Inflows
+Secured Lending - - - -
+Inflows from fully performing exposures 2,790.38 2,737.60 3,053.64 3,389.57
+Other cash inflows 2,262.42 2,644.92 2,271.45 2,529.60
+Total Cash Inflows 5052.80 5,382.52 5,325.09 5,919.17
+TOTAL HIGH QUALITY LIQUID ASSETS 1,568.74 1,770.26 2,995.69 2,929.96
+TOTAL NET CASH FLOWS 1,323.02 1,358.32 1,625.33 2,326.14
+LIQUIDITY COVERAGE RATIO (%) 118.57% 130.33% 184.31% 125.96%
+The LCR has been consistently maintained above 100% throughout the year which is well over the regulatory threshold of 70%. The company
+has internal risk thresholds for LCR approved by the Risk Managing Committee which is higher than the regulatory requirement. The High Quality
+Liquid Assets (HQLA) as on March 31,2023 is held in the form of Government Securities to meet the LCR requirements
+The company has maintained LCR well above the regulatory threshold of 70% throughout the financial year. All foreign currency borrowings
+are fully hedged at the time of drawl of each loan. Hence there is no risk to the company on account of derivatives or collateral calls thereof or
+mismatch in currency.
+216

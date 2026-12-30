@@ -1,0 +1,1631 @@
+Company: Shriram Finance
+Type: annual report (standalone notes to accounts)
+Period: FY23
+Source: https://nsearchives.nseindia.com/annual_reports/AR_21945_SHRIRAMFIN_2022_2023_31052023233852_06012023070001.zip
+Pages in document: 466
+
+=== Page 172 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+The expected frequency, value and timing of sales are also important aspects of the Company’s assessment. The business
+model assessment is based on reasonably expected scenarios without taking ‘worst case’ or ‘stress case’ scenarios
+into account. If cash flows after initial recognition are realised in a way that is different from the Company’s original
+expectations, the Company does not change the classification of the remaining financial assets held in that business
+model, but incorporates such information when assessing newly originated or newly purchased financial assets going
+forward.
+At initial recognition of a financial asset, the Company determines whether newly recognised financial assets are part
+of an existing business model or whether they reflect the commencement of a new business model. The Company
+reassesses its business models each reporting period to determine whether the business model/ (s) have changed since
+the preceding period. For the current and prior reporting period the Company has not identified a change in its business
+model.
+The Solely Payments of Principal and Interest (SPPI) test
+As a second step of its classification process the Company assesses the contractual terms of financial assets to identify whether
+they meet the SppI test.
+‘principal’ for the purpose of this test is defined as the fair value of the financial asset at initial recognition and may change over
+the life of the financial asset (for example, if there are repayments of principal or amortisation of the premium/discount).
+In making this assessment, the Company considers whether the contractual cash flows are consistent with a basic lending
+arrangement i.e. interest includes only consideration for the time value of money, credit risk, other basic lending risks and a
+profit margin that is consistent with a basic lending arrangement. Where the contractual terms introduce exposure to risk or
+volatility that are inconsistent with a basic lending arrangement, the related financial asset is classified and measured at fair
+value through profit or loss.
+The Company classifies its financial liabilities at amortised costs unless it has designated liabilities at fair value through the
+profit and loss or is required to measure liabilities at fair value through profit or loss such as derivative liabilities.
+(ii) Financial assets measured at amortised cost
+Debt instruments
+These financial assets comprise bank balances, loans, trade receivables, investments and other financial assets.
+debt instruments are measured at amortised cost where they have:
+a) contractual terms that give rise to cash flows on specified dates, that represent solely payments of principal and interest
+on the principal amount outstanding; and
+b) are held within a business model whose objective is achieved by holding to collect contractual cash flows.
+These debt instruments are initially recognised at fair value plus directly attributable transaction costs and subsequently
+measured at amortised cost. However, trade receivables that do not contain a significant financing component are initially
+measured at transaction price.
+(iii) Financial assets measured at fair value through other comprehensive income
+Debt instruments
+Investments in debt instruments are measured at fair value through other comprehensive income where they have:
+a) contractual terms that give rise to cash flows on specified dates, that represent solely payments of principal and interest
+on the principal amount outstanding; and
+b) are held within a business model whose objective is achieved by both collecting contractual cash flows and selling
+financial assets.
+These debt instruments are initially recognised at fair value plus directly attributable transaction costs and subsequently
+measured at fair value. Gains and losses arising from changes in fair value are included in other comprehensive income within
+a separate component of equity. Impairment losses or reversals, interest revenue and foreign exchange gains and losses are
+recognised in the Statement of profit and Loss. Upon disposal, the cumulative gain or loss previously recognised in other
+comprehensive income is reclassified from equity to the Statement of profit and Loss. As at the reporting date, the Company
+does not have any debt instruments measured at fair value through other comprehensive income.
+Equity instruments
+Investment in equity instruments that are neither held for trading nor contingent consideration recognised by the Company
+in a business combination to which Ind AS 103 ‘Business Combination’ applies, are measured at fair value through other
+comprehensive income, where an irrevocable election has been made by management and when such instruments meet the
+Annual Report 2022-23
+168
+
+=== Page 174 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+(v) derivatives
+A derivative is a financial instrument or other contract with all three of the following characteristics:
+• Its value changes in response to the change in a specified interest rate, financial instrument price, commodity price,
+foreign exchange rate, index of prices or rates, credit rating or credit index, or other variable, provided that, in the case of
+a non-financial variable, it is not specific to a party to the contract (i.e., the ‘underlying’).
+• It requires no initial net investment or an initial net investment that is smaller than would be required for other types of
+contracts expected to have a similar response to changes in market factors.
+• It is settled at a future date.
+The Company enters into derivative transactions with various counterparties to hedge its foreign currency risks and interest
+rate risks. derivative transaction consists of hedging of foreign exchange transactions, which includes interest rate and
+currency swaps, interest rate options and forwards. The Company undertakes derivative transactions for hedging on-balance
+sheet liabilities.
+derivatives are recorded at fair value and carried as assets when their fair value is positive and as liabilities when their fair
+value is negative. The notional amount and fair value of such derivatives are disclosed separately. Changes in the fair value of
+derivatives are included in net gain on fair value changes.
+Hedge accounting
+The Company has adopted hedge accounting. The Company makes use of derivative instruments to manage exposures to
+interest rate risk and foreign currency risk. In order to manage particular risks, the Company applies hedge accounting for
+transactions that meet specified criteria. The Company has formally designated and documented the hedge relationship to
+which the Company wishes to apply hedge accounting and the risk management objective and strategy for undertaking
+the hedge. The documentation includes the Company’s risk management objective and strategy for undertaking hedge, the
+hedging/economic relationship, the hedged item or transaction, the nature of the risk being hedged, hedge ratio and how the
+Company would assess the effectiveness of changes in the hedging instrument’s fair value in offsetting the exposure to changes
+in the hedged item’s cash flows attributable to the hedged risk. Such hedges are expected to be highly effective in achieving
+offsetting changes in cash flows and are assessed on an on-going basis to determine that they actually have been highly
+effective throughout the financial reporting periods for which they were designated.
+Hedges that meet the criteria for hedge accounting and qualify as cash flow hedges are accounted as follows:
+Cash flow hedge
+A cash flow hedge is a hedge of the exposure to variability in cash flows that is attributable to a particular risk associated
+with a recognised asset or liability and could affect the Statement of profit and Loss. For designated and qualifying cash flow
+hedges, the effective portion of the cumulative gain or loss on the hedging instrument is initially recognised directly in other
+comprehensive income as cash flow hedge reserve. The ineffective portion of the gain or loss on the hedging instrument is
+recognised immediately as finance cost in the Statement of profit and Loss. When the hedged cash flow affects the Statement
+of profit and Loss, the effective portion of the gain or loss on the hedging instrument is recorded in the corresponding income
+or expense line of the Statement of profit and Loss. When a hedging instrument expires, is sold, terminated, exercised, or
+when a hedge no longer meets the criteria for hedge accounting, any cumulative gain or loss that has been recognised in OCI
+at that time remains in OCI and is recognised when the hedged forecast transaction is ultimately recognised in the Statement
+of profit and Loss. When a forecast transaction is no longer expected to occur, the cumulative gain or loss that was reported
+in OCI is immediately transferred to the Statement of profit and Loss.
+(vi) embedded derivatives
+An embedded derivative is a component of a hybrid instrument that also includes a non-derivative host contract with the
+effect that some of the cash flows of the combined instrument vary in a way similar to a stand-alone derivative.
+If the hybrid contract contains a host that is a financial asset within the scope of Ind AS 109, the Company does not separate
+embedded derivatives. Rather, it applies the classification requirements contained in Ind AS 109 to the entire hybrid contract.
+(vii) debt securities and other borrowed funds
+After initial measurement, debt issued and other borrowed funds are subsequently measured at amortised cost. Amortised
+cost is calculated by taking into account any discount or premium on issue funds, and transaction costs that are an integral
+part of the effective Interest Rate (eIR).
+(viii)Financial guarantees
+Financial guarantees are initially recognised in the financial statements at fair value, being the premium received. Subsequent
+to initial recognition, the Company’s liability under each guarantee is measured at the higher of the amount initially recognised
+less cumulative amortisation recognised in the Statement of profit and Loss.
+Annual Report 2022-23
+170
+
+=== Page 177 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+is recognised and interest revenue is calculated by applying the effective interest rate to the amortised cost (net of provision)
+rather than the gross carrying amount. 90dayspastdue is considered as default for classifying a financial instrument as credit
+impaired. If an event (for e.g. any natural calamity) warrants a provision higher than as mandated under eCL methodology,
+the Company may classify the financial asset in Stage 3 accordingly.
+As required by RBI Circular reference no. RBI/2019-20/170 dOR (nBFC).CC.pd.no. 109/22.10.106/ FY 2019-20 dated
+March 13, 2020; where impairment allowance under Ind AS 109 is lower than the provisioning required as per extant
+prudential norms on Income Recognition, Asset Classification and provisioning (IRACp) including borrower/beneficiary
+wise classification, provisioning for standard as well as restructured assets, npA ageing, etc., the Company shall appropriate
+the difference from their net profit or loss after tax to a separate ‘Impairment Reserve’.
+In line with Reserve Bank of India Master Circular on prudential norms on Income Recognition, Asset Classification and
+provisioning pertaining to Advances and Clarifications dated november 12, 2021, borrower accounts shall be flagged as
+overdue as part of the day-end processes for the due date, irrespective of the time of running such processes. Similarly,
+classification of borrower accounts as non-performing Asset / Stage 3 shall be done as part of day-end process for the relevant
+date i.e. more than 90 days overdue and npA/Stage 3 classification date shall be the calendar date for which the day end
+process is run. In other words, the date of non-performing Asset / Stage 3 shall reflect the asset classification status of an
+account at the day-end of that calendar date.
+The Company has carried out the requirement in line with Reserve Bank of India Clarification and accordingly the change in
+accounting policy is effective from financial year 2021-22 and impact on financials is disclosed in note 81B.
+Upgradation of accounts classified as Stage 3/non-performing assets (npA) - The Company upgrades loan accounts classified
+as Stage 3/ npA to ‘standard’ asset category only if the entire arrears of interest, principal and other amount are paid by the
+borrower and there is no change in the accounting policy followed by the Company in this regard. With regard to upgradation
+of accounts classified as npA due to restructuring, the instructions as specified for such cases as per the said RBI guidelines
+shall continue to be applicable.
+Credit-impaired financial assets
+At each reporting date, the Company assesses whether financial assets carried at amortised cost and debt financial assets
+carried at FVOCI are credit-impaired. A financial asset is ‘credit-impaired’ when one or more events that have a detrimental
+impact on the estimated future cash flows of the financial asset have occurred.
+evidence that a financial asset is credit-impaired includes the following observable data:
+a) Significant financial difficulty of the borrower or issuer;
+b) A breach of contract such as a default or past due event;
+c) The restructuring of a loan or advance by the Company on terms that the Company would not consider otherwise;
+d) It is becoming probable that the borrower will enter bankruptcy or other financial reorganisation; or
+e) The disappearance of an active market for a security because of financial difficulties.
+eCL on investment in Government securities
+The Company has invested in Government of India loans. Investment in Government securities are classified under stage
+1. no eCL has been applied on these investments as there is no history of delay in servicing of interest/ repayments. The
+Company does not expect any delay in interest/redemption servicing in future.
+eCL on Loans secured by the Company’s fixed deposit
+no eCL has been applied on loans given against the Company’s fixed deposit as they are fully secured by the Company’s fixed
+deposits.
+simplified approach for trade/ other receivables and contract assets
+The Company follows ‘simplified approach’ for recognition of impairment loss allowance on trade/ other receivables that
+do not contain a significant financing component. The application of simplified approach does not require the Company to
+track changes in credit risk. It recognises impairment loss allowance based on lifetime eCLs at each reporting date, right from
+its initial recognition. At every reporting date, the historical observed default rates are updated for changes in the forward-
+looking estimates. For trade receivables that contain a significant financing component a general approach is followed.
+Financial guarantee contracts
+The Company’s liability under financial guarantee is measured at the higher of the amount initially recognised less cumulative
+amortisation recognised in the Statement of profit and Loss, and the eCL provision. For this purpose, the Company estimates
+eCLs by applying a credit conversion factor. The eCLs related to financial guarantee contracts, if any, are recognised within
+provisions.
+Shriram Finance Limited
+173
+
+=== Page 197 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+13 inVestments
+(Rs. in crores)
+As at march 31, 2023 As at march 31, 2022
+Amotised At Fair At Fair others total Amotised At Fair At Fair others total
+Cost value value (at cost) Cost value value (at cost)
+Through Through Through Through
+oCi profit or oCi profit or
+particulars loss loss
+i) Investments in - - 512.31 - 512.31 - - 1,523.02 - 1,523.02
+mutual funds
+ii) Investments 5,219.92 - - - 5,219.92 3,154.39 - - - 3,154.39
+in government
+securities
+(Refer note 67)
+iii) Investments - 63.35 25.40 - 88.75 - - 23.89 - 23.89
+in equity
+instruments
+iv) Investments - - - 13.37 13.37 - - - 13.37 13.37
+in associate (at
+cost) (Refer
+note 45)
+v) Investments in 1,207.71 - - - 1,207.71 1,106.88 - - - 1,106.88
+pass through
+certificates
+(unquoted)
+vi) Investments in - - - - - - - 822.29 - 822.29
+certificate of
+deposits
+vii) Investments - - - - - 199.79 - - - 199.79
+in commercial
+papers
+viii) Investment - - - 1,562.24 1,562.24 - - - - -
+in subsidiary
+(Refer note
+45)
+ix) Others
+Venture - - 1.53 - 1.53 - - 1.53 - 1.53
+Capital Fund
+total Gross (A) 6,427.63 63.35 539.24 1,575.61 8,605.83 4,461.06 - 2,370.73 13.37 6,845.16
+i) Investments - 63.35 - - 63.35 - - - - -
+outside India
+ii) Investments in 6,427.63 - 539.24 1,575.61 8,542.48 4,461.06 - 2,370.73 13.37 6,845.16
+India
+total Gross (B) 6,427.63 63.35 539.24 1,575.61 8,605.83 4,461.06 - 2,370.73 13.37 6,845.16
+Less : Allowance (40.77) - - - (40.77) (36.00) - - - (36.00)
+for impairment
+loss (C)
+total - net d = (A) 6,386.86 63.35 539.24 1,575.61 8,565.06 4,425.06 - 2,370.73 13.37 6,809.16
+- (C)
+More information regarding the valuation methodologies can be found in note 54.09.
+There are no investments designated at FVtpL.
+The dividends of Rs. 6.52 crores (March 31, 2022: Rs. nil) received from investments in shares are recorded as dividend income.
+Shriram Finance Limited
+193
+
+=== Page 198 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+13 inVestments (Contd.)
+investments carried at amortised cost
+The table below shows the credit quality and the maximum exposure to credit risk per based on the Company’s internal credit
+rating system and year-end stage classification. The amounts presented are gross of impairment allowances. details of the
+Company’s internal grading system for investments carried at amortised cost are explained in note 55.02.
+(Rs. in crores)
+As at march 31, 2023 As at march 31, 2022
+stage 1 stage 2 stage 3 total stage 1 stage 2 stage 3 total
+particulars individual individual individual individual
+internal rating grade
+performing
+High grade 6,427.63 - - 6,427.63 4,461.06 - - 4,461.06
+total 6,427.63 - - 6,427.63 4,461.06 - - 4,461.06
+An analysis of changes in gross carrying amount and the corresponding eCLs on investments carried at amortised cost
+which are subject to eCL is as follows:
+(Rs. in crores)
+Year ended march 31, 2023 Year ended march 31, 2022
+particulars stage 1 stage 2 stage 3 total stage 1 stage 2 stage 3 total
+Gross carrying amount – 4,461.06 - - 4,461.06 3,214.21 - - 3,214.21
+opening balance
+effects of business 772.58 - - 772.58 - - - -
+combination (Refer note
+52)
+new assets originated or 2,505.54 - - 2,505.54 2,141.55 - - 2,141.55
+purchased
+Assets derecognised or (1,311.55) - - (1,311.55) (894.71) - - (894.71)
+matured (excluding write-
+offs)
+Closing balance 6,427.63 - - 6,427.63 4,461.06 - - 4,461.06
+reconciliation of eCL balance is given below:
+(Rs. in crores)
+Year ended march 31, 2023 Year ended march 31, 2022
+particulars stage 1 stage 2 stage 3 total stage 1 stage 2 stage 3 total
+opening balance ineCL 36.00 - - 36.00 38.01 - - 38.01
+effects of business 0.07 - - 0.07 - - - -
+combination (Refer note
+52)
+Changes to models and 4.70 - - 4.70 (2.00) - - (2.00)
+inputs used for eCL
+calculations
+Closing balance in eCL 40.77 - - 40.77 36.00 - - 36.00
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+14 other FinAnCiAL Assets
+Security deposits* 72.70 51.45
+total 72.70 51.45
+*net of allowance for impairment loss recognised on security deposit Rs. 4.08 crores (March 31, 2022: Rs. 0.39 crores).
+Annual Report 2022-23
+194
+
+=== Page 206 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+21 pAYABLes (Contd.)
+As at march 31, 2022 (Rs. in crores)
+particulars unbilled not outstanding for following periods from total
+due for due date of payment
+payment
+Less than 1-2 years 2-3 years more
+1 year than
+3 years
+(i) MSMe - - 0.02 - - - 0.02
+(ii) Others 108.81 - 50.63 4.25 1.10 1.22 166.01
+(iii) disputed dues – MSMe - - - - - - -
+(iv) disputed dues - Others - - - - - - -
+total 108.81 - 50.65 4.25 1.10 1.22 166.03
+(ii) other payables
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+(i) total outstanding dues of micro enterprises and small enterprises (Refer note 56) 0.36 1.46
+(ii) total outstanding dues of creditors other than micro enterprises and small 1.09 1.21
+enterprises
+total 1.45 2.67
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+22 deBt seCurities
+At amortised cost
+secured
+Redeemable non-convertible debentures
+- public issue ¥ 2,508.89 2,500.63
+- privately placed ¥ ¥ 27,648.08 18,768.05
+external commercial bond 12,513.28 19,011.29
+Senior secured notes 894.73 891.40
+unsecured
+Redeemable non-convertible debentures
+- privately placed 87.61 85.18
+total 43,652.59 41,256.55
+debt securities in India 30,244.58 21,353.86
+debt securities outside India 13,408.01 19,902.69
+total 43,652.59 41,256.55
+There are no debt securities measured at FVtpL or designated at FVtpL.
+¥ includes Rs. 87.68 crores (March 31, 2022 Rs. 47.36 crores) issued to related parties including directors.
+¥¥ includes Rs. 370.13 crores (March 31, 2022 Rs. 10.01 crores) issued to related parties.
+Annual Report 2022-23
+202
+
+=== Page 207 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+23 BorroWinGs (other thAn deBt seCurities)
+At amortised cost
+secured
+term loan from banks - InR 31,900.26 16,755.62
+term loan from financial institutions/corporates - InR 9,296.56 5,685.24
+external commercial borrowing - FCnR 9,828.01 4,243.13
+Loans repayable on demand from banks (Cash credit from banks) 459.10 454.86
+Other loans - InR - Securitisation liabilities 22,106.09 19,538.08
+total 73,590.02 46,676.93
+Borrowings in India 63,762.01 42,433.80
+Borrowings outside India 9,828.01 4,243.13
+total 73,590.02 46,676.93
+There are no borrowings measured at FVtpL or designated at FVtpL.
+The borrowings have not been guaranteed by directors or others. The Company has not defaulted in repayment of principal
+and interest to its lenders.
+The Company has utilised the funds raised from banks and financial institutions for the specific purpose for which they
+were borrowed.
+The Company has borrowed funds from banks and financial institutions on the basis of security of current assets. It has
+filed quarterly returns or statements of current assets with banks and financial institutions and the said returns/statements
+are in agreement with books of accounts.
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+24 deposits
+At amortised cost
+unsecured
+i. public deposits (Refer note 67)* 34,671.99 20,190.08
+ii. From Banks - -
+iii. From Others
+- deposits from corporates ** 1,467.84 1,729.76
+- Inter-corporate deposits *** - 29.14
+total 36,139.83 21,948.98
+There are no deposits measured at FVtpL or designated at FVtpL.
+* includes Rs. 3.47 crores (March 31, 2022 Rs. 3.01 crores) accepted from related parties including director.
+** includes Rs. 171.87 crores (March 31, 2022 Rs. 118.94 crores) accepted from related parties.
+*** includes Rs. nil (March 31, 2022 Rs. 27.45 crores) accepted from associate.
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+25 suBordinAted LiABiLities
+At amortised cost
+others
+unsecured
+Subordinated debts - debentures # 4,523.85 4,614.25
+total 4,523.85 4,614.25
+Shriram Finance Limited
+203
+
+=== Page 208 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+25 suBordinAted LiABiLities (Contd.)
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+Subordinated debts in India 4,523.85 4,614.25
+Subordinated debts outside India - -
+total 4,523.85 4,614.25
+There are no subordinated liabilities measured at FVtpL or designated at FVtpL.
+# includes Rs. 523.20 crores (March 31, 2022 Rs. 516.07 crores) issued to related parties.
+i deBt seCurities
+A) redeemable non-Convertible debenture (nCd) - secured
+i) public issue of non-Convertible debentures (nCd) of rs. 1,000/- each (ipo 2018 - 1)
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10%
+over 60 months 498.94 498.94
+upto 12 months 865.47 865.47
+total 1,364.41 1,364.41
+As at march 31, 2022 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10%
+over 60 months 497.98 497.98
+12-24 months 850.87 850.87
+total 1,348.85 1,348.85
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company had utilised the entire sum of Rs. 3,648.52 crores raised from public issue (net off expenses) towards repayment
+of borrowings as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 2,285.45 crores were redeemed on July 12, 2021.
+As per the terms of the issue Rs. 107.40 crores were redeemed on december 26, 2019.
+ii) public issue of non-Convertible debentures (nCd) of rs. 1,000/- each (ipo 2018 - 2)
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10%
+over 60 months 71.99 71.99
+upto 12 months 275.95 275.95
+total 347.94 347.94
+Annual Report 2022-23
+204
+
+=== Page 209 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+i deBt seCurities (Contd.)
+As at march 31, 2022 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10%
+over 60 months 71.82 71.82
+12-24 months 269.30 269.30
+total 341.12 341.12
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company had utilised the entire sum of Rs. 606.79 crores raised from public issue (net off expenses) for the purpose of
+onward disbursements as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 107.40 crores were redeemed on november 02, 2021.
+iii) public issue of non-Convertible debentures (nCd) of rs. 1,000/- each (ipo 2018 - 3)
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10%
+over 60 months 60.26 60.26
+upto 12 months 249.73 249.73
+total 309.99 309.99
+As at march 31, 2022 (Rs. in crores)
+rate of interest
+redeemable at par/ premium (from the date of the Balance sheet) total
+< 10%
+over 60 months 60.13 60.13
+12-24 months 243.38 243.38
+total 303.51 303.51
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company had utilised the entire sum of Rs. 537.32 crores raised from public issue (net off expenses) for the purpose of
+onward disbursements as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 247.04 crores were redeemed on February 06, 2022.
+iv) public issue of non-Convertible debentures (nCd) of rs. 1,000/- each (ipo 2019 - 1)
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10% >= 10% < 12%
+36-48 months 20.74 47.09 67.83
+12-24 months 34.06 74.00 108.06
+total 54.80 121.09 175.89
+Shriram Finance Limited
+205
+
+=== Page 210 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+i deBt seCurities (Contd.)
+As at march 31, 2022 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10% >= 10% < 12%
+48-60 months 20.65 45.16 65.81
+24-36 months 33.87 71.47 105.34
+upto 12 months 41.91 94.28 136.19
+total 96.43 210.91 307.34
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company has utilised the entire sum of Rs. 339.94 crores raised from public issue (net off expenses) for the purpose of
+onward disbursements as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 126.25 crores were redeemed on February 22, 2023.
+As per the terms of the issue Rs. 53.11 crores were redeemed on February 22, 2022.
+v) public issue of non-Convertible debentures (nCd) of rs. 1,000/- each (ipo 2019 - 2)
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10%
+36-48 months 26.57 26.57
+12-24 months 70.71 70.71
+total 97.28 97.28
+As at march 31, 2022 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10% >= 10% < 12%
+48-60 months 26.44 - 26.44
+24-36 months 68.61 - 68.61
+upto 12 months 79.87 24.89 104.76
+total 174.92 24.89 199.81
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company has utilised the entire sum of Rs. 193.67 crores raised from public issue (net off expenses) for the purpose of
+onward disbursements as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 100.65 crores were redeemed on January 28, 2023.
+vi) public issue of non-Convertible debentures (nCd) of rs. 1,000/- each (ipo 2019 - April) (effects of business
+combination - refer note 52)
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10%
+12-24 months 138.55 138.55
+total 138.55 138.55
+As at march 31, 2022 - nil
+Annual Report 2022-23
+206
+
+=== Page 211 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+i deBt seCurities (Contd.)
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company has utilised the entire sum of Rs. 252.51 crores raised from public issue (net off expenses) for the purpose of
+onward disbursements as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 130.36 crores were redeemed on April 30, 2022.
+vii) public issue of non-Convertible debentures (nCd) of rs. 1,000/- each (ipo 2019 - september) - (effects of business
+combination - refer note 52)
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10%
+12-24 months 74.82 74.82
+total 74.82 74.82
+As at march 31, 2022 - nil
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company has utilised the entire sum of Rs. 106.27 crores raised from public issue (net off expenses) for the purpose of
+onward disbursements as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 37.29 crores were redeemed on September 25, 2022.
+viii) privately placed redeemable non-Convertible debenture of rs. 1,000,000/- each
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance rate of interest total
+sheet) < 10% ^ $ >= 10% < 12%^ #
+over 60 months 11,899.74 - 11,899.74
+36-48 months $ 445.54 - 445.54
+24-36 months ^ $ 813.59 - 813.59
+12-24 months^ 3,863.34 1,615.46 5,478.80
+upto 12 months ^ # $ 7,944.80 206.11 8,150.91
+total 24,967.01 1,821.57 26,788.58
+^ nCd amounting to Rs. 4,067.70 crores issued at zero coupon rates and redeemable at premium are included in above on
+the basis of IRR.
+# includes nCd of Rs. 250.00 crores partly paid to the extent of Rs. 216.67 crores.
+$ out of above nCd having put/ call option are as under
+(Rs. in crores)
+sr no. rate of interest Amount put/ Call option date
+1 7.95% 260.00 August 12, 2023
+2 9.14% 50.00 October 31, 2025
+3 8.48% 100.00 April 02, 2027
+total 410.00
+Shriram Finance Limited
+207
+
+=== Page 212 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+i deBt seCurities (Contd.)
+As at march 31, 2022 (Rs. in crores)
+redeemable at par/ premium (from rate of interest total
+the date of the Balance sheet) < 10%^ >= 10% < 12% ^ >= 12% < 14% >=14% <16%
+over 60 months 6,374.70 - - - 6,374.70
+48-60 months 338.75 - - - 338.75
+36-48 months 352.54 - - - 352.54
+24-36 months ^ 461.91 1,301.21 - - 1,763.12
+12-24 months^ # $ 4,610.29 304.39 - - 4,914.68
+upto 12 months ^ $ 3,637.44 1,179.96 154.56 52.30 5,024.26
+total 15,775.63 2,785.56 154.56 52.30 18,768.05
+^ nCd amounting to Rs. 2,396.30 crores issued at zero coupon rates and redeemable at premium are included in above on
+the basis of IRR.
+# includes nCd of Rs. 250.00 crores partly paid to the extent of Rs. 116.67 crores.
+$ out of above nCd having put/ call option are as under
+(Rs. in crores)
+sr no. rate of interest Amount put/ Call option date
+1 7.46% 1,000.00 April 29, 2022
+2 7.15% 1,585.00 June 17, 2022
+total 2,585.00
+nature of security
+Secured by specific assets covered under hypothecation loan and by way of exclusive charge and equitable mortgage of
+immovable property.
+debentures may be bought back subject to applicable statutory and/or regulatory requirements, upon the terms and
+conditions as may be decided by the Company.
+ix) privately placed redeemable non-Convertible debenture of rs. 100,000/- each (effects of business combination -
+refer note 52)
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+< 10% > = 10% < 12%
+36-48 months 124.16 - 124.16
+24-36 months 399.35 - 399.35
+12-24 months - 335.99 335.99
+total 523.51 335.99 859.50
+As at march 31, 2022 - nil
+nature of security
+Secured by specific assets covered under hypothecation loan and by way of exclusive charge and equitable mortgage of
+immovable property.
+debentures may be bought back subject to applicable statutory and/or regulatory requirements, upon the terms and
+conditions as may be decided by the Company.
+(Rs. in crores)
+particulars As at As at
+march 31, 2023 march 31, 2022
+public issue (i + ii + iii + iv + v + vi + vii) 2,508.89 2,500.63
+privately placed (viii + ix) 27,648.08 18,768.05
+total non-Convertible debentures - secured 30,156.97 21,268.68
+Annual Report 2022-23
+208
+
+=== Page 213 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+i deBt seCurities (Contd.)
+B) external Commercial Bond (ed) - secured
+privately placed redeemable external Commercial Bond of rs. 100,000/- each
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+particulars rate of interest total
+< 10% >= 10% < 12%
+36-48 months 1,219.57 - 1,219.57
+24-36 months 3,305.98 - 3,305.98
+upto 12 months 6,030.31 1,957.42 7,987.73
+total 10,555.86 1,957.42 12,513.28
+As at march 31, 2022 (Rs. in crores)
+particulars rate of interest total
+< 10% >= 10% < 12%
+24-36 months 3,622.91 - 3,622.91
+12-24 months 9,564.27 - 9,564.27
+upto 12 months 5,824.11 - 5,824.11
+total 19,011.29 - 19,011.29
+On March 29, 2023, the Company issued and allotted USd 150,000,000 6.37% senior secured floating rate notes due 2026
+(“notes”) for a sum of Rs. 1,232.60 crores under the USd 3,500,000,000 Global Medium term note (GMtn) programme.
+The said notes are listed on Indian International exchange (“InX”). The proceeds of the issue of the notes have been utilised
+in accordance with the Company’s Social Finance Framework and as may be permitted by the RBI eCB guidelines for
+onward lending and other activities.
+On January 18, 2022, the Company issued and allotted USd 475,000,000 4.15% senior secured notes due 2025 in offshore
+market (Social Bonds) for sum of Rs. 3,512.86 crores under USd 3.5 billion GMtn programme. The said Social Bonds were
+listed on Singapore Stock exchange (SGX-St) on January 19, 2022. The proceeds of the issue of the Social Bonds have been
+utilised as per the Company’s Social Finance Framework, for onward lending and other activities as permitted by the RBI
+Master direction — external Commercial Borrowings, trade Credits and Structured Obligations.
+On March 31, 2021, the Company issued and allotted USd 225,000,000 4.40% senior secured notes due 2024 in offshore
+market (Social Bonds) for sum of Rs.1,630.35 crores to be consolidated and form a single series with the U.S.$500,000,000
+4.40% senior secured notes due 2024 issued on January 13, 2021 under USd 3 billion GMtn programme. The said Social
+Bonds were listed on Singapore Stock exchange (SGX-St) on April 01, 2021. The proceeds of the issue of the Social Bonds
+have been utilised as per the Company’s Social Finance Framework, for onward lending and other activities as permitted by
+the RBI Master direction — external Commercial Borrowings, trade Credits and Structured Obligations.
+On January 13, 2021, the Company issued and allotted USd 500,000,000 4.40% senior secured notes due 2024 in offshore
+market (Social Bonds) for sum of USd 499,950,000 equivalent to Rs. 3,672.50 crores under USd 3 Billion GMtn programme.
+The said Social Bonds were listed on Singapore Stock exchange (SGX-St) on January 14, 2021. The proceeds of the issue of
+the Social Bonds have been utilised as per the Company’s Social Finance Framework, for onward lending and other activities
+as permitted by the RBI Master direction – external Commercial Borrowings, trade Credits and Structured Obligations.
+during the year ended March 31, 2020, the Company issued and allotted USd 250,000,000 5.3750% senior secured notes due
+2022 in offshore market (notes) equivalent to Rs. 1,714.38 crores under USd 2,000,000,000 GMtn programme. The said
+notes are listed on Singapore Stock exchange (SGX-St). The proceeds of the issue of the notes have been utilised for the
+purpose of onward lending and other activities as may be permitted by the eCB directions.
+during the year ended March 31, 2020, the Company issued and allotted USd 500,000,000 5.100% senior secured notes due
+2023 in offshore market (Social Bonds) equivalent to Rs. 3,541.75 crores under USd 3,000,000,000 GMtn programme. The
+said Social Bonds are listed on Singapore Stock exchange (SGX-St). The proceeds of the issue of the Social Bonds have been
+utilised for the purpose of onward lending and other activities as per the Company’s Social Finance Framework and as may
+be permitted by the eCB directions.
+during the year ended March 31, 2019, the Company issued and allotted senior secured notes in offshore market (notes)
+aggregating to Rs. 2,849.90 crores consisting of 5.70% notes due 2022 under Rs. 5,000 crores Medium term note programme.
+Shriram Finance Limited
+209
+
+=== Page 214 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+i deBt seCurities (Contd.)
+The notes issued by the Company are listed on Singapore Stock exchange (SGX-St). The proceeds of the issue have been
+utilised for the purpose of onward disbursements.
+As per the terms of the issue, Rs. 1,753.76 crores were bought back on november 03, 2022 and Rs. 30.47 crores were
+bought back on november 17, 2022 ( dollar Bond - 3).
+As per the terms of the issue, Rs. 3,991.97 crores were redeemed on October 24, 2022.
+As per the terms of the issue, Rs. 1,210.16 crores were bought back on August 17, 2022.
+As per the terms of the issue, Rs. 591.64 crores were bought back on August 17, 2022 (dollar Bond 7).
+As per the terms of the issue, Rs. 2,849.90 crores were redeemed on February 28, 2022.
+nature of security
+Secured by way of an exclusive fixed charge over hypothecation loan receivables of the Company.
+C) senior secured notes
+senior secured notes of rs. 10,000,000/- each
+terms of repayment (Rs. in crores)
+particulars rate of interest As at As at
+march 31, 2023 march 31, 2022
+12-24 months <10% - 891.40
+upto 12 months <10% 894.73 -
+total 894.73 891.40
+during the year ended March 31, 2018, the Company had issued senior secured notes in offshore market (notes) aggregating
+to Rs. 1,160.00 crores consisting of Rs. 840.00 crores 8.10% notes due 2023 and Rs. 320.00 crores 7.90% notes due 2021
+payable in USd under Rs. 5,000.00 crores Medium term note programme. The notes issued by the Company are listed on
+Singapore Stock exchange (SGX- St).
+The Company had utilised the entire sum of Rs. 1,160.00 crores raised from senior secured notes towards asset financing
+activities as per the objects stated in the prospectus for the issue.
+during the year ended March 31, 2017, the Company had issued Rs. 1,350.00 crores 8.25 % senior secured notes at the
+price of 100.18% that are due for repayment on February 18, 2020. The said notes (with ISIn - XS 1549374475) are listed
+and traded on the Singapore Stock exchange (SGX-St) with a minimum board lot size of USd 200,000.
+The Company had utilised the entire sum of Rs. 1,350.00 crores raised from senior secured notes towards asset financing
+activities as per the objects stated in the prospectus for the issue.
+As per the terms of the issue, Rs. 1,350.00 crores were redeemed on February 18, 2020.
+As per the terms of the issue, Rs. 320.00 crores were redeemed on March 12, 2021.
+nature of security
+Secured by way of an exclusive fixed charge over hypothecation loan receivables of the Company.
+Annual Report 2022-23
+210
+
+=== Page 215 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+i deBt seCurities (Contd.)
+d) redeemable non-Convertible debenture (nCd) - unsecured
+privately placed redeemable non-Convertible debenture of rs. 1,000,000/- each
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+>= 12% < 14%
+12-24 months 87.61 87.61
+total 87.61 87.61
+As at march 31, 2022 (Rs. in crores)
+redeemable at par/ premium (from the date of the Balance sheet) rate of interest total
+>= 12% < 14%
+24-36 months 85.18 85.18
+total 85.18 85.18
+ii BorroWinGs (other thAn deBt seCurities)
+A) term loans from banks - secured (inr)
+As at march 31, 2023
+terms of repayment # (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+Over 60 months 9.75% 20 instalments of quarterly frequency 743.45
+48-60 months 8.11% to 9.75% 19 to 60 instalments of monthly and quarterly 5,982.37
+frequency
+36-48 months 7.50% to 11.15% 1 to 60 instalments of bullet, monthly and 7,278.41
+quarterly frequency
+24-36 months 8.43% to 10.72% 11 to 60 instalments of monthly, quarterly and 6,708.10
+specific frequency
+12-24 months 6.95% to 11.29% 1 to 48 instalments of bullet, monthly and 4,494.15
+quarterly frequency
+upto 12 months 6.50% to 13.12% 1 to 36 instalments of bullet, monthly, quarterly 6,693.78
+and specific frequency
+total 31,900.26
+# Loans are classified in respective time buckets based on option date.
+Shriram Finance Limited
+211
+
+=== Page 216 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+ii BorroWinGs (other thAn deBt seCurities) (Contd.)
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+As at march 31, 2022
+terms of repayment # (Rs. in crores)
+tenure (from the date of rate of interest repayment details Amount
+the Balance sheet)
+48-60 months 7.45% to 8.90% 20 to 60 instalments of monthly and quarterly 3,318.09
+frequency
+36-48 months 5.50% to 8.56% 14 to 60 instalments of monthly and quarterly 2,874.22
+frequency
+24-36 months 5.70% to 9.56% 1 to 48 instalments of bullet, monthly, quarterly 3,539.61
+and half-yearly frequency
+12-24 months 6.61% to 10.14% 1 to 36 instalments of bullet, monthly and 1,603.16
+quarterly frequency
+upto 12 months 5.60% to 10.34% 1 to 36 instalments of bullet, monthly, quarterly 5,420.54
+and specific frequency
+total 16,755.62
+# Loans are classified in respective time buckets based on option date.
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+B) term loans from financial institutions/corporates - secured (inr)
+As at march 31, 2023
+terms of repayment # (Rs. in crores)
+tenure (from the date of rate of interest repayment details Amount
+the Balance sheet)
+Over 60 months 8.30% 21 instalments of quarterly frequency 1,003.53
+48-60 months 8.50% 21 instalments of quarterly frequency 1,053.28
+36-48 months 7.34% to 9.25% 19 to 20 instalments of quarterly frequency 2,275.73
+24-36 months 7.20% to 10.75% 11 to 20 instalments of quarterly frequency 3,113.73
+12-24 months 7.52% to 11.05% 10 to 12 instalments of quarterly, half-yearly and 1,753.13
+specific frequency
+upto 12 months 9.70% to 10.50% 11 to 12 instalments of quarterly and specific 97.16
+frequency
+total 9,296.56
+# Loans are classified in respective time buckets based on option date.
+Annual Report 2022-23
+212
+
+=== Page 217 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+ii BorroWinGs (other thAn deBt seCurities) (Contd.)
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+As at march 31, 2022
+terms of repayment # (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+48-60 months 7.34% to 8.95% 19 to 20 instalments of quarterly frequency 1,227.32
+36-48 months 8.23% to 9.00% 1 to 20 instalments of bullet and quarterly 1,898.70
+frequency
+24-36 months 7.25% to 10.20% 11 instalments of quarterly, half-yearly and 2,229.80
+specific frequency
+12-24 months 9.70% to 10.50% 11 to 12 instalments of quarterly, half-yearly 197.15
+and specific frequency
+upto 12 months 7.44% to 9.07% 11 to 20 instalments of quarterly, half-yearly 132.27
+and specific frequency
+total 5,685.24
+# Loans are classified in respective time buckets based on option date.
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+C) external commercial borrowing
+As at march 31, 2023
+terms of repayment (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+Over 60 months 9.20% 16 instalments of specific frequency 2,053.32
+48-60 months 9.10% to 9.40% 9 to 11 instalments of half-yearly and 1,294.92
+specific frequency
+36-48 months 8.63% to 10.86% 11 to 13 instalments of half-yearly and 729.55
+specific frequency
+24-36 months 8.84% to 10.29% bullet frequency 2,655.29
+12-24 months 8.12% bullet frequency 208.71
+upto 12 months 9.83% to 10.02% bullet frequency 2,886.22
+total 9,828.01
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+As at march 31, 2022
+terms of repayment (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+Over 60 months 4.59% 11 instalments of half-yearly frequency 531.25
+48-60 months 8.63% to 10.86% 11 to 13 instalments of half-yearly and 873.29
+specific frequency
+24-36 months 8.12% bullet frequency 191.59
+12-24 months 9.83% to 10.02% bullet frequency 2,647.00
+total 4,243.13
+Shriram Finance Limited
+213
+
+=== Page 218 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+ii BorroWinGs (other thAn deBt seCurities) (Contd.)
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+d) Loans repayable on demand from banks (Cash credit from banks)
+As at march 31, 2023
+terms of repayment (Rs. in crores)
+particulars rate of interest Amount
+Secured by hypothecation of specific assets covered 6.10% to 10.80% 459.10
+under hypothecation loan agreements
+total 459.10
+As at march 31, 2022
+terms of repayment (Rs. in crores)
+particulars rate of interest Amount
+Secured by hypothecation of specific assets covered 7.30% to 10.45% 454.86
+under hypothecation loan agreements
+total 454.86
+e) other loans - (inr) - securitisation liabilities
+As at march 31, 2023
+terms of repayment (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+60-72 months 7.70% to 8.75% 1 to 73 instalments of monthly frequency 2,648.48
+48-60 months 6.10% to 8.55% 1 to 60 instalments of monthly frequency 7,660.57
+36-48 months 5.90% to 9.90% 1 to 88 instalments of monthly frequency 6,533.04
+24-36 months 6.05% to 9.11% 1 to 81 instalments of monthly frequency 4,315.75
+12-24 months 5.95% to 9.20% 1 to 65 instalments of monthly frequency 456.02
+upto 12 months 6.50% to 9.00% 1 to 69 instalments of monthly frequency 492.23
+total 22,106.09
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+As at march 31, 2022
+terms of repayment (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+48-60 months 5.90% to 9.00% 1 to 86 instalments of monthly frequency 11,209.94
+36-48 months 5.50% to 9.00% 1 to 67 instalments of monthly frequency 3,565.64
+24-36 months 6.31% to 9.40% 1 to 65 instalments of monthly frequency 1,166.14
+12-24 months 8.00% to 9.70% 1 to 61 instalments of monthly frequency 3,092.50
+upto 12 months 6.97% to 10.20% 1 to 61 instalments of monthly frequency 503.86
+total 19,538.08
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+Annual Report 2022-23
+214
+
+=== Page 219 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+iii deposits
+A) deposits from public - unsecured - [refer note 67]
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par (from the date of the Balance sheet) rate of interest total
+< 10%
+48-60 months 4,613.62 4,613.62
+36-48 months 3,540.37 3,540.37
+24-36 months 9,646.19 9,646.19
+12-24 months 8,259.06 8,259.06
+upto 12 months 8,612.75 8,612.75
+total 34,671.99 34,671.99
+As at march 31, 2022 (Rs. in crores)
+redeemable at par (from the date of the Balance sheet) rate of interest total
+< 10%
+48-60 months 2,446.18 2,446.18
+36-48 months 2,030.40 2,030.40
+24-36 months 5,523.97 5,523.97
+12-24 months 4,631.55 4,631.55
+upto 12 months 5,557.98 5,557.98
+total 20,190.08 20,190.08
+(Rs. in crores)
+particulars As at As at
+march 31, 2023 march 31, 2022
+total deposits from public 34,671.99 20,190.08
+B) deposits from corporates - unsecured
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par (from the date of the Balance sheet) rate of interest total
+< 10%
+48-60 months 39.71 39.71
+36-48 months 48.74 48.74
+24-36 months 223.18 223.18
+12-24 months 454.39 454.39
+upto 12 months 701.82 701.82
+total 1,467.84 1,467.84
+As at march 31, 2022 (Rs. in crores)
+redeemable at par (from the date of the Balance sheet) rate of interest total
+< 10%
+48-60 months 30.21 30.21
+36-48 months 13.24 13.24
+24-36 months 367.23 367.23
+12-24 months 150.65 150.65
+upto 12 months 1,168.43 1,168.43
+total 1,729.76 1,729.76
+Shriram Finance Limited
+215
+
+=== Page 220 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+iii deposits (Contd.)
+C) inter-corporate deposits
+terms of repayment
+As at march 31, 2023: nil
+As at march 31, 2022 (Rs. in crores)
+tenure (from the date of the Balance sheet) rate of interest repayment details total
+upto 12 months 4.50% to 7.00% Bullet repayment 29.14
+total 29.14
+iV suBordinAted LiABiLities
+A) subordinated liabilities - unsecured - debentures
+privately placed subordinated liabilities of rs. 1,000,000/- each
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par (from the date of the rate of interest total
+Balance sheet) <10% >=10% <12% >=12% <14%
+over 60 months - 79.00 - 79.00
+48-60 months 1,395.94 - - 1,395.94
+36-48 months 137.76 - - 137.76
+24-36 months 39.92 57.11 - 97.03
+12-24 months 41.08 548.28 1,723.84 2,313.20
+upto 12 months - 333.26 - 333.26
+total 1,614.70 1,017.65 1,723.84 4,356.19
+As at march 31, 2022 (Rs. in crores)
+redeemable at par (from the date of the rate of interest total
+Balance sheet) <10% >=10% <12% >=12% <14%
+over 60 months 1,395.11 78.94 - 1,474.05
+48-60 months 137.64 - - 137.64
+36-48 months 39.87 56.94 - 96.81
+24-36 months 41.04 541.92 1,680.52 2,263.48
+12-24 months - 332.92 - 332.92
+upto 12 months - 309.35 - 309.35
+total 1,613.66 1,320.07 1,680.52 4,614.25
+B) subordinated liabilities - unsecured - debentures
+privately placed subordinated liabilities of rs. 10,000,000/- each
+terms of repayment
+As at march 31, 2023 (Rs. in crores)
+redeemable at par (from the date of the Balance sheet) rate of interest total
+<10%
+over 60 months 167.66 167.66
+total 167.66 167.66
+As at march 31, 2022 - nil
+Annual Report 2022-23
+216
+
+=== Page 228 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+31 other eQuitY (Contd.)
+nature and purpose of reserves
+a) share application money pending allotment: The amount received on the application for equity shares of the
+Company on which allotment is not yet made, to the extent not refundable.
+b) securities premium: The amount received in excess of face value of the equity shares is recognised in securities
+premium. In case of equity-settled share based payment transactions, the difference between fair value on grant date
+and nominal value of share is accounted as securities premium. The reserve can be utilised only for limited purposes
+such as issuance of bonus shares in accordance with the provisions of the Companies Act, 2013.
+c) Capital reserve: Capital reserve is the excess of net assets taken over cost of consideration paid during amalgamation.
+(Refer note 52: Business combination)
+d) Capital redemption reserve: The Company has recognised capital redemption reserve on redemption of non-
+convertible redeemable preference shares from its retained earnings. The amount in capital redemption reserve is equal
+to nominal amount of the non-convertible redeemable preference shares redeemed. The Company may issue fully paid
+up bonus shares to its members out of the capital redemption reserve.
+e) debenture redemption reserve:
+(1)pursuant to Section 71 of the Companies Act, 2013 and circular 04/2013, read with notification issued date June 19,
+2016 issued by Ministry of Corporate Affairs, the Company is required to transfer 25% of the value of the outstanding
+debentures issued through public issue as per the present SeBI (Issue and Listing of debt Securities) Regulation,
+2008 to debenture redemption reserve (dRR) and no dRR is required in case of privately placed debenture. Also the
+Company is required before 30th day of April of each year to deposit or invest, as the case may be, a sum which shall
+not be less than 15% of the amount of its debenture issued through public issue maturing within one year from the
+balance sheet date.
+(2)As per the notification G.S.R. 574(e) dated August 16, 2019, the Ministry of Corporate Affairs has amended the
+Companies (Share Capital & debentures) Rules, dRR need not be created for debentures issued by a non-Banking
+Finance Company subsequent to the notification date. The Company has not created dRR on public issue of non-
+convertible debentures issued after the date of said notification.
+(3)In respect of the debentures issued through public issue, the Company has created dRR of Rs. 93.23 crores (March
+31, 2022: Rs. 170.31 crores). The Company subsequent to the year end has deposited a sum of Rs. 204.00 crores
+(March 31, 2022: Rs. 37.00 crores) in the form of fixed deposits with scheduled banks, representing 15% of the
+debenture issued through public issue, which are due for redemption within one year from the balance sheet date.
+(4)On redemption of the debentures for which the dRR is created, the amounts no longer necessary to be retained in
+this account need to be transferred to the retained earnings.
+f) General reserve:Under the erstwhile Companies Act, 1956, general reserve was created through an annual transfer of net
+income at a specified percentage in accordance with applicable regulations. Consequent to introduction of Companies
+Act, 2013, the requirement to mandatorily transfer a specified percentage of the net profit to general reserve has been
+withdrawn. However, the amount previously transferred to the general reserve can be utilised only in accordance with
+the specific requirements of Companies Act, 2013.
+g) statutory reserve: every year the Company transfers a sum of not less than twenty per cent of net profit of that year as
+disclosed in the statement of profit and loss to its Statutory Reserve pursuant to Section 45-IC of the RBI Act, 1934.
+Annual Report 2022-23
+224
+
+=== Page 232 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2023 march 31, 2022
+37 FinAnCe Costs
+on Financial liabilities measured at amortised cost
+interest on deposits 2,347.08 1,710.15
+interest on borrowings (other than debt securities)
+- Loans from banks 2,619.17 1,042.07
+- Loans from institutions and others 761.45 377.99
+- external commercial borrowings 524.99 368.27
+- Interest paid on securitisation 1,614.62 1,766.19
+interest on debt securities
+- debentures 2,646.22 1,780.59
+- Senior secured notes 75.32 90.86
+- external commercial bond 1,406.70 2,016.66
+- Commercial paper - 40.90
+interest on subordinated liabilities 502.86 508.66
+other interest expense
+- Interest on tax liability 0.06 -
+- Interest on lease liability 47.29 31.97
+total 12,545.76 9,734.31
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2023 march 31, 2022
+38 Fees And Commission expenses
+Brokerage 30.01 44.79
+Commission paid for loan sourcing 229.42 -
+professional charges-resource mobilisation 31.87 24.14
+processing charges on loans 2.08 4.52
+professional charges on securitisation 10.23 18.29
+total 303.61 91.74
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2023 march 31, 2022
+39 impAirment onFinAnCiALinstruments
+on financial instruments measured at amortised cost
+Loans (Refer note 64)* 4,128.79 3,865.02
+Investments 4.70 (2.00)
+Others
+- Undrawn commitments (0.40) (4.00)
+- Other assets 26.08 1.84
+total 4,159.17 3,860.86
+*Includes loss on disposal of repossessed assets Rs. 293.79 crores for the year ended March 31, 2023 (March 31, 2022: Rs.
+492.30 crores).
+Annual Report 2022-23
+228
+
+=== Page 240 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+46 retirement BeneFit pLAn (Contd.)
+As at As at
+particulars march 31, 2023 march 31, 2022
+Mortality rate during employment Indian Assured Indian Assured
+Lives mortality Lives mortality
+(2012-14) Urban (2012-14) Urban
+Mortality rate after employment nA nA
+investments quoted in active markets:
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+Government securities 124.38 75.16
+debt and other instruments 41.95 4.80
+total 166.33 79.96
+(Rs. in crores)
+Assumptions sensitivity level impact on defined impact on defined
+benefit obligation benefit obligation
+march 31, 2023 march 31, 2022
+discount rate 1% increase (11.95) (5.63)
+1% decrease 13.77 6.46
+Future salary increases 1% increase 13.78 6.44
+1% decrease (12.14) (5.70)
+Attrition rate 1% increase 2.49 0.84
+1% decrease (2.82) (0.95)
+(Rs. in crores)
+As at As at
+expected payment for future years march 31, 2023 march 31, 2022
+Within the next 12 months (next annual reporting period) 19.70 8.31
+Between 2 and 5 years 55.50 29.15
+Between 5 and 10 years 68.11 34.24
+Beyond 10 years 205.60 83.99
+total expected payments 348.91 155.69
+The Company expects to contribute Rs. 18.03 crores to the fund in the next financial year.
+The weighted average duration of the defined benefit obligation as at March 31, 2023 is 9 years (March 31, 2022: 9 years).
+Asset liability matching strategies
+The plan faces the ALM risk as to the matching cash flow. Since the plan is invested in lines of Rule 101 of Income tax
+Rules, 1962, this generally reduces ALM risk.
+Annual Report 2022-23
+236
+
+=== Page 265 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+54 FAir VALue meAsurement (Contd.)
+54.03: Valuation techniques
+Fair values of financial assets, other than those which are subsequently measured at amortised cost, have been arrived
+at as under:
+investments in mutual funds/ equity instruments
+Investment in units of mutual funds are measured based on their published net asset value (nAV), taking into account
+redemption and/or other restrictions. Such instruments are generally Level 1. equity instruments in non-listed entities are
+initially recognised at transaction price and re-measured (to the extent information is available) and valued on a case-by-
+case and classified as Level 3. Quoted equity instruments on recognised stock exchanges are valued at Level 1 hierarchy
+being the unadjusted quoted price as the reporting date.
+derivative Financial instruments
+Foreign exchange contracts include foreign exchange forward and swap contracts, interest rate swaps and over-the-
+counter foreign exchange options. These instruments are valued by either observable foreign exchange rates, observable
+or calculated forward points and option valuation models. With the exception of contracts where a directly observable
+rate is available which are disclosed as Level 1, the Company classifies derivative financial instruments as Level 2 financial
+instruments when no unobservable inputs are used for their valuation or the unobservable inputs used are not significant
+to the measurement (as a whole).
+Certificate of deposits (Cds)
+Certificate of deposits are short-term financial instruments issued by Banks. Financial Benchmark India private Limited
+(FBIL) has developed the FBIL-Cd, a new benchmark for the money market based on traded Cds reported on the
+FIMMdA trade Reporting and Confirmation System (FtRAC) platform of The Clearing Corporation of India Limited
+(CCIL). FBIL-Cd is announced for seven tenors of 14 days, 1 month, 2 months, 3 months, 6 months, 9 months and 12
+months. For valuation, the Company uses FBIL-Cd benchmark and based on that benchmark the Company interpolates
+and calculates Cd prices corresponding to their residual maturities and such instruments are classified as Level 2.
+54.04: transfer between fair value hierarchy levels
+during the year there were no transfers between level 1 and level 2. Similarly, there were no transfers from or transfer to
+level 3.
+54.05: movements in Level 3 financial instruments measured at fair value
+The following tables show a reconciliation of the opening and closing amounts of Level 3 financial assets and liabilities
+which are recorded at fair value. transfers from Level 3 to Level 2 occur when the market for some securities became more
+liquid, which eliminates the need for the previously required significant unobservable valuation inputs. Since the transfer,
+these instruments have been valued using valuation models incorporating observable market inputs. transfers into Level 3
+reflect changes in market conditions as a result of which instruments become less liquid. Therefore, the Company requires
+significant unobservable inputs to calculate their fair value.
+The following tables show the reconciliation of the opening and closing amounts of Level 3 financial assets and liabilities
+measured at fair value:
+(Rs. in crores)
+equity instruments
+As at As at
+particulars march 31, 2023 march 31, 2022
+opening balance 23.89 6.74
+On account of business combination 0.01 -
+purchase - -
+Sales - -
+Issuances - -
+Settlements - -
+Shriram Finance Limited
+261
+
+=== Page 267 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+54 FAir VALue meAsurement (Contd.)
+(Rs. in crores)
+As at march 31, 2023 Carrying Fair value
+amount Level-1 Level-2 Level-3 total
+Financial assets:
+Cash and cash equivalents 9,505.30 4,581.25 4,937.42 - 9,518.67
+Bank balance other than cash and 6,312.11 8.63 6,280.10 - 6,288.73
+cash equivalents
+trade receivables 17.00 - - 17.00 17.00
+Other receivables 260.12 - - 260.12 260.12
+Loans 171,984.58 - - 171,368.77 171,368.77
+Investments at amortised cost 6,386.86 5,077.41 - 1,187.68 6,265.09
+Other investments 1,575.61 - - 1,575.61 1,575.61
+Other financial assets 72.70 - - 63.86 63.86
+total financial assets 196,114.28 9,667.29 11,217.52 174,473.04 195,357.85
+Financial liabilities:
+trade payables 293.24 - - 293.24 293.24
+Other payables 1.45 - - 1.45 1.45
+debt securities 43,652.59 - 39,229.29 - 39,229.29
+Borrowings (other than debt 73,590.02 - 72,288.01 - 72,288.01
+securities)
+deposits 36,139.83 - - 35,308.09 35,308.09
+Subordinated liabilities 4,523.85 - 4,542.12 - 4,542.12
+Lease liabilities 563.46 - - 563.46 563.46
+Other financial liabilities 1,020.66 - - 1,020.66 1,020.66
+total financial liabilities 159,785.10 - 116,059.42 37,186.90 153,246.32
+off-balance sheet items
+Other commitments 283.98 - - 283.98 283.98
+total off-balance sheet items 283.98 - - 283.98 283.98
+(Rs. in crores)
+As at march 31, 2022 Carrying Fair value
+amount Level-1 Level-2 Level-3 total
+Financial assets:
+Cash and cash equivalents 10,662.44 5,953.99 4,701.32 - 10,655.31
+Bank balance other than cash and 5,692.72 9.72 5,126.81 - 5,136.53
+cash equivalents
+trade receivables 5.35 - - 5.35 5.35
+Other receivables 190.49 - - 190.49 190.49
+Loans 116,665.15 - - 115,370.83 115,370.83
+Investments at amortised cost 4,425.06 3,155.70 - 1,082.12 4,237.82
+Other investments 13.37 - - 13.37 13.37
+Other financial assets 51.45 - - 42.70 42.70
+total financial assets 137,706.03 9,119.41 9,828.13 116,704.86 135,652.40
+Financial liabilities:
+trade payables 166.03 - - 166.03 166.03
+Other payables 2.67 - - 2.67 2.67
+debt securities 41,256.55 - 40,467.60 - 40,467.60
+Borrowings (other than debt 46,676.93 - 47,147.82 - 47,147.82
+securities)
+deposits 21,948.98 - - 23,963.34 23,963.34
+Subordinated liabilities 4,614.25 - 4,962.46 - 4,962.46
+Lease liabilities 349.43 - - 349.43 349.43
+Other financial liabilities 859.64 - - 859.64 859.64
+total financial liabilities 115,874.48 - 92,577.88 25,341.11 117,918.99
+off-balance sheet items
+Other commitments 92.43 - - 92.43 92.43
+total off-balance sheet items 92.43 - - 92.43 92.43
+Shriram Finance Limited
+263
+
+=== Page 268 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+54 FAir VALue meAsurement (Contd.)
+note:
+The management assessed that cash and cash equivalents, trade receivables, trade payables, other receivables, other
+payables and other financial liabilities approximate their carrying amounts largely due to the short-term maturities of
+these instruments.
+54.09: Valuation methodologies of financial instruments not measured at fair value
+Below are the methodologies and assumptions used to determine fair values for the above financial instruments which
+are not recorded and measured at fair value in the Company’s financial statements. These fair values were calculated for
+disclosure purposes only. The below methodologies and assumptions relate only to the instruments in the above tables.
+short-term financial assets and liabilities
+For financial assets and financial liabilities that have a short-term maturity (less than twelve months), the carrying
+amounts, which are net of impairment, are a reasonable approximation of their fair value. Such instruments include: trade
+receivables, other receivables, balances other than cash and cash equivalents and trade payables without a specific maturity.
+Loans and advances to customers
+The fair values of loans and receivables are estimated by discounted cash flow models based on contractual cash flows using
+actual yields.
+pass through certificates
+These instruments include asset backed securities. The market for these securities is not active. Therefore, the Company
+uses a variety of valuation techniques to measure their fair values. expected cash flow levels are estimated by using
+quantitative and qualitative measures regarding the characteristics of the underlying assets including prepayment rates,
+default rates and other economic drivers such as loan-to-value ratios, emergence period estimation, indebtedness and
+rental income levels. Instruments with no comparable instruments or valuation inputs are classified as Level 3.
+investment in associate at cost
+Investment in associate: As per Ind AS 28 Interest in associate are recognised at cost and not adjusted to fair value at the
+end of each reporting period. Cost represents amount paid for acquisition of the said investments. The Company assesses
+at the end of each reporting period, if there are any indications that the said investments may be impaired. If so, the
+Company estimates the recoverable value/amount of the investment and provides for impairment, if any i.e. the deficit in
+the recoverable value over cost.
+investment in subsidiary
+The Company has accounted for its investment in subsidiary at fair value at the time of acquisition due to business
+combination. The investment is subsequently measured at cost.
+investment in government securities at amortised cost
+The fair values financial assets held-to-maturity investments are estimated using a discounted cash flow model based on
+contractual cash flows using actual or estimated yields and discounting by yields incorporating the counterparties credit
+risk.
+issued debt and borrowings
+The fair value of issued debt is estimated by a discounted cash flow model incorporating interest rate from market-
+observable data such as secondary prices for its traded debt.
+deposits
+The fair value of public deposits and deposit from corporates is estimated by discounting the future cash flows considering
+the interest rate applicable on the reporting date for deposits of similar tenure and scheme (cumulative/non-cumulative).
+Inter-corporate deposits are estimated at their carrying amounts due to the short-term maturities of these deposits.
+off-balance sheet positions
+estimated fair values of off-balance sheet positions are based on the carrying amounts due to the short-term maturities of
+these positions.
+Annual Report 2022-23
+264
+
+=== Page 274 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.)
+1.45
+63.35 17.00 72.70
+668.81539.24 260.12 293.24703.28
+9,505.306,312.11 6,427.63 5,758.70 1,020.66
+otal 41,305.2854,470.8983,372.76 54,110.41
+t 217,170.41 241,036.67 1,86,926.26
+(Rs. in crores)
+- - - - - - - -
+0.05
+26.93 63.35 72.70
+320.00 179.07
+4,008.953,282.04 7,454.02 1,311.05
+14,955.67 16,765.7954,110.41
+(9,311.77)
+ver 5 years
+o
+- - - - - - -
+9.01
+95.6065.68 11.56
+992.72 109.05
+9,750.564,843.488,715.731,828.00
+21,672.32 22,835.33 25,258.3863,422.18
+(2,423.05)
+ver 3 years &
+upto 5 years
+o
+- - - - - - -
+98.97 64.12
+104.49 102.07 244.67
+1,244.58 2,859.20
+95,297.78 96,847.8921,117.2113,961.6936,903.84 75,150.7321,697.1665,845.23
+ver 1 year &
+o upto 3 years
+- - - - - - -
+7.91
+61.74 82.3896.82
+421.19 305.00
+1,902.06 5,513.94
+44,017.92 46,410.8210,724.4713,937.53 30,660.1415,750.6844,148.06
+ver 6 months
+o & upto 1 year
+- - - - - - -
+37.83 43.3069.35
+841.04490.73 109.90 172.00
+2,671.474,383.60 8,031.96
+24,818.70 26,298.20 10,926.52 18,266.2428,397.38
+ver 3 months
+o
+& upto 6 months
+- - -
+1.45
+17.0049.42 44.81
+512.31 377.20 274.50293.24 778.81
+9,505.303,374.44 2,252.105,601.98
+27,354.74 11,578.09
+arch 31, 2023: 41,190.41 20,824.9820,365.4320,365.43
+m months
+Less than 3
+ement (Contd.)
+AG
+n
+A
+m
+K
+is
+r
+erivative assets eposits*ebt securities*rade payables
+55 aturity pattern of assets and liabilities as onarticulars rade receivablesotal undiscounted financial assetsotal undiscounted financial liabilitieset undiscounted financial assets/
+Cash and cash equivalentsBank balance other than aboved Financial assets at fair value throughprofit and lossLoans*Financial investments at FVOCIFinancial investments at amortised costt Other receivablesOther financial assetsd d Borrowings (other than debt securities)*Subordinated liabilities*t Other payablesLease liabilitiesOther financial liabilities
+p Financial assets t Financial liabilities t n (liabilities)Cumulative net undiscounted financialassets/ (liabilities)
+55.03.01: Analysis of financial assets and liabilities by remaining maturitiesThe table below summarises the maturity profile of the Company’s financial assets and liabilities as at March 31. All derivatives used for hedging and natural hedges are shownby maturity. Repayments which are subject to notice are treated as if notice were to be given immediately. However, the Company expects that many customers will not requestrepayment on the earliest date it could be required to pay and the table does not reflect the expected cash flows indicated by its deposit retention history.m * includes future interest
+Annual Report 2022-23
+270
+
+=== Page 275 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+-
+5.35 2.67
+51.45
+201.40 190.49 166.01445.46859.64
+5,692.722,370.73 4,461.06 6,206.10
+otal 10,662.44 25,882.7549,345.1152,053.56 37,097.07
+t 148,422.73 172,058.37 134,961.30
+(Rs. in crores)
+- - - - - - - - - -
+25.42 51.45 50.61 99.69
+1,792.342,656.02 4,525.23 8,960.671,606.00
+10,716.97(6,191.74)37,097.07
+ver 5 years
+o
+- - - - - - - -
+7.51 5.39
+89.58
+137.84 565.38 521.20
+5,526.915,692.145,307.19 1,127.26
+17,558.94 18,269.67 17,142.4143,288.81
+ver 3 years &
+upto 5 years
+o
+- - - - - -
+0.31
+63.56 81.92 99.19
+559.48 641.28 155.57
+3,323.50
+71,816.77 73,163.0112,642.2121,192.8224,057.35 61,470.9511,692.0642,161.55
+ver 1 year &
+o upto 3 years
+- - - - - - - -
+46.59 48.4258.01
+158.46 466.40
+1,317.79 3,645.559,511.65 4,642.11
+26,984.78 28,507.6210,135.48 23,865.5130,469.49
+ver 6 months
+o & upto 1 year
+- - - - - - - -
+27.62 25.7253.30
+113.89 808.00152.00
+1,031.15 2,127.664,948.26 8,114.947,603.72
+14,546.00 15,718.66 25,827.38
+ver 3 months
+o
+& upto 6 months
+- - -
+5.35 2.67
+26.85 26.48
+326.03 137.00165.70 643.75
+2,784.302,345.31 1,940.422,556.008,178.50
+10,662.44 15,723.90
+arch 31, 2022: 31,874.18 13,650.5218,223.6618,223.66
+m months
+Less than 3
+ement (Contd.)
+AG
+n
+A
+m
+K
+is
+r
+erivative assets eposits*ebt securities*
+55 aturity pattern of assets and liabilities as onrade receivables rade payables et undiscounted financial assets/
+articularsCash and cash equivalentsBank balance other than aboved Financial assets at fair value throughprofit and lossLoans*Financial investments at FVOCIFinancial investments at amortised costt Other receivablesOther financial assetsotal undiscounted financial assetsd d Borrowings (other than debt securities)*Subordinated liabilities*t Other payablesLease liabilitiesOther financial liabilitiesotal undiscounted financial liabilities
+m p Financial assets t Financial liabilities t n (liabilities)Cumulative net undiscounted financialassets/ (liabilities)* includes future interest
+Shriram Finance Limited
+271
+
+=== Page 281 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+61 trAnsFer oF FinAnCiAL Assets
+note 61.01: transferred financial assets that are not derecognised in their entirety
+The following table provides a summary of financial assets that have been transferred in such a way that part or all of the
+transferred financial assets do not qualify for derecognition, together with the associated liabilities.
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+securitisation
+Carrying amount of transferred assets measured at amortised cost (held as 22,226.46 21,120.76
+collateral)
+Carrying amount of associated liabilities [Borrowings (other than debt securities)- 22,106.09 19,538.08
+measured at amortised cost]
+Fair value of assets 22,089.53 21,105.47
+Fair value of associated liabilities 21,891.26 19,765.43
+net position at fair value 198.27 1,340.04
+note 61.02: transferred financial assets that are derecognised in their entirety
+The Company has assigned loans (earlier measured at amortised cost) by way of direct assignment. As per the terms of
+these deals, since substantial risk and rewards related to these assets were transferred to the extent of 90% of the assets
+transferred to the buyer, the assets have been de-recognised from the Company’s balance sheet. The table below summarises
+the carrying amount of the derecognised financial assets :
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+direct assignment
+Carrying amount of transferred assets measured at amortised cost 2,665.25 1,599.67
+Carrying amount of exposures retained by the Company at amortised cost 266.53 159.97
+note 61.03: transferred financial assets that are derecognised in their entirety but where the Company has continuing
+involvement
+The Company has not transferred any assets that are derecognised in their entirety where the Company continues to have
+continuing involvement.
+62 expenditure in ForeiGn CurrenCY (ACCruAL BAsis)
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2023 march 31, 2022
+professional charges-resource mobilisation 106.28 36.63
+professional charges on securitisation 2.93 -
+total 109.21 36.63
+63 detAiLs oF Csr expenses
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2023 march 31, 2022
+a) Gross amount required to be spent by the Company during the year 93.66 69.12
+b) Amount spent during the year
+- On purposes other than construction/acquisition of any asset
+paid in cash 93.74 69.72
+Yet to be paid in cash - -
+total 93.74 69.72
+Shriram Finance Limited
+277
+
+=== Page 291 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+93 LiQuiditY risK
+public disclosure on Liquidity risk for the year ended march 31, 2023 and march 31, 2022 pursuant to rBi circular
+dated november 04, 2019 on Liquidity risk management Framework for non-Banking Financial Companies and
+Core investment Companies
+1
+(i) Funding concentration based on significant counterparty (both deposits and borrowings)
+number of Amount (rs. in % of total % of total
+3
+significant crores)* deposits liabilities
+particulars counterparties
+As at march 31, 2023 18 67,207.87 185.97% 41.91%
+As at march 31, 2022 13 39,594.35 180.39% 34.08%
+*Includes securitisation liabilities exposure
+(ii) top 20 large deposits (amount in rs. in crores and % of total deposits)
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+total amount of top 20 large deposits 1,628.33 1,793.23
+percentage of amount of top 20 large deposits to total deposits 4.51% 8.17%
+(iii) top 10 borrowings (amount in rs. in crores and % of total borrowings)
+(Rs. in crores)
+As at As at
+particulars march 31, 2023 march 31, 2022
+total amount of top 10 borrowings* 48,886.75 35,696.57
+percentage of amount of top 10 borrowings to total borrowings 30.96% 31.18%
+*Includes securitisation liabilities exposure
+2
+(iv) Funding concentration based on significant instrument/ product
+(Rs. in crores)
+sr. name of the instrument/product As at march 31, 2023 As at march 31, 2022
+no. Amount % of total Amount % of total
+3 3
+liabilities liabilities
+1 Redeemable non-convertible debentures 30,244.58 18.86% 21,353.86 18.38%
+(secured and unsecured)
+2 external commercial bond 12,513.28 7.80% 19,011.29 16.36%
+3 term loan from banks 31,900.26 19.89% 16,755.62 14.42%
+4 term loan from financial institutions/ 9,296.56 5.80% 5,685.24 4.89%
+corporates
+5 external commercial borrowing 9,828.01 6.13% 4,243.13 3.65%
+6 Other loans - Securitisation liabilities 22,106.09 13.79% 19,538.08 16.82%
+7 deposits 36,139.83 22.54% 21,948.98 18.89%
+8 Subordinated debts 4,523.85 2.82% 4,614.25 3.97%
+(v) stock ratios
+sr. particulars As at march 31, 2023 As at march 31, 2022
+no. as a % as a % as a % as a % as a % as a %
+of total of total of total of total of total of total
+3 3
+public liabilities assets public liabilities assets
+4 4
+funds funds
+(a) Commercial papers - - - - - -
+(b) non-convertible debentures - - - - - -
+(original maturity of less than
+one year)
+5
+(c) Other short-term liabilities 3.62% 3.56% 2.80% 4.66% 4.58% 3.75%
+Shriram Finance Limited
+287
+
+=== Page 309 ===
+notes FORMInG pARt OF tHe StAndALOne FInAnCIAL StAteMentS
+FOR tHe YeAR ended MARCH 31, 2023 (Contd.) standalone accounts
+Form AoC-1
+(pursuant to first proviso to sub- section (3) of section 129 read with rule 5 of Companies (Accounts) rules, 2014)
+statement containing salient features of the financial statement of subsidiaries/ associate companies/ joint ventures
+part A: subsidiaries (refer note 45) (Rs. in crores)
+sr. particulars
+no.
+1 name of the subsidiary shriram housing
+Finance Limited
+(from April 01, 2022)
+2 Reporting period for the subsidiary concerned, if different from the holding company’s nA
+reporting period
+3 Reporting currency and exchange rate as on the last date of the relevant financial year in the nA
+case of foreign subsidiaries
+4 Share capital 326.05
+5 Reserves & surplus 973.14
+6 total assets 7,742.67
+7 total liabilities 6,443.48
+8 Investments (included in total assets) 256.88
+9 turnover 793.63
+10 profit before taxation 169.96
+11 provision for taxation 32.21
+12 Profit after taxation 137.75
+13 proposed dividend -
+14 % of shareholding 84.82%
+note:
+1. names of subsidiaries which are yet to commence operations: nIL
+2. names of subsidiaries which have been liquidated or sold during the year: nIL
+part B: Associates and joint venture (refer note 45)
+sr. no. particulars - Associate shriram Automall
+india Limited
+1 Latest audited balance sheet date March 31, 2023
+2 Shares of associate held by the Company on the year end
+no. 13,369,565
+Amount of investment in associate (Rs. in crores) 13.37
+extent of holding % 44.56%
+Shriram Finance Limited
+305

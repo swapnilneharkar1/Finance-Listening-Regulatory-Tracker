@@ -1,0 +1,1429 @@
+Company: IIFL Finance
+Type: annual report (standalone notes to accounts)
+Period: FY26
+Source: https://nsearchives.nseindia.in/annual_reports/AR_29509_IIFL_2025_2026_A_22322551_30062026231858.pdf
+Pages in document: 534
+
+=== Page 247 ===
+STANDALONE FINANCIAL STATEMENTS
+STATEMENT OF CASH FLOW
+FOR THE YEAR ENDED MARCH 31, 2026
+(₹ in crores)
+Particulars Note no. Year ended Year ended
+March 31, 2026 March 31, 2025
+Sale of property, plant and equipment and other 0.94 1.30
+intangible assets
+Purchase of equity investments in subsidiaries - (52.08)
+Purchase of investment property - (575.00)
+Proceeds/ (purchase) of investments (428.37) (701.78)
+Proceeds/ (deposits) from maturity of deposits 226.27 105.32
+placed with banks
+Net cash (used in)/ generated from investing (271.03) (1,249.80)
+activities (B)
+C. Cash flow from financing activities
+Proceeds from issue of equity share (including 13.94 1,281.89
+securities premium)
+Proceeds from share application pending (0.24) (0.26)
+allotment
+Dividend paid (170.09) -
+Proceeds from debt securities 24,054.57 11,843.71
+Repayment of debt securities (19,643.88) (4,822.20)
+Proceeds from borrowings (other than debt 27,383.56 15,577.73
+securities)
+Repayment of borrowings (other than debt (19,063.85) (18,225.48)
+securities)
+Proceeds from subordinated liabilities 1,865.00 225.62
+Repayment of subordinated liabilities (32.33) (50.00)
+Payment of lease liability (120.49) (125.41)
+Net cash (used in)/ generated from financing 14,286.19 5,705.60
+activities (C)
+Net increase/ (decrease) in cash and cash 794.16 (335.69)
+equivalents ( A + B + C )
+Add : Opening cash and cash equivalent as at 528.23 863.92
+the beginning of the year
+Cash and cash equivalents as at the end of the 4 1,322.39 528.23
+year
+See accompanying notes forming part of the 1 - 64
+financial statements
+In terms of our report attached of even date
+For Sharp & Tannan Associates For G. M. Kapadia & Co. For and on behalf of the Board of Directors
+Chartered Accountants Chartered Accountants of IIFL FINANCE LIMITED
+Firm Registration No. 109983W Firm Registration No. 104767W
+By the hand of By the hand of
+Parthiv S. Desai Atul Shah B. P. Kanungo Nirmal Jain
+Partner Partner Chairperson & Independent Managing Director
+Membership No. 042624 Membership No. 039569 Director DIN : 00010535
+DIN : 07820090
+Place : Mumbai Kapish Jain Samrat Sanyal
+Dated: April 29, 2026 Chief Financial Officer Company Secretary &
+Compliance Officer
+IIFL FINANCE LIMITED 311
+
+=== Page 256 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+Interest income is recognised in Statement of profit and requirements related to the new category apply
+loss for FVTOCI debt instruments. Other changes in fair prospectively from the first day of the first reporting
+value of FVTOCI financial assets are recognised in other period following the change in business model that
+comprehensive income. When the asset is disposed of, result in reclassifying the Company’s financial assets.
+the cumulative gain or loss previously accumulated in Changes in contractual cash flows are considered
+reserve is transferred to Statement of Profit and Loss. under the accounting policy on modification and
+derecognition of financial assets described below.
+Financial instruments measured at fair value through
+Profit and Loss (“FVTPL”) Impairment of financial assets
+All financial assets are recognized initially at fair value Company recognizes loss allowances using the
+plus, in the case of financial assets not recorded at fair Expected Credit Loss (“ECL”) model for the financial
+value through profit or loss (FVTPL), transaction costs assets which are not fair valued through profit and
+that are attributable to the acquisition of the financial loss. ECL is calculated using a model which captures
+asset. However, trade receivables that do not contain portfolio performance over a period of time. ECL is a
+a significant financing component are measured at probability-weighted estimate of credit losses. A credit
+transaction price. loss is the difference between the cash flows that are
+due to an entity in accordance with the contract and the
+Instruments that do not meet the amortised cost or
+cash flows that the entity expects to receive discounted
+FVTOCI criteria are measured at FVTPL. Financial assets
+at the original EIR. Vintage loss curve model is used
+at FVTPL are measured at fair value at the end of each
+for ECL computation of retail portfolio which involves
+reporting period, with any gains or losses arising on re-
+assessment of performance of segmented portfolio
+measurement recognised in the Statement of Profit and
+over a time period. The model tracks month-wise losses
+Loss. The gain or loss on disposal is recognised in the
+during the loan tenor. Vintage loss rate models provide a
+Statement of Profit and Loss.
+simple, reasonable model for both one-year and lifetime
+Interest income is recognised in the Statement of expected credit loss forecasts. For wholesale portfolio,
+Profit and Loss for FVTPL debt instruments. Dividend ECL computation is done for each loan account based
+on financial assets at FVTPL is recognised when the on CRISIL default study and International Review Board
+Company’s right to receive dividend is established. ("IRB") guidelines. Additionally, forecasts of future macro
+situations and economic conditions are considered
+Investments in equity instruments at FVTOCI
+as part of forward economic guidance (FEG) model.
+On initial recognition, the Company can make an
+Forward looking economic scenarios determined with
+irrevocable election (on an instrument-by-instrument
+reference to external forecasts of economic parameters
+basis) to present the subsequent changes in fair value in
+that have demonstrated a linkage to the performance
+other comprehensive income pertaining to investments
+of our portfolios over a period of time have been applied
+in equity instruments. This election is not permitted if
+to determine impact of macro-economic factors.
+the equity investment is held for trading. These elected
+ECL is measured through a loss allowance at an
+investments are initially measured at fair value plus
+amount equal to:
+transaction costs. Subsequently, they are measured at
+fair value with gains and losses arising from changes 12-month ECL, i.e. ECL that result from those
+in fair value recognised in other comprehensive income default events on the financial instrument that are
+and accumulated in the 'Reserve for equity instruments possible within 12 months after the reporting date
+through other comprehensive income'. The cumulative (referred to as Stage 1); or
+gain or loss is not reclassified to Statement of Profit and
+full lifetime ECL, i.e. lifetime ECL that result from all
+Loss on disposal of the investments. Dividends from
+possible default events over the life of the financial
+these investments are recognised in the Statement of
+instrument (referred to as Stage 2 and Stage 3).
+Profit and Loss when the Company’s right to receive
+dividends is established. A loss allowance for full lifetime ECL is required for a
+financial instrument if the credit risk on that financial
+Reclassifications
+instrument has increased significantly since initial
+If the business model under which the Company holds recognition. For all other financial instruments, ECLs
+financial assets changes, the financial assets affected are measured at an amount equal to the 12-month ECL.
+are reclassified. The classification and measurement
+The Company measures ECL on an individual basis,
+320 Integrated Annual Report 2025-26
+
+=== Page 259 ===
+STANDALONE FINANCIAL STATEMENTS
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+difference between the asset’s carrying amount and the fair value of the compound instrument as a whole.
+the sum of the consideration received and receivable This is recognised and included in equity, net of income
+and the cumulative gain/loss that had been recognised tax effects, and is not subsequently re-measured. In
+in OCI and accumulated in equity is recognised in the addition, the conversion option classified as equity will
+Statement of Profit and Loss, with the exception of remain in equity until the conversion option is exercised,
+equity investment designated as measured at FVTOCI, in which case, the balance recognised in equity will be
+where the cumulative gain/loss previously recognised transferred to other component of equity. Where the
+in OCI is not subsequently reclassified to the Statement conversion option remains unexercised at the maturity
+of Profit and Loss. date of the convertible note, the balance recognised in
+equity will be transferred to retained earnings. No gain/
+Write-off
+loss is recognised in Statement of Profit and Loss upon
+Loans and debt securities are written off when the conversion or expiration of the conversion option.
+Company has no reasonable expectations of recovering
+Transaction costs that relate to the issue of the
+the financial asset (either in its entirety or a portion of
+convertible notes are allocated to the liability and equity
+it). This is the case when the Company determines
+components in proportion to the allocation of the gross
+that the borrower does not have assets or sources of
+proceeds. Transaction costs relating to the equity
+income that could generate sufficient cash flows to
+component are recognised directly in equity. Transaction
+repay the amounts subject to the write-off. A write-
+costs relating to the liability component are included in
+off constitutes a derecognition event. The Company
+the carrying amount of the liability component and are
+may apply enforcement activities to financial assets
+amortised over the life of the convertible notes using
+written off. Recoveries resulting from the Company’s
+the effective interest rate method.
+enforcement activities will result in impairment gains.
+Financial liabilities
+Financial liabilities and equity Instruments
+All financial liabilities are subsequently measured at
+Debt and equity instruments that are issued by the
+amortised cost using the effective interest rate method.
+Company are classified as either financial liabilities
+or as equity in accordance with the substance of the Financial liabilities that are not held-for-trading and are
+contractual arrangement. not designated as at FVTPL are measured at amortised
+cost. The carrying amounts of financial liabilities that
+Equity instruments
+are subsequently measured at amortised cost are
+An equity instrument is any contract that evidences a determined based on the effective interest rate method.
+residual interest in the assets of an entity after deducting
+The effective interest rate method is a method of
+all of its liabilities. Equity instruments issued by the
+calculating the amortised cost of a financial liability
+Company are recognised at the proceeds received, net
+and of allocating interest expense over the relevant
+of direct issue costs.
+period. The effective interest rate is the rate that exactly
+Compound instruments discounts estimated future cash payments (including
+all fees paid or received that form an integral part of
+The component parts of compound instruments
+the effective interest rate, transaction costs and other
+(e.g. convertible notes) issued by the Company are
+premiums or discounts) through the expected life of
+classified separately as financial liabilities and equity
+the financial liability, or (where appropriate) a shorter
+in accordance with the substance of the contractual
+period, to the amortised cost of a financial liability.
+arrangements and the definitions of a financial liability
+and an equity instrument. A conversion option that Derecognition of financial liabilities
+will be settled by the exchange of a fixed amount of
+The Company derecognises financial liabilities
+cash or another financial asset for a fixed number of
+when, and only when, the Company’s obligations are
+the Company’s own equity instruments is an equity
+discharged, cancelled or have expired. The difference
+instrument.
+between the carrying amount of the financial liability
+At the date of issue, the fair value of the liability derecognised and the consideration paid and payable
+component is estimated using the prevailing market is recognised in the Statement of Profit and Loss.
+interest rate for similar non-convertible instruments.
+Offsetting of financial instruments
+A conversion option classified as equity is determined
+Financial assets and financial liabilities are offset
+by deducting the amount of the liability component from
+IIFL FINANCE LIMITED 323
+
+=== Page 260 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+and the net amount is reported in the Balance Sheet foreign currencies at year end exchange rates are
+only if there is an enforceable legal right to offset the generally recognised in the Statement of Profit and
+recognised amounts with an intention to settle on a net Loss.
+basis or to realise the assets and settle the liabilities
+Non-monetary items carried at fair value that are
+simultaneously
+denominated in foreign currencies are translated at
+(l) Investment in subsidiaries the rates prevailing at the date when the fair value was
+determined. Non-monetary items that are measured
+Investment in subsidiaries is recognised at cost and is
+in terms of historical cost in a foreign currency are not
+not adjusted to fair value at the end of each reporting
+retranslated.
+period as allowed by Ind AS 27 ‘Separate financial
+statement’. Cost of investment represents amount paid Exchange differences on monetary items are
+for acquisition of the said investment. recognised in the Statement of Profit and Loss in the
+period in which they arise.
+The Company assesses at the end of each reporting
+period, if there are any indications that the said (q) Segment reporting
+investment may be impaired. If so, the Company
+The Company’s primary business segments are
+estimates the recoverable value/amount of the
+reflected based on the principal business carried
+investment and provides for impairment, if any i.e. the
+out, i.e. financing. All other activities of the Company
+deficit in the recoverable value over cost.
+revolve around the main business. The risk and returns
+(m) Cash and bank balances of the business of the Company is not associated
+with geographical segmentation, hence there is no
+Cash comprises cash on hand and demand deposits
+secondary segment reporting based on geographical
+with banks. Cash equivalents are short-term balances
+segment. As such, there are no separate reportable
+(with an original maturity of three months or less from
+segments.
+the date of acquisition), highly liquid investments
+that are readily convertible into known amounts of (r) Provisions, contingent liabilities and contingent
+cash and which are subject to insignificant risk of assets
+changes in value. Cash and bank balances also include
+Provisions are recognised only when:
+fixed deposits, margin money deposits, earmarked
+balances with banks and other bank balances which an entity has a present obligation (legal or
+have restrictions on repatriation. Short term and liquid constructive) as a result of a past event; and
+investments being subject to more than insignificant
+it is probable that an outflow of resources
+risk of change in value, are not included as part of cash
+embodying economic benefits will be required to
+and cash equivalents.
+settle the obligation; and
+(n) Goods and service tax input credit
+a reliable estimate can be made of the amount of
+Goods and service tax input credit is accounted for in the obligation
+the books in the period in which the supply of goods
+The amount recognised as a provision is the best
+or service received is accounted and when there is no
+estimate of the consideration required to settle the
+uncertainty in availing/ utilising the credits.
+present obligation at the end of the reporting period,
+(o) Borrowing costs taking into account the risks and uncertainties
+surrounding the obligation. Provisions (excluding
+Borrowing costs include interest expense calculated
+retirement benefits) are not discounted to their present
+using the EIR method.
+value and are determined based on the best estimate
+(p) Foreign currencies
+required to settle the obligation at the Balance Sheet
+In preparing the financial statements, transactions in date. These are reviewed at each Balance Sheet date
+currencies other than the entity’s functional currency and adjusted to reflect the current best estimates.
+(foreign currencies) are recognised at the rates of
+Contingent liability is disclosed in case of:
+exchange prevailing at the dates of the transactions.
+a present obligation arising from past events, when
+Foreign exchange gains and losses resulting from the
+it is not probable that an outflow of resources will
+settlement of such transactions and from the translation
+be required to settle the obligation; and
+of monetary assets and liabilities denominated in
+324 Integrated Annual Report 2025-26
+
+=== Page 278 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+NOTE 17. OTHER NON-FINANCIAL ASSETS
+(₹ in crores)
+Particulars As at As at
+March 31, 2026 March 31, 2025
+Unsecured, considered good
+*
+Prepaid expenses 165.76 91.56
+*
+Advances for operational expenses 170.09 29.64
+Deposits with government 1.98 1.98
+GST input 70.05 22.87
+Other assets 7.60 8.23
+Total 415.48 154.28
+*
+Includes foreign currency payments amounting to ₹ 0.43 crores (previous year ₹ 0.50 crores)
+NOTE 18. PAYABLES
+(₹ in crores)
+Particulars As at As at
+March 31, 2026 March 31, 2025
+(I) Trade payables
+(i) Total outstanding dues of micro enterprises and small enterprises 4.91 2.28
+(refer note 18.1)
+(ii) Total outstanding dues of creditors other than micro enterprises and
+small enterprises
+Outstanding dues of creditors 16.79 4.71
+Provision for expenses 93.68 80.47
+*
+Other trade payables 50.81 5.84
+Total (I) 166.19 93.30
+(II) Other payables
+(i) Total outstanding dues of micro enterprises and small enterprises - -
+(refer note 18.1)
+(ii) Total outstanding dues of creditors other than micro enterprises and - 34.28
+small enterprises
+Total (II) - 34.28
+*
+Including payable to group/ subsidiary Companies (refer note 44.2)
+NOTE 18.1 DISCLOSURE UNDER THE MICRO, SMALL AND MEDIUM ENTERPRISES DEVELOPMENT ACT,
+2006
+The following disclosure is made as per the requirement under The Micro, Small and Medium Enterprises Development Act,
+2016 ("MSMED Act") on the basis of confirmations sought from suppliers on registration with the specified authorities under
+MSMED Act: (₹ in crores)
+Particulars 2025-26 2024-25
+(a) Principal amount remaining unpaid to any supplier at the year end 4.91 2.28
+(b) Interest due thereon remaining unpaid to any supplier at the year end - -
+(c) Amount of interest paid and payments made to the supplier beyond the - -
+appointed day during the year
+(d) Amount of interest due and payable for the period of delay in making - -
+payment (which have been paid but beyond the appointed day during the
+year) but without adding the interest specified under the Act
+(e) Amount of interest accrued and remaining unpaid at the year end - -
+(f) Amount of further interest remaining due and payable even in the - -
+succeeding years, until such date when the interest dues above are
+actually paid to the small enterprise, for the purpose of disallowance of a
+deductible expenditure under section 23 of the MSMED Act
+Notes :
+a) The aforementioned is based on the responses received by the Company to its inquiries with suppliers with regard to
+applicability under the MSMED Act.
+342 Integrated Annual Report 2025-26
+
+=== Page 279 ===
+STANDALONE FINANCIAL STATEMENTS
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+b) Dues to micro and small enterprises which have not been discharged beyond the specified date under the MSMED Act,
+as such enterprises have not provided proof of payment of Goods and Services tax to the Company or dues have been
+held back under the defect / retention clause of the agreement are not reported in the above table as such dues are not
+considered as due for payment. In addition, no provision for interest is made on such dues.
+NOTE 18.2 TRADE PAYABLES AGEING SCHEDULE
+(₹ in crores)
+Particulars Outstanding for following periods from due date of payment
+As at March 31, 2026 Not due Less than 1 1-2 years 2-3 More than 3 Total
+year years years
+(i) MSME - 4.89 0.02 - - 4.91
+(ii)Others 93.68 67.39 0.17 0.01 0.03 161.28
+(iii)Disputed dues – MSME - - - - - -
+(iv)Disputed dues - Others - - - - - -
+Total 93.68 72.28 0.19 0.01 0.03 166.19
+(₹ in crores)
+Particulars Outstanding for following periods from due date of payment
+As at March 31, 2025 Not due Less than 1 1-2 years 2-3 More than 3 Total
+year years years
+(i) MSME - 2.28 0.00 - - 2.28
+(ii)Others 38.66 52.16 0.11 0.04 0.05 91.02
+(iii)Disputed dues – MSME - - - - - -
+(iv)Disputed dues - Others - - - - - -
+Total 38.66 54.44 0.11 0.04 0.05 93.30
+NOTE 19. DEBT SECURITIES
+(₹ in crores)
+Particulars At amortised cost
+As at As at
+March 31, 2026 March 31, 2025
+(A)
+(i) Non convertible debentures - secured {refer note (a) to (b)} 9,562.92 8,643.23
+Less : Unamortised debenture issue expenses 34.41 54.35
+(ii) Commercial papers - unsecured 5,742.90 2,649.70
+Less : Unexpired discount on commercial papers 124.67 60.85
+(iii) Interest accrued but not due 238.23 182.27
+Total (A) 15,384.97 11,360.00
+(B)
+Debt securities in India 11,350.45 7,696.84
+Debt securities outside India 4,034.52 3,663.16
+Total (B) 15,384.97 11,360.00
+Foot notes:
+(a) The Non Convertible Debentures are secured by way of first pari-passu charge on immovable property, current assets,
+book debts, loans and advances including receivables other than those specifically charged.
+(b) During the Previous year, Company has borrowed ₹ 3,680.06 Crore (equivalent to USD 425 million) under Global Medium
+Term Note Programme. These are secured by way of all rights, titles, interest, benefits, claims and demands, whatsoever of
+the Company in, to and in respect of, all present and future, receivables/assets, including Company’s accounts, operating
+cash flows, current assets, book debts, stock in trade, loans and advances and receivables, both present and future to the
+extent of complying with the Security Coverage Ratio, but excluding the Ineligible Assets.
+IIFL FINANCE LIMITED 343
+
+=== Page 280 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+NOTE 19.1 - TERMS OF REPAYMENT
+Residual maturity As at March 31, 2026 As at March 31, 2025
+Rate of interest Amount Rate of interest Amount
+/ yield (₹ in crores) / yield (₹ in crores)
+Non convertible debentures (secured)
+Fixed: 9,536.24 8,616.53
+More than 5 years 8.33% - 9.45% 480.00 8.33% - 9.45% 742.50
+3-5 Years 8.33% -10.25% 847.08 8.33% - 13.00% 4,277.84
+1-3 Years 8.33% -13.13% 6,016.26 8.42% - 9.90% 2,653.62
+Less than 1 year 8.42% - 9.90% 2,192.91 8.35% - 9.90% 942.57
+Zero coupon: 26.68 26.70
+1-3 Years - - 8.75% 26.70
+Less than 1 year 8.75% 26.68 - -
+Commercial papers - (unsecured)
+Zero Coupon: 5,742.90 2,649.70
+Less than 1 year 7.75% - 9.20% 5,742.90 8.50% - 10.00% 2,649.70
+TOTAL 15,305.82 11,292.93
+NOTE 19.2 - NON CONVERTIBLE DEBENTURES - SECURED - INSTRUMENT WISE DETAILS
+Description of security Coupon/ yield As at As at
+March 31, 2026 March 31, 2025
+9.90% Secured Rated Listed Redeemable Non Convertible Debenture 9.90% 440.00 446.90
+Series D29 Option C Date Of Maturity 20/04/2026
+8.50% Secured Rated Annually Listed Redeemable Senior Non 8.50% 123.58 123.58
+Convertible Debentures. Series Iii. Date Of Maturity 28/06/2026
+8.50% Secured Rated Listed Redeemable Senior Non Convertible 8.50% 8.91 8.91
+Debentures. Series Iv. Date Of Maturity 28/06/2026
+9% Secured Rated Listed Redeemable Non Convertible Debenture 9.00% 146.10 -
+Series I Tranche 1 Date Of Maturity 21/07/2026
+9.00% Secured Rated Listed Redeemable Non Convertible Debenture 9.00% 14.38 -
+Series Ii Tranche 1 Date Of Maturity 21/07/2026
+8.80% Secured Rated Listed Redeemable Non Convertible Debenture 8.80% 50.00 -
+Series D32 Date Of Maturity 07/10/2026
+8.42% Secured Rated Monthly Listed Redeemable Senior Non 8.42% 141.61 141.74
+Convertible Debentures. Series V. Date Of Maturity 14/10/2026
+8.75% Secured Rated Annually Listed Redeemable Senior Non 8.75% 133.32 133.46
+Convertible Debentures. Series Vi. Date Of Maturity 14/10/2026
+Zero Coupon Secured Rated Cummulative Listed Redeemable Non 8.75% 26.68 26.70
+Convertible Debentures. Series Vii. Date Of Maturity 14/10/2026
+9.90% Secured Rated Listed Redeemable Non Convertible Debenture 9.90% 135.00 135.00
+Series D31 Date Of Maturity 08/03/2027
+9.50% Secured Rated Semi Annually Listed Redeemable Senior Non 9.50% 500.00 500.00
+Convertible Debentures. Date Of Maturity 20/03/2027
+8.60% Secured Rated Listed Non Convertible Debenture Series D36 8.60% 500.00 -
+Date Of Maturity 24/03/2027
+9.30% Secured Rated Listed Redeemable Non Convertible Debenture 9.30% 102.61 -
+Series Iii Tranche I Date Of Maturity 21/04/2027
+9.30% Secured Rated Listed Redeemable Non Convertible Debenture 9.30% 2.90 -
+Series Iv Tranche I Date Of Maturity 21/04/2027
+344 Integrated Annual Report 2025-26
+
+=== Page 286 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+Description of security Coupon/ yield As at As at
+March 31, 2026 March 31, 2025
+9.35% Unsecured Listed Commercial Paper 184 Days Date of Maturity 9.35% - 104.70
+03/09/2025
+9.25% Unsecured Listed Commercial Paper 194 Days Date of Maturity 9.25% - 25.00
+15/09/2025
+9.20% Unsecured Listed Commercial Paper 364 Days Date of Maturity 9.20% - 50.00
+09/01/2026
+9.90% Unsecured Listed Commercial Paper 336 Days Date of Maturity 9.90% - 50.00
+27/02/2026
+8.50% Unsecured Listed Commercial Paper 364 Days Date of Maturity 8.50% - 100.00
+03/03/2026
+TOTAL 5,742.90 2,649.70
+NOTE 20. BORROWINGS (OTHER THAN DEBT SECURITIES) (₹ in crores)
+Particulars At amortised cost
+As at As at
+March 31, 2026 March 31, 2025
+(A)
+(a) Term loan (refer note (a))
+(i) From banks and financial institution (refer note note (b)) 13,556.12 9,203.32
+(ii) From others - 427.58
+Less : Prepaid expenses 61.04 62.36
+(b) Other loans (refer note (a))
+(i) Cash credit/ overdraft 830.00 1,344.95
+(ii) Securitisation liability 5,188.33 341.33
+(iii) Intercorporate Deposit 62.42 -
+Less : Prepaid expenses - -
+(c) Interest accrued but not due 37.83 43.12
+Total (A) 19,613.66 11,297.94
+(B)
+Borrowings in India 16,973.21 8,515.36
+Borrowings outside India (refer note (b)) 2,640.45 2,782.58
+Total (B) 19,613.66 11,297.94
+Foot notes:
+(a) These loans are secured by way of a first pari-passu charge over the current assets in the form of receivables, book debts,
+bills, outstanding monies receivables including future movable assets, other than those specifically/ exclusively charged.
+(b) During the year, the company borrowed ₹ 473.25 Crores (equivalent to US $ 50 Million) under External commercial
+borrowing. These are secured by way of a first ranking pari passu charge by way of hypothecation on all the borrower's
+charged asset in favour of the security holder in accordance with the Deed of Hypothecation.
+350 Integrated Annual Report 2025-26
+
+=== Page 287 ===
+STANDALONE FINANCIAL STATEMENTS
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+NOTE 20. 1 - TERMS OF REPAYMENT OF TERM LOANS
+Residual maturity As at March 31, 2026 As at March 31, 2025
+Rate of interest Amount Rate of interest Amount
+/ yield (₹ in crores) / yield (₹ in crores)
+(i) From banks and financial institution
+*
+Floating: 10,743.83 6,225.60
+3 - 5 Years 8.19% - 10.65% 1,398.45 9.15% - 10.80% 937.73
+1 - 3 Years 8.00% - 10.65% 5,084.64 8.47% - 10.80% 3,291.13
+Less than 1 year 8.00% - 10.65% 4,260.74 7.86% - 10.80% 1,996.74
+Fixed: 2,812.29 2,977.72
+3 - 5 Years 9.10% 21.43 9.70% - 9.85% 100.00
+1 - 3 Years 9.10% - 9.85% 904.96 8.45% - 9.85% 1,932.53
+Less than 1 year 8.45% - 9.85% 1,885.90 8.45% - 10.22% 945.19
+(ii) From others
+Fixed: - 427.58
+Less than 1 year - - 9.20% 427.58
+Total 13,556.12 9,630.90
+*
+The rate of interest for the above term loans from banks is linked to marginal cost of funds based lending rate/ treasury bills
+plus applicable spread. The above categorisation of loans has been based on the interest rates prevalent as on the respective
+reporting dates.
+NOTE 20. 2 - TERMS OF REPAYMENT OF OTHER LOANS
+Residual maturity As at March 31, 2026 As at March 31, 2025
+Rate of interest Amount Rate of interest Amount
+/ yield (₹ in crores) / yield (₹ in crores)
+Cash credit/ Overdraft
+Floating:
+**
+Less than 1 year 8.00% - 9.85% 830.00 6.85% - 10.55% 1,344.95
+Securitisation liability
+Fixed:
+1-3 Years 8.30% - 10.03% 5,188.33 9.57% 341.33
+Less than 1 year 9.03% 62.42 - -
+Total 5,250.75 341.34
+**
+The rate of interest for the above loans is linked to marginal cost of funds based lending rate/ fixed deposits plus applicable
+spread. The above categorisation of loans has been based on the interest rates prevalent as on the respective reporting dates.
+NOTE 21. SUBORDINATED LIABILITIES (₹ in crores)
+At amortised cost
+As at As at
+March 31, 2026 March 31, 2025
+(A)
+(i) Non convertible debentures- unsecured 3,617.07 1,784.40
+Less: Unamortised debenture issue expenses 33.37 10.97
+(ii) Interest accrued but not due 157.67 92.79
+Total (A) 3,741.37 1,866.22
+(B)
+Subordinated liabilities in India 3,416.37 1,518.47
+Subordinated liabilities outside India 325.00 347.75
+Total (B) 3,741.37 1,866.22
+IIFL FINANCE LIMITED 351
+
+=== Page 288 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+NOTE 21. 1 - TERMS OF REPAYMENT
+(₹ in crores)
+Residual maturity As at March 31, 2026 As at March 31, 2025
+Rate of interest Amount Rate of interest Amount
+/ yield (₹ in crores) / yield (₹ in crores)
+Non convertible debenture (unsecured)
+Fixed 3,548.93 1,710.48
+More than 5 years 9.20% - 9.90% 2,410.00 9.20% - 9.65% 610.62
+3- 5 Years 10.00% - 10.50% - 9.47% - 10.50% 973.93
+1-3 Years 8.70% - 10.00% 1,138.93 8.70% 100.00
+Less than 1 year - - 10.00% 25.93
+Zero coupon 68.14 73.92
+3- 5 Years - - 10.03% 68.14
+1-3 Years 10.03% 68.14 - -
+Less than 1 year - - 10.50% 5.78
+Total 3,617.07 1,784.40
+NOTE 21.2 - NON CONVERTIBLE DEBENTURES - UNSECURED - INSTRUMENT WISE DETAILS
+(₹ in crores)
+Description of security Coupon/ yield As at As at
+March 31, 2026 March 31, 2025
+8.70% Unsecured Redeemable Non-Convertible Subordinated 8.70% 100.00 100.00
+Debentures – Series U03. Date Of Maturity 19/11/2027
+10.00% Unsecured Rated Listed Redeemable Non Convertible 10.00% 274.69 274.69
+Debenture. Series I . Date Of Maturity 24/06/2028
+9.60% Unsecured Rated Listed Redeemable Non Convertible 9.60% 328.02 328.02
+Debenture. Series Ii . Date Of Maturity 24/06/2028
+Zero Coupon Unsecured Rated Listed Redeemable Non Convertible 10.03% 68.14 68.14
+Debenture. Series Iii . Date Of Maturity 24/06/2028
+9.00% India Infoline (Regs) 18-2028_Rupee Denominated Bond. Date 9.47% 325.00 325.00
+Of Maturity 28/06/2028
+8.50% Unsecured Rated Listed Redeemable Non Convertible 8.50% 65.00 -
+Debenture Series D34 Date Of Maturity 18/12/2028
+10.00% Unsecured Rated Listed Redeemable Non Convertible 10.00% 30.77 30.77
+Debenture. Series V. Date Of Maturity 07/02/2029
+10.50% Unsecured Rated Listed Redeemable Non Convertible 10.50% 15.45 15.45
+Debenture. Series Vi. Date Of Maturity 07/02/2029
+9.35% Unsecured Rated Listed Subordinated Redeemable Non 9.35% 50.00 50.00
+Convertible Debenture Series D16 Option B.Date Of Maturity
+24/03/2032
+9.25% Unsecured Rated Listed Redeemable Non Convertible 9.25% 250.00 -
+Debenture Series D33 Option B Date Of Maturity 24/06/2032
+9.65% Unsecured Rated Listed Subordinate Tier Ii Non Convertible 9.65% 235.00 235.00
+Debenture. Series D18. Date Of Maturity 26/07/2032
+9.45% Unsecured Rated Listed Redeemable Non Convertible 9.45% 65.00 65.00
+Debentures Series D22 Date Maturity 27/12/2032
+9.25% Unsecured Rated Listed Redeemable Non Convertible 9.25% 300.00 -
+Debenture Series D35 Option A - I Date Of Maturity 30/12/2032
+9.20% Unsecured Rated Listed Redeemable Subordinate Tier 2 Non 9.20% 35.00 35.00
+Convertible Seris D24 Date Of Maturity 08/05/2033
+9.50% Unsecured Rated Listed Redeemable Subordinated Tier 2 Non- 9.50% 125.00 125.62
+Convertible Debenture Series D26 Date Of Maturity 16/10/2034
+352 Integrated Annual Report 2025-26
+
+=== Page 293 ===
+STANDALONE FINANCIAL STATEMENTS
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+NOTE 26.2 DIVIDEND INCOME
+The Company received dividend income amounting to ₹ 0.00 crore (previous year ₹ 2.19 crore). Dividend received from subsidiary
+companies ₹ 121.98 crore (previous year ₹ NIL).
+NOTE 27. NET GAIN/ (LOSS) ON FAIR VALUE CHANGES (₹ in crores)
+Particulars FY 2025-26 FY 2024-25
+Net gain/ (loss) on financial instruments at fair value through profit or loss
+On trading portfolio
+- Investments (41.54) 133.63
+- Derivatives 21.29 (6.93)
+Net gain/ (loss) on fair value changes (A) (20.25) 126.70
+Fair value changes
+- Realised (463.93) 155.67
+- Unrealised 443.68 (28.97)
+Net gain/ (loss) on fair value changes (B) (20.25) 126.70
+NOTE 28. OTHER INCOME (₹ in crores)
+Particulars FY 2025-26 FY 2024-25
+Marketing, advertisement and support service fees 15.58 13.79
+Gain on sale of assets 1.25 -
+Miscellaneous income 2.34 0.20
+Total 19.17 13.99
+NOTE 29. FINANCE COST (₹ in crores)
+Particulars On financial liabilities measured at
+amortised cost
+FY 2025-26 FY 2024-25
+*
+Interest on debt securities 1,405.76 482.50
+*
+Interest on borrowings other than debt securities 1,339.16 1,065.07
+*
+Interest on subordinated liabilites 253.19 159.73
+Interest on inter corporate deposit 46.64 20.13
+Interest expense on lease (refer note 15) 81.10 39.09
+*
+Other borrowing cost 147.44 82.20
+Total 3,273.29 1,848.72
+*
+Includes foreign currency expenditure on accrual basis amounting to ₹ 530.65 crore (previous year ₹ 459.08 crore)
+NOTE 30. NET (GAIN)/ LOSS ON DERECOGNITION OF FINANCIAL INSTRUMENTS UNDER FVTOCI
+CATEGORY
+(₹ in crores)
+Particulars FY 2025-26 FY 2024-25
+Interest strip on assignment of loans (735.41) 379.12
+Total (735.41) 379.12
+IIFL FINANCE LIMITED 357
+
+=== Page 303 ===
+STANDALONE FINANCIAL STATEMENTS
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+(₹ in crores)
+Particulars As at March 31, 2025
+Financial assets Financial assets Financial assets Financial assets Total
+where loss for which for which where loss
+allowance credit risk credit risk allowance
+measured at has increased has increased measured
+12-month ECL significantly significantly and using simplified
+and credit not credit impaired approach/ cost
+impaired
+Cash and cash equivalents - - - 528.23 528.23
+Bank balance other than above - - - 832.38 832.38
+Receivables
+(i) Trade receivables - - - 49.53 49.53
+(ii) Other receivables - - - - -
+*
+Loans 16,620.09 574.02 423.69 - 17,617.80
+**
+Investments - - - 2,159.89 2,159.89
+Other financial assets - - - 381.79 381.79
+*
+Loans comprises of outstanding principal, interest accrued but not due and principal and interest overdue.
+**
+Investments in subsidiaries carried at cost.
+Financial assets measured using simplified approach
+The Company follows ‘simplified approach’ for recognition of impairment loss allowance on cash and cash equivalents, bank
+balances, trade receivables, other receivables and other financial assets. The application of simplified approach does not require
+the Company to track changes in credit risk. Rather, it recognises impairment loss allowance based on lifetime ECLs at each
+reporting date, right from its initial recognition.
+38A.2. COLLATERAL HELD
+The Company holds collateral and other credit enhancements against certain of its credit exposures. The loans are collateralised
+against equitable mortgage of property, pledge of shares, hypothecation of assets, company personal guarantees, physical
+gold, undertaking to create security.
+38A.3. LOSS ALLOWANCE AND EXPOSURE AT DEFAULT
+The following table shows movement of the loss allowance on loans and advances:
+(₹ in crores)
+*
+Reconciliation of loss Financial assets Financial assets Financial assets Total
+allowance where loss allowance for which credit for which credit
+measured at risk has increased risk has increased
+12-month ECL significantly and significantly and
+credit not impaired credit impaired
+Principal Others Principal Others Principal Others Principal Others
+Opening ECL Mar-25 113.25 16.40 35.91 4.23 269.81 - 418.97 20.63
+New loans disbursed 204.43 20.04 3.65 1.41 15.94 - 224.02 21.45
+during the year
+Loans closed/ written off (87.24) (12.29) (30.81) (3.63) (237.56) - (355.61) (15.92)
+during the year
+Movement in provision (40.77) (0.96) (0.03) (0.02) (0.21) - (41.01) (0.98)
+without change in asset
+staging
+Movement in provision (13.17) (0.70) 10.40 1.25 160.06 - 157.28 0.55
+due to change in asset
+staging
+Closing ECL Mar-26 176.50 22.49 19.12 3.24 208.04 - 403.66 25.73
+*
+As at date, The Company has a management overlay of ₹ 0.22 crores (previous year ₹ 2.38 crores) included in total ECL
+provision.
+IIFL FINANCE LIMITED 367
+
+=== Page 309 ===
+STANDALONE FINANCIAL STATEMENTS
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+38D.CAPITAL MANAGEMENT
+For the purpose of the Company’s capital management, capital includes issued equity capital, share premium and all other
+equity reserves attributable to the equity holders of the Company. The primary objective of the Company’s capital management
+is to maximise the shareholder value. The Company monitors capital using capital adequacy ratio as prescribed by the Reserve
+Bank Of India {Refer note 41 (xii)} and on the basis of following gearing ratio:
+(₹ in crores)
+Particulars As at As at
+March 31, 2026 March 31, 2025
+Total debt 38,740.00 24,524.16
+Total equity 7,560.71 6,507.10
+Debt to equity ratio / gearing ratio 5.12 3.77
+38E. FAIR VALUE OF FINANCIAL INSTRUMENTS
+Financial instruments by category
+(₹ in crores)
+Particulars As at March 31, 2026
+Fair value through profit Fair value through other Amortised cost/ cost
+or loss comprehensive income
+Financial assets
+Cash and cash equivalents - - 1,322.39
+Bank balance other than above - - 600.59
+Derivative financial instruments 13.65 410.85 -
+Receivables
+(i) Trade receivables - - 25.94
+(ii) Other receivables - - 22.08
+Loans - 9,618.61 28,517.11
+Investments 3,684.51 - 2,159.89
+Other financial assets - - 1,079.66
+Total financial assets 3,698.16 10,029.46 33,727.66
+Financial liabilities
+Derivative financial instruments - 0.60 -
+Trade payables - - 166.19
+Other payables - - -
+lease Liability - - 417.30
+Debt securities - - 15,384.97
+Borrowings (other than debt - - 19,613.66
+securities)
+Subordinated liabilities - - 3,741.37
+Other financial liabilities - - 2,499.89
+Total financial liabilities - 0.60 41,823.38
+IIFL FINANCE LIMITED 373
+
+=== Page 310 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+(₹ in crores)
+Particulars As at March 31, 2025
+Fair value through profit Fair value through other Amortised cost/ cost
+or loss comprehensive income
+Financial assets
+Cash and cash equivalents - - 528.23
+Bank balance other than above - - 832.38
+Derivative financial instruments - 50.25 -
+Receivables
+(i) Trade receivables - - 49.37
+(ii) Other receivables - - -
+Loans - 5,374.46 17,492.53
+Investments 3,297.68 - 2,159.89
+Other financial assets - - 364.62
+Total financial assets 3,297.68 5,424.71 21,427.02
+Financial liabilities
+Derivative financial instruments 79.10 15.57 -
+Trade payables - - 93.30
+Other payables - - 34.28
+lease Liability - - 351.27
+Debt securities - - 11,360.00
+Borrowings (other than debt - - 11,297.94
+securities)
+Subordinated liabilities - - 1,866.22
+Other financial liabilities - - 361.33
+Total financial liabilities 79.10 15.57 25,364.34
+38E. 1. FINANCIAL INSTRUMENTS MEASURED AT FAIR VALUE – FAIR VALUE HIERARCHY
+The following table analyses financial instruments measured at fair value at the reporting date, by the level in the fair value
+hierarchy into which the fair value measurement is categorised. The amounts are based on the values recognised in the
+statement of financial position.
+38E.2. VALUATION METHODOLOGIES OF FINANCIAL INSTRUMENTS MEASURED AT FAIR VALUE
+Quoted equity/ debt instruments are measured based on the closing price in the recognised stock exchange and are
+classified as level 1.
+Quoted mutual funds are measured based on the published net asset value (NAV) by AMFI and are classified as level 1.
+Government Securities are valued based on the closing price in the recognised stock exchange and are classified as level
+1.
+Unquoted debt securities are measured based on average of security level prices received from AMFI appointed/designated
+agencies viz: CRISIL and ICRA and are classified as level 2.
+Fair value of forward foreign exchange contracts is determined by computing present value of payoff between contractual
+rate (strike) and forward exchange rates at the testing date and are classified as Level 2.
+Alternate investment funds and unquoted mutual funds are measured based on the latest NAV provided by the fund house
+and are classified as level 3.
+Equity instruments in non-listed entities are initially recognised at transaction price and re-measured (to the extent
+information is available) and valued by external independent valuer and classified as Level 3.
+Fair value of loans measured at FVOCI approximates its carrying value and are classified as level 3.
+Security Receipts (SR) are measured as Level 3 basis rating given by independent rating agencies to the asset reconstruction
+companies (ARC) on the NAV declared by the ARC of these security receipts or based on a fair value report of a registered
+valuer registered under Rule 2 of the Companies (Registered Valuers and Valuation) Rules, 2017.
+374 Integrated Annual Report 2025-26
+
+=== Page 311 ===
+STANDALONE FINANCIAL STATEMENTS
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+(₹ in crores)
+Financial assets and liabilities measured at fair value
+- recurring fair value measurements Level 1 Level 2 Level 3 Total Carrying value
+As at March 31, 2026
+Financial assets
+Forward rate agreements and interest rate swaps - 424.49 - 424.49 424.49
+Loans - classified under FVTOCI - - 9,618.61 9,618.61 9,618.61
+Investments 26.75 1,032.22 2,625.56 3,684.52 3,684.52
+(i) Mutual funds/ Alternate investment fund / Others 0.00 - 22.35 22.35 22.35
+(ii) Security receipts (Net) - - 2,603.21 2,603.21 2,603.21
+(iii) Debt securities - 1,032.22 - 1,032.22 1,032.22
+(iv) Govt. Securities 5.09 - - 5.09 5.09
+(v) Preference shares - - - - -
+(vi) Equity shares (other than subsidiaries) 21.65 - - 21.65 21.65
+Total financial assets 26.75 1,456.71 12,244.17 13,727.62 13,727.62
+Financial liabilities
+Forward rate agreements and interest rate swaps - 0.60 - 0.60 0.60
+Total financial liabilities - 0.60 - 0.60 0.60
+(₹ in crores)
+Financial assets and liabilities measured at fair value
+- recurring fair value measurements Level 1 Level 2 Level 3 Total Carrying value
+As at March 31, 2025
+Financial assets
+Forward rate agreements and interest rate swaps - 50.25 - 50.25 50.25
+Loans - classified under FVTOCI - - 5,374.46 5,374.46 5,374.46
+Investments 197.20 145.71 2,954.77 3,297.68 3,297.68
+(i) Mutual funds/ Alternate investment fund / Others 0.00 - 17.24 17.24 17.24
+(ii) Security receipts (Net) - - 2,937.53 2,937.53 2,937.53
+(iii) Debt securities - 145.71 - 145.71 145.71
+(iv) Govt. Securities 5.09 - - 5.09 5.09
+(v) Preference shares - - - - -
+(vi) Equity shares (other than subsidiaries) 192.11 - - 192.11 192.11
+Total financial assets 197.20 195.96 8,329.23 8,722.39 8,722.39
+Financial liabilities
+Forward rate agreements and interest rate swaps - 94.67 - 94.67 94.67
+Total financial liabilities - 94.67 - 94.67 94.67
+38E.3. VALUATION METHODOLOGIES OF FINANCIAL INSTRUMENTS NOT MEASURED AT FAIR VALUE
+Below are the methodologies and assumptions used to determine fair values for the above financial instruments which are not
+recorded and measured at fair value in the Company’s financial statements. These fair values were calculated for disclosure
+purposes only.
+Short-term financial assets and liabilities
+For financial assets and financial liabilities that have a short-term nature, the carrying amounts, which are net of impairment,
+are a reasonable approximation of their fair value. Such instruments include: cash and bank balances, Trade receivables, other
+receivables, balances other than cash and cash equivalents, other financial assets and trade payables, other payables and other
+financial liabilities.
+IIFL FINANCE LIMITED 375
+
+=== Page 312 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+Loans, debts, borrowings and subordinated debts
+The fair values of these instruments are estimated by determining the price of the instrument taking into consideration the
+origination date, maturity date, coupon rate, actual or approximation of frequency of interest payments and incorporating the
+actual or estimated/proxy yields of identitical or similar instruments through the discounting factor. For instruments, having
+contractual residual maturity or original maturity less than one year, the carrying value has been considered as fair value. Fair
+values of Loans and advances are presented net of provisions for impairment.
+(₹ in crores)
+Assets and liabilities which are measured at amortised cost for Total fair value Carrying value Valuation
+which fair values are disclosed hierarchy
+As at March 31, 2026
+Financial assets
+Cash and cash equivalents 1,322.39 1,322.39 -
+Bank balance other than included above 600.59 600.59 -
+Receivables
+(i) Trade receivables 25.94 25.94 -
+(ii) Other receivables - - -
+Loans 28,337.94 28,517.11 Level 3
+*
+Investment in subsidiary 2,159.89 2,159.89 -
+Other financial assets 1,079.65 1,079.65 -
+Total financial assets 33,526.39 33,705.56
+Financial liabilities
+Trade payables 166.19 166.19 -
+Other payables - - -
+**
+Debt securities 15,508.13 15,384.97 Level 3
+Borrowings (other than debt securities) 19,613.66 19,613.66 Level 3
+Subordinated liabilities 3,873.73 3,741.37 Level 3
+Other financial liabilities 2,499.89 2,499.89 -
+Total financial liabilities 41,661.60 41,406.08
+*
+Investments in subsidiaries are carried at amortised cost and hence fair value is not disclosed.
+**
+For secured medium term notes book value has been considered as fair value.
+(₹ in crores)
+Assets and liabilities which are measured at amortised cost for Total fair value Carrying value Valuation
+which fair values are disclosed hierarchy
+As at March 31, 2025
+Financial assets
+Cash and cash equivalents 528.23 528.23 -
+Bank balance other than included above 832.38 832.38 -
+Receivables
+(i) Trade receivables 49.37 49.37 -
+(ii) Other receivables - - -
+Loans 17,437.49 17,492.53 Level 3
+*
+Investment in subsidiary 2,159.89 2,159.89 -
+Other financial assets 364.62 364.62 -
+Total financial assets 21,371.98 21,427.02
+Financial liabilities
+Trade payables 93.30 93.30 -
+Other payables 34.28 34.28 -
+**
+Debt securities 11,342.29 11,360.00 Level 3
+376 Integrated Annual Report 2025-26
+
+=== Page 313 ===
+STANDALONE FINANCIAL STATEMENTS
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+Assets and liabilities which are measured at amortised cost for Total fair value Carrying value Valuation
+which fair values are disclosed hierarchy
+As at March 31, 2025
+Borrowings (other than debt securities) 11,297.94 11,297.94 Level 3
+Subordinated liabilities 1,952.72 1,866.22 Level 3
+Other financial liabilities 361.33 361.33 -
+Total financial liabilities 25,081.86 25,013.07
+*
+Investments in subsidiaries are carried at amortised cost and hence fair value is not disclosed.
+**
+For secured medium term notes book value has been considered as fair value.
+38.E.4 MOVEMENTS IN LEVEL 3 FINANCIAL INSTRUMENTS MEASURED AT FAIR VALUE :
+The following tables shows the reconciliation of the opening and closing amounts of Level 3 financial assets and liabilities
+measured at fair value:
+(₹ in crores)
+Particulars Loans - classified Alternate Security receipts
+under FVOCI investment fund
+Balances as at April 1, 2025 5,404.93 25.00 3,524.03
+Issuances 26,151.49 4.65 956.91
+Sale/ redemption of financial instrument classified as level 3 at (21,864.67) (0.02) (1,263.95)
+the beginning of the financial year
+Total gain/ (loss) recognised in profit and loss (21.33) 0.47 (295.54)
+Balances as at March 31, 2026 9,670.42 30.10 2,921.45
+Carrying amount of Impairment loss related to balances held at 51.81 7.76 318.23
+the end of financial year
+Unrealised gain/ (loss) related to balances held at the end of - (0.12) -
+financial year
+(₹ in crores)
+Particulars Loans - classified Alternate Security receipts
+under FVOCI investment fund
+Balances as at April 1, 2024 723.78 20.77 2,911.03
+Issuances 7,529.40 3.05 661.06
+Sale/Redemption of financial instrument classified as level 3 at (2,831.97) (0.01) (29.89)
+the beginning of the financial year
+Total gain/ (loss) recognised in profit and loss (16.28) 1.19 (18.17)
+Balances as at March 31, 2025 5,404.93 25.00 3,524.03
+Carrying amount of Impairment loss related to balances held at 30.47 7.76 586.50
+the end of financial year
+Unrealised gain/ losses related to balances held at the end of - (0.57) -
+financial year
+38F. TRANSFERRED FINANCIAL ASSETS THAT ARE DERECOGNISED IN THEIR ENTIRETY
+During the year, the Company sold loans measured at FVTOCI through assignment deals. The Company derognised the assets
+as per IND AS 109 as all the risks and rewards relating to assets were transferred to the buyer. The table below summarises
+the carrying amount of the derecognised financial assets measured at FVTOCI and the gain/ (loss) on derecognition, per type
+of asset.
+(₹ in crores)
+Particulars FY 2025-26 FY 2024-25
+Financial assets derecognised during the year 21,864.67 2,831.97
+Net gain/ (loss) on derecognition of financial instruments under FVTOCI category 735.41 (379.12)
+IIFL FINANCE LIMITED 377
+
+=== Page 314 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+38G. TRANSFERRED FINANCIAL ASSETS THAT ARE RECOGNISED IN THEIR ENTIRETY:
+The Company uses securitisation as a source of finance. Such transaction resulted in the transfer of contractual cash flows
+from portfolios of financial assets to holders of issued debt securities. Such deals resulted in continued recognition of the
+securitised assets since the Company retains substantial risks and rewards. The table below outlines the carrying amounts and
+fair values of all financial assets transferred that are not derecognised in their entirety and associated liabilities.
+(₹ in crores)
+Particulars As at As at
+March 31, 2026 March 31, 2025
+Carrying amount of transferred assets measured at amortised cost 5,351.96 369.71
+Carrying amount of associated liabilities 5,188.33 341.33
+Fair value of assets 5,351.96 369.71
+Fair value of associated liabilities 5,188.33 341.33
+Net position at Fair value 163.63 28.38
+NOTE 39. CAPITAL, OTHER COMMITMENTS AND CONTINGENT LIABILITIES AT BALANCE SHEET
+DATE:
+Contingent liabilities: (₹ in crores)
+Particulars As at As at
+March 31, 2026 March 31, 2025
+Claim against the Company not acknowledged as debt:
+In respect of Income tax demands (refer note (a) and (b)) 337.80 352.45
+In respect of GST/ service tax demands (including interest accrued and 136.28 113.97
+refer note (c))
+In respect of profession tax demands (refer note (d)) 0.16 0.16
+In respect of stamp duty (refer note (f)) 16.66 16.66
+In respect of legal cases 0.78 488.58
+Bank guarantees:
+In respect of bank guarantees given (refer note (e)) 162.75 260.33
+(a) The Company has filed appeal against the said demands raised by the Income Tax Department.
+(b) Amount paid under protest with respect to income tax demand is ₹ 20.25 crores (previous year ₹ 76.32 crores).
+(c) Amount paid under protest with respect to service tax demand ₹ 1.34 crores (previous year ₹ 1.55 crores) and with respect
+to GST demand ₹ 3.78 crores (previous year ₹ 2.03 crores).
+(d) Amount paid under protest with respect to profession tax demand ₹ 0.05 crores (previous year ₹ 0.05 crores).
+(e) Guarantees has been given on behalf of a subsidiary.
+(f) The Company had received demand towards stamp duty on account of the Composite Scheme of Arrangement.The
+demand had been raised for a sum of ₹ 75.00 crores. As per the scheme document any incidental expenses will be borne
+by the resulting companies i.e IIFL Finance Limited, IIFL Securities Limited and 360 ONE WAM Limited (formerly known
+as IIFL Wealth Management Limited) equally. The Company has appealed against the same and paid ₹ 8.34 crores under
+protest towards its share of the liability and shown ₹ 16.66 crores as Contingent.The matter is pending before the court.
+(g) Apart from the above, Company is subject to legal proceedings and claims which have arisen in the ordinary course of the
+business. The Company's management does not reasonably expect that these legal actions, when ultimately concluded
+and determined, will have material and adverse effect on the Company's financial position.
+Commitments not provided for: (₹ in crores)
+Particulars As at As at
+March 31, 2026 March 31, 2025
+Commitments related to loans sanctioned but undrawn 1.87 28.92
+Estimated amount of contracts remaining to be executed on capital account 29.08 14.64
+Commitments related to alternate investment funds 25.13 19.83
+378 Integrated Annual Report 2025-26
+
+=== Page 338 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+(v) Asset liability management maturity pattern
+As at March 31, 2026
+(` in crores)
+Particulars 1 day to 7 8 day to 15 day Over 1 Over 2 Over 3 Over 6 Over 1 Over 3 Over 5 Total
+days 14 days to 30/31 month months months months year & year & years
+days upto 2 upto 3 & upto 6 & upto 1 upto 3 upto 5
+month months months year year year
+Deposits - - - - - - - - - - -
+Loans & Advances* 1,226.95 542.89 1,942.60 4,155.59 2,122.45 8,223.79 6,663.74 10,685.17 441.27 650.62 36,655.08
+Other Advances - 206.92 207.06 402.45 544.11 - 108.07 - - 12.03 1,480.64
+Investments - - 743.31 21.65 - - - 316.49 - 4,762.96 5,844.41
+Borrowings (Includes foreign 44.55 0.05 887.73 2,706.25 4,127.47 1,940.72 5,772.50 14,255.41 6,148.67 2,856.65 38,740.00
+currency borrowings)
+Foreign currency assets - - - - - - - - - - -
+Foreign currency liabilities - - - - - - - - - - -
+*Net of ECL Provision of `429.28 Crore
+As at March 31, 2025
+(` in crores)
+Particulars 1 day to 7 8 day to 15 day Over 1 Over 2 Over 3 Over 6 Over 1 Over 3 Over 5 Total
+days 14 days to 30/31 month months months months year & year & years
+days upto 2 upto 3 & upto 6 & upto 1 upto 3 upto 5
+month months months year year year
+Deposits - - - - - - - - - - -
+Loans & Advances* 770.99 332.76 1,180.12 1,880.75 2,480.61 2,747.58 5,547.53 6,572.78 363.95 231.63 22,108.70
+Other Advances - 93.55 93.61 178.18 243.47 - 128.04 - - 21.44 758.29
+Investments - - 150.65 192.11 - - - 17.39 - 5,097.42 5,457.57
+Borrowings (Includes foreign 60.38 - 327.22 616.80 2,323.52 964.46 4,152.64 8,388.84 6,348.78 1,341.52 24,524.16
+currency borrowings)
+Foreign currency assets - - - - - - - - - - -
+Foreign currency liabilities - - - - - - - - - - -
+*Net of ECL Provision of ` 437.57 Crore
+(vi) Exposure to Real Estate Sector
+(` in crores)
+Category March 31, 2026 March 31, 2025
+a) Direct Exposure
+(i) Residential Mortgages
+Lending fully secured by mortgages on residential property that is or 1,077.06 961.82
+will be occupied by the borrower or that is rented.
+(ii) Commercial Real Estate
+Lending secured by mortgages on commercial real estate (office 748.76 322.80
+buildings, retail space, multi-purpose commercial premises, multi-
+family residentail building, multi tenanted commercial premises,
+industrial or warehouse space, hotels, land acquisition, development
+and construction, etc.)
+(ii) Investments in Mortgage Backed Securities (MBS) and other
+securitised exposures -
+a. Residential - -
+b. Commercial Real Estate - -
+Total Direct Exposure (A) 1,825.82 1,284.62
+b) Indirect Exposure (B)
+Fund based and non-fund-based exposures on National Housing 988.23 1,085.80
+Bank and Housing Finance Companies.
+Total Exposure to Real Estate Sector (A+B) 2,814.05 2,370.42
+402 Integrated Annual Report 2025-26
+
+=== Page 341 ===
+STANDALONE FINANCIAL STATEMENTS
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+Rating Agency Product As at March 31, 2026 As at March 31, 2025 Migration in
+Amount Rating assigned Amount Rating assigned rating
+Fitch Long Term Issuer NA B+/Positive NA B+/Stable Nil
+Default Rating
+(IDR)
+Fitch Senior secured US$ 425Million B+ US$ 425Million B+ Nil
+notes issued
+under USD 1
+billion Global
+Medium Term
+Note(GMTN)
+Programme
+S&P Global Long Term Issuer NA B+/Positive NA B+/Stable Nil
+Ratings Default Rating
+(IDR)
+S&P Global Short Term Issuer NA B NA B Nil
+Ratings Default Rating
+(IDR)
+S&P Global Senior Secured US$ 425Million B+ US$ 425Million B+ Nil
+Ratings Notes issued
+under USD 1
+billion Global MTN
+Programme
+*Interchangeable between secured and subordinated debt.
+(x) No registration has been obtained from other financial regulators.
+(xi) The disclosures as required by the Reserve Bank of India (Non-Banking Financial Companies – Financial Statements:
+Presentation and Disclosures) Directions, 2025 dated November 28, 2025 as may be amended from time to time.
+a. No draw down from reserves have been done during the year.
+b. The company does not have any overseas assets.
+c. The company does not have any off balancesheet SPV sponsored .
+d. The company does not have any parent company hence details of Financing of parent company is not
+applicable.
+e. No revenue recognition has been postponed.
+f. Auditors have not expressed modified opinion on the audited financial statements.
+g. The Company had certain AIF investments that were due to mature in June 2024. In March 2024, the Company
+requested the AIF to do in-specie distribution of assets (i.e.: debentures of underlying SPV companies) in lieu of
+its investment in the AIF. Subsequently, these debentures were assigned to an ARC, and the book value of the
+resulting Security Receipts (SRs), based on the same underlying assets as of September 30, 2024, was ₹ 586.50
+crores. The RBI Circular dated December 19, 2023, on “Investments in Alternative Investment Funds (AIFs)”
+required a 100% provision of AIF investments if they were not liquidated within 30 days of the circular being
+applicable. To comply with the spirit of this circular, the management has decided to make a provision equivalent
+to 100% of the book value of these SRs, accordingly the same was disclosed under exceptional items for the
+year ended March 31, 2025.
+h. There has been no breach in terms of covenants in respect of loans availed by the Company or debt securities
+issued by the company including incidence of default.
+i. There is no divergence in asset classification and provisioning norms on loans.
+j. The company has not financed any advances for which intangible securities such as charges over rights,
+Licences, authorities etc. has been taken.
+k. Company has not given loans to Entities associated with directors and their relatives and Senior Officers and
+their relatives, however Details of loan given to director and their relative is disclosed in Note no. 44 of the
+Financial statement.
+I. There are no prior period items which are impacting company’s current year profit and loss.
+m. For disclosures related to "Non Fund Based Credit Facilities" and "off-balance sheet exposures and structured
+products", please refer note no 39.
+n. The Company has not undertaken any Credit Default Swap (CDS) transactions during the year.
+IIFL FINANCE LIMITED 405
+
+=== Page 350 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+8. Other Information:
+(` in crores)
+Particulars As at March As at March
+31,2026 31,2025
+(i) Gross Non-Performing Assets
+(a) Related parties - -
+(b) Other than related parties* 506.88 481.84
+(ii) Net Non-Performing Assets
+(a) Related parties - -
+(b) Other than related parties 220.09 153.88
+(iii) Assets acquired in satisfaction of debt (Fair Value) 739.40 739.40
+* Includes Interest of `78.74 crores (P.Y `58.15 crores)
+(xxi)Particulars as per RBI Directions for auction details as per Reserve Bank of India (Non-Banking Financial Companies –
+Financial Statements: Presentation and Disclosures) Directions, 2025 dated November 28, 2025 as may be amended
+from time to time
+Particulars March 31,2026 March 31,2025
+Number of gold loan accounts 5,945 1,22,789
+Outstanding amount (`crores) 26.44 685.57
+Amount recovered in auction (`crores) 39.29 729.96
+None of the sister concerns have participated in the above auctions.
+xxii) Related Party Transactions disclosure:
+(` in crores)
+Particulars/Related Party Parent (as per Subsidiaries Associates/ Joint Key Relatives of Director Others Total
+ownership or ventures / Group Management Director / KMP
+control) Companies
+2025- 2024- 2025- 2024- 2025- 2024- 2025- 2024- 2025- 2024- 2025- 2024- 2025- 2024- 2025- 2024-
+26 25 26 25 26 25 26 25 26 25 26 25 26 25 26 25
+Borrowings# 2,800.00 1,535.00 375.00 - - - - - - - - - 3,175.00 1,535.00
+Deposits - - - - - - - - - - - - - -
+Placement of Deposits - - - - - - - - - - - - - -
+Advances# - - - - - - - - - - - - - -
+Investments# - 149.73 134.82 - - 0.87 - 1.22 - - - - 134.82 151.82
+Purchase of fixed/other NA NA 0.01 0.21 0.05 0.19 - - - - - - - - 0.06 0.40
+assets
+Sale of fixed/other assets 0.00 0.21 0.07 0.11 - - - - - - - - 0.07 0.32
+Interest paid 40.57 20.13 2.06 - - - - - - - - - 42.63 20.13
+Interest received - - - - - - - 0.00 - - - - - 0.00
+Others 1,224.72 289.45 193.93 124.00 48.39 14.86 6.91 0.02 3.16 1.81 8.48 0.03 1,485.58 430.16
+Total - - 4,065.30 1,994.73 705.93 124.30 48.39 15.73 6.91 1.24 3.16 1.81 8.48 0.03 4,838.16 2,137.83
+# Closing Balance & Maximum outstanding during the year: (` in crores)
+Related party Subsidiaries Associates/ Joint Key Relatives of Director Others*
+ventures/Group Management Director / KMP
+Companies
+Outstanding Maximum Outstanding Maximum Outstanding Maximum Outstanding Maximum Outstanding Maximum Outstanding Maximum
+Balance outstanding Balance outstanding Balance outstanding Balance outstanding Balance outstanding Balance outstanding
+Item 2025- 2024- 2025- 2024- 2025-2024- 2025- 2024-2025-2024-2025-2024-2025-2024-2025-2024-2025-2024-2025-2024-2025-2024-2025-2024-
+26 25 26 25 26 25 26 25 26 25 26 25 26 25 26 25 26 25 26 25 26 25 26 25
+Borrowings - - 850.00 1,050.00 7.08 - 257.08 - 3.00 - 3.00 - 1.73 - 1.73 - - - - - 10.00 - 10.00 -
+Deposits - - - - - - - - - - - - - - - - - - - - - - - -
+Placement of - - - - - - - - - - - - - - - - - - - - - - - -
+Deposits
+Advances - - - - - - - - - - - - - - - 0.01 - - - - - - - -
+Investments 2,159.89 2,159.89 2,159.89 2,159.89 - - - - - - - 0.87 - - - 1.22 - - - - - - - -
+414 Integrated Annual Report 2025-26
+
+=== Page 352 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+(iii) Top 10 borrowings:
+(` in crores)
+Particulars Amount * % of Total Borrowings
+Top 10 Borrowings (` in crores) 15,051.48 38.85%
+(9,553.73) (38.96%)
+* The above table excludes details of benefeciary holders of the secured medium term note bonds
+Note : Figures in bracket represent previous year's figures.
+(iv) Funding Concentration based on significant instrument/product:
+(` in crores)
+Name of the instrument/product Amount % of Total
+Liabilities
+Non Convertible Debentures 13,508.10 32.11%
+(10,637.37) (41.54%)
+Term Loans 13,532.91 32.16%
+(9,611.66) (37.53%)
+Securitisation 5,188.33 12.33%
+(341.33) (1.33%)
+Commercial Paper 5,618.23 13.35%
+(2,588.85) (10.11%)
+Cash Credit / Overdraft Facilties 830.00 1.97%
+(1,344.95) (5.25%)
+Note 1 : Total Liabilities represent Total Liabilities as per Balance Sheet less Total Equity
+Note 2 : Figures in bracket represent previous year's figures.
+(v) Stock Ratios:
+(` in crores)
+Particulars As at As at
+March 31, 2026 March 31, 2025
+Commercial papers as a % of total liabilities 13.35% 10.35%
+Commercial papers as a % of total assets 11.32% 8.25%
+Commercial papers as a % of total public funds 14.50% 10.80%
+Non-convertible debentures (original maturity of less than one year) as a % Nil Nil
+of total liabilities
+Non-convertible debentures (original maturity of less than one year) as a % Nil Nil
+of total assets
+Non-convertible debentures (original maturity of less than one year) as a % Nil Nil
+of total public funds
+Other short-term liabilities* as a % of total liabilities 7.13% 2.98%
+Other short-term liabilities* as a % of total assets 6.05% 2.38%
+*Other short-term liabilities as a % of total public funds 7.75% 3.11%
+* Short Term liabilities means total of current liabilities as per note 46.1 & 46.2 to the financial statements as reduced
+by current portion of Debt Securities,Borrowings (other than debt securities) and Subordinated Liabilities.
+(vi) Institutional set-up for Liquidity Risk Management
+The Board of Directors of the Company has an overall responsibility and oversight for the management of all
+the risks, including liquidity risk, to which the Company is exposed to in the course of conducting its business.
+The Board approves the governance structure, policies, strategy and the risk limits for the management of liquidity risk.
+The Board of Directors approves the constitution of the Risk Management Committee (RMC) for the effective supervision,
+evaluation, monitoring and review of various aspects and types of risks, including liquidity risk, faced by the Company.
+Further, the Board of Directors also approves constitution of Asset Liability Committee (ALCO), which functions as the
+strategic decision-making body for the asset-liability management of the Company from risk return perspective and
+within the risk appetite and guard-rails approved by the Board.
+The main objective of ALCO is to assist the Board and RMC in effective discharge of the responsibilities of asset-liability
+416 Integrated Annual Report 2025-26
+
+=== Page 354 ===
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+Asset Classification Asset Classi- Gross Carrying Amount as per Loss Allowances (Provisions) as Net Provision Difference
+as per RBI Norms fication as per Ind AS required under Carrying Required between
+(1) Ind AS 109 (3) Ind AS 109 Amount as per Ind AS 109
+(2) (4) (5)=(3)-(4) IRACP provisions
+norms and IRACP
+(6) norms
+(7)=(4)-(6)
+Principal Others Total Principal Others Total Total Total Total
+Non Performing
+Assets (NPA)
+Substandard (Sub- Stage 3 410.97 49.62 460.59 259.58 49.62 309.20 151.39 44.80 264.40
+Total -(A))
+Doubtful
+Upto 1 Year Stage 3 5.93 1.83 7.76 3.84 1.83 5.67 2.09 2.50 3.17
+1 to 3 years Stage 3 1.98 2.93 4.91 1.57 2.93 4.50 0.41 1.26 3.24
+More than 3 years Stage 3 4.62 3.73 8.35 4.62 3.73 8.35 - 3.12 5.23
+Doubtful (Sub- Total 12.53 8.49 21.02 10.03 8.49 18.52 2.50 6.88 11.64
+-(B))
+Loss (Sub- Total Stage 3 0.19 0.04 0.23 0.19 0.04 0.23 - 0.19 0.04
+-(C))
+Subtotal of NPA 423.69 58.15 481.84 269.80 58.15 327.95 153.89 51.87 276.08
+(Sub- Total
+-(A+B+C))
+Other items such Stage 1 - - - - - - - - -
+as guarantees, Stage 2 - - - - - - - - -
+loan commitments,
+Stage 3 - - - - - - - - -
+ICD's etc, which
+are in the scope
+of Ind AS 109 but
+not covered under
+current income
+Recognition, Assets
+Classifications and
+Provisioning (IRACP)
+norms
+Subtotal - - - - - - - - -
+Total Stage 1 21,576.15 448.88 22,025.03 113.25 16.41 129.66 21,895.37 88.10 41.56
+Stage 2 546.44 27.57 574.01 35.91 4.23 40.14 533.87 2.30 37.84
+Stage 3 423.69 58.15 481.84 269.80 58.15 327.95 153.89 51.87 276.08
+Total 22,546.28 534.60 23,080.88 418.96 78.79 497.75 22,583.13 142.27 355.48
+57. DISCLOSURE PURSUANT TO RESERVE BANK OF INDIA (NON-BANKING FINANCIAL COMPANIES – FINANCIAL
+STATEMENTS: PRESENTATION AND DISCLOSURES) DIRECTIONS, 2025 DATED NOVEMBER 28, 2025 AS MAY BE
+AMENDED FROM TIME TO TIME
+Liquidity Risk Management Framework
+As on March 31, 2026
+(` in crores)
+Sr. Particulars As at As at As at As at
+No. March 31, 2026 December 31, 2025 September 30, 2025 June 30, 2025
+Total Total Total Total Total Total Total Total
+Unweight- Weighted Unweight- Weighted Unweight- Weighted Unweight- Weighted
+ed Value Value ed Value Value ed Value Value ed Value Value
+(average) (average) (average) (average) (average) (average) (average) (average)
+1 Total High Quality Liquid 1,026.89 1,026.89 1,055.03 1,055.03 680.53 680.53 394.02 394.02
+Assets (HQLA)
+Cash and Bank Balance 689.19 689.19 649.48 649.48 374.93 374.93 338.97 338.97
+Investments 337.70 337.70 405.55 405.55 305.60 305.60 55.05 55.05
+Cash Outflows
+2 Deposits (for deposit taking - - - - - - - -
+companies)
+3 Unsecured wholesale funding 830.63 955.23 578.39 665.15 537.23 617.82 237.23 272.82
+4 Secured wholesale funding 479.68 551.63 469.53 539.95 254.13 292.25 228.90 263.24
+5 Additional requirements, of
+which:
+(i) Outflows related to derivative - - - - - - - -
+exposures and other collateral
+requirements
+418 Integrated Annual Report 2025-26
+
+=== Page 355 ===
+STANDALONE FINANCIAL STATEMENTS
+NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS
+AS AT AND FOR THE YEAR ENDED MARCH 31, 2026
+Sr. Particulars As at As at As at As at
+No. March 31, 2026 December 31, 2025 September 30, 2025 June 30, 2025
+Total Total Total Total Total Total Total Total
+Unweight- Weighted Unweight- Weighted Unweight- Weighted Unweight- Weighted
+ed Value Value ed Value Value ed Value Value ed Value Value
+(average) (average) (average) (average) (average) (average) (average) (average)
+(ii) Outflows related to loss of - - - - - - - -
+funding on debt products
+(iii) Credit and liquidity facilities 7.13 8.20 31.54 36.27 53.34 61.34 51.37 59.07
+6 Other contractual funding 406.68 467.68 359.98 413.97 169.38 194.79 227.40 261.51
+obligations
+7 Other contingent funding - - - - - - - -
+obligations
+8 Total Cash outflows 1,724.12 1,982.74 1,439.44 1,655.34 1,014.08 1,166.20 744.90 856.64
+Cash Inflows
+9 Secured lending - - - - - - - -
+10 Inflows from fully performing 2,133.58 1,600.19 1,940.82 1,455.61 1,527.29 1,145.47 1,556.26 1,167.19
+exposures
+11 Other cash inflows 765.76 574.32 1,074.66 806.00 1,476.31 1,107.23 430.26 322.69
+12 Total Cash Inflows 2,899.34 2,174.51 3,015.48 2,261.61 3,003.60 2,252.70 1,986.52 1,489.88
+Total Total Total Total
+Adjusted Adjusted Adjusted Adjusted
+Value Value Value Value
+13 Total HQLA 1,026.89 1,055.03 680.53 394.02
+14 Total Net Cash Outflows 495.69 413.83 291.55 214.16
+15 Liquidity Coverage Ratio(%) 207.17% 254.94% 233.42% 183.98%
+57. DISCLOSURE PURSUANT TO RESERVE BANK OF INDIA (NON-BANKING FINANCIAL COMPANIES – FINANCIAL
+STATEMENTS: PRESENTATION AND DISCLOSURES) DIRECTIONS, 2025 DATED NOVEMBER 28, 2025 AS MAY BE
+AMENDED FROM TIME TO TIME
+Liquidity Risk Management Framework
+As on March 31, 2025
+(` in crores)
+Sr. Particulars As at March 31, 2025 As at December 31, 2024 As at September 30, As at June 30, 2024
+No. 2024
+Total Total Total Total Total Total Total Total
+Unweight- Weighted Unweight- Weighted Unweight- Weighted Unweight- Weighted
+ed Value Value ed Value Value ed Value Value ed Value Value
+(average) (average) (average) (average) (average) (average) (average) (average)
+1 Total High Quality Liquid Assets 713.99 713.99 427.94 427.94 704.83 704.83 684.38 684.38
+(HQLA)
+Cash and Bank Balance 656.70 656.70 371.90 371.90 657.33 657.33 607.44 607.44
+Investments 57.29 57.29 56.04 56.04 47.50 47.50 76.94 76.94
+Cash Outflows
+2 Deposits (for deposit taking - - - - - - - -
+companies)
+3 Unsecured wholesale funding 784.37 902.03 350.11 402.63 15.07 17.33 274.73 315.93
+4 Secured wholesale funding 293.61 337.66 272.10 312.92 579.28 666.17 449.99 517.49
+5 Additional requirements, of which: - - - - - - - -
+(i) Outflows related to derivative - - - - - - - -
+exposures and other collateral
+requirements
+(ii) Outflows related to loss of - - - - - - - -
+funding on debt products
+(iii) Credit and liquidity facilities 75.41 86.72 128.16 147.38 272.00 312.79 60.29 69.33
+6 Other contractual funding 221.55 254.78 237.15 272.72 268.01 308.21 250.98 288.62
+obligations
+7 Other contingent funding - - - - - - - -
+obligations
+8 Total Cash outflows 1,374.94 1,581.19 987.52 1,135.65 1,134.36 1,304.50 1,035.99 1,191.37
+Cash Inflows
+9 Secured lending - - - - - - - -
+IIFL FINANCE LIMITED 419
