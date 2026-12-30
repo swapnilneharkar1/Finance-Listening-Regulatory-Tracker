@@ -1109,7 +1109,9 @@
           "title": "Business | Coforge unveils AI-driven expansion of CXNova to enhance digital experience design",
           "desc": "Coforge expands CXNova with over 20 AI agents to accelerate digital experience design, boost prototyping by up to 50% and reduce development efforts by 45%.The post Coforge unveils AI-driven expansion",
           "link": "https://taxguru.in/finance/business/coforge-unveils-ai-driven-expansion-of-cxnova-to-enhance-digital-experience-design.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "Coforge has announced an AI-driven expansion of its CXNova digital experience design platform, adding more than 20 AI agents intended to speed up digital experience design and prototyping. The company says the expanded platform can increase prototyping speed by up to 50% and reduce development effort by about 45%, indicating a substantial operational efficiency improvement for teams using it.\n\nFor a compliance team, this is not a regulatory filing or rule change, but a business/product announcement about an internal or customer-facing technology offering. The document does not identify any new legal, regulatory, filing, or deadline obligations, and it does not name any specific regulated entities, markets, or transaction thresholds that would trigger compliance action. The only concrete figures provided are the platform’s “over 20 AI agents,” “up to 50%” faster prototyping, and “45%” lower development effort.\n\nIf your organization uses Coforge or CXNova, the main compliance relevance would be to assess any governance, data handling, model-risk, privacy, cybersecurity, IP, or vendor-management implications associated with deploying AI agents in design and development workflows. However, the document itself does not describe those controls, implementation requirements, or effective dates.",
+          "summarySource": "desc"
         },
         {
           "sr": 26,
@@ -1131,7 +1133,9 @@
           "title": "Income Tax | Section 272A(1)(d) Penalty Requires Verification of Notice Service: ITAT Jaipur",
           "desc": "The post Section 272A(1)(d) Penalty Requires Verification of Notice Service: ITAT Jaipur appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/section-272a-1-penalty-requires-verification-notice-service-itat-jaipur.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided document is only a headline, not the underlying regulatory text or case summary. Based on the title alone, the apparent issue is a tax penalty under Section 272A(1)(d) of the Indian Income-tax Act, and the key point signaled is that before imposing that penalty, the tax authority or appellate forum must verify whether the relevant statutory notice was actually served on the taxpayer. The title suggests the ITAT Jaipur held that service of notice is a procedural prerequisite, so a penalty cannot stand if proper notice service is not established.\n\nFor a compliance team, the practical implication is that any Section 272A(1)(d) exposure should be reviewed for documentation of notice dispatch and service, including proof of delivery, acknowledgment, or other valid service evidence. If a notice was not properly served, the taxpayer may have a defense against the penalty. No dates, monetary amounts, filing deadlines, or additional procedural changes are provided in the content shown, so those specifics cannot be summarized from this excerpt alone.",
+          "summarySource": "desc"
         },
         {
           "sr": 28,
@@ -1141,7 +1145,9 @@
           "title": "Income Tax | Section 68 Addition Unjustified Merely for Non-Appearance of Directors: ITAT Kolkata",
           "desc": "The post Section 68 Addition Unjustified Merely for Non-Appearance of Directors: ITAT Kolkata appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/section-68-addition-unjustified-non-appearance-directors-itat-kolkata.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is not a substantive regulatory or financial notice; it is only a headline and source line from TaxGuru stating: “Income Tax | Section 68 Addition Unjustified Merely for Non-Appearance of Directors: ITAT Kolkata.” Based on the title alone, the item appears to report an Income Tax Appellate Tribunal (ITAT), Kolkata decision addressing Section 68 of the Income-tax Act, which generally concerns additions for unexplained credits. The apparent holding is that an addition under Section 68 cannot be sustained merely because company directors did not appear personally, suggesting that non-appearance by directors, standing alone, is not enough to justify treating credits as unexplained.\n\nNo effective date, deadline, procedural amendment, monetary threshold, rate change, or compliance filing obligation is provided in the text. The content does not identify the underlying facts, the assessee category, the amount involved, or any broader rule change; it only indicates a tribunal outcome that may be relevant in disputes over Section 68 where identity, genuineness, or creditworthiness evidence is otherwise on record. For compliance purposes, the only practical takeaway from the available text is that tax authorities may not be able to rely solely on directors’ non-appearance to sustain an unexplained cash credit addition, but the document itself does not set out any new compliance requirement.",
+          "summarySource": "desc"
         },
         {
           "sr": 29,
@@ -1151,7 +1157,9 @@
           "title": "Income Tax | Section 80GGC Deduction Cannot Be Denied for Political Party’s Default: ITAT Rajkot",
           "desc": "The post Section 80GGC Deduction Cannot Be Denied for Political Party’s Default: ITAT Rajkot appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/section-80ggc-deduction-cannot-denied-partys-default-itat-rajkot.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is a short legal-news item reporting an Income Tax Appellate Tribunal (ITAT), Rajkot ruling on Section 80GGC, which concerns deduction for donations made by taxpayers to political parties. The key takeaway is that a taxpayer’s deduction under Section 80GGC cannot be denied merely because the political party failed to comply with its own tax-related obligations or otherwise defaulted; the donor’s claim should not be disallowed on that basis alone. In compliance terms, this means the focus for the donor remains on proving that the donation was actually made through an eligible mode and satisfies the conditions of Section 80GGC, rather than on the recipient political party’s later compliance behavior.  \n\nThe notice does not provide the underlying facts, amount thresholds, filing deadlines, procedural changes, or any broader statutory amendment; it only conveys the tribunal’s interpretive conclusion that the donor should not lose the deduction due to the political party’s noncompliance. For corporate compliance teams, the practical implication is that employees or other eligible taxpayers claiming political donation deductions may rely on this principle if challenged, but they should still maintain supporting documentation for the contribution itself.",
+          "summarySource": "desc"
         },
         {
           "sr": 30,
@@ -1161,7 +1169,9 @@
           "title": "Income Tax | Section 68 Source of Source for Loans Applicable Only from AY 2023-24: ITAT Kolkata",
           "desc": "The post Section 68 Source of Source for Loans Applicable Only from AY 2023-24: ITAT Kolkata appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/section-68-source-source-loans-applicable-ay-2023-24-itat-kolkata.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided document does not contain the underlying regulatory or judicial substance itself; it only gives the title and a source attribution. From the title, the apparent topic is an Income Tax ruling or commentary concerning **Section 68** and whether the requirement to explain the **“source of source” for loans** applies **only from Assessment Year (AY) 2023–24 onward**, as referenced in an **ITAT Kolkata** decision. However, because the actual text of the order/article is not included, there are **no verifiable details** in the document about the facts of the case, the tribunal’s precise holding, the parties affected, the exact legal reasoning, thresholds, compliance steps, or any operative deadlines or effective dates beyond the title’s reference to **AY 2023–24**.\n\nFor a compliance team, the only defensible takeaway from the supplied content is that this appears to concern a **tax compliance issue under Section 68 related to loan credits and the evidentiary burden to explain the source of funds**, potentially limited by the tribunal to **AY 2023–24 and later**. But the document as provided is **insufficient to determine whether this is a binding rule, a case-specific finding, or merely a commentary headline**, so no action-oriented compliance interpretation should be adopted without the full ruling or article text.",
+          "summarySource": "desc"
         },
         {
           "sr": 31,
@@ -1171,7 +1181,9 @@
           "title": "Income Tax | Section 10AA Deduction Begins From SEZ Operations, Not Incorporation: ITAT Kolkata",
           "desc": "The post Section 10AA Deduction Begins From SEZ Operations, Not Incorporation: ITAT Kolkata appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/section-10aa-deduction-begins-sez-operations-not-incorporation-itat-kolkata.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is not a substantive regulatory text; it is only a headline indicating a tax ruling or article: **“Section 10AA Deduction Begins From SEZ Operations, Not Incorporation: ITAT Kolkata.”** From the title alone, the apparent point is that for **Section 10AA** tax deduction purposes, the relevant start date is the date an entity **begins operations in a Special Economic Zone (SEZ)**, not the date the company was incorporated. This suggests the ITAT Kolkata held that the deduction clock should be tied to **actual SEZ business commencement** rather than corporate formation, which matters for determining when the deduction period starts and whether any claimed deduction is premature or miscalculated.\n\nBecause the provided content does not include the body of the article, the underlying facts, reasoning, effective date, procedural requirements, monetary thresholds, or any specific compliance steps are **not available**. A compliance team should treat this as a signal to review any Section 10AA claims to confirm that the deduction commencement date aligns with the date SEZ operations actually began, not incorporation or another earlier milestone.",
+          "summarySource": "desc"
         },
         {
           "sr": 32,
@@ -1181,7 +1193,9 @@
           "title": "Income Tax | Penny Stock &#038; F&#038;O Loss Disallowance on Borrowed Satisfaction Invalid: ITAT Kolkata",
           "desc": "The post Penny Stock &#038; F&#038;O Loss Disallowance on Borrowed Satisfaction Invalid: ITAT Kolkata appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/penny-stock-loss-disallowance-borrowed-satisfaction-invalid-itat-kolkata.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is not itself a regulatory notice or operative tax circular; it is a brief article headline indicating a tax tribunal ruling from the ITAT Kolkata titled “Penny Stock & F&O Loss Disallowance on Borrowed Satisfaction Invalid.” Based on the title alone, the apparent substance is that the tribunal rejected an income-tax disallowance of losses arising from penny stock transactions and futures-and-options (F&O) trading where the tax authority’s adverse finding was based on “borrowed satisfaction” rather than an independent, case-specific examination. “Borrowed satisfaction” in this context generally means the assessing officer relied on conclusions or suspicion derived from another case or source instead of establishing the taxpayer’s own transactions were bogus or non-genuine.  \n\nFor a compliance team, the practical takeaway is that the ruling appears to narrow the basis on which the department can disallow such trading losses: authorities must have their own documented, taxpayer-specific facts and reasoning rather than simply adopting generalized allegations about penny stock or F&O loss claims. The article content provided does not include the full judgment, so it does not specify the exact assessment year, tax amount, procedural history, or any filing deadline, nor does it set out any new compliance filing requirement or rate/threshold change. The only clearly stated point is that an ITAT Kolkata decision exists and it concerns the invalidity of disallowance when the tax officer’s satisfaction is “borrowed,” which may be relevant in defending loss claims in similar equity or derivatives transactions.",
+          "summarySource": "desc"
         },
         {
           "sr": 33,
@@ -1191,7 +1205,9 @@
           "title": "Income Tax | Reopening Beyond Four Years Invalid Without Disclosure Failure: ITAT Kolkata",
           "desc": "The post Reopening Beyond Four Years Invalid Without Disclosure Failure: ITAT Kolkata appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/reopening-years-invalid-without-disclosure-failure-itat-kolkata.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document is not a substantive regulatory update itself; it is only a headline indicating a tax ruling: **“Reopening Beyond Four Years Invalid Without Disclosure Failure: ITAT Kolkata.”** Based on that title alone, the apparent holding is that the Income Tax Appellate Tribunal in Kolkata found that an **assessment reopened after more than four years is invalid if the taxpayer had not failed to make a full and true disclosure of material facts**. In practical compliance terms, this suggests that where a taxpayer has already disclosed all relevant information in the original return/assessment process, the tax authority cannot justify a late reassessment merely by reopening the case after the four-year period.\n\nNo exact statutory provision, dates, monetary thresholds, or procedural steps are provided in the content beyond the four-year reference in the headline. Because the document contains only a repost notice and not the underlying order, it does **not** specify which taxpayers, assessment years, transactions, or factual circumstances were involved, nor does it describe any new filing obligation or compliance deadline. For a corporate compliance team, the actionable takeaway is limited but important: **retain evidence of complete disclosure in filings and correspondence, because that record may be decisive in challenging a reopening notice issued after four years**.",
+          "summarySource": "desc"
         },
         {
           "sr": 34,
@@ -1201,7 +1217,9 @@
           "title": "Income Tax | Government Contracts and Erroneous Form 10AB Filing Cannot Deny Charitable Registration: ITAT Kolkata",
           "desc": "The post Government Contracts and Erroneous Form 10AB Filing Cannot Deny Charitable Registration: ITAT Kolkata appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/government-contracts-erroneous-form-10ab-filing-cannot-deny-charitable-registration-itat-kolkata.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document does not contain the underlying regulatory text or ruling itself; it only provides the title and a source note. Based on the title alone, the matter concerns an Income Tax Appellate Tribunal (ITAT) Kolkata decision holding that an entity’s receipt of government contracts does not, by itself, disqualify it from charitable registration, and that an erroneous filing of Form 10AB also cannot be used as the sole basis to deny such registration. The apparent compliance significance is that tax authorities may not reject charitable registration merely because the applicant has government-contract revenue or made a procedural mistake in Form 10AB, suggesting that substantive charitable character should prevail over those issues. However, because the actual text of the ruling is not included, I cannot confirm the precise facts, legal reasoning, deadlines, forms, thresholds, or any procedural instructions beyond what is implied by the title.",
+          "summarySource": "desc"
         },
         {
           "sr": 35,
@@ -1211,7 +1229,9 @@
           "title": "Income Tax | Penalty Cannot Survive When Quantum Income Tax Assessment Is Set Aside: ITAT Kolkata",
           "desc": "The post Penalty Cannot Survive When Quantum Income Tax Assessment Is Set Aside: ITAT Kolkata appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/penalty-cannot-survive-assessment-set-itat-kolkata.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document does not contain the underlying tax ruling itself; it only provides the headline that “Penalty Cannot Survive When Quantum Income Tax Assessment Is Set Aside: ITAT Kolkata,” and notes that the post first appeared on TaxGuru. Based on that title alone, the apparent legal point is that an income tax penalty cannot continue to be enforced if the related “quantum” assessment—the primary tax assessment determining the underlying tax liability—has been set aside by the Income Tax Appellate Tribunal (ITAT) in Kolkata. For a compliance team, the practical implication is that penalty exposure tied to an assessment may fall away if the underlying assessment is invalidated, but the document provides no facts about the taxpayer, the assessment year, the penalty amount, the statutory provision involved, or the reason the assessment was set aside. No effective date, deadline, rate, threshold, or procedural change is stated in the content provided.",
+          "summarySource": "desc"
         },
         {
           "sr": 36,
@@ -1221,7 +1241,9 @@
           "title": "Income Tax | Reassessment Based on Borrowed Satisfaction Invalid: ITAT Kolkata",
           "desc": "The post Reassessment Based on Borrowed Satisfaction Invalid: ITAT Kolkata appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/reassessment-based-borrowed-satisfaction-invalid-itat-kolkata.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided document does not contain the full regulatory or financial text; it only includes a headline and a source note. Based on the title alone, the item appears to concern an Income Tax ruling from the ITAT Kolkata holding that a reassessment was invalid because it was initiated on the basis of “borrowed satisfaction,” meaning the reassessing officer relied on another authority’s conclusion rather than independently forming the required belief before reopening the assessment. In practical compliance terms, the likely significance is that reassessment notices can be challenged where the jurisdictional precondition of independent satisfaction is missing, but the document as provided does not supply the facts of the case, the assessee involved, the assessment year, the statutory provision invoked, or any dates, thresholds, or procedural deadlines. No affirmative compliance obligation, filing requirement, rate change, or operational rule can be extracted from the supplied content beyond this general legal principle. If you share the underlying article or order text, I can produce a full compliance-focused summary with the exact holding, statutory basis, and any practical implications.",
+          "summarySource": "desc"
         },
         {
           "sr": 37,
@@ -1231,7 +1253,9 @@
           "title": "Income Tax | Reassessment Invalid Without Investigation Report: ITAT Kolkata",
           "desc": "The post Reassessment Invalid Without Investigation Report: ITAT Kolkata appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/reassessment-invalid-without-investigation-report-itat-kolkata.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "The document provided does not contain the substance of the underlying tax ruling; it only gives the headline “Reassessment Invalid Without Investigation Report: ITAT Kolkata” and the note that the post appeared first on TaxGuru. Based on the title alone, the apparent issue is that the Income Tax Appellate Tribunal in Kolkata held a reassessment to be invalid where the reassessing authority did not have an investigation report to support reopening the case. \n\nFor compliance purposes, the likely practical takeaway is that tax reassessment proceedings may be challengeable if the reopening is not backed by the required investigation material, but the document excerpt does not provide the facts, legal reasoning, assessment years, parties, deadlines, tax amounts, or any procedural changes. Because no operative text, dates, thresholds, or statutory amendments are included, no further compliance obligation can be confirmed from this content alone.",
+          "summarySource": "desc"
         },
         {
           "sr": 38,
@@ -1349,7 +1373,9 @@
           "title": "Income Tax | Section 68 Addition Unjustified Merely for Non-Compliance with Section 131 Summons: ITAT Kolkata",
           "desc": "The post Section 68 Addition Unjustified Merely for Non-Compliance with Section 131 Summons: ITAT Kolkata appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/section-68-addition-unjustified-non-compliance-section-131-summons-itat-kolkata.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document is not a regulatory text or operative guidance; it is a headline stating that the Income Tax Appellate Tribunal (ITAT), Kolkata held that an addition under Section 68 of the Income-tax Act is not justified solely because a taxpayer did not comply with summons issued under Section 131. In practical terms, the stated point is that failure to appear or respond to a Section 131 summons, by itself, should not automatically allow the tax authority to treat an unexplained credit or share capital as taxable income under Section 68 without other supporting evidence.  \n\nFor a compliance team, the relevant takeaway is limited but important: if the company or its officers receive a Section 131 summons in a tax inquiry, non-compliance may still create procedural and evidentiary risk, but this headline indicates that such non-compliance alone was found insufficient to sustain a Section 68 addition in the cited Kolkata ITAT matter. The document does not provide the underlying facts, the amount in dispute, any deadline, any threshold, or any broader rule change; it only reports the tribunal’s legal conclusion in that case. Since the content is just a reposted headline, it does not impose a new compliance requirement, but it does signal that tax officers should expect Section 68 additions to be supported by substantive evidence rather than by summons non-response alone.",
+          "summarySource": "desc"
         },
         {
           "sr": 48,
@@ -21763,7 +21789,9 @@
           "title": "SEBI (LODR) (Third Amendment) Regulations, 2025",
           "desc": "",
           "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250911-86",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a **general summary based on the title only**, because no document text was provided. The title indicates that the **Securities and Exchange Board of India (SEBI)** has issued the **“LODR (Third Amendment) Regulations, 2025,”** meaning it is a further amendment to the **Listing Obligations and Disclosure Requirements (LODR) Regulations** applicable to listed entities in India. From a corporate compliance perspective, this likely signals changes to ongoing **listing, governance, disclosure, and compliance obligations** for entities covered by the SEBI LODR framework, but the specific provisions, thresholds, deadlines, and procedural requirements cannot be identified from the title alone.\n\nBecause the operative text is unavailable, I cannot confirm **what exact requirements changed**, **which categories of listed companies or other market participants are affected**, **whether any effective date, transition period, or filing deadline applies**, or **whether any numerical thresholds, disclosure triggers, board/governance requirements, or reporting formats were introduced or revised**. A compliance team should therefore treat this as a placeholder reference to an amendment package and review the actual notification/order to determine the precise changes and any implementation actions required. If you share the text of the amendment, I can produce a full, substance-specific compliance summary.",
+          "summarySource": "title"
         }
       ],
       "ts": 1798634198147,
