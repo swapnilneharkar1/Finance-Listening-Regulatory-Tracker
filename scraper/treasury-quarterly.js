@@ -56,8 +56,9 @@ function buildQuarterly(qc, cats, limit) {
     const inv = x.investments || {}, icat = Object.fromEntries(Object.entries(inv.categories || {}).map(([k, v]) => [k, v.v]));
     const is = settle(icat, inv.total, 'Other investments');
     if (is.total) { i.total[p] = is.total; for (const [k, v] of Object.entries(is.amounts)) (i.amounts[k] = i.amounts[k] || {})[p] = v; }
-    if ((bo.top_lenders || []).length || (bo.maturity || []).length) {
+    if ((bo.top_lenders || []).length || (bo.maturity || []).length || bo.lists) {
       detail[p] = {
+        lists: bo.lists || null,
         top_lenders: (bo.top_lenders || []).map(t => ({ name: t.name, instrument: t.instrument, amount: t.amount ? t.amount.v : (t.share && bo.total ? t.share.v * bo.total : null), share: t.share ? t.share.v : (t.amount && bo.total ? t.amount.v / bo.total : null) })),
         maturity: (bo.maturity || []).map(m => ({ bucket: m.bucket, amount: m.amount ? m.amount.v : (m.share && bo.total ? m.share.v * bo.total : null), share: m.share ? m.share.v : (m.amount && bo.total ? m.amount.v / bo.total : null) })),
         as_of: x.as_of,
@@ -103,6 +104,83 @@ function overlayYear(c, fy, q, part, cats, mixFn, label) {
   if (!book.years.includes(fy)) book.years = [...book.years, fy].sort((a, b) => periodKey(a) - periodKey(b));
   book.mix = mixFn(book.rows, book.years, book.total, cats);
   return true;
+}
+
+/* ── Annual-report notes read on the VM (quarterly.json → periods["FY26"].annual) ──
+   Each section (debt securities, borrowings, deposits, subordinated, investments) is used only
+   if its lines add up to the note's printed total (±1.5%); the lines keep the report's wording. */
+const B_RULES = [
+  [/external\s+commercial\s+bond|senior\s+secured\s+note|dollar\s+(senior|bond)|\busd\b.*(note|bond)|masala/i, 'ECB bonds'],
+  [/commercial\s+paper/i, 'Commercial paper'],
+  [/unsecured.*(ncd|debenture)|(ncd|debenture).*unsecured/i, 'Unsecured NCDs'],
+  [/subordinat|perpetual|tier\s*ii/i, 'Subordinated debt'],
+  [/compulsorily\s+convertible|\bccd\b/i, 'Other borrowings'],
+  [/secured.*(ncd|debenture)|\bncds?\b|non[\s-]*convertible|debenture|bond/i, 'Secured NCDs'],
+  [/external\s+commercial\s+borrowing|\becb\b/i, 'ECB loans'],
+  [/securiti[sz]/i, 'Securitisation'],
+  [/\brepo\b|repurchase|treps|cblo|csgl|tri[\s-]*party|tri-?party/i, 'Repo, TREPS & CBLO'],
+  [/cash\s+credit|wcdl|working\s+capital|overdraft/i, 'Cash credit & WCDL'],
+  [/deposit/i, 'Deposits'],
+  [/national\s+housing|\bnhb\b|financial\s+institution|refinance|sidbi|nabard|corporates?\b|mudra/i, 'FI & NHB loans'],
+  [/term\s+loan|from\s+banks?|bank\s+loan/i, 'Bank term loans'],
+];
+const I_RULES = [
+  [/treasury\s+bill|t[\s-]*bill/i, 'Treasury bills'], [/\bstrips?\b/i, 'STRIPS'], [/government\s+sec|g[\s-]*sec|state\s+development|sdl/i, 'Government securities'],
+  [/mutual\s+fund/i, 'Mutual funds'], [/certificates?\s+of\s+deposit/i, 'Certificates of deposit'], [/commercial\s+paper/i, 'Commercial paper'],
+  [/pass\s+through|\bptcs?\b/i, 'PTCs'], [/treps|repo|tri[\s-]*party/i, 'TREPS & repo'], [/fixed\s+deposit|term\s+deposit/i, 'Fixed deposits'],
+  [/subsidiar|associate|joint\s+venture|limited|ltd\b|private/i, 'Subsidiaries, associates & JVs'],
+  [/bond|ncd|debenture|convertible\s+note|market\s+linked|debt\s+securit/i, 'Bonds & NCDs'], [/equity|ccps|cccps|share|invit|reit/i, 'Equity'],
+];
+const catOf = (label, rules, dflt) => { for (const [re, k] of rules) if (re.test(label)) return k; return dflt; };
+const SECTION_NAME = { debt_securities: 'Debt Securities', borrowings: 'Borrowings (other than debt securities)', deposits: 'Deposits', subordinated: 'Subordinated Liabilities' };
+const sectionKeyOfCat = cat => /NCDs|Commercial paper|ECB bonds|Debt securities/.test(cat) ? 'debt_securities' : cat === 'Deposits' ? 'deposits' : cat === 'Subordinated debt' ? 'subordinated' : 'borrowings';
+
+function applyAnnualNotes(c, qc, cats, mixFn) {
+  const done = [];
+  for (const [fy, per] of Object.entries((qc && qc.periods) || {})) {
+    if (!/^FY\d{2}$/.test(fy) || !per.annual) continue;
+    const { lines, section_totals: st = {}, url } = per.annual;
+    const ok = sec => {
+      const ls = lines.filter(l => l.section === sec), sum = ls.reduce((a, l) => a + l.amount.v, 0), t = st[sec] && st[sec].v;
+      return ls.length && t && Math.abs(sum - t) <= Math.max(1, t * 0.015) ? ls : null;
+    };
+    const label = `${fy} annual report, note`;
+    // borrowings
+    const secs = ['debt_securities', 'borrowings', 'deposits', 'subordinated'].filter(ok);
+    if (secs.length) {
+      const b = c.borrowing;
+      b.rows = b.rows.map(r => {
+        const sk = r.section ? (/borrow|other\s+than/i.test(r.section) ? 'borrowings' : /debt\s*secur/i.test(r.section) ? 'debt_securities' : /deposit/i.test(r.section) ? 'deposits' : /subordinat/i.test(r.section) ? 'subordinated' : sectionKeyOfCat(r.category || ''))
+                           : (/^Debt securities/.test(r.category) ? 'debt_securities' : /^Borrowings/.test(r.category) ? 'borrowings' : sectionKeyOfCat(r.category || ''));
+        if (!secs.includes(sk) || r.values[fy] == null) return r;
+        const v = { ...r.values }, pg = { ...(r.pages || {}) }; delete v[fy]; delete pg[fy]; return { ...r, values: v, pages: pg };
+      }).filter(r => Object.keys(r.values).length);
+      for (const sec of secs) for (const l of ok(sec)) {
+        let cat = catOf(l.label, B_RULES, 'Other borrowings');
+        if (sec === 'deposits') cat = 'Deposits'; else if (sec === 'subordinated') cat = 'Subordinated debt';
+        else if (sec === 'debt_securities' && !/NCDs|Commercial paper|ECB bonds/.test(cat)) cat = /unsecured/i.test(l.label) ? 'Unsecured NCDs' : 'Secured NCDs';
+        b.rows.push({ label: l.label, category: cat, section: SECTION_NAME[sec], values: { [fy]: l.amount.v }, pages: { [fy]: l.amount.page }, src: 'annual-note', note: l.note, url });
+      }
+      if (b.total[fy] == null) b.total[fy] = secs.reduce((a, k) => a + st[k].v, 0);
+      if (!b.years.includes(fy)) b.years = [...b.years, fy].sort((x, y) => periodKey(x) - periodKey(y));
+      b.mix = mixFn(b.rows, b.years, b.total, cats.borrowing);
+      done.push(`${fy} borrowings (${secs.length} note${secs.length > 1 ? 's' : ''})`);
+    }
+    // investments
+    const inv = ok('investments');
+    if (inv) {
+      let book = c.investments;
+      if (!book) book = c.investments = { years: [], rows: [], total: {}, mix: null };
+      book.rows = book.rows.map(r => { if (r.values[fy] == null) return r; const v = { ...r.values }; delete v[fy]; return { ...r, values: v }; }).filter(r => Object.keys(r.values).length);
+      for (const l of inv) book.rows.push({ label: l.label, category: catOf(l.label, I_RULES, 'Other investments'), values: { [fy]: l.amount.v }, pages: { [fy]: l.amount.page }, src: 'annual-note', note: l.note, url });
+      book.total[fy] = st.investments.v;
+      if (!book.years.includes(fy)) book.years = [...book.years, fy].sort((x, y) => periodKey(x) - periodKey(y));
+      book.mix = mixFn(book.rows, book.years, book.total, [...new Set([...cats.investments, 'Other investments'])]);
+      done.push(`${fy} investments`);
+    }
+    if (done.length) c.sources[fy] = { ...(c.sources[fy] || {}), notes_url: url };
+  }
+  return done;
 }
 
 /* Treasury corrections: { KEY: { period: { "borrowing:<category>"|"borrowing:total"|"investments:<category>"|
@@ -171,6 +249,8 @@ function applyQuarterly(companies, config, quarterly, overrides, cats, mixFn) {
       companies.push(c);
     }
     if (qc) {
+      const nd = applyAnnualNotes(c, qc, cats, mixFn);     // the notes to accounts first: they are the audited split
+      if (nd.length) notes.push(`${co.key}: split from annual-report notes for ${nd.join(', ')}`);
       c.quarterly = buildQuarterly(qc, cats, config.quarters || 8);
       const allQ = buildQuarterly(qc, cats, 99);          // year-ends older than the quarter window too
       for (const p of Object.keys(qc.periods || {})) {
@@ -255,4 +335,4 @@ function applyValidated(companies, config, wb, cats, mixFn) {
   return notes;
 }
 
-module.exports = { applyQuarterly, applyValidated, periodKey, buildQuarterly, settle };
+module.exports = { applyQuarterly, applyValidated, applyAnnualNotes, periodKey, buildQuarterly, settle };
