@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T05:47:09.168Z",
+  "generated_at": "2026-12-30T04:39:04.873Z",
   "prompt": 2,
   "quarters": [
     "Q2 FY27",
@@ -547,6 +547,131 @@
               "notes": "Standalone figures used where both standalone and consolidated are shown."
             }
           ]
+        },
+        "FY26": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
+              "filed": null,
+              "notes": "Standalone figures only; borrowings total is taken from the liabilities schedule on page 394."
+            }
+          ]
+        },
+        "FY25": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_26674_BAJFINANCE_2024_2025_A_02072025000055.pdf",
+              "filed": null,
+              "notes": "Standalone figures used; borrowing total taken from the RBI disclosure on page 366."
+            }
+          ]
+        },
+        "FY24": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf",
+              "filed": null,
+              "notes": ""
+            }
+          ]
+        },
+        "FY23": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_22157_BAJFINANCE_2022_2023_03072023222618.zip",
+              "filed": null,
+              "notes": "Standalone figures only; borrowing mix inferred only from printed split tables."
+            }
+          ]
+        },
+        "FY22": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_20205_BAJFINANCE_2021_2022_04072022220250_07042022230013.zip",
+              "filed": null,
+              "notes": "Standalone figures used; borrowing mix is from note 53 funding concentration and balance-sheet lines from standalone notes."
+            }
+          ]
         }
       }
     },
@@ -557,14 +682,9 @@
           "borrowing": {
             "total": null,
             "instruments": {
-              "Secured NCDs": {
-                "v": 32549.8,
-                "page": 6,
-                "from": "amount"
-              },
-              "Subordinated debt": {
+              "Unsecured NCDs": {
                 "v": 2000,
-                "page": 23,
+                "page": 1,
                 "from": "amount"
               }
             },
@@ -585,9 +705,9 @@
               "filed": "2026-07-28"
             },
             "instruments": {
-              "type": "results",
-              "url": "https://nsearchives.nseindia.in/corporate/lakshmits_28072026143840_Outcome.pdf",
-              "filed": "2026-07-28"
+              "type": "kid",
+              "url": "https://nsearchives.nseindia.in/content/debt/DPP_NI_INE121A08QA7_01042026.zip",
+              "filed": "2026-08-27"
             },
             "cost_of_funds": {
               "type": "presentation",
@@ -617,6 +737,12 @@
               "url": "https://nsearchives.nseindia.in/corporate/lakshmits_28072026143840_Outcome.pdf",
               "filed": "2026-07-28",
               "notes": "Standalone figures used where both standalone and consolidated are shown."
+            },
+            {
+              "type": "kid",
+              "url": "https://nsearchives.nseindia.in/content/debt/DPP_NI_INE121A08QA7_01042026.zip",
+              "filed": "2026-08-27",
+              "notes": "Document is for an unsecured sub-ordinated perpetual NCD issue; no balance-sheet borrowings or treasury/investment tables are printed."
             }
           ]
         },
@@ -624,7 +750,13 @@
           "as_of": "2026-03-31",
           "borrowing": {
             "total": 210866.56,
-            "instruments": {},
+            "instruments": {
+              "Subordinated debt": {
+                "v": 18310,
+                "page": 44,
+                "from": "amount"
+              }
+            },
             "lenders": {},
             "top_lenders": [],
             "maturity": [],
@@ -645,6 +777,11 @@
               "type": "results",
               "url": "https://nsearchives.nseindia.in/corporate/lakshmits_30042026131723_OUTCOME_30APR2026.pdf",
               "filed": "2026-04-30"
+            },
+            "instruments": {
+              "type": "kid",
+              "url": "https://nsearchives.nseindia.in/content/debt/DPP_NI_INE121A08PZ6_01042026.zip",
+              "filed": "2026-06-22"
             },
             "cost_of_funds": {
               "type": "presentation",
@@ -674,6 +811,12 @@
               "url": "https://nsearchives.nseindia.in/corporate/lakshmits_30042026131723_OUTCOME_30APR2026.pdf",
               "filed": "2026-04-30",
               "notes": ""
+            },
+            {
+              "type": "kid",
+              "url": "https://nsearchives.nseindia.in/content/debt/DPP_NI_INE121A08PZ6_01042026.zip",
+              "filed": "2026-06-22",
+              "notes": "Only the rating letter on page 44 prints an instrument amount; no as-of date or standalone balance sheet/borrowing mix is printed in this document."
             }
           ]
         },
@@ -683,13 +826,8 @@
             "total": 197810,
             "instruments": {
               "Secured NCDs": {
-                "v": 24483.03,
-                "page": 11,
-                "from": "amount"
-              },
-              "Subordinated debt": {
-                "v": 500,
-                "page": 20,
+                "v": 850,
+                "page": 1,
                 "from": "amount"
               }
             },
@@ -715,9 +853,9 @@
               "filed": "2026-01-30"
             },
             "instruments": {
-              "type": "results",
-              "url": "https://nsearchives.nseindia.in/corporate/lakshmits_30012026170057_OUTCOME_BoardMeeting_30Jan2026.pdf",
-              "filed": "2026-01-30"
+              "type": "kid",
+              "url": "https://nsearchives.nseindia.in/content/debt/CIaFCL_01-APR-2026.zip",
+              "filed": "2026-04-01"
             },
             "cost_of_funds": {
               "type": "presentation",
@@ -747,6 +885,12 @@
               "url": "https://nsearchives.nseindia.in/corporate/lakshmits_30012026170057_OUTCOME_BoardMeeting_30Jan2026.pdf",
               "filed": "2026-01-30",
               "notes": "Standalone figures used where both standalone and consolidated are shown."
+            },
+            {
+              "type": "kid",
+              "url": "https://nsearchives.nseindia.in/content/debt/CIaFCL_01-APR-2026.zip",
+              "filed": "2026-04-01",
+              "notes": "Only issue/instrument details are printed; no balance-sheet borrowing mix, lender split, maturity profile, or P&L finance cost is shown in this document."
             }
           ]
         },
@@ -2679,6 +2823,106 @@
               "notes": "Standalone figures used where available; balance sheet is as at 2022-03-31."
             }
           ]
+        },
+        "FY26": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
+              "filed": null,
+              "notes": "Standalone figures only; borrowings maturity profile and borrowing mix are shown in standalone notes."
+            }
+          ]
+        },
+        "FY25": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.in/annual_reports/AR_26610_M&MFIN_2024_2025_A_26062025104048.pdf",
+              "filed": null,
+              "notes": "Standalone figures only; borrowings total inferred from the financing/liquidity disclosures in the document."
+            }
+          ]
+        },
+        "FY23": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_22127_M&MFIN_2022_2023_01072023204544_07012023210002.zip",
+              "filed": null,
+              "notes": ""
+            }
+          ]
+        },
+        "FY22": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip",
+              "filed": null,
+              "notes": ""
+            }
+          ]
         }
       }
     },
@@ -3624,22 +3868,7 @@
             "instruments": {
               "Secured NCDs": {
                 "v": 38296.89,
-                "page": 18,
-                "from": "amount"
-              },
-              "Deposits": {
-                "v": 56085.99,
-                "page": 29,
-                "from": "amount"
-              },
-              "Subordinated debt": {
-                "v": 2513.98,
-                "page": 29,
-                "from": "amount"
-              },
-              "Other borrowings": {
-                "v": 121448.42,
-                "page": 29,
+                "page": 15,
                 "from": "amount"
               }
             },
@@ -3651,13 +3880,7 @@
           },
           "investments": {
             "total": 15598.71,
-            "categories": {
-              "Other investments": {
-                "v": 15598.71,
-                "page": 13,
-                "from": "amount"
-              }
-            }
+            "categories": {}
           },
           "sources": {
             "borrowing_total": {
@@ -3681,11 +3904,6 @@
               "filed": "2025-04-25"
             },
             "investments_total": {
-              "type": "results",
-              "url": "https://nsearchives.nseindia.in/corporate/Mathew_25042025154631_NSEBSEOutcomeofBM.pdf",
-              "filed": "2025-04-25"
-            },
-            "investments": {
               "type": "results",
               "url": "https://nsearchives.nseindia.in/corporate/Mathew_25042025154631_NSEBSEOutcomeofBM.pdf",
               "filed": "2025-04-25"
@@ -3876,6 +4094,128 @@
               "url": "https://nsearchives.nseindia.in/corporate/NSEBSEBMOutcomeDecQtr_24012025150831.pdf",
               "filed": "2025-01-24",
               "notes": "Standalone figures used; borrowing mix is taken from the security cover statement, and no lender/top lender/maturity/cost of funds table is printed."
+            }
+          ]
+        },
+        "FY26": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_29401_SHRIRAMFIN_2025_2026_A_18605156_17062026163904.pdf",
+              "filed": null,
+              "notes": "Standalone figures used; borrowings total is the sum of balance-sheet borrowings, debt securities, deposits and subordinated liabilities."
+            }
+          ]
+        },
+        "FY25": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_26597_SHRIRAMFIN_2024_2025_A_24062025170941.pdf",
+              "filed": null,
+              "notes": "Standalone figures only."
+            }
+          ]
+        },
+        "FY24": {
+          "as_of": null,
+          "borrowing": {
+            "total": null,
+            "instruments": {},
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {},
+          "documents": [
+            {
+              "type": "annual",
+              "url": "https://nsearchives.nseindia.com/annual_reports/AR_24341_SHRIRAMFIN_2023_2024_06072024172245.pdf",
+              "filed": null,
+              "notes": "Standalone figures only; borrowings total is the sum of debt securities, borrowings other than debt securities, deposits and subordinated liabilities."
+            }
+          ]
+        },
+        "Q4 FY23": {
+          "as_of": "2023-03-31",
+          "borrowing": {
+            "total": 27648.08,
+            "instruments": {
+              "Secured NCDs": {
+                "v": 27648.08,
+                "page": 21,
+                "from": "amount"
+              }
+            },
+            "lenders": {},
+            "top_lenders": [],
+            "maturity": [],
+            "cost_of_funds": null,
+            "finance_cost": null
+          },
+          "investments": {
+            "total": null,
+            "categories": {}
+          },
+          "sources": {
+            "borrowing_total": {
+              "type": "kid",
+              "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_SFL_INE721A14DL7_210923.zip",
+              "filed": "2023-09-21"
+            },
+            "as_of": {
+              "type": "kid",
+              "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_SFL_INE721A14DL7_210923.zip",
+              "filed": "2023-09-21"
+            },
+            "instruments": {
+              "type": "kid",
+              "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_SFL_INE721A14DL7_210923.zip",
+              "filed": "2023-09-21"
+            }
+          },
+          "documents": [
+            {
+              "type": "kid",
+              "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_SFL_INE721A14DL7_210923.zip",
+              "filed": "2023-09-21",
+              "notes": "Standalone figures as at March 31, 2023; only secured NCD debt securities are printed in the provided extract."
             }
           ]
         }
@@ -13870,7 +14210,7 @@
       "url": "https://nsearchives.nseindia.in/corporate/Mathew_25042025154631_NSEBSEOutcomeofBM.pdf",
       "prompt": 2,
       "model": "gpt-5.4-mini",
-      "at": "2026-12-28T12:18:43.142Z",
+      "at": "2026-12-30T04:38:48.541Z",
       "unit": "crore",
       "result": {
         "as_of": "2025-03-31",
@@ -13878,19 +14218,19 @@
         "balance_sheet": {
           "debt_securities": {
             "v": 54148.86,
-            "page": 29
+            "page": 13
           },
           "borrowings_other": {
             "v": 121448.42,
-            "page": 29
+            "page": 13
           },
           "deposits": {
             "v": 56085.99,
-            "page": 29
+            "page": 13
           },
           "subordinated": {
             "v": 2513.98,
-            "page": 29
+            "page": 13
           },
           "investments": {
             "v": 15598.71,
@@ -13901,28 +14241,7 @@
           "Secured NCDs": {
             "amount": {
               "v": 38296.89,
-              "page": 18
-            },
-            "share": null
-          },
-          "Deposits": {
-            "amount": {
-              "v": 56085.99,
-              "page": 29
-            },
-            "share": null
-          },
-          "Subordinated debt": {
-            "amount": {
-              "v": 2513.98,
-              "page": 29
-            },
-            "share": null
-          },
-          "Other borrowings": {
-            "amount": {
-              "v": 121448.42,
-              "page": 29
+              "page": 15
             },
             "share": null
           }
@@ -13935,15 +14254,7 @@
           "v": 5223.99,
           "page": 12
         },
-        "investments": {
-          "Other investments": {
-            "amount": {
-              "v": 15598.71,
-              "page": 13
-            },
-            "share": null
-          }
-        },
+        "investments": {},
         "investments_total": {
           "v": 15598.71,
           "page": 13
@@ -13951,11 +14262,8 @@
         "notes": "Standalone figures used where both standalone and consolidated are shown."
       },
       "rejected": [
-        "2,34,197.25"
-      ],
-      "error": "Expected double-quoted property name in JSON at position 904 (line 45 column 1)",
-      "tries": 1,
-      "final": false
+        "234,197.25"
+      ]
     },
     "9a2dbc3eac9a": {
       "key": "SHRIRAM",
@@ -22361,6 +22669,2763 @@
       "rejected": [
         "1,81,706.40"
       ]
+    },
+    "03d94701e2fa": {
+      "key": "BFL",
+      "type": "annual",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:37:09.701Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2026-03-31",
+        "borrowing_total": null,
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 133527.08,
+            "page": 350
+          },
+          "borrowings_other": {
+            "v": 118000.45,
+            "page": 350
+          },
+          "deposits": {
+            "v": 68485.55,
+            "page": 350
+          },
+          "subordinated": {
+            "v": 2805.31,
+            "page": 350
+          },
+          "investments": {
+            "v": 38074.37,
+            "page": 335
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 106696.58,
+              "page": 306
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 19092.2,
+              "page": 306
+            },
+            "share": null
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 56430.73,
+              "page": 309
+            },
+            "share": null
+          },
+          "FI & NHB loans": {
+            "amount": {
+              "v": 8280.91,
+              "page": 309
+            },
+            "share": null
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 22866.97,
+              "page": 309
+            },
+            "share": null
+          },
+          "Securitisation": {
+            "amount": {
+              "v": 6694.12,
+              "page": 309
+            },
+            "share": null
+          },
+          "Deposits": {
+            "amount": {
+              "v": 68485.55,
+              "page": 312
+            },
+            "share": null
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 2805.31,
+              "page": 313
+            },
+            "share": null
+          }
+        },
+        "lenders": {},
+        "top_lenders": [],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 21416.98,
+          "page": 275
+        },
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 26549.37,
+              "page": 297
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 389.72,
+              "page": 298
+            },
+            "share": null
+          },
+          "Certificates of deposit": {
+            "amount": {
+              "v": 1933.23,
+              "page": 297
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 1379.43,
+              "page": 297
+            },
+            "share": null
+          },
+          "PTCs": {
+            "amount": {
+              "v": 87.74,
+              "page": 297
+            },
+            "share": null
+          },
+          "Subsidiaries, associates & JVs": {
+            "amount": {
+              "v": 10985.42,
+              "page": 298
+            },
+            "share": null
+          },
+          "Equity": {
+            "amount": {
+              "v": 687.51,
+              "page": 297
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 38074.37,
+          "page": 298
+        },
+        "notes": "Standalone figures only; borrowings total is taken from the liabilities schedule on page 394."
+      },
+      "rejected": [
+        "323,713.23",
+        "7,738.30",
+        "8,740.04",
+        "14,987.68"
+      ]
+    },
+    "1d225090c40b": {
+      "key": "BFL",
+      "type": "annual",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_26674_BAJFINANCE_2024_2025_A_02072025000055.pdf",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:37:18.625Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2025-03-31",
+        "borrowing_total": null,
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 111010.88,
+            "page": 288
+          },
+          "borrowings_other": {
+            "v": 89737.66,
+            "page": 291
+          },
+          "deposits": {
+            "v": 71365.52,
+            "page": 294
+          },
+          "subordinated": {
+            "v": 3103.54,
+            "page": 266
+          },
+          "investments": {
+            "v": 41716.23,
+            "page": 280
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 82282.99,
+              "page": 288
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 21356.14,
+              "page": 288
+            },
+            "share": null
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 51951.98,
+              "page": 291
+            },
+            "share": null
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 15373.63,
+              "page": 291
+            },
+            "share": null
+          },
+          "Securitisation": {
+            "amount": {
+              "v": 1753.68,
+              "page": 291
+            },
+            "share": null
+          },
+          "Deposits": {
+            "amount": {
+              "v": 71365.52,
+              "page": 294
+            },
+            "share": null
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 3103.54,
+              "page": 266
+            },
+            "share": null
+          }
+        },
+        "lenders": {
+          "Banks": {
+            "amount": {
+              "v": 57299.7,
+              "page": 366
+            },
+            "share": {
+              "v": 0.2047,
+              "page": 366
+            }
+          },
+          "Public deposits": {
+            "amount": {
+              "v": 41792.22,
+              "page": 294
+            },
+            "share": null
+          },
+          "Foreign lenders & ECB": {
+            "amount": {
+              "v": 15373.63,
+              "page": 291
+            },
+            "share": {
+              "v": 0.054900000000000004,
+              "page": 366
+            }
+          }
+        },
+        "top_lenders": [],
+        "maturity": [
+          {
+            "bucket": "Terms of repayment of non-convertible de",
+            "amount": {
+              "v": 86316.5,
+              "page": 290
+            },
+            "share": null
+          },
+          {
+            "bucket": "Terms of repayment of commercial papers",
+            "amount": {
+              "v": 21356.14,
+              "page": 290
+            },
+            "share": null
+          },
+          {
+            "bucket": "Terms of repayment of term loans from ba",
+            "amount": {
+              "v": 51951.98,
+              "page": 291
+            },
+            "share": null
+          },
+          {
+            "bucket": "Terms of repayment of securitisation lia",
+            "amount": {
+              "v": 1753.68,
+              "page": 294
+            },
+            "share": null
+          },
+          {
+            "bucket": "Terms of repayment of deposits as at 31 ",
+            "amount": {
+              "v": 71365.52,
+              "page": 294
+            },
+            "share": null
+          },
+          {
+            "bucket": "Terms of repayment of subordinated liabi",
+            "amount": {
+              "v": 3103.54,
+              "page": 266
+            },
+            "share": null
+          }
+        ],
+        "cost_of_funds": null,
+        "finance_cost": null,
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 25662.02,
+              "page": 279
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 5263.12,
+              "page": 280
+            },
+            "share": null
+          },
+          "Certificates of deposit": {
+            "amount": {
+              "v": 2744.43,
+              "page": 279
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 926.38,
+              "page": 279
+            },
+            "share": null
+          },
+          "PTCs": {
+            "amount": {
+              "v": 193.85,
+              "page": 279
+            },
+            "share": null
+          },
+          "Bonds & NCDs": {
+            "amount": {
+              "v": 212.83,
+              "page": 279
+            },
+            "share": null
+          },
+          "Subsidiaries, associates & JVs": {
+            "amount": {
+              "v": 10552.02,
+              "page": 280
+            },
+            "share": null
+          },
+          "Equity": {
+            "amount": {
+              "v": 741.61,
+              "page": 279
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 41716.23,
+          "page": 280
+        },
+        "notes": "Standalone figures used; borrowing total taken from the RBI disclosure on page 366."
+      },
+      "rejected": [
+        "2,06,106.28",
+        "7,371.75",
+        "5,347.72",
+        "15,310.65"
+      ]
+    },
+    "942f9e947628": {
+      "key": "BFL",
+      "type": "annual",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:37:26.801Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2024-03-31",
+        "borrowing_total": {
+          "v": 220378.65,
+          "page": 298
+        },
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 87596.09,
+            "page": 298
+          },
+          "borrowings_other": {
+            "v": 69238,
+            "page": 298
+          },
+          "deposits": {
+            "v": 59966.66,
+            "page": 298
+          },
+          "subordinated": {
+            "v": 3577.9,
+            "page": 298
+          },
+          "investments": {
+            "v": 37153.36,
+            "page": 265
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 62170.34,
+              "page": 273
+            },
+            "share": null
+          },
+          "Unsecured NCDs": {
+            "amount": {
+              "v": 6258.92,
+              "page": 273
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 18421.11,
+              "page": 273
+            },
+            "share": null
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 44715.52,
+              "page": 275
+            },
+            "share": null
+          },
+          "Cash credit & WCDL": {
+            "amount": {
+              "v": 2200.45,
+              "page": 275
+            },
+            "share": null
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 6018.45,
+              "page": 275
+            },
+            "share": null
+          },
+          "Repo, TREPS & CBLO": {
+            "amount": {
+              "v": 15758.96,
+              "page": 275
+            },
+            "share": null
+          },
+          "Deposits": {
+            "amount": {
+              "v": 59966.66,
+              "page": 277
+            },
+            "share": null
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 3577.9,
+              "page": 279
+            },
+            "share": null
+          }
+        },
+        "lenders": {
+          "Banks": {
+            "amount": {
+              "v": 47460.59,
+              "page": 342
+            },
+            "share": {
+              "v": 0.2113,
+              "page": 342
+            }
+          },
+          "Public deposits": {
+            "amount": {
+              "v": 38012.62,
+              "page": 277
+            },
+            "share": null
+          },
+          "Foreign lenders & ECB": {
+            "amount": {
+              "v": 6018.45,
+              "page": 342
+            },
+            "share": {
+              "v": 0.0268,
+              "page": 342
+            }
+          },
+          "Others": {
+            "amount": {
+              "v": 3577.9,
+              "page": 342
+            },
+            "share": {
+              "v": 0.0159,
+              "page": 342
+            }
+          }
+        },
+        "top_lenders": [],
+        "maturity": [
+          {
+            "bucket": "Top 20 deposits",
+            "amount": {
+              "v": 8993.65,
+              "page": 342
+            },
+            "share": {
+              "v": 0.15,
+              "page": 342
+            }
+          }
+        ],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 13843.44,
+          "page": 286
+        },
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 21950.54,
+              "page": 265
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 2520.69,
+              "page": 265
+            },
+            "share": null
+          },
+          "Certificates of deposit": {
+            "amount": {
+              "v": 1453.24,
+              "page": 265
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 247.26,
+              "page": 265
+            },
+            "share": null
+          },
+          "PTCs": {
+            "amount": {
+              "v": 355.46,
+              "page": 265
+            },
+            "share": null
+          },
+          "Bonds & NCDs": {
+            "amount": {
+              "v": 212.39,
+              "page": 265
+            },
+            "share": null
+          },
+          "Equity": {
+            "amount": {
+              "v": 802.11,
+              "page": 265
+            },
+            "share": null
+          },
+          "Subsidiaries, associates & JVs": {
+            "amount": {
+              "v": 8758.59,
+              "page": 265
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 37153.36,
+          "page": 265
+        },
+        "notes": ""
+      },
+      "rejected": []
+    },
+    "0e871e11ff06": {
+      "key": "BFL",
+      "type": "annual",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_22157_BAJFINANCE_2022_2023_03072023222618.zip",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:37:34.262Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2023-03-31",
+        "borrowing_total": null,
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 65669.85,
+            "page": 246
+          },
+          "borrowings_other": {
+            "v": 47894.7,
+            "page": 248
+          },
+          "deposits": {
+            "v": 44489.79,
+            "page": 250
+          },
+          "subordinated": {
+            "v": 3630.29,
+            "page": 251
+          },
+          "investments": {
+            "v": 28737.85,
+            "page": 239
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 48811.87,
+              "page": 246
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 10223.03,
+              "page": 246
+            },
+            "share": null
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 36230.84,
+              "page": 248
+            },
+            "share": null
+          },
+          "Repo, TREPS & CBLO": {
+            "amount": {
+              "v": 8145.36,
+              "page": 248
+            },
+            "share": null
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 1461.45,
+              "page": 248
+            },
+            "share": null
+          }
+        },
+        "lenders": {
+          "Banks": {
+            "amount": {
+              "v": 38287.89,
+              "page": 310
+            },
+            "share": {
+              "v": 0.23199999999999998,
+              "page": 310
+            }
+          },
+          "Public deposits": {
+            "amount": {
+              "v": 28303.1,
+              "page": 250
+            },
+            "share": null
+          },
+          "Others": {
+            "amount": {
+              "v": 16186.69,
+              "page": 250
+            },
+            "share": null
+          },
+          "Foreign lenders & ECB": {
+            "amount": {
+              "v": 1461.45,
+              "page": 248
+            },
+            "share": {
+              "v": 0.0089,
+              "page": 310
+            }
+          }
+        },
+        "top_lenders": [
+          {
+            "name": "Total amount of top 10 borrowings",
+            "instrument": "",
+            "amount": {
+              "v": 53221.41,
+              "page": 310
+            },
+            "share": {
+              "v": 0.3292,
+              "page": 310
+            }
+          }
+        ],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 9285.23,
+          "page": 259
+        },
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 14139.08,
+              "page": 239
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 4365.08,
+              "page": 239
+            },
+            "share": null
+          },
+          "Certificates of deposit": {
+            "amount": {
+              "v": 566.26,
+              "page": 239
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 597.23,
+              "page": 239
+            },
+            "share": null
+          },
+          "PTCs": {
+            "amount": {
+              "v": 128.59,
+              "page": 239
+            },
+            "share": null
+          },
+          "Subsidiaries, associates & JVs": {
+            "amount": {
+              "v": 8291.12,
+              "page": 239
+            },
+            "share": null
+          },
+          "Equity": {
+            "amount": {
+              "v": 650.49,
+              "page": 239
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 28737.85,
+          "page": 239
+        },
+        "notes": "Standalone figures only; borrowing mix inferred only from printed split tables."
+      },
+      "rejected": [
+        "95,984.49",
+        "6,634.95",
+        "2,057.05"
+      ]
+    },
+    "1300f6fb68f8": {
+      "key": "BFL",
+      "type": "annual",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20205_BAJFINANCE_2021_2022_04072022220250_07042022230013.zip",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:37:41.198Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2022-03-31",
+        "borrowing_total": {
+          "v": 96333.35,
+          "page": 271
+        },
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 59034.58,
+            "page": 207
+          },
+          "borrowings_other": {
+            "v": 29870.38,
+            "page": 209
+          },
+          "deposits": {
+            "v": 30289.52,
+            "page": 212
+          },
+          "subordinated": {
+            "v": 3845.77,
+            "page": 214
+          },
+          "investments": {
+            "v": 16371.82,
+            "page": 201
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 47288.3,
+              "page": 207
+            },
+            "share": null
+          },
+          "Unsecured NCDs": {
+            "amount": {
+              "v": 11746.28,
+              "page": 207
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 6426.05,
+              "page": 207
+            },
+            "share": null
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 21308.08,
+              "page": 209
+            },
+            "share": null
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 5522.44,
+              "page": 209
+            },
+            "share": null
+          },
+          "Repo, TREPS & CBLO": {
+            "amount": {
+              "v": 1999.16,
+              "page": 209
+            },
+            "share": null
+          },
+          "Deposits": {
+            "amount": {
+              "v": 30289.52,
+              "page": 212
+            },
+            "share": null
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 3845.77,
+              "page": 214
+            },
+            "share": null
+          }
+        },
+        "lenders": {},
+        "top_lenders": [],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 7573.13,
+          "page": 223
+        },
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 5125.74,
+              "page": 201
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 3.1,
+              "page": 201
+            },
+            "share": null
+          },
+          "Subsidiaries, associates & JVs": {
+            "amount": {
+              "v": 5698.38,
+              "page": 201
+            },
+            "share": null
+          },
+          "Equity": {
+            "amount": {
+              "v": 664.46,
+              "page": 201
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 16371.82,
+          "page": 201
+        },
+        "notes": "Standalone figures used; borrowing mix is from note 53 funding concentration and balance-sheet lines from standalone notes."
+      },
+      "rejected": [
+        "1,040.70"
+      ]
+    },
+    "72a76f062fda": {
+      "key": "CHOLA",
+      "type": "kid",
+      "period": "Q1 FY27",
+      "filed": "2026-08-27",
+      "url": "https://nsearchives.nseindia.in/content/debt/DPP_NI_INE121A08QA7_01042026.zip",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:37:45.957Z",
+      "unit": "crore",
+      "result": {
+        "as_of": null,
+        "borrowing_total": null,
+        "balance_sheet": {
+          "debt_securities": null,
+          "borrowings_other": null,
+          "deposits": null,
+          "subordinated": null,
+          "investments": null
+        },
+        "instruments": {
+          "Unsecured NCDs": {
+            "amount": {
+              "v": 2000,
+              "page": 1
+            },
+            "share": null
+          }
+        },
+        "lenders": {},
+        "top_lenders": [],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": null,
+        "investments": {},
+        "investments_total": null,
+        "notes": "Document is for an unsecured sub-ordinated perpetual NCD issue; no balance-sheet borrowings or treasury/investment tables are printed."
+      },
+      "rejected": []
+    },
+    "11d382a5669e": {
+      "key": "CHOLA",
+      "type": "kid",
+      "period": "Q4 FY26",
+      "filed": "2026-06-22",
+      "url": "https://nsearchives.nseindia.in/content/debt/DPP_NI_INE121A08PZ6_01042026.zip",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:37:50.857Z",
+      "unit": "crore",
+      "result": {
+        "as_of": null,
+        "borrowing_total": null,
+        "balance_sheet": {
+          "debt_securities": null,
+          "borrowings_other": null,
+          "deposits": null,
+          "subordinated": null,
+          "investments": null
+        },
+        "instruments": {
+          "Subordinated debt": {
+            "amount": {
+              "v": 18310,
+              "page": 44
+            },
+            "share": null
+          }
+        },
+        "lenders": {},
+        "top_lenders": [],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": null,
+        "investments": {},
+        "investments_total": null,
+        "notes": "Only the rating letter on page 44 prints an instrument amount; no as-of date or standalone balance sheet/borrowing mix is printed in this document."
+      },
+      "rejected": []
+    },
+    "91225b15557f": {
+      "key": "CHOLA",
+      "type": "kid",
+      "period": "Q3 FY26",
+      "filed": "2026-04-01",
+      "url": "https://nsearchives.nseindia.in/content/debt/CIaFCL_01-APR-2026.zip",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:37:55.772Z",
+      "unit": "crore",
+      "result": {
+        "as_of": null,
+        "borrowing_total": null,
+        "balance_sheet": {
+          "debt_securities": null,
+          "borrowings_other": null,
+          "deposits": null,
+          "subordinated": null,
+          "investments": null
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 850,
+              "page": 1
+            },
+            "share": null
+          }
+        },
+        "lenders": {},
+        "top_lenders": [],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": null,
+        "investments": {},
+        "investments_total": null,
+        "notes": "Only issue/instrument details are printed; no balance-sheet borrowing mix, lender split, maturity profile, or P&L finance cost is shown in this document."
+      },
+      "rejected": []
+    },
+    "fc09ed677d3e": {
+      "key": "MAHINDRA",
+      "type": "annual",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:38:03.819Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2026-03-31",
+        "borrowing_total": {
+          "v": 120334.86,
+          "page": 247
+        },
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 26539.06,
+            "page": 194
+          },
+          "borrowings_other": {
+            "v": 74240.03,
+            "page": 320
+          },
+          "deposits": {
+            "v": 14196.03,
+            "page": 324
+          },
+          "subordinated": {
+            "v": 5359.74,
+            "page": 325
+          },
+          "investments": {
+            "v": 6820.37,
+            "page": 190
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 19305,
+              "page": 194
+            },
+            "share": null
+          },
+          "Unsecured NCDs": {
+            "amount": {
+              "v": 1077.09,
+              "page": 194
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 6156.97,
+              "page": 194
+            },
+            "share": null
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 55718.1,
+              "page": 320
+            },
+            "share": null
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 5722.28,
+              "page": 320
+            },
+            "share": null
+          },
+          "Securitisation": {
+            "amount": {
+              "v": 12799.65,
+              "page": 320
+            },
+            "share": null
+          },
+          "Repo, TREPS & CBLO": {
+            "amount": {
+              "v": 999.82,
+              "page": 320
+            },
+            "share": null
+          },
+          "Deposits": {
+            "amount": {
+              "v": 14196.03,
+              "page": 324
+            },
+            "share": null
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 5359.74,
+              "page": 325
+            },
+            "share": null
+          },
+          "Other borrowings": {
+            "amount": {
+              "v": 0,
+              "page": 320
+            },
+            "share": null
+          }
+        },
+        "lenders": {
+          "Banks": {
+            "amount": {
+              "v": 55718.1,
+              "page": 320
+            },
+            "share": null
+          },
+          "Public deposits": {
+            "amount": {
+              "v": 7175.75,
+              "page": 324
+            },
+            "share": null
+          },
+          "Corporates & trusts": {
+            "amount": {
+              "v": 7020.28,
+              "page": 324
+            },
+            "share": null
+          },
+          "Foreign lenders & ECB": {
+            "amount": {
+              "v": 5722.28,
+              "page": 320
+            },
+            "share": null
+          },
+          "Others": {
+            "amount": {
+              "v": 12799.65,
+              "page": 320
+            },
+            "share": null
+          }
+        },
+        "top_lenders": [],
+        "maturity": [
+          {
+            "bucket": "Less than 1 year",
+            "amount": {
+              "v": 59653.66,
+              "page": 226
+            },
+            "share": null
+          },
+          {
+            "bucket": "1 - 3 years",
+            "amount": {
+              "v": 58266.68,
+              "page": 226
+            },
+            "share": null
+          },
+          {
+            "bucket": "3 - 5 years",
+            "amount": {
+              "v": 9856.07,
+              "page": 226
+            },
+            "share": null
+          },
+          {
+            "bucket": "5 years and above",
+            "amount": {
+              "v": 8876.74,
+              "page": 226
+            },
+            "share": null
+          }
+        ],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 8392.05,
+          "page": 333
+        },
+        "investments": {
+          "Mutual funds": {
+            "amount": {
+              "v": 83.24,
+              "page": 383
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 748.8,
+              "page": 190
+            },
+            "share": null
+          },
+          "Bonds & NCDs": {
+            "amount": {
+              "v": 1490.46,
+              "page": 190
+            },
+            "share": null
+          },
+          "Fixed deposits": {
+            "amount": {
+              "v": 882.43,
+              "page": 190
+            },
+            "share": null
+          },
+          "Subsidiaries, associates & JVs": {
+            "amount": {
+              "v": 0,
+              "page": 190
+            },
+            "share": null
+          },
+          "Other investments": {
+            "amount": {
+              "v": 0,
+              "page": 190
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 6820.37,
+          "page": 190
+        },
+        "notes": "Standalone figures only; borrowings maturity profile and borrowing mix are shown in standalone notes."
+      },
+      "rejected": [
+        "4,742.27",
+        "832.14",
+        "1,174.00"
+      ]
+    },
+    "b0c021a9a08b": {
+      "key": "MAHINDRA",
+      "type": "annual",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26610_M&MFIN_2024_2025_A_26062025104048.pdf",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:38:11.837Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2025-03-31",
+        "borrowing_total": {
+          "v": 111186.07,
+          "page": 174
+        },
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 26204.83,
+            "page": 156
+          },
+          "borrowings_other": {
+            "v": 69734.92,
+            "page": 304
+          },
+          "deposits": {
+            "v": 11404.15,
+            "page": 308
+          },
+          "subordinated": {
+            "v": 5529.57,
+            "page": 309
+          },
+          "investments": {
+            "v": 10400.48,
+            "page": 188
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 22974.56,
+              "page": 156
+            },
+            "share": null
+          },
+          "Unsecured NCDs": {
+            "amount": {
+              "v": 1076.79,
+              "page": 157
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 2153.48,
+              "page": 157
+            },
+            "share": null
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 52998.12,
+              "page": 304
+            },
+            "share": {
+              "v": 0.4579,
+              "page": 205
+            }
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 7022.09,
+              "page": 304
+            },
+            "share": {
+              "v": 0.060700000000000004,
+              "page": 205
+            }
+          },
+          "Securitisation": {
+            "amount": {
+              "v": 8684.41,
+              "page": 304
+            },
+            "share": {
+              "v": 0.075,
+              "page": 205
+            }
+          },
+          "Repo, TREPS & CBLO": {
+            "amount": {
+              "v": 999.82,
+              "page": 304
+            },
+            "share": {
+              "v": 0.0086,
+              "page": 205
+            }
+          },
+          "Deposits": {
+            "amount": {
+              "v": 11404.15,
+              "page": 308
+            },
+            "share": {
+              "v": 0.09849999999999999,
+              "page": 205
+            }
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 5529.57,
+              "page": 309
+            },
+            "share": {
+              "v": 0.0478,
+              "page": 205
+            }
+          },
+          "Other borrowings": {
+            "amount": {
+              "v": 30.48,
+              "page": 196
+            },
+            "share": null
+          }
+        },
+        "lenders": {
+          "Banks": {
+            "amount": {
+              "v": 52998.12,
+              "page": 304
+            },
+            "share": {
+              "v": 0.4579,
+              "page": 205
+            }
+          },
+          "Public deposits": {
+            "amount": {
+              "v": 11404.15,
+              "page": 308
+            },
+            "share": {
+              "v": 0.09849999999999999,
+              "page": 205
+            }
+          },
+          "Corporates & trusts": {
+            "amount": {
+              "v": 4456.53,
+              "page": 308
+            },
+            "share": null
+          },
+          "Foreign lenders & ECB": {
+            "amount": {
+              "v": 7022.09,
+              "page": 304
+            },
+            "share": {
+              "v": 0.060700000000000004,
+              "page": 205
+            }
+          },
+          "Others": {
+            "amount": {
+              "v": 30.48,
+              "page": 196
+            },
+            "share": null
+          }
+        },
+        "top_lenders": [],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 7898.3,
+          "page": 317
+        },
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 4247.99,
+              "page": 186
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 78.12,
+              "page": 382
+            },
+            "share": null
+          },
+          "Certificates of deposit": {
+            "amount": {
+              "v": 2330.4,
+              "page": 382
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 593.75,
+              "page": 382
+            },
+            "share": null
+          },
+          "Bonds & NCDs": {
+            "amount": {
+              "v": 161.43,
+              "page": 382
+            },
+            "share": null
+          },
+          "Subsidiaries, associates & JVs": {
+            "amount": {
+              "v": 1562.62,
+              "page": 382
+            },
+            "share": null
+          },
+          "Equity": {
+            "amount": {
+              "v": 126.67,
+              "page": 187
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 10400.48,
+          "page": 188
+        },
+        "notes": "Standalone figures only; borrowings total inferred from the financing/liquidity disclosures in the document."
+      },
+      "rejected": []
+    },
+    "5e4cd60dc6d4": {
+      "key": "MAHINDRA",
+      "type": "annual",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_22127_M&MFIN_2022_2023_01072023204544_07012023210002.zip",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:38:19.535Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2023-03-31",
+        "borrowing_total": {
+          "v": 41234.06,
+          "page": 302
+        },
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 24745.07,
+            "page": 301
+          },
+          "borrowings_other": {
+            "v": 41234.06,
+            "page": 302
+          },
+          "deposits": {
+            "v": 5524.6,
+            "page": 306
+          },
+          "subordinated": {
+            "v": 3442.13,
+            "page": 307
+          },
+          "investments": {
+            "v": 9988.62,
+            "page": 353
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 19464.32,
+              "page": 301
+            },
+            "share": null
+          },
+          "Unsecured NCDs": {
+            "amount": {
+              "v": 994.95,
+              "page": 301
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 3936,
+              "page": 301
+            },
+            "share": null
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 30622.15,
+              "page": 302
+            },
+            "share": null
+          },
+          "Cash credit & WCDL": {
+            "amount": {
+              "v": 169.97,
+              "page": 302
+            },
+            "share": null
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 2550.71,
+              "page": 302
+            },
+            "share": null
+          },
+          "Securitisation": {
+            "amount": {
+              "v": 6718.6,
+              "page": 302
+            },
+            "share": null
+          },
+          "Deposits": {
+            "amount": {
+              "v": 5524.6,
+              "page": 306
+            },
+            "share": null
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 3442.13,
+              "page": 307
+            },
+            "share": null
+          },
+          "Other borrowings": {
+            "amount": {
+              "v": 937.62,
+              "page": 306
+            },
+            "share": null
+          }
+        },
+        "lenders": {
+          "Banks": {
+            "amount": {
+              "v": 30707.15,
+              "page": 381
+            },
+            "share": {
+              "v": 0.3881,
+              "page": 381
+            }
+          },
+          "Retail & HNI (incl. public NCDs)": {
+            "amount": {
+              "v": 3936,
+              "page": 381
+            },
+            "share": {
+              "v": 0.049699999999999994,
+              "page": 381
+            }
+          },
+          "Public deposits": {
+            "amount": {
+              "v": 5524.6,
+              "page": 381
+            },
+            "share": {
+              "v": 0.0698,
+              "page": 381
+            }
+          },
+          "Corporates & trusts": {
+            "amount": {
+              "v": 937.62,
+              "page": 381
+            },
+            "share": {
+              "v": 0.0118,
+              "page": 381
+            }
+          },
+          "Foreign lenders & ECB": {
+            "amount": {
+              "v": 2550.71,
+              "page": 381
+            },
+            "share": {
+              "v": 0.0322,
+              "page": 381
+            }
+          }
+        },
+        "top_lenders": [],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 4576.72,
+          "page": 312
+        },
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 4766.46,
+              "page": 293
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 1973.02,
+              "page": 293
+            },
+            "share": null
+          },
+          "Certificates of deposit": {
+            "amount": {
+              "v": 123.42,
+              "page": 293
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 351.43,
+              "page": 293
+            },
+            "share": null
+          },
+          "Bonds & NCDs": {
+            "amount": {
+              "v": 1263.94,
+              "page": 293
+            },
+            "share": null
+          },
+          "Equity": {
+            "amount": {
+              "v": 94.12,
+              "page": 293
+            },
+            "share": null
+          },
+          "Other investments": {
+            "amount": {
+              "v": 799.3,
+              "page": 293
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 9988.62,
+          "page": 353
+        },
+        "notes": ""
+      },
+      "rejected": []
+    },
+    "f4fc6d80e1b4": {
+      "key": "MAHINDRA",
+      "type": "annual",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:38:27.969Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2022-03-31",
+        "borrowing_total": {
+          "v": 55999.18,
+          "page": 259
+        },
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 18252.71,
+            "page": 233
+          },
+          "borrowings_other": {
+            "v": 26005.17,
+            "page": 235
+          },
+          "deposits": {
+            "v": 8426.19,
+            "page": 238
+          },
+          "subordinated": {
+            "v": 3129.85,
+            "page": 238
+          },
+          "investments": {
+            "v": 8440.27,
+            "page": 281
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 16610.55,
+              "page": 233
+            },
+            "share": null
+          },
+          "Unsecured NCDs": {
+            "amount": {
+              "v": 795.82,
+              "page": 233
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 496.56,
+              "page": 233
+            },
+            "share": null
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 15390.19,
+              "page": 305
+            },
+            "share": {
+              "v": 0.258,
+              "page": 305
+            }
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 2177.52,
+              "page": 235
+            },
+            "share": {
+              "v": 0.0365,
+              "page": 305
+            }
+          },
+          "Securitisation": {
+            "amount": {
+              "v": 8089.2,
+              "page": 235
+            },
+            "share": {
+              "v": 0.1356,
+              "page": 305
+            }
+          },
+          "Deposits": {
+            "amount": {
+              "v": 8426.19,
+              "page": 238
+            },
+            "share": {
+              "v": 0.1412,
+              "page": 305
+            }
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 3129.85,
+              "page": 238
+            },
+            "share": {
+              "v": 0.0525,
+              "page": 305
+            }
+          },
+          "Other borrowings": {
+            "amount": {
+              "v": 348.26,
+              "page": 235
+            },
+            "share": null
+          }
+        },
+        "lenders": {
+          "Banks": {
+            "amount": {
+              "v": 15390.19,
+              "page": 305
+            },
+            "share": {
+              "v": 0.258,
+              "page": 305
+            }
+          },
+          "Foreign lenders & ECB": {
+            "amount": {
+              "v": 2177.52,
+              "page": 305
+            },
+            "share": {
+              "v": 0.0365,
+              "page": 305
+            }
+          },
+          "Public deposits": {
+            "amount": {
+              "v": 8426.19,
+              "page": 305
+            },
+            "share": {
+              "v": 0.1412,
+              "page": 305
+            }
+          },
+          "Corporates & trusts": {
+            "amount": {
+              "v": 348.26,
+              "page": 235
+            },
+            "share": null
+          },
+          "Others": {
+            "amount": {
+              "v": 1194.6,
+              "page": 305
+            },
+            "share": {
+              "v": 0.02,
+              "page": 305
+            }
+          }
+        },
+        "top_lenders": [
+          {
+            "name": "Top 10 borrowings",
+            "instrument": "",
+            "amount": {
+              "v": 25577.93,
+              "page": 304
+            },
+            "share": {
+              "v": 0.4583,
+              "page": 304
+            }
+          }
+        ],
+        "maturity": [
+          {
+            "bucket": "Less than 1 year",
+            "amount": {
+              "v": 26967.93,
+              "page": 275
+            },
+            "share": null
+          },
+          {
+            "bucket": "1-3 Years",
+            "amount": {
+              "v": 28189.61,
+              "page": 275
+            },
+            "share": null
+          },
+          {
+            "bucket": "3-5 years",
+            "amount": {
+              "v": 7346.5,
+              "page": 275
+            },
+            "share": null
+          },
+          {
+            "bucket": "5 years and above",
+            "amount": {
+              "v": 7254.51,
+              "page": 275
+            },
+            "share": null
+          }
+        ],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 3920.18,
+          "page": 145
+        },
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 1305.64,
+              "page": 227
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 1287.78,
+              "page": 227
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 26.1,
+              "page": 227
+            },
+            "share": null
+          },
+          "PTCs": {
+            "amount": {
+              "v": 834.47,
+              "page": 227
+            },
+            "share": null
+          },
+          "Subsidiaries, associates & JVs": {
+            "amount": {
+              "v": 77.64,
+              "page": 227
+            },
+            "share": null
+          },
+          "Equity": {
+            "amount": {
+              "v": 42.38,
+              "page": 163
+            },
+            "share": null
+          },
+          "Other investments": {
+            "amount": {
+              "v": 21.57,
+              "page": 227
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 8440.27,
+          "page": 281
+        },
+        "notes": ""
+      },
+      "rejected": [
+        "4,791.26",
+        "1,531.82"
+      ]
+    },
+    "98429f44e62d": {
+      "key": "SHRIRAM",
+      "type": "annual",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29401_SHRIRAMFIN_2025_2026_A_18605156_17062026163904.pdf",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:38:34.969Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2026-03-31",
+        "borrowing_total": null,
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 52873.19,
+            "page": 117
+          },
+          "borrowings_other": {
+            "v": 125917.78,
+            "page": 117
+          },
+          "deposits": {
+            "v": 69480.34,
+            "page": 117
+          },
+          "subordinated": {
+            "v": 2418.57,
+            "page": 117
+          },
+          "investments": {
+            "v": 14782.76,
+            "page": 117
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 39614.63,
+              "page": 270
+            },
+            "share": {
+              "v": 0.1551,
+              "page": 370
+            }
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 42110.44,
+              "page": 370
+            },
+            "share": {
+              "v": 0.1648,
+              "page": 370
+            }
+          },
+          "FI & NHB loans": {
+            "amount": {
+              "v": 9092.46,
+              "page": 370
+            },
+            "share": {
+              "v": 0.0356,
+              "page": 370
+            }
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 36255.3,
+              "page": 274
+            },
+            "share": {
+              "v": 0.1419,
+              "page": 370
+            }
+          },
+          "Securitisation": {
+            "amount": {
+              "v": 38459.58,
+              "page": 278
+            },
+            "share": {
+              "v": 0.1506,
+              "page": 370
+            }
+          },
+          "Deposits": {
+            "amount": {
+              "v": 69480.34,
+              "page": 117
+            },
+            "share": {
+              "v": 0.272,
+              "page": 370
+            }
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 2418.57,
+              "page": 117
+            },
+            "share": {
+              "v": 0.0095,
+              "page": 370
+            }
+          }
+        },
+        "lenders": {},
+        "top_lenders": [
+          {
+            "name": "Total amount of top 10 borrowings",
+            "instrument": "",
+            "amount": {
+              "v": 65923.18,
+              "page": 370
+            },
+            "share": {
+              "v": 0.263,
+              "page": 370
+            }
+          }
+        ],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 21520.41,
+          "page": 152
+        },
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 9829.85,
+              "page": 135
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 40.57,
+              "page": 135
+            },
+            "share": null
+          },
+          "Equity": {
+            "amount": {
+              "v": 123.58,
+              "page": 135
+            },
+            "share": null
+          },
+          "Other investments": {
+            "amount": {
+              "v": 363.49,
+              "page": 135
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 14782.76,
+          "page": 117
+        },
+        "notes": "Standalone figures used; borrowings total is the sum of balance-sheet borrowings, debt securities, deposits and subordinated liabilities."
+      },
+      "rejected": [
+        "235,689.88"
+      ]
+    },
+    "514379453802": {
+      "key": "SHRIRAM",
+      "type": "annual",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_26597_SHRIRAMFIN_2024_2025_A_24062025170941.pdf",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:38:43.346Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2025-03-31",
+        "borrowing_total": null,
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 54148.86,
+            "page": 273
+          },
+          "borrowings_other": {
+            "v": 121448.42,
+            "page": 278
+          },
+          "deposits": {
+            "v": 56085.99,
+            "page": 283
+          },
+          "subordinated": {
+            "v": 2513.98,
+            "page": 283
+          },
+          "investments": {
+            "v": 15598.71,
+            "page": 264
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 38296.89,
+              "page": 273
+            },
+            "share": null
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 38049.16,
+              "page": 361
+            },
+            "share": {
+              "v": 0.1604,
+              "page": 361
+            }
+          },
+          "FI & NHB loans": {
+            "amount": {
+              "v": 11289.34,
+              "page": 361
+            },
+            "share": {
+              "v": 0.047599999999999996,
+              "page": 361
+            }
+          },
+          "Cash credit & WCDL": {
+            "amount": {
+              "v": 0.92,
+              "page": 278
+            },
+            "share": null
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 33653.95,
+              "page": 278
+            },
+            "share": {
+              "v": 0.1418,
+              "page": 361
+            }
+          },
+          "Securitisation": {
+            "amount": {
+              "v": 38052.08,
+              "page": 278
+            },
+            "share": {
+              "v": 0.1604,
+              "page": 361
+            }
+          },
+          "Deposits": {
+            "amount": {
+              "v": 56085.99,
+              "page": 283
+            },
+            "share": {
+              "v": 0.2364,
+              "page": 361
+            }
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 2513.98,
+              "page": 283
+            },
+            "share": {
+              "v": 0.0106,
+              "page": 361
+            }
+          }
+        },
+        "lenders": {
+          "Banks": {
+            "amount": {
+              "v": 38049.16,
+              "page": 361
+            },
+            "share": {
+              "v": 0.1604,
+              "page": 361
+            }
+          },
+          "Financial institutions (NHB, SIDBI, NABARD)": {
+            "amount": {
+              "v": 11289.34,
+              "page": 361
+            },
+            "share": {
+              "v": 0.047599999999999996,
+              "page": 361
+            }
+          },
+          "Public deposits": {
+            "amount": {
+              "v": 56085.99,
+              "page": 361
+            },
+            "share": {
+              "v": 0.2364,
+              "page": 361
+            }
+          },
+          "Foreign lenders & ECB": {
+            "amount": {
+              "v": 33653.95,
+              "page": 361
+            },
+            "share": {
+              "v": 0.1418,
+              "page": 361
+            }
+          },
+          "Others": {
+            "amount": {
+              "v": 38052.08,
+              "page": 361
+            },
+            "share": {
+              "v": 0.1604,
+              "page": 361
+            }
+          }
+        },
+        "top_lenders": [],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 18454.58,
+          "page": 297
+        },
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 8307.84,
+              "page": 263
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 10.01,
+              "page": 263
+            },
+            "share": null
+          },
+          "Certificates of deposit": {
+            "amount": {
+              "v": 4038.09,
+              "page": 264
+            },
+            "share": null
+          },
+          "PTCs": {
+            "amount": {
+              "v": 3191.98,
+              "page": 264
+            },
+            "share": null
+          },
+          "Subsidiaries, associates & JVs": {
+            "amount": {
+              "v": 13.37,
+              "page": 263
+            },
+            "share": null
+          },
+          "Other investments": {
+            "amount": {
+              "v": 1.52,
+              "page": 263
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 15701.29,
+          "page": 264
+        },
+        "notes": "Standalone figures only."
+      },
+      "rejected": [
+        "182,636.36",
+        "138.48"
+      ]
+    },
+    "56ce055f19cb": {
+      "key": "SHRIRAM",
+      "type": "annual",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_24341_SHRIRAMFIN_2023_2024_06072024172245.pdf",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:38:56.984Z",
+      "unit": "crore",
+      "result": {
+        "as_of": "2024-03-31",
+        "borrowing_total": null,
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 44948.61,
+            "page": 231
+          },
+          "borrowings_other": {
+            "v": 92148.8,
+            "page": 236
+          },
+          "deposits": {
+            "v": 44443.66,
+            "page": 241
+          },
+          "subordinated": {
+            "v": 4300.07,
+            "page": 241
+          },
+          "investments": {
+            "v": 10656.64,
+            "page": 222
+          }
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 31540.01,
+              "page": 234
+            },
+            "share": {
+              "v": 0.16760000000000003,
+              "page": 314
+            }
+          },
+          "Unsecured NCDs": {
+            "amount": {
+              "v": 90.42,
+              "page": 231
+            },
+            "share": null
+          },
+          "Commercial paper": {
+            "amount": {
+              "v": 2369.87,
+              "page": 231
+            },
+            "share": {
+              "v": 0.0126,
+              "page": 314
+            }
+          },
+          "Bank term loans": {
+            "amount": {
+              "v": 35232.49,
+              "page": 236
+            },
+            "share": {
+              "v": 0.1973,
+              "page": 314
+            }
+          },
+          "Cash credit & WCDL": {
+            "amount": {
+              "v": 906.04,
+              "page": 239
+            },
+            "share": null
+          },
+          "ECB loans": {
+            "amount": {
+              "v": 14467.05,
+              "page": 236
+            },
+            "share": {
+              "v": 0.0767,
+              "page": 314
+            }
+          },
+          "Securitisation": {
+            "amount": {
+              "v": 29138.16,
+              "page": 236
+            },
+            "share": {
+              "v": 0.15439999999999998,
+              "page": 314
+            }
+          },
+          "Deposits": {
+            "amount": {
+              "v": 44443.66,
+              "page": 241
+            },
+            "share": {
+              "v": 0.23550000000000001,
+              "page": 314
+            }
+          },
+          "Subordinated debt": {
+            "amount": {
+              "v": 4300.07,
+              "page": 241
+            },
+            "share": {
+              "v": 0.022799999999999997,
+              "page": 314
+            }
+          }
+        },
+        "lenders": {
+          "Banks": {
+            "amount": null,
+            "share": {
+              "v": 0.1973,
+              "page": 314
+            }
+          },
+          "Financial institutions (NHB, SIDBI, NABARD)": {
+            "amount": {
+              "v": 10405.19,
+              "page": 314
+            },
+            "share": {
+              "v": 0.055099999999999996,
+              "page": 314
+            }
+          },
+          "Foreign lenders & ECB": {
+            "amount": {
+              "v": 14467.05,
+              "page": 314
+            },
+            "share": {
+              "v": 0.0767,
+              "page": 314
+            }
+          },
+          "Public deposits": {
+            "amount": {
+              "v": 44443.66,
+              "page": 314
+            },
+            "share": {
+              "v": 0.23550000000000001,
+              "page": 314
+            }
+          },
+          "Corporates & trusts": {
+            "amount": {
+              "v": 1641.38,
+              "page": 241
+            },
+            "share": null
+          },
+          "Others": {
+            "amount": {
+              "v": 29138.16,
+              "page": 314
+            },
+            "share": {
+              "v": 0.15439999999999998,
+              "page": 314
+            }
+          }
+        },
+        "top_lenders": [
+          {
+            "name": "Top 10 borrowings",
+            "instrument": "",
+            "amount": {
+              "v": 53584.2,
+              "page": 314
+            },
+            "share": {
+              "v": 0.2883,
+              "page": 314
+            }
+          }
+        ],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": {
+          "v": 14806.12,
+          "page": 254
+        },
+        "investments": {
+          "Government securities": {
+            "amount": {
+              "v": 6468.36,
+              "page": 222
+            },
+            "share": null
+          },
+          "Mutual funds": {
+            "amount": {
+              "v": 300.38,
+              "page": 222
+            },
+            "share": null
+          },
+          "PTCs": {
+            "amount": {
+              "v": 2281.56,
+              "page": 222
+            },
+            "share": null
+          },
+          "Other investments": {
+            "amount": {
+              "v": 1.52,
+              "page": 222
+            },
+            "share": null
+          }
+        },
+        "investments_total": {
+          "v": 10656.64,
+          "page": 222
+        },
+        "notes": "Standalone figures only; borrowings total is the sum of debt securities, borrowings other than debt securities, deposits and subordinated liabilities."
+      },
+      "rejected": [
+        "162,392.24",
+        "37,138.53",
+        "105.66"
+      ]
+    },
+    "941b27044217": {
+      "key": "SHRIRAM",
+      "type": "kid",
+      "period": "Q4 FY23",
+      "filed": "2023-09-21",
+      "url": "https://nsearchives.nseindia.in/content/debt/CP_NI_SFL_INE721A14DL7_210923.zip",
+      "prompt": 2,
+      "model": "gpt-5.4-mini",
+      "at": "2026-12-30T04:39:01.871Z",
+      "unit": "lakh",
+      "result": {
+        "as_of": "2023-03-31",
+        "borrowing_total": {
+          "v": 27648.08,
+          "page": 21
+        },
+        "balance_sheet": {
+          "debt_securities": {
+            "v": 27648.08,
+            "page": 21
+          },
+          "borrowings_other": null,
+          "deposits": null,
+          "subordinated": null,
+          "investments": null
+        },
+        "instruments": {
+          "Secured NCDs": {
+            "amount": {
+              "v": 27648.08,
+              "page": 21
+            },
+            "share": null
+          }
+        },
+        "lenders": {},
+        "top_lenders": [],
+        "maturity": [],
+        "cost_of_funds": null,
+        "finance_cost": null,
+        "investments": {},
+        "investments_total": null,
+        "notes": "Standalone figures as at March 31, 2023; only secured NCD debt securities are printed in the provided extract."
+      },
+      "rejected": []
     }
   }
 }
