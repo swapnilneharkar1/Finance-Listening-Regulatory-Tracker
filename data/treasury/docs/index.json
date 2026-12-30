@@ -254,6 +254,20 @@
     },
     {
       "key": "BFL",
+      "type": "annual",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – notes to accounts",
+      "file": "BFL/FY26__annual__03d94701e2fa.txt",
+      "id": "03d94701e2fa",
+      "pages": 515,
+      "kept": 26,
+      "added": "2026-12-30T04:28:01.186Z"
+    },
+    {
+      "key": "BFL",
       "type": "presentation",
       "period": "Q4 FY26",
       "filed": "2026-04-29",
@@ -366,6 +380,20 @@
     },
     {
       "key": "BFL",
+      "type": "annual",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_26674_BAJFINANCE_2024_2025_A_02072025000055.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – notes to accounts",
+      "file": "BFL/FY25__annual__1d225090c40b.txt",
+      "id": "1d225090c40b",
+      "pages": 503,
+      "kept": 19,
+      "added": "2026-12-30T04:28:08.489Z"
+    },
+    {
+      "key": "BFL",
       "type": "results",
       "period": "Q4 FY25",
       "filed": "2025-04-29",
@@ -419,6 +447,48 @@
       "pages": 40,
       "kept": 40,
       "added": "2026-12-28T11:53:04.060Z"
+    },
+    {
+      "key": "BFL",
+      "type": "annual",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – notes to accounts",
+      "file": "BFL/FY24__annual__942f9e947628.txt",
+      "id": "942f9e947628",
+      "pages": 464,
+      "kept": 22,
+      "added": "2026-12-30T04:28:14.551Z"
+    },
+    {
+      "key": "BFL",
+      "type": "annual",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_22157_BAJFINANCE_2022_2023_03072023222618.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – notes to accounts",
+      "file": "BFL/FY23__annual__0e871e11ff06.txt",
+      "id": "0e871e11ff06",
+      "pages": 435,
+      "kept": 21,
+      "added": "2026-12-30T04:28:20.938Z"
+    },
+    {
+      "key": "BFL",
+      "type": "annual",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20205_BAJFINANCE_2021_2022_04072022220250_07042022230013.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – notes to accounts",
+      "file": "BFL/FY22__annual__1300f6fb68f8.txt",
+      "id": "1300f6fb68f8",
+      "pages": 505,
+      "kept": 22,
+      "added": "2026-12-30T04:28:25.674Z"
     },
     {
       "key": "CHOLA",
@@ -534,6 +604,20 @@
     },
     {
       "key": "CHOLA",
+      "type": "kid",
+      "period": "Q4 FY26",
+      "filed": "2026-06-22",
+      "url": "https://nsearchives.nseindia.in/content/debt/DPP_NI_INE121A08PZ6_01042026.zip",
+      "via": "NSE offer documents",
+      "title": "Cholamandalam Investment and Finance Company Limited | Term Sheet - INE121A08PZ6 CIFCL 8.88% 2033 Sr SD80 | 22-Jun-2026 | INE121A08PZ6 | NCD-New Issue | PP",
+      "file": "CHOLA/Q4_FY26__kid__11d382a5669e.txt",
+      "id": "11d382a5669e",
+      "pages": 108,
+      "kept": 40,
+      "added": "2026-12-30T04:34:02.301Z"
+    },
+    {
+      "key": "CHOLA",
       "type": "presentation",
       "period": "Q3 FY26",
       "filed": "2026-01-30",
@@ -559,6 +643,20 @@
       "pages": 27,
       "kept": 27,
       "added": "2026-12-28T11:55:05.246Z"
+    },
+    {
+      "key": "CHOLA",
+      "type": "kid",
+      "period": "Q3 FY26",
+      "filed": "2026-04-01",
+      "url": "https://nsearchives.nseindia.in/content/debt/CIaFCL_01-APR-2026.zip",
+      "via": "NSE offer documents",
+      "title": "Cholamandalam Investment and Finance Company Limited | Shelf Offer Document - 01-APR-2026 | 01-Apr-2026 | NCD-New Issue | PP",
+      "file": "CHOLA/Q3_FY26__kid__91225b15557f.txt",
+      "id": "91225b15557f",
+      "pages": 109,
+      "kept": 40,
+      "added": "2026-12-30T04:34:11.047Z"
     },
     {
       "key": "CHOLA",
@@ -1276,6 +1374,20 @@
     },
     {
       "key": "MAHINDRA",
+      "type": "annual",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – notes to accounts",
+      "file": "MAHINDRA/FY26__annual__fc09ed677d3e.txt",
+      "id": "fc09ed677d3e",
+      "pages": 325,
+      "kept": 20,
+      "added": "2026-12-30T04:28:41.751Z"
+    },
+    {
+      "key": "MAHINDRA",
       "type": "results",
       "period": "Q4 FY26",
       "filed": "2026-04-24",
@@ -1416,6 +1528,20 @@
     },
     {
       "key": "MAHINDRA",
+      "type": "annual",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26610_M&MFIN_2024_2025_A_26062025104048.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – notes to accounts",
+      "file": "MAHINDRA/FY25__annual__b0c021a9a08b.txt",
+      "id": "b0c021a9a08b",
+      "pages": 310,
+      "kept": 22,
+      "added": "2026-12-30T04:28:49.961Z"
+    },
+    {
+      "key": "MAHINDRA",
       "type": "results",
       "period": "Q4 FY25",
       "filed": "2025-04-22",
@@ -1486,6 +1612,20 @@
     },
     {
       "key": "MAHINDRA",
+      "type": "annual",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_22127_M&MFIN_2022_2023_01072023204544_07012023210002.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – notes to accounts",
+      "file": "MAHINDRA/FY23__annual__5e4cd60dc6d4.txt",
+      "id": "5e4cd60dc6d4",
+      "pages": 311,
+      "kept": 21,
+      "added": "2026-12-30T04:28:56.934Z"
+    },
+    {
+      "key": "MAHINDRA",
       "type": "kid",
       "period": "Q4 FY23",
       "filed": "2023-06-28",
@@ -1497,6 +1637,20 @@
       "pages": 57,
       "kept": 15,
       "added": "2026-12-29T05:29:20.583Z"
+    },
+    {
+      "key": "MAHINDRA",
+      "type": "annual",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – notes to accounts",
+      "file": "MAHINDRA/FY22__annual__f4fc6d80e1b4.txt",
+      "id": "f4fc6d80e1b4",
+      "pages": 236,
+      "kept": 16,
+      "added": "2026-12-30T04:29:00.672Z"
     },
     {
       "key": "MAHINDRA",
@@ -1990,6 +2144,20 @@
     },
     {
       "key": "SHRIRAM",
+      "type": "annual",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29401_SHRIRAMFIN_2025_2026_A_18605156_17062026163904.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – notes to accounts",
+      "file": "SHRIRAM/FY26__annual__98429f44e62d.txt",
+      "id": "98429f44e62d",
+      "pages": 298,
+      "kept": 28,
+      "added": "2026-12-30T04:29:14.552Z"
+    },
+    {
+      "key": "SHRIRAM",
       "type": "presentation",
       "period": "Q4 FY26",
       "filed": "2026-04-24",
@@ -2102,6 +2270,20 @@
     },
     {
       "key": "SHRIRAM",
+      "type": "annual",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_26597_SHRIRAMFIN_2024_2025_A_24062025170941.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – notes to accounts",
+      "file": "SHRIRAM/FY25__annual__514379453802.txt",
+      "id": "514379453802",
+      "pages": 560,
+      "kept": 30,
+      "added": "2026-12-30T04:29:21.040Z"
+    },
+    {
+      "key": "SHRIRAM",
       "type": "results",
       "period": "Q4 FY25",
       "filed": "2025-04-25",
@@ -2155,6 +2337,20 @@
       "pages": 77,
       "kept": 45,
       "added": "2026-12-28T11:54:11.944Z"
+    },
+    {
+      "key": "SHRIRAM",
+      "type": "annual",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_24341_SHRIRAMFIN_2023_2024_06072024172245.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – notes to accounts",
+      "file": "SHRIRAM/FY24__annual__56ce055f19cb.txt",
+      "id": "56ce055f19cb",
+      "pages": 512,
+      "kept": 34,
+      "added": "2026-12-30T04:29:24.548Z"
     },
     {
       "key": "SHRIRAM",
@@ -2423,7 +2619,7 @@
       "added": "2026-12-29T05:02:54.361Z"
     }
   ],
-  "generated_at": "2026-12-29T08:55:58.599Z",
+  "generated_at": "2026-12-30T04:34:49.171Z",
   "quarters": [
     "Q2 FY27",
     "Q1 FY27",

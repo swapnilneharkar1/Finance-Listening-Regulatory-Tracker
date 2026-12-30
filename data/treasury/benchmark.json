@@ -23,12 +23,12 @@
   "Others"
  ],
  "quarterly_status": {
-  "documents": 171,
-  "collected_at": "2026-12-29T05:30:23.732Z",
+  "documents": 185,
+  "collected_at": "2026-12-29T08:55:58.599Z",
   "extracted_at": "2026-12-29T05:47:09.168Z"
  },
- "generated_at": "2026-12-29T08:53:39.378Z",
- "fingerprint": "463fdddb19e05c79",
+ "generated_at": "2026-12-30T04:32:34.188Z",
+ "fingerprint": "49531a146e9018fe",
  "companies": [
   {
    "key": "BFL",
@@ -1995,6 +1995,7 @@
     },
     "detail": {
      "Q4 FY25": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -2051,6 +2052,7 @@
       "as_of": "2025-03-31"
      },
      "Q1 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -2107,6 +2109,7 @@
       "as_of": "2025-06-30"
      },
      "Q3 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -2133,6 +2136,7 @@
       "as_of": "2025-12-31"
      },
      "Q4 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -2169,6 +2173,7 @@
       "as_of": "2026-03-31"
      },
      "Q1 FY27": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -2205,6 +2210,7 @@
       "as_of": "2026-06-30"
      },
      "Q2 FY27": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -3961,6 +3967,7 @@
     },
     "detail": {
      "Q3 FY25": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -4007,6 +4014,7 @@
       "as_of": "2024-12-31"
      },
      "Q1 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -4053,6 +4061,7 @@
       "as_of": "2025-06-30"
      },
      "Q2 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -4094,6 +4103,7 @@
       "as_of": "2025-09-30"
      },
      "Q3 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -4135,6 +4145,7 @@
       "as_of": "2025-12-31"
      },
      "Q1 FY27": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -4181,6 +4192,7 @@
       "as_of": "2026-06-30"
      },
      "Q2 FY27": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -6697,6 +6709,7 @@
     },
     "detail": {
      "Q1 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -6743,6 +6756,7 @@
       "as_of": "2025-06-30"
      },
      "Q2 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -6789,6 +6803,7 @@
       "as_of": "2025-09-30"
      },
      "Q3 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -6840,6 +6855,7 @@
       "as_of": "2025-12-31"
      },
      "Q4 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -6891,6 +6907,7 @@
       "as_of": "2026-03-31"
      },
      "Q1 FY27": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -6937,6 +6954,7 @@
       "as_of": "2026-06-30"
      },
      "Q2 FY27": {
+      "lists": null,
       "top_lenders": [
        {
         "name": "HDFC Bank Limited",
@@ -9371,6 +9389,7 @@
     },
     "detail": {
      "Q1 FY27": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -9412,6 +9431,7 @@
       "as_of": "2026-06-30"
      },
      "Q2 FY27": {
+      "lists": null,
       "top_lenders": [
        {
         "name": "Axis Bank",
@@ -10698,6 +10718,7 @@
     },
     "detail": {
      "Q3 FY26": {
+      "lists": null,
       "top_lenders": [
        {
         "name": "Others",
@@ -11995,6 +12016,7 @@
     },
     "detail": {
      "Q4 FY25": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -12051,6 +12073,7 @@
       "as_of": "2025-03-31"
      },
      "Q1 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -12107,6 +12130,7 @@
       "as_of": "2025-06-30"
      },
      "Q4 FY26": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -12163,6 +12187,7 @@
       "as_of": "2026-03-31"
      },
      "Q1 FY27": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -13209,6 +13234,7 @@
     },
     "detail": {
      "Q2 FY27": {
+      "lists": null,
       "top_lenders": [
        {
         "name": "State Bank of India",
@@ -14412,6 +14438,7 @@
     },
     "detail": {
      "Q3 FY25": {
+      "lists": null,
       "top_lenders": [],
       "maturity": [
        {
@@ -14655,12 +14682,68 @@
    ],
    "rows": [
     {
+     "metric": "Bank term loans",
+     "bfl": 0,
+     "peer": 0.3080881102244535,
+     "gap": -0.3080881102244535,
+     "remark": "BFL has a smaller share in Bank term loans than peers: 0.0% of borrowings vs 30.8% peer average (−30.8 pp); highest is L&T Finance at 54.2%.",
+     "key": "remark:borrowing:Bank term loans"
+    },
+    {
+     "metric": "Secured NCDs",
+     "bfl": 0,
+     "peer": 0.1920401720821394,
+     "gap": -0.1920401720821394,
+     "remark": "BFL has a smaller share in Secured NCDs than peers: 0.0% of borrowings vs 19.2% peer average (−19.2 pp); highest is Sundaram at 31.1%.",
+     "key": "remark:borrowing:Secured NCDs"
+    },
+    {
      "metric": "Deposits",
      "bfl": 0.21214884938866094,
-     "peer": 0.10433567140992661,
-     "gap": 0.10781317797873433,
-     "remark": "BFL has a larger share in Deposits than peers: 21.2% of borrowings vs 10.4% peer average (+10.8 pp).",
+     "peer": 0.04742530518633028,
+     "gap": 0.16472354420233065,
+     "remark": "BFL has a larger share in Deposits than peers: 21.2% of borrowings vs 4.7% peer average (+16.5 pp).",
      "key": "remark:borrowing:Deposits"
+    },
+    {
+     "metric": "ECB loans",
+     "bfl": 0,
+     "peer": 0.06104651659547669,
+     "gap": -0.06104651659547669,
+     "remark": "BFL has a smaller share in ECB loans than peers: 0.0% of borrowings vs 6.1% peer average (−6.1 pp); highest is Shriram at 14.5%.",
+     "key": "remark:borrowing:ECB loans"
+    },
+    {
+     "metric": "Securitisation",
+     "bfl": 0,
+     "peer": 0.05466335165667447,
+     "gap": -0.05466335165667447,
+     "remark": "BFL has a smaller share in Securitisation than peers: 0.0% of borrowings vs 5.5% peer average (−5.5 pp); highest is Shriram at 15.3%.",
+     "key": "remark:borrowing:Securitisation"
+    },
+    {
+     "metric": "Other borrowings",
+     "bfl": 0,
+     "peer": 0.04802328255638741,
+     "gap": -0.04802328255638741,
+     "remark": "BFL has a smaller share in Other borrowings than peers: 0.0% of borrowings vs 4.8% peer average (−4.8 pp); highest is Chola at 51.9%.",
+     "key": "remark:borrowing:Other borrowings"
+    },
+    {
+     "metric": "Commercial paper",
+     "bfl": 0,
+     "peer": 0.04790877446365098,
+     "gap": -0.04790877446365098,
+     "remark": "BFL has a smaller share in Commercial paper than peers: 0.0% of borrowings vs 4.8% peer average (−4.8 pp); highest is IIFL at 14.7%.",
+     "key": "remark:borrowing:Commercial paper"
+    },
+    {
+     "metric": "FI & NHB loans",
+     "bfl": 0,
+     "peer": 0.04725678520718344,
+     "gap": -0.04725678520718344,
+     "remark": "BFL has a smaller share in FI & NHB loans than peers: 0.0% of borrowings vs 4.7% peer average (−4.7 pp); highest is IIFL at 34.8%.",
+     "key": "remark:borrowing:FI & NHB loans"
     },
     {
      "metric": "Subordinated debt",
@@ -14671,12 +14754,114 @@
      "key": "remark:borrowing:Subordinated debt"
     },
     {
+     "metric": "ECB bonds",
+     "bfl": 0,
+     "peer": 0.02193327690907234,
+     "gap": -0.02193327690907234,
+     "remark": "BFL has a smaller share in ECB bonds than peers: 0.0% of borrowings vs 2.2% peer average (−2.2 pp); highest is Muthoot at 18.8%.",
+     "key": "remark:borrowing:ECB bonds"
+    },
+    {
+     "metric": "Cash credit & WCDL",
+     "bfl": 0,
+     "peer": 0.011415814726730854,
+     "gap": -0.011415814726730854,
+     "remark": "BFL has a smaller share in Cash credit & WCDL than peers: 0.0% of borrowings vs 1.1% peer average (−1.1 pp); highest is Sundaram at 5.4%.",
+     "key": "remark:borrowing:Cash credit & WCDL"
+    },
+    {
+     "metric": "Unsecured NCDs",
+     "bfl": 0,
+     "peer": 0.0010954746512684993,
+     "gap": -0.0010954746512684993,
+     "remark": "BFL is broadly in line with peers on Unsecured NCDs: 0.0% of borrowings vs 0.1% peer average.",
+     "key": "remark:borrowing:Unsecured NCDs"
+    },
+    {
      "metric": "Average borrowing cost",
      "bfl": 0.07162438501401897,
      "peer": 0.07554893502757865,
      "gap": -0.00392455001355968,
      "key": "remark:borrowing:cost",
      "remark": "BFL's average borrowing cost of 7.16% is 39 bps below the peer average of 7.55%."
+    }
+   ]
+  },
+  {
+   "title": "Investment instrument mix, FY26",
+   "kind": "investment",
+   "fy": "FY26",
+   "columns": [
+    "Metric",
+    "BFL",
+    "Peer Avg",
+    "Gap vs Peer Avg",
+    "Remarks"
+   ],
+   "rows": [
+    {
+     "metric": "Other investments",
+     "bfl": 0,
+     "peer": 0.12285381862227554,
+     "gap": -0.12285381862227554,
+     "remark": "BFL has a smaller share in Other investments than peers: 0.0% of investments vs 12.3% peer average (−12.3 pp); highest is Chola at 57.7%.",
+     "key": "remark:investments:Other investments"
+    },
+    {
+     "metric": "Government securities",
+     "bfl": 0,
+     "peer": 0.11718490521453137,
+     "gap": -0.11718490521453137,
+     "remark": "BFL has a smaller share in Government securities than peers: 0.0% of investments vs 11.7% peer average (−11.7 pp); highest is Poonawalla at 98.6%.",
+     "key": "remark:investments:Government securities"
+    },
+    {
+     "metric": "Treasury bills",
+     "bfl": 0,
+     "peer": 0.0804755666685109,
+     "gap": -0.0804755666685109,
+     "remark": "BFL has a smaller share in Treasury bills than peers: 0.0% of investments vs 8.0% peer average (−8.0 pp); highest is HDB at 54.5%.",
+     "key": "remark:investments:Treasury bills"
+    },
+    {
+     "metric": "Equity",
+     "bfl": 0,
+     "peer": 0.05423630836996911,
+     "gap": -0.05423630836996911,
+     "remark": "BFL has a smaller share in Equity than peers: 0.0% of investments vs 5.4% peer average (−5.4 pp); highest is ABFL at 54.2%.",
+     "key": "remark:investments:Equity"
+    },
+    {
+     "metric": "Bonds & NCDs",
+     "bfl": 0,
+     "peer": 0.04215461956482691,
+     "gap": -0.04215461956482691,
+     "remark": "BFL has a smaller share in Bonds & NCDs than peers: 0.0% of investments vs 4.2% peer average (−4.2 pp); highest is ABFL at 24.5%.",
+     "key": "remark:investments:Bonds & NCDs"
+    },
+    {
+     "metric": "Subsidiaries, associates & JVs",
+     "bfl": 0,
+     "peer": 0.03965973670774127,
+     "gap": -0.03965973670774127,
+     "remark": "BFL has a smaller share in Subsidiaries, associates & JVs than peers: 0.0% of investments vs 4.0% peer average (−4.0 pp); highest is IIFL at 37.0%.",
+     "key": "remark:investments:Subsidiaries, associates & JVs"
+    },
+    {
+     "metric": "STRIPS",
+     "bfl": 0,
+     "peer": 0.011628565617914898,
+     "gap": -0.011628565617914898,
+     "remark": "BFL has a smaller share in STRIPS than peers: 0.0% of investments vs 1.2% peer average (−1.2 pp); highest is Chola at 11.6%.",
+     "key": "remark:investments:STRIPS"
+    },
+    {
+     "metric": "Mutual funds",
+     "bfl": 0,
+     "peer": 0.00011724490875407098,
+     "gap": -0.00011724490875407098,
+     "remark": "BFL is broadly in line with peers on Mutual funds: 0.0% of investments vs 0.0% peer average.",
+     "key": "remark:investments:Mutual funds"
     }
    ]
   }

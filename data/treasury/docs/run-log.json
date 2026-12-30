@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T08:53:39.516Z",
+  "at": "2026-12-30T04:32:34.318Z",
   "companies": {
     "BFL": {
       "results": 8,
@@ -26,7 +26,7 @@
       "results": 8,
       "presentations": 8,
       "kids": 5,
-      "new": 2,
+      "new": 1,
       "notes": [
         "could not download kid Q2 FY27: https://nsearchives.nseindia.in/content/debt/CP_NI_SFL_INE721A14EA8_141226.zip",
         "could not download kid Q1 FY27: https://nsearchives.nseindia.in/content/debt/CP_NI_SFL_INE721A14DZ7_091026.zip",
@@ -37,7 +37,7 @@
       "results": 7,
       "presentations": 8,
       "kids": 14,
-      "new": 1,
+      "new": 2,
       "notes": [
         "download limit reached; rest next run"
       ]
@@ -117,20 +117,20 @@
   "offerDocs": {
     "direct": true,
     "apis": [
-      "/api/corporates/offerdocs?index=debt&from_date=30-09-2026&to_date=29-12-2026",
-      "/api/corporates/offerdocs?index=debt&from_date=01-07-2026&to_date=29-09-2026",
-      "/api/corporates/offerdocs?index=debt&from_date=01-04-2026&to_date=30-06-2026",
-      "/api/corporates/offerdocs?index=debt&from_date=31-12-2025&to_date=31-03-2026",
-      "/api/corporates/offerdocs?index=debt&from_date=01-10-2025&to_date=30-12-2025",
-      "/api/corporates/offerdocs?index=debt&from_date=02-07-2025&to_date=30-09-2025",
-      "/api/corporates/offerdocs?index=debt&from_date=02-04-2025&to_date=01-07-2025",
-      "/api/corporates/offerdocs?index=debt&from_date=01-01-2025&to_date=01-04-2025",
-      "/api/corporates/offerdocs?index=debt&from_date=02-10-2024&to_date=31-12-2024",
-      "/api/corporates/offerdocs?index=debt&from_date=03-07-2024&to_date=01-10-2024",
+      "/api/corporates/offerdocs?index=debt&from_date=01-10-2026&to_date=30-12-2026",
+      "/api/corporates/offerdocs?index=debt&from_date=02-07-2026&to_date=30-09-2026",
+      "/api/corporates/offerdocs?index=debt&from_date=02-04-2026&to_date=01-07-2026",
+      "/api/corporates/offerdocs?index=debt&from_date=01-01-2026&to_date=01-04-2026",
+      "/api/corporates/offerdocs?index=debt&from_date=02-10-2025&to_date=31-12-2025",
+      "/api/corporates/offerdocs?index=debt&from_date=03-07-2025&to_date=01-10-2025",
+      "/api/corporates/offerdocs?index=debt&from_date=03-04-2025&to_date=02-07-2025",
+      "/api/corporates/offerdocs?index=debt&from_date=02-01-2025&to_date=02-04-2025",
+      "/api/corporates/offerdocs?index=debt&from_date=03-10-2024&to_date=01-01-2025",
+      "/api/corporates/offerdocs?index=debt&from_date=04-07-2024&to_date=02-10-2024",
       "/api/corporates/offerdocs?index=debt&from_date=15-04-2023&to_date=30-09-2023",
       "/api/corporates/offerdocs?index=debt&from_date=15-04-2022&to_date=30-09-2022"
     ],
-    "documents": 15935
+    "documents": 15942
   },
   "nse": [
     "open https://www.nseindia.in/companies-listing/corporate-filings-announcements: HTTP 200 -> https://www.nseindia.in/companies-listing/corporate-filings-announcements"

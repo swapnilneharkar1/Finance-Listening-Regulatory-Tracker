@@ -1,0 +1,947 @@
+Company: Bajaj Finance
+Type: annual report (standalone notes to accounts)
+Period: FY22
+Source: https://nsearchives.nseindia.com/annual_reports/AR_20205_BAJFINANCE_2021_2022_04072022220250_07042022230013.zip
+Pages in document: 505
+
+=== Page 178 ===
+Standalone Financial Statements Corporate Overview Statutory Reports Financial Statements
+Standalone Statement of Cash Flows (Contd.)
+(₹ in crore)
+For the year ended 31 March
+Particulars 2022 2021
+Brought forward (23,794.56) 4,385.94
+(II) Investing activities
+Purchase of property, plant and equipment and capital work-in-progress (349.95) (131.48)
+Sale of property, plant and equipment 17.38 9.83
+Purchase of intangible assets and intangible assets under development (246.81) (160.29)
+Purchase of investments measured under amortised cost (9,466.94) (500.00)
+Sale of investments measured under amortised cost 4,879.41 20.32
+Purchase of investments measured under FVOCI (3,291.40) (3,004.37)
+Sale of investments measured under FVOCI 2,083.84 2,082.54
+Purchase of investments measured under FVTPL (189,911.56) (212,917.51)
+Sale of investments measured under FVTPL 200,408.38 214,980.43
+Purchase of equity investments designated under FVOCI (283.16) -
+Dividend received (₹ 30,750, Previous year ₹ Nil) -
+Interest received on investments 367.31 194.79
+Investment in subsidiaries (400.00) (150.00)
+Net cash generated from investing activities (II) 3,806.50 424.26
+(III) Financing activities
+Issue of equity share capital (including securities premium) 172.92 103.21
+Share based payment recovered from subsidiary 19.42 20.42
+Dividends paid (602.63) (2.74)
+Payment of lease liability (93.97) (78.67)
+Deposits received (net) 4,274.07 4,172.75
+Short term borrowing availed (net) 3,049.76 1,045.73
+Long term borrowing availed 25,661.54 17,416.82
+Long term borrowing repaid (10,966.18) (26,790.46)
+Net cash generated from/(used in) financing activities (III) 21,514.93 (4,112.94)
+Net increase in cash and cash equivalents (I+II+III) 1,526.87 697.26
+Cash and cash equivalents at the beginning of the year 1,371.79 674.53
+Cash and cash equivalents at the end of the year 2,898.66 1,371.79
+•The above Statement of Cash Flows has been prepared under the indirect method as set out in Ind AS 7 'Statement of Cash Flows'.
+•Components of cash and cash equivalents are disclosed in note no. 5.
+As per our report of even date On behalf of the Board of Directors
+For Deloitte Haskins & Sells For G.M. Kapadia & Co
+Chartered Accountants Chartered Accountants Sandeep Jain Sanjiv Bajaj
+Firm registration number: 302009E Firm registration number: 104767W Chief Financial Officer Chairman
+Sanjiv V. Pilgaonkar Rajen Ashar R Vijay Rajeev Jain
+Partner Partner Company Secretary Managing Director
+Membership number: 039826 Membership number: 048243
+Pune: 26 April 2022
+157
+
+=== Page 182 ===
+Standalone Financial Statements Corporate Overview Statutory Reports Financial Statements
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+3 Summary of significant accounting policies (Contd.)
+3.2 Expenditures
+(i) Finance costs
+Borrowing costs on financial liabilities are recognised using the EIR [refer note no. 3.1(i)].
+(ii) Fees and commission expense
+Fees and commission expenses which are not directly linked to the sourcing of financial assets,
+such as commission/ incentive incurred on value added services and products distribution, recovery
+charges and fees payable for management of portfolio etc., are recognised in the Statement of Profit
+and Loss on an accrual basis.
+(iii) Other expenses
+Expenses are recognised on accrual basis net of the goods and services tax, except where credit for
+the input tax is not statutorily permitted.
+3.3 Cash and cash equivalents
+Cash and cash equivalents include cash on hand and other short term, highly liquid investments with
+original maturities of three months or less that are readily convertible to known amounts of cash and
+which are subject to an insignificant risk of changes in value.
+3.4 Financial instruments
+A financial instrument is defined as any contract that gives rise to a financial asset of one entity and a
+financial liability or equity instrument of another entity. Trade receivables and payables, loan receivables,
+investments in securities and subsidiaries, debt securities and other borrowings, preferential and equity
+capital etc. are some examples of financial instruments.
+All financial instruments are at amortised cost, unless otherwise specified.
+All the financial instruments are recognised on the date when the Company becomes party to the
+contractual provisions of the financial instruments. For tradable securities, the Company recognises the
+financial instruments on settlement date.
+(i) Financial assets
+Financial assets include cash, or an equity instrument of another entity, or a contractual right
+to receive cash or another financial asset from another entity. Few examples of financial assets
+are loan receivables, investment in equity and debt instruments, trade receivables and cash and
+cash equivalents.
+Initial measurement
+All financial assets are recognised initially at fair value including transaction costs that are
+attributable to the acquisition of financial assets except in the case of financial assets recorded at
+FVTPL where the transaction costs are charged to profit or loss. Generally, the transaction price is
+treated as fair value unless proved to the contrary.
+Subsequent measurement
+For the purpose of subsequent measurement, financial assets are classified into four categories as
+per the Company's Board approved policy:
+(a) Debt instruments at amortised cost
+(b) Debt instruments at FVOCI
+(c) Debt instruments at FVTPL
+(d) Equity instruments designated under FVOCI
+161
+
+=== Page 187 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+3 Summary of significant accounting policies (Contd.)
+3.4 Financial instruments (Contd.)
+The Company has calculated ECL using three main components: a probability of default
+(PD), a loss given default (LGD) and the exposure at default (EAD). ECL is calculated by
+multiplying the PD, LGD and EAD and adjusted for time value of money using a rate which is
+a reasonable approximation of EIR.
+• Determination of PD is covered above for each stages of ECL.
+• EAD represents the expected balance at default, taking into account the repayment of
+principal and interest from the Balance Sheet date to the date of default together with
+any expected drawdowns of committed facilities.
+• LGD represents expected losses on the EAD given the event of default, taking into
+account, among other attributes, the mitigating effect of collateral value at the time it is
+expected to be realised and the time value of money.
+The Company recalibrates above components of its ECL model on a periodical basis by using
+the available incremental and recent information, except where this informations does not
+represent the future outcome. Further, the Company assesses changes to its statistical
+techniques for a granular estimation of ECL.
+A more detailed description of the methodology used for ECL is covered in the 'credit risk'
+section of note no. 48.
+(II) Simplified Approach
+The Company follows ‘simplified approach’ for recognition of impairment loss allowance on trade
+receivables and other financial assets. The application of simplified approach does not require
+the Company to track changes in credit risk. Rather, it recognises impairment loss allowance
+based on lifetime ECLs at each reporting date, right from its initial recognition. The Company
+uses a provision matrix to determine impairment loss allowance on portfolio of its trade
+receivables and other financial assets. The provision matrix is based on its historically observed
+default rates over the expected life of the trade receivables and other financial assets and is
+adjusted for forward-looking estimates. At every reporting date, the historically observed default
+rates are updated for changes in the forward looking estimates.
+(ii) Financial liabilities
+A financial liability is a contractual obligation to deliver cash or another financial asset or to exchange
+financial assets or financial liabilities with another entity under conditions that are potentially
+unfavourable to the Company or a contract that will or may be settled in the Company’s own equity
+instruments and is a non derivative contract for which the Company is or may be obliged to deliver
+a variable number of its own equity instruments, or a derivative contract over own equity that will
+or may be settled other than by the exchange of a fixed amount of cash (or another financial asset)
+for a fixed number of the Company’s own equity instruments. Few examples of financial liabilities are
+trade payables, debt securities and other borrowings and subordinated debts.
+Initial measurement
+All financial liabilities are recognised initially at fair value and, in the case of borrowings and payables,
+net of directly attributable transaction costs. The Company’s financial liabilities include trade
+payables, other payables, debt securities and other borrowings.
+Subsequent measurement
+After initial recognition, all financial liabilities are subsequently measured at amortised cost using
+the EIR method [Refer note no 3.1(i)]. Any gains or losses arising on derecognition of liabilities are
+recognised in the Statement of Profit and Loss.
+166
+
+=== Page 201 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+10 Investments
+(₹ in crore)
+As at 31 March
+Particulars 2022 2021
+(A) At amortised cost
+In fixed deposits - 508.88
+#
+In Government securities * 5,125.74 -
+Total (A) 5,125.74 508.88
+*includes ₹ 3,268.03 crore (Previous year ₹ Nil) pledged in favour of Credit Corporation of India Ltd. for triparty repo dealing and
+settlement (TREPs)
+(B) At fair value through other comprehensive income
+*
+(i) In Government securities 4,894.17 3,708.39
+Add: Fair value gain/(losses) (14.03) 9.24
+Sub-total (i) 4,880.14 3,717.63
+* includes ₹ 3,979.59 crore (Previous year ₹ 3,350.48 crore) pledged towards floating charge in favour of trustees
+representing the public deposit holders of the Company towards maintenance of liquid assets as prescribed by RBI Act,
+1934 and ₹ Nil
+(Previous year ₹ 340.12 crore) pledged in favour of Credit Corporation of India Ltd. for triparty repo dealing and settlement
+(TREPs)
+(ii) In equity instruments
+Equity shares (Quoted) 150.00 150.00
+Add: Fair value gain/(losses) (94.27) (61.23)
+55.73 88.77
+Equity shares (Unquoted) 299.58 0.01
+Add: Fair value gain/(losses) 28.68 -
+328.26 0.01
+Compulsorily convertible term loan 280.47 -
+Compulsorily convertible preference shares - 281.20
+Sub-total (ii) 664.46 369.98
+Total (B) = (i+ii) 5,544.60 4,087.61
+(C) At fair value through profit or loss
+(i) In mutual funds 3.07 8,152.86
+Add: Fair value gains/(losses) 0.03 24.28
+Sub-total (i) 3.10 8,177.14
+#
+(ii) In Government securities - 2,096.88
+Add: Fair value gains/(losses) - 0.23
+Sub-total (ii) - 2,097.11
+Total (C) = (i+ii) 3.10 10,274.25
+(D) At cost
+#
+Investment in subsidiaries
+Bajaj Housing Finance Ltd. 5,028.00 5,028.00
+Bajaj Financial Securities Ltd. 670.38 270.38
+Total (D) 5,698.38 5,298.38
+Total (A+B+C+D) 16,371.82 20,169.12
+(₹ in crore)
+As at 31 March
+Particulars 2022 2021
+Out of above
+In India 16,371.82 20,169.12
+Outside India - -
+16,371.82 20,169.12
+# Impairment allowance recognised on these investments is ₹ Nil (Previous year ₹ Nil).
+180
+
+=== Page 202 ===
+Standalone Financial Statements Corporate Overview Statutory Reports Financial Statements
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+11 Other financial assets
+(₹ in crore)
+As at 31 March
+Particulars 2022 2021
+Security deposits 66.45 54.35
+Advances to dealers 113.32 93.08
+Receivable from Government guarantee scheme 143.20 220.48
+Receivable from collection agencies 89.65 93.82
+Others 51.82 25.40
+464.44 487.13
+- Impairment allowance recognised on other financial assets is ₹ Nil (Previous year: ₹ Nil).
+12 Deferred tax assets (net)
+Reconciliation of tax expenses and profit before tax multiplied by corporate tax rate
+(₹ in crore)
+For the year ended 31 March
+Particulars 2022 2021
+Profit before tax 8,586.39 5,362.88
+At corporate tax rate of 25.17% (Previous year 25.17%) 2,161.19 1,349.84
+Tax on expenditure not considered for tax provision (net of allowance) 79.58 63.56
+Tax benefit on additional deductions (4.87) (6.03)
+Tax expense (effective tax rate of 26.04%, Previous year 26.24%) 2,235.90 1,407.37
+Deferred tax assets (net) recorded in Balance Sheet
+(₹ in crore)
+As at 31 March
+Particulars 2022 2021
+Deferred tax relates to the following:
+(a) Deferred tax assets
+Depreciation and amortisation 3.29 -
+Disallowance u/s 43B of the Income Tax Act, 1961 41.83 34.09
+Impairment of financial instruments 869.21 869.21
+EIR impact on financial instruments measured at amortised cost 2.45 5.72
+Cash flow hedge reserve 3.34 24.40
+Changes in fair value of FVOCI equity instruments 4.23 7.01
+Lease liability 9.44 8.01
+Changes in fair value of FVOCI debt securities 3.53 -
+Other temporary differences - 7.65
+Gross deferred tax assets (a) 937.32 956.09
+181
+
+=== Page 203 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+12 Deferred tax assets (net) (Contd.)
+Deferred tax assets (net) recorded in Balance Sheet (Contd.)
+(₹ in crore)
+As at 31 March
+Particulars 2022 2021
+(b) Deferred tax liabilities
+Depreciation and amortisation - 0.35
+Service fees for management of assigned portfolio of loans 25.68 25.72
+Unrealised net gain on fair value changes - 6.15
+Changes in fair value of FVOCI debt securities - 2.33
+Other temporary differences 3.24 2.33
+Gross deferred tax liabilities (b) 28.92 36.88
+Deferred tax assets/(liabilities), net (a-b) 908.40 919.21
+Changes in deferred tax recorded in profit or loss
+(₹ in crore)
+For the year ended 31 March
+Particulars 2022 2021
+Deferred tax relates to the following:
+Disallowance u/s 43B of the Income Tax Act, 1961 (6.67) (4.65)
+Impairment on financial instruments - (72.75)
+Depreciation and amortisation (3.64) (1.82)
+EIR impact on financial instruments measured at amortised cost 3.27 9.51
+Service fees for management of assigned portfolio of loans (0.04) -
+Unrealised net gain on fair value changes (6.15) (2.73)
+Lease liability (1.43) (3.89)
+Other temporary differences 8.56 13.00
+(6.10) (63.33)
+Changes in deferred tax recorded in other comprehensive income
+(₹ in crore)
+For the year ended 31 March
+Particulars 2022 2021
+Deferred tax relates to the following:
+Changes in fair value of FVOCI debt securities (5.86) (10.50)
+Disallowance u/s 43B of the Income Tax Act, 1961 (1.08) (8.59)
+Cash flow hedge reserve 21.06 (5.35)
+Changes in fair value of FVOCI equity instruments 2.78 16.17
+16.90 (8.27)
+182
+
+=== Page 207 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+15 Payables (Contd.)
+Trade payables aging as at 31 March 2021
+(₹ in crore)
+Outstanding from due date of payment
+Unbilled Less than More than
+Particulars Not due due 1 year 1-2 years 2-3 years 3 years Total
+(i) MSME - - 0.27 - - - 0.27
+(ii) Others 28.80 499.66 135.03 1.09 0.41 1.05 666.04
+28.80 499.66 135.30 1.09 0.41 1.05 666.31
+16 Debt securities
+(₹ in crore)
+As at 31 March
+Particulars 2022 2021
+(A) At amortised cost
+*
+(I) Secured
+Privately placed redeemable non-convertible debentures 47,288.30 33,055.89
+Sub-total (I) 47,288.30 33,055.89
+(II) Unsecured
+Privately placed partly paid redeemable non-convertible debentures 5,320.23 4,164.24
+Borrowings by issue of commercial papers 6,426.05 5,851.58
+Sub-total (II) 11,746.28 10,015.82
+Total (I + II) 59,034.58 43,071.71
+(B) Out of above
+In India 59,034.58 43,071.71
+Outside India - -
+59,034.58 43,071.71
+* Secured by pari passu charge created by mortgage of Company's office property in Chennai and on loan receivables as stated in the respective information memorandum.
+186
+
+=== Page 208 ===
+Standalone Financial Statements Corporate Overview Statutory Reports Financial Statements
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+16 Debt securities (Contd.)
+(C) Terms of repayment of non-convertible debentures (NCDs) as at 31 March 2022
+(₹ in crore)
+Due within Due 1 to Due 2 to More than
+Original maturity of loan (In no. of days) 1 year 2 years 3 years 3 years Total
+Issued at par and redeemable at par
+Up to 730 2,106.27 6,168.41 - - 8,274.68
+731-1095 6,367.32 2,329.20 2,432.96 - 11,129.48
+1096-1460 2,456.75 270.23 3,450.62 - 6,177.60
+More than 1460 337.00 1,989.71 4,225.00 12,112.71 18,664.42
+Issued at par and redeemable at premium
+731-1095 960.12 1,013.98 - - 1,974.10
+1096-1460 3,090.56 80.05 - - 3,170.61
+More than 1460 3.80 - - 406.00 409.80
+Interest accrued 2,802.84 38.73 - 3.22 2,844.79
+Impact of EIR (36.95)
+52,608.53
+- Interest rate ranges from 4.66% to 9.36% as at 31 March 2022
+- As at 31 March 2022, partly called and paid unsecured debentures are ₹ 5,320.23 crore
+- Amount to be called and paid is ₹ 915 crore in Nov 2022
+Terms of repayment of non-convertible debentures (NCDs) as at 31 March 2021
+(₹ in crore)
+Due within Due 1 to Due 2 to More than
+Original maturity of loan (In no. of days) 1 year 2 years 3 years 3 years Total
+Issued at par and redeemable at par
+Up to 730 - 2,107.75 - - 2,107.75
+731-1095 - 6,380.07 2,325.00 - 8,705.07
+1096-1460 425.00 2,462.27 270.40 1,500.06 4,657.73
+More than 1460 1,118.50 337.00 1,994.79 11,606.29 15,056.58
+Issued at par and redeemable at premium
+731-1095 - 960.12 - - 960.12
+1096-1460 619.70 3,090.56 75.00 - 3,785.26
+More than 1460 18.50 3.80 - - 22.30
+Interest accrued 1184.61 798.44 2.79 - 1,985.84
+Impact of EIR (60.52)
+37,220.13
+- Interest rate ranges from 4.66% to 9.36% as at 31 March 2021
+- As at 31 March 2021, partly called and paid unsecured debentures are of ₹ 4,164.24 crore.
+- Amount to be called and paid is ₹ 200 crore in Jun 2021
+- Amount to be called and paid is ₹ 915 crore each in Nov 2021 and Nov 2022
+187
+
+=== Page 209 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+16 Debt securities (Contd.)
+(D) Terms of repayment of commercial papers
+(₹ in crore)
+As at 31 March
+Particulars 2022 2021
+Issued at discount and redeemable at par with original maturity up to 365 days
+- Due within 1 year 6,426.60 5,852.29
+Impact of EIR (0.55) (0.71)
+6,426.05 5,851.58
+- Interest rate ranges from 4.05% to 4.90% p.a as at 31 March 2022 (Previous year 3.65% to 4.60% p.a)
+- As at 31 March 2022, face value of commercial paper is ₹ 6,475 crore (Previous year ₹ 5,930 crore)
+17 Borrowings (other than debt securities)
+(₹ in crore)
+As at 31 March
+Particulars 2022 2021
+(A) In India
+At amortised cost:
+Term loans from banks 21,308.08 21,061.64
+Cash credit / Overdraft facility 290.70 -
+Working capital demand loans 750.00 250.00
+Triparty repo dealing and settlement (TREPs) against Government securities 1,999.16 299.97
+24,347.94 21,611.61
+Outside India
+*
+External commercial borrowing (ECB) 5,522.44 5,468.64
+5,522.44 5,468.64
+(B) Out of above
+Secured (Against hypothecation of loans, book debts and other receivables) 29,870.38 27,080.25
+Unsecured - -
+29,870.38 27,080.25
+*ECB is denominated in foreign currency and secured against book debts.
+The Company has not been declared a Wilful Defaulters by any bank or financial institution (as defined under the Companies Act, 2013) or consortium thereof in accordance with the
+guidelines on wilful defaulters issued by the RBI.
+188
+
+=== Page 210 ===
+Standalone Financial Statements Corporate Overview Statutory Reports Financial Statements
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+17 Borrowings (other than debt securities) (Contd.)
+(C) Terms of repayment of term loans from bank as at 31 March 2022
+Due within 1 year Due 1 to 2 years Due 2 to 3 years More than 3 years Total
+Original maturity of loan Total no. of ₹ in Total no. of ₹ in Total no. of ₹ in Total no. of ₹ in ₹ in
+(In no. of days) instalments crore instalments crore instalments crore instalments crore crore
+Quarterly
+Up to 1095 14 1,381.82 10 1,090.90 - - - - 2,472.72
+1096-1460 6 151.25 5 140.00 8 440.00 - - 731.25
+More than 1460 33 2,024.51 37 2,015.16 24 845.00 20 419.38 5,304.05
+Half yearly
+More than 1460 20 1,013.90 19 1,116.45 17 966.45 33 2,528.20 5,625.00
+Yearly
+More than 1460 11 895.00 10 907.50 7 629.58 4 366.67 2,798.75
+On maturity (Bullet)
+Up to 1095 - - 2 750.00 - - - - 750.00
+1096-1460 - - 1 500.00 5 2,670.00 - - 3,170.00
+More than 1460 2 465.00 - - - - - - 465.00
+Interest accrued - 0.99 - - - - - - 0.99
+Impact of EIR (9.68)
+21,308.08
+- Interest rate ranges from 5% p.a to 7.12% p.a as at 31 March 2022
+Terms of repayment of term loans from bank as at 31 March 2021
+Due within 1 year Due 1 to 2 years Due 2 to 3 years More than 3 years Total
+Original Maturity of loan Total no. of ₹ in Total no. of ₹ in Total no. of ₹ in Total no. of ₹ in ₹ in
+(In no. of days) instalments crore instalments crore instalments crore instalments crore crore
+Quarterly
+Up to 1095 16 1,456.82 17 1,744.32 10 1,090.90 - - 4,292.04
+1096-1460 12 462.50 4 131.25 1 100.00 4 400.00 1,093.75
+More than 1460 34 2,191.04 32 1,941.04 26 1,779.40 13 655.00 6,566.48
+Half yearly
+1096-1460 1 125.00 - - - - - - 125.00
+More than 1460 20 1,200.00 11 625.00 7 450.00 5 300.00 2,575.00
+Yearly
+More than 1460 8 661.25 10 795.00 9 807.50 5 446.25 2,710.00
+On maturity (Bullet)
+Up to 1095 - - - - 1 250.00 - - 250.00
+1096-1460 1 500.00 - - 2 1,250.00 - - 1,750.00
+More than 1460 1 1,250.00 2 465.00 - - - - 1,715.00
+Interest accrued - 0.93 - - - - - - 0.93
+Impact of EIR (16.56)
+21,061.64
+- Interest rate ranges from 5.10% p.a to 8.85% p.a as at 31 March 2021
+189
+
+=== Page 212 ===
+Standalone Financial Statements Corporate Overview Statutory Reports Financial Statements
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+18 Deposits (Unsecured)
+(₹ in crore)
+As at 31 March
+Particulars 2022 2021
+(A) At amortised cost
+*
+Public deposits 21,184.46 18,961.23
+From others 9,105.06 6,842.20
+30,289.52 25,803.43
+* As defined in chapter II, para 3 (xiii) of Master directions - Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 2016 as issued by RBI.
+* There are no undisputed amounts which were due and unpaid to Investor Education and Protection Fund as at the end of the year.
+(B) Terms of repayment of public deposits as at 31 March 2022
+(₹ in crore)
+Due within Due 1 to Due 2 to More than
+Original maturity of deposits (In no. of days) 1 year 2 years 3 years 3 years Total
+366-730 3,272.40 1,239.11 - - 4,511.51
+731-1095 284.07 2,600.34 11.16 - 2,895.57
+More than 1095 4,116.98 1,216.46 5,761.29 1,880.27 12,975.00
+Interest accrued 505.41 187.64 143.24 42.15 878.44
+Impact of EIR (76.06)
+21,184.46
+Terms of repayment of public deposits as at 31 March 2021
+(₹ in crore)
+Due within Due 1 to Due 2 to More than
+Original maturity of deposits (In no. of days) 1 year 2 years 3 years 3 years Total
+366-730 3,462.08 1,080.58 - - 4,542.66
+731-1095 645.26 292.30 2,454.24 - 3,391.80
+More than 1095 2,603.09 4,200.68 1,215.48 2,366.75 10,386.00
+Interest accrued 331.00 260.77 68.88 59.60 720.25
+Impact of EIR (79.48)
+18,961.23
+191
+
+=== Page 213 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+18 Deposits (Unsecured) (Contd.)
+(C) Terms of repayment of deposit from others as at 31 March 2022
+(₹ in crore)
+Due within Due 1 to Due 2 to More than
+Original maturity of deposits (In no. of days) 1 year 2 years 3 years 3 years Total
+Up to 365 594.33 - - - 594.33
+366-730 5,923.01 1,644.53 - - 7,567.54
+731-1095 6.04 196.79 1.58 - 204.41
+More than 1095 145.81 125.57 220.36 28.06 519.80
+Interest accrued 153.56 74.27 7.43 1.09 236.35
+Impact of EIR (17.37)
+9,105.06
+- Interest rates range from 4% p.a. to 9.30% p.a. as at 31 March 2022
+Terms of repayment of deposit from others as at 31 March 2021
+(₹ in crore)
+Due within Due 1 to Due 2 to More than
+Original maturity of deposits (In no. of days) 1 year 2 years 3 years 3 years Total
+Up to 365 824.50 - - - 824.50
+366-730 4,157.32 961.03 - - 5,118.35
+731-1095 256.81 6.24 87.70 - 350.75
+More than 1095 53.81 151.78 129.95 44.51 380.05
+Interest accrued 134.28 15.71 28.08 2.14 180.21
+Impact of EIR (11.66)
+6,842.20
+- Interest rates range from 4.05% p.a. to 9.35% p.a. as at 31 March 2021
+192
+
+=== Page 214 ===
+Standalone Financial Statements Corporate Overview Statutory Reports Financial Statements
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+19 Subordinated debts (Unsecured)
+(₹ in crore)
+As at 31 March
+Particulars 2022 2021
+(A) In India
+At amortised cost
+Privately placed subordinated (Tier II) redeemable non-convertible debentures 3,845.77 3,898.61
+3,845.77 3,898.61
+(B) Outside India - -
+(C) Terms of repayment of subordinated debts as at 31 March 2022
+(₹ in crore)
+Due within Due 1 to Due 2 to More than
+Original maturity of loan (In no. of days) 1 year 2 years 3 years 3 years Total
+Issued at par and redeemable at par
+More than 1825 207.10 50.00 452.50 2,950.00 3,659.60
+Interest accrued 198.36 - - - 198.36
+Impact of EIR (12.19)
+3,845.77
+- Interest rate ranges from 8.05% to 10.21% as at 31 March 2022
+Terms of repayment of subordinated debts as at 31 March 2021
+(₹ in crore)
+Due within Due 1 to Due 2 to More than
+Original maturity of loan (In no. of days) 1 year 2 years 3 years 3 years Total
+Issued at par and redeemable at par
+More than 1825 50.00 207.10 50.00 3,402.50 3,709.60
+Interest accrued 202.84 - - - 202.84
+Impact of EIR (13.83)
+3,898.61
+- Interest rate ranges from 8.05% to 10.21% as at 31 March 2021
+193
+
+=== Page 223 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+29 Sale of services
+(₹ in crore)
+For the year ended 31 March
+Particulars 2022 2021
+Service fees for management of assigned portfolio of loans 43.38 59.55
+43.38 59.55
+30 Other operating income
+(₹ in crore)
+For the year ended 31 March
+Particulars 2022 2021
+Recoveries against financial assets 832.17 162.06
+Net realisation on sale of written off loans 59.66 0.94
+891.83 163.00
+31 Other income
+(₹ in crore)
+For the year ended 31 March
+Particulars 2022 2021
+Interest on income tax refund - 4.40
+Net gain on foreign currency transactions and translation 0.39 -
+Miscellaneous income 6.81 9.77
+7.20 14.17
+32 Finance costs
+(₹ in crore)
+For the year ended 31 March
+Particulars 2022 2021
+On financial liabilities measured at amortised cost:
+On debt securities 3,500.04 2,879.36
+On borrowings other than debt securities 1,674.88 2,428.83
+On subordinated debts 326.14 335.64
+On deposits 2,035.87 1,746.94
+On lease liability 27.91 26.60
+On others 8.29 29.02
+7,573.13 7,446.39
+202
+
+=== Page 248 ===
+Standalone Financial Statements Corporate Overview Statutory Reports Financial Statements
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+47 Fair values (Contd.)
+Fair value of financial instruments measured at amortised cost as at 31 March 2022
+(₹ in crore)
+Fair value measurement using
+Quoted prices in Significant Significant
+Carrying active markets observable inputs unobservable inputs
+* *
+Particulars value (Level 1) (Level 2) (Level 3) Total
+Financial Assets
+Cash and cash equivalents 2,898.66 2,898.66 - - 2,898.66
+Bank balances other than cash 2.07 2.07 - - 2.07
+and cash equivalents
+Trade receivables 1,017.11 - - 1,017.11 1,017.11
+Loans 144,276.25 - - 144,827.76 144,827.76
+Investments 5,125.74 - - 5,129.73 5,129.73
+Other financial assets 464.44 - - 464.44 464.44
+153,784.27 2,900.73 - 151,439.04 154,339.77
+Financial liabilities
+Trade payables 762.58 - - 762.58 762.58
+Other payables 301.34 - - 301.34 301.34
+Debt Securities 59,034.58 - 60,106.37 - 60,106.37
+Borrowings (other than debt 29,870.38 - - 29,870.38 29,870.38
+securities)
+Deposits 30,289.52 - 30,455.16 - 30,455.16
+Subordinated debts 3,845.77 - 4,143.60 - 4,143.60
+Other financial liabilities 962.71 - - 962.71 962.71
+125,066.88 - 94,705.13 31,897.01 126,602.14
+*Fair value computed using discounted cash flow method
+227
+
+=== Page 249 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+47 Fair values (Contd.)
+Fair value of financial instruments measured at amortised cost as at 31 March 2021
+(₹ in crore)
+Fair value measurement using
+Quoted prices Significant Significant
+in active observable unobservable
+Carrying markets (Level inputs inputs
+* *
+Particulars value 1) (Level 2) (Level 3) Total
+Financial Assets
+Cash and cash equivalents 1,371.79 1,371.79 - - 1,371.79
+Bank balances other than cash and cash 2.11 2.11 - - 2.11
+equivalents
+Trade receivables 709.72 - - 709.72 709.72
+Loans 113,089.94 - - 113,425.33 113,425.33
+Investments 508.88 - - 508.88 508.88
+Other financial assets 487.13 - - 487.13 487.13
+116,169.57 1,373.90 - 115,131.06 116,504.96
+Financial liabilities
+Trade payables 666.31 - - 666.31 666.31
+Other payables 191.08 - - 191.08 191.08
+Debt Securities 43,071.71 - 44,792.19 - 44,792.19
+Borrowings (other than debt securities) 27,080.25 - - 27,080.25 27,080.25
+Deposits 25,803.43 - 26,061.56 - 26,061.56
+Subordinated debts 3,898.61 - 4,263.08 - 4,263.08
+Other financial liabilities 790.48 - - 790.48 790.48
+101,501.87 - 75,116.83 28,728.12 103,844.95
+*Fair value computed using discounted cash flow method
+228
+
+=== Page 255 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+48 Risk management objectives and policies (Contd.)
+On assets and liabilities
+Interest rate sensitivity on fixed and floating rate assets and liabilities with differing maturity profiles is
+measured by using the duration gap analysis. The same is monitored monthly by ALCO. Sensitivity of the
+market value of unquoted equity investments other than those in subsidiaries assuming varied changes in
+interest rates is presented in note no. 47.
+Sensitivity Analysis as at 31 March 2022
+(₹ in crore)
+Sensitivity to fair value
+Carrying Fair 1% 1%
+Particulars value value increase decrease
+Loans 144,276.25 144,827.76 (1,516.52) 1,561.83
+Debt securities 59,034.58 60,106.37 1,230.18 (1,311.58)
+Borrowings (other than debt securities) 29,870.38 29,870.38 - -
+Deposits 30,289.52 30,455.16 384.41 (395.31)
+Subordinated debts 3,845.77 4,143.60 127.60 (133.79)
+Sensitivity Analysis as at 31 March 2021
+(₹ in crore)
+Sensitivity to fair value
+Carrying Fair 1% 1%
+Particulars value value increase decrease
+Loans 113,089.94 113,425.33 (1,291.09) 1,328.58
+Debt securities 43,071.71 44,792.19 995.43 (1,057.47)
+Borrowings (other than debt securities) 27,080.25 27,080.25 - -
+Deposits 25,803.43 26,061.56 340.41 (350.32)
+Subordinated debts 3,898.61 4,263.08 156.12 (164.95)
+(ii) Price risk
+The Company’s quoted equity investments carry a risk of change in prices. To manage its price risk arising
+from investments in equity securities, the Company periodically monitors the sectors it has invested in,
+performance of the investee companies, measures mark-to-market gains/losses.
+Sensitivity Analysis as at 31 March 2022
+(₹ in crore)
+Sensitivity to fair value
+Carrying Fair 10% 10%
+Particulars value value increase decrease
+Investment in equity shares (Quoted) 55.73 55.73 5.57 (5.57)
+234
+
+=== Page 271 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+53 The disclosures as required by the NBFC Master Directions issued by RBI (Contd.)
+(Disclosures are made as per Ind AS financial statements except otherwise stated)
+*
+(D) Asset Liability Management - maturity pattern of certain items of assets and liabilities
+As at 31 March 2022
+(₹ in crore)
+Over 1 Over 8 Over 15 Over 1 Over 2 Over 3 Over 6 Over 1 Over 3
+days to days to days to Month to Months to Months to Months Year to 3 Years to Over 5
+Particulars 7 days 14 days 30 days 2 Months 3 Months 6 Months to 1 Year Years 5 Years Years Total
+Public deposits 144.81 167.21 482.43 735.35 655.61 2,269.50 4,066.47 10,905.11 1,757.97 - 21,184.46
+Advances (loans) 10,144.53 1,592.97 4,031.37 6,752.27 6,614.68 16,278.87 23,733.43 46,461.21 18,618.25 10,048.67 144,276.25
+Investments - 511.97 200.41 1,112.34 205.12 4,948.14 3.10 2,386.76 641.13 6,362.85 16,371.82
+Borrowings
+6,305.26 3,194.10 551.18 2,225.19 5,458.31 8,134.39 14,966.18 36,705.24 8,334.23 10,459.27 96,333.35
+(other than public deposits)
+Foreign currency liabilities - 3.06 16.95 3.23 - - 4,178.32 1,320.88 - - 5,522.44
+As at 31 March 2021
+(₹ in crore)
+Over 1 Over 8 Over 15 Over 1 Over 2 Over 3 Over 6 Over 1 Over 3
+days to 7 days to days to Month to Months to Months to Months to Year to 3 Years to Over 5
+Particulars days 14 days 30 days 2 Months 3 Months 6 Months 1 Year Years 5 Years Years Total
+Public deposits 55.60 79.63 134.88 456.93 635.49 1,736.43 4,211.81 9,410.13 2,240.33 - 18,961.23
+Advances (loans) 3,551.88 1,146.88 2,848.58 5,206.90 5,422.03 13,462.69 19,650.10 38,890.79 17,168.01 5,742.08 113,089.94
+Investments 10,274.24 197.15 - 508.88 - 977.94 103.35 2,439.19 - 5,668.37 20,169.12
+Borrowings
+(other than public deposits) 1,252.33 97.77 1,145.48 5,124.74 2,838.31 3,855.49 9,649.37 33,149.44 10,584.31 7,726.89 75,424.13
+Foreign currency liabilities - 3.19 17.45 3.24 - - - 5,444.76 - - 5,468.64
+*Amounts disclosed as per the behaviouralised pattern
+(E) Exposures
+(I) Exposure to real estate sector
+(₹ in crore)
+As at 31 March
+Category 2022 2021
+(i) Direct exposure
+(a) Residential mortgages lending fully secured by mortgages on residential 5,061.59 5,914.84
+property that is or will be occupied by the borrower or that is rented
+(b) Commercial real estate lending secured by mortgages on commercial 4,290.02 4,073.08
+real estates
+(c) Investments in Mortgage Backed Securities (MBS) and other securitised
+exposures:
+- Residential - -
+- Commercial Real Estate - -
+(ii) Indirect Exposure
+Fund based and non-fund based exposures on Housing Finance Companies 2,728.97 2,668.20
+Investment in Housing Finance Companies 5,028.00 5,028.00
+In addition to above, the Company has loan exposures amounting ₹ 2,179.66 crore as on 31 March 2022 (Previous year ₹ 2,097.52 crore) pertaining to commercial properties not
+required to be classified as commercial real estate exposure and on properties used for dual purpose of commercial and residential usage.
+250
+
+=== Page 279 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+53 The disclosures as required by the NBFC Master Directions issued by RBI (Contd.)
+(Disclosures are made as per Ind AS financial statements except otherwise stated)
+(IV) Funding concentration based on significant instrument/product
+(₹ in crore)
+Percentage Percentage
+As at 31 of total As at 31 of total
+Particulars March 2022 liabilities March 2021 liabilities
+Non-convertible debentures 52,608.53 41.77% 37,220.13 36.37%
+Deposits 30,289.52 24.05% 25,803.43 25.21%
+Loans from bank 22,348.78 17.74% 21,311.64 20.82%
+Commercial paper 6,426.05 5.10% 5,851.58 5.72%
+External commercial borrowings 5,522.44 4.38% 5,468.64 5.34%
+Subordinated debts 3,845.77 3.05% 3,898.61 3.81%
+TREPs 1,999.16 1.59% 299.97 0.29%
+(V) Stock ratios
+As at 31 March
+Particulars 2022 2021
+*
+(i) Commercial paper as a percentage of total public funds 5.22% 5.86%
+(ii) Commercial paper as a percentage of total liabilities 5.10% 5.72%
+(iii) Commercial paper as a percentage of total assets 3.82% 4.23%
+(iv) Other short term liabilities as a percentage of total public funds 39.88% 26.59%
+(v) Other short term liabilities as a percentage of total liabilities 38.96% 25.95%
+(vi) Other short term liabilities as a percentage of total assets 29.21% 19.20%
+**
+(vii) Non-convertible debentures as a percentage of total public funds NA NA
+**
+(viii) Non-convertible debentures as a percentage of total liabilities NA NA
+**
+(ix) Non-convertible debentures as a percentage of total assets NA NA
+* Public funds is as defined in Master Direction - Non-Banking Financial Company - Systemically Important Non-Deposit taking Company and Deposit taking Company
+(Reserve Bank)Direction, 2016
+** Non-convertible debentures with original maturity of less than one year
+258
+
+=== Page 280 ===
+Standalone Financial Statements Corporate Overview Statutory Reports Financial Statements
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+53 The disclosures as required by the NBFC Master Directions issued by RBI (Contd.)
+(Disclosures are made as per Ind AS financial statements except otherwise stated)
+(VI) Institutional set-up for liquidity risk management
+For qualitative disclosure on liquidity risk management, refer note no. 48.
+Quarter on quarter liquidity coverage ratio for the financial year ended 31 March 2022 :
+(₹ in crore)
+Q1 FY22 Q2 FY22 Q3 FY22 Q4 FY22
+Total Total Total Total Total Total Total Total
+Unweighted Weighted Unweighted Weighted Unweighted Weighted Unweighted Weighted
+Value Value Value Value Value Value Value Value
+Particulars (average) (average) (average) (average) (average) (average) (average) (average)
+1 Total High Quality Liquid Assets (HQLA) 4,614.15 3,877.70 5,306.64 4,550.83 5,094.33 4,300.57 6,007.41 5,212.43
+Cash Outflows
+2 Deposits 956.17 1,099.60 1,258.29 1,447.04 1,089.91 1,253.40 1,309.47 1,505.89
+3 Unsecured wholesale funding 1,593.15 1,832.13 5,286.78 6,079.80 3,210.29 3,691.83 3,269.94 3,760.43
+4 Secured wholesale funding 2,139.25 2,460.14 1,333.35 1,533.36 2,937.01 3,377.57 3,471.94 3,992.74
+5 Additional requirements, of which 2,972.53 3,418.41 3,063.62 3,523.17 3,034.76 3,489.97 3,517.22 4,044.80
+(i) Outflows related to derivative
+exposures and other collateral
+requirements - - - - - - - -
+(ii) Outflows related to loss of funding
+on debt products - - - - - - - -
+(iii) Credit and liquidity facilities 2,972.53 3,418.41 3,063.62 3,523.17 3,034.76 3,489.97 3,517.22 4,044.80
+6 Other contractual funding obligations 1,251.19 1,438.87 4,455.32 5,123.62 2,182.38 2,509.73 1,980.03 2,277.03
+7 Other contingent funding obligations - - - - - - - -
+8 Total Cash outflows 8,912.29 10,249.15 15,397.36 17,706.99 12,454.35 14,322.50 13,548.60 15,580.89
+Cash Inflows
+9 Secured lending - - 600.00 450.00 50.00 37.50 - -
+10 Inflows from fully performing exposures 7,547.40 5,660.55 17,169.42 12,877.07 9,428.30 7,071.23 10,288.53 7,716.40
+11 Other cash inflows 13,286.03 9,964.52 12,581.18 9,435.89 13,457.06 10,092.79 11,295.32 8,471.49
+12 Total cash inflows 20,833.43 15,625.07 30,350.60 22,762.96 22,935.36 17,201.52 21,583.85 16,187.89
+Total Adjusted Value Total Adjusted Value Total Adjusted Value Total Adjusted Value
+13 Total HQLA 3,877.70 4,550.83 4,300.57 5,212.43
+14 Total net cash outflow 2,562.28 4,426.75 3,580.63 3,895.22
+15 Liquidity coverage ratio (%) 151.34% 102.80% 120.11% 133.82%
+(₹ in crore)
+Total Total Total Total Total Total Total Total
+Unweighted Weighted Unweighted Weighted Unweighted Weighted Unweighted Weighted
+Value Value Value Value Value Value Value Value
+High Quality Liquid Assets (HQLA) (average) (average) (average) (average) (average) (average) (average) (average)
+1 Assets to be included as HQLA without
+any haircut 931.91 931.91 1,527.57 1,527.57 1,125.50 1,125.50 2,032.51 2,032.51
+2 Assets to be considered for HQLA with
+a minimum haircut of 15% - - - - - - - -
+3 Assets to be considered for HQLA with
+a minimum haircut of 50% - - - - - - - -
+4 Approved securities held as per the
+provisions of section 45 IB of RBI Act 3,682.23 2,945.79 3,779.07 3,023.26 3,968.84 3,175.07 3,974.90 3,179.92
+Total HQLA 4,614.14 3,877.70 5,306.64 4,550.83 5,094.34 4,300.57 6,007.41 5,212.43
+259
+
+=== Page 281 ===
+th
+BAJAJ FINANCE LIMITED 35 Annual Report 2021-22
+Notes to standalone financial statements for the year ended 31 March 2022 (Contd.)
+53 The disclosures as required by the NBFC Master Directions issued by RBI (Contd.)
+(Disclosures are made as per Ind AS financial statements except otherwise stated)
+Quarter on quarter liquidity coverage ratio for the financial year ended 31 March 2021 :
+(₹ in crore)
+Q1 FY21 Q2 FY21 Q3 FY21 Q4 FY21
+Total Total Total Total Total Total Total Total
+Unweighted Weighted Unweighted Weighted Unweighted Weighted Unweighted Weighted
+Value Value Value Value Value Value Value Value
+Particulars (average) (average) (average) (average) (average) (average) (average) (average)
+1 Total High Quality Liquid Assets (HQLA) 2,964.97 2,430.26 3,419.30 2,862.44 3,969.44 3,405.81 4,928.42 4,304.30
+Cash Outflows
+2 Deposits 835.44 960.76 611.48 703.20 471.86 542.64 885.10 1,017.87
+3 Unsecured wholesale funding 732.53 842.41 2,091.55 2,405.28 1,484.09 1,706.70 6,098.28 7,013.02
+4 Secured wholesale funding 3,975.16 4,571.44 4,437.63 5,103.28 5,737.62 6,598.26 3,000.87 3,451.00
+5 Additional requirements, of which 3,158.02 3,631.72 2,915.21 3,352.49 3,017.36 3,469.97 3,068.27 3,528.51
+(i) Outflows related to derivative
+exposures and other collateral
+requirements - - - - - - - -
+(ii) Outflows related to loss of funding
+on debt products - - - - - - - -
+(iii) Credit and liquidity facilities 3,158.02 3,631.72 2,915.21 3,352.49 3,017.36 3,469.97 3,068.27 3,528.51
+6 Other contractual funding obligations 1,163.21 1,337.69 1,354.33 1,557.48 1,869.52 2,149.95 1,469.46 1,689.88
+7 Other contingent funding obligations - - - - - - - -
+8 Total Cash outflows 9,864.36 11,344.02 11,410.20 13,121.73 12,580.45 14,467.52 14,521.98 16,700.28
+Cash Inflows
+9 Secured lending 33.33 25.00 58.33 43.75 200.00 150.00 50.00 37.50
+10 Inflows from fully performing exposures 7,914.10 5,935.58 9,691.02 7,268.26 10,567.52 7,925.64 18,093.00 13,569.75
+11 Other cash inflows 20,525.83 15,394.38 22,011.75 16,508.82 19,883.26 14,912.44 8,619.09 6,464.31
+12 Total cash inflows 28,473.26 21,354.96 31,761.10 23,820.83 30,650.78 22,988.08 26,762.09 20,071.56
+Total Adjusted Value Total Adjusted Value Total Adjusted Value Total Adjusted Value
+13 Total HQLA 2,430.26 2,862.44 3,405.81 4,304.30
+14 Total net cash outflow 2,836.01 3,280.43 3,616.88 4,175.07
+15 Liquidity coverage ratio (%) 85.69% 87.26% 94.16% 103.10%
+Total Total Total Total Total Total Total Total
+Unweighted Weighted Unweighted Weighted Unweighted Weighted Unweighted Weighted
+Value Value Value Value Value Value Value Value
+High Quality Liquid Assets (HQLA) (average) (average) (average) (average) (average) (average) (average) (average)
+1 Assets to be included as HQLA without
+any haircut 289.34 289.34 634.98 634.98 1,151.30 1,151.30 1,807.82 1,807.82
+2 Assets to be considered for HQLA with
+a minimum haircut of 15% 8.33 7.08 - - - - - -
+3 Assets to be considered for HQLA with
+a minimum haircut of 50% - - - - - - - -
+4 Approved securities held as per the
+provisions of section 45 IB of RBI Act 2,667.29 2,133.83 2,784.33 2,227.46 2,818.15 2,254.52 3,120.60 2,496.48
+Total HQLA 2,964.96 2,430.25 3,419.31 2,862.44 3,969.45 3,405.82 4,928.42 4,304.30
+260
+
+=== Page 292 ===
+Standalone Financial Statements Corporate Overview Statutory Reports Financial Statements
+Statement containing salient features of the financial statement of subsidiaries/associate
+companies/joint ventures
+Form AOC- 1
+(Pursuant to first proviso to sub-section (3) of section 129 read with Rule 5 of Companies (Accounts) Rules, 2014)
+Part A: Subsidiaries
+(₹ in crore)
+1 Name of the subsidiary Bajaj Housing Bajaj Financial
+Finance Ltd. Securities Ltd.
+2 The date since when subsidiary was acquired 01.11.2014 10.08.2018
+3 Reporting period for the subsidiary concerned, if different from the Holding NA NA
+company’s reporting period
+4 Reporting currency and exchange rate as on the last date of the relevant NA NA
+financial year in the case of foreign subsidiaries.
+5 Share capital 4,883.33 631.65
+6 Other equity 1,858.03 63.69
+7 Total assets 48,527.08 1,830.19
+8 Total liabilities 41,785.72 1,134.84
+9 Investments 1,248.27 323.83
+10 Turnover 3,767.13 124.32
+11 Profit before taxation 959.86 22.64
+12 Provision for taxation (net) 250.24 5.80
+13 Profit after taxation 709.62 16.84
+14 Proposed dividend NIL NIL
+15 % of shareholding 100% 100%
+Note:
+1. Names of subsidiaries which are yet to commence operations: NIL
+2. Names of subsidiaries which have been liquidated or sold during the year: NIL
+Part B: Associates and Joint Ventures – Not Applicable
+On behalf of the Board of Directors
+Sandeep Jain Sanjiv Bajaj
+Chief Financial Officer Chairman
+R Vijay Rajeev Jain
+Pune: 26 April 2022 Company Secretary Managing Director
+271
