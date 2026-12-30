@@ -484,7 +484,7 @@ async function saveAnnualNotes(co, fy, url, buf, standalonePage) {
   } catch (e) { console.log(`      (could not save the notes for the AI reader: ${e.message})`); return false; }
 }
 const hasAnnualNotes = (key, fy) => { try { return JSON.parse(fs.readFileSync(path.join(DOCS_DIR, 'index.json'), 'utf8')).docs.some(d => d.key === key && d.type === 'annual' && d.period === fy); } catch (e) { return false; } };
-const MAX_ANNUAL_NOTES = +(process.env.TREASURY_ANNUAL_NOTES_MAX || 12);   // annual reports to re-download per run just for their notes
+const MAX_ANNUAL_NOTES = +(process.env.TREASURY_ANNUAL_NOTES_MAX || 60);   // annual reports to re-download per run just for their notes
 
 /* ── Quarterly helpers ── */
 const qKey = p => { const m = String(p).match(/(?:Q([1-4])\s*)?FY\s?(\d{2})/i); return m ? +m[2] * 10 + (m[1] ? +m[1] : 5) : 0; };
