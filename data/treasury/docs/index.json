@@ -800,6 +800,20 @@
     },
     {
       "key": "CHOLA",
+      "type": "kid",
+      "period": "Q4 FY25",
+      "filed": "2025-06-03",
+      "url": "https://nsearchives.nseindia.in/content/debt/DPP_RI_INE121A07SN8_03062025.zip",
+      "via": "NSE offer documents",
+      "title": "Cholamandalam Investment and Finance Company Limited | Offer Document - INE121A07SN8 CIFL 7.38% 2027 Sr 653 | 03-Jun-2025 | INE121A07SN8 | NCD - Re-issue | PP",
+      "file": "CHOLA/Q4_FY25__kid__52b5f38e0221.txt",
+      "id": "52b5f38e0221",
+      "pages": 109,
+      "kept": 40,
+      "added": "2026-12-30T08:42:36.483Z"
+    },
+    {
+      "key": "CHOLA",
       "type": "presentation",
       "period": "Q3 FY25",
       "filed": "2025-01-31",
@@ -825,6 +839,20 @@
       "pages": 28,
       "kept": 28,
       "added": "2026-12-28T11:54:51.440Z"
+    },
+    {
+      "key": "CHOLA",
+      "type": "kid",
+      "period": "Q3 FY25",
+      "filed": "2025-04-04",
+      "url": "https://nsearchives.nseindia.in/content/debt/DPP_NI_INE121A08PU7_04042025.zip",
+      "via": "NSE offer documents",
+      "title": "Cholamandalam Investment and Finance Company Limited | offer document - INE121A08PU7 CI 8.75% 2032 SD76 | 04-Apr-2025 | INE121A08PU7 | NCD-New Issue | PP",
+      "file": "CHOLA/Q3_FY25__kid__ac995fb2435d.txt",
+      "id": "ac995fb2435d",
+      "pages": 127,
+      "kept": 40,
+      "added": "2026-12-30T08:42:41.296Z"
     },
     {
       "key": "CHOLA",
@@ -3193,7 +3221,7 @@
       "added": "2026-12-30T05:22:06.911Z"
     }
   ],
-  "generated_at": "2026-12-30T05:27:23.588Z",
+  "generated_at": "2026-12-30T08:43:20.262Z",
   "quarters": [
     "Q2 FY27",
     "Q1 FY27",
