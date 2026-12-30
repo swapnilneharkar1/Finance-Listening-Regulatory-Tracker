@@ -141,8 +141,16 @@ function applyAnnualNotes(c, qc, cats, mixFn) {
     if (!/^FY\d{2}$/.test(fy) || !per.annual) continue;
     const { lines, section_totals: st = {}, url } = per.annual;
     const ok = sec => {
-      const ls = lines.filter(l => l.section === sec), sum = ls.reduce((a, l) => a + l.amount.v, 0), t = st[sec] && st[sec].v;
-      return ls.length && t && Math.abs(sum - t) <= Math.max(1, t * 0.015) ? ls : null;
+      const all = lines.filter(l => l.section === sec), t = st[sec] && st[sec].v;
+      if (!all.length || !t) return null;
+      const fits = ls => Math.abs(ls.reduce((a, l) => a + l.amount.v, 0) - t) <= Math.max(1, t * 0.015);
+      if (fits(all)) return all;
+      // the same lines repeated (e.g. "In India / Outside India", or a second table): drop exact repeats,
+      // else take the first run of lines that adds up to the printed total
+      const seen = new Set(), uniq = all.filter(l => { const k = l.label.toLowerCase() + '|' + l.amount.v; return !seen.has(k) && seen.add(k); });
+      if (fits(uniq)) return uniq;
+      for (let n = all.length - 1; n >= 1; n--) if (fits(all.slice(0, n))) return all.slice(0, n);
+      return null;
     };
     const label = `${fy} annual report, note`;
     // borrowings
