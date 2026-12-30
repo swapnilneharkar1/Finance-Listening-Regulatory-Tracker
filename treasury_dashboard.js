@@ -524,7 +524,8 @@
   function summaryFor(part, yr) {
     const book = c => part === 'borrowing' ? c.borrowing : c.investments;
     const cats = [...new Set(companies.flatMap(c => book(c) ? book(c).mix.categories : []))].filter(k => !/not split/.test(k));
-    const share = (c, k) => { const b = book(c); return b && b.mix.shares[k] ? b.mix.shares[k][yr] : null; };
+    // a company with a book that year but nothing in a category counts as 0%, not as missing
+    const share = (c, k) => { const b = book(c); return b && b.total && b.total[yr] != null ? ((b.mix.shares[k] || {})[yr] ?? 0) : null; };
     const rows = cats.map(k => {
       const bv = share(base, k), pv = peers.map(c => share(c, k)).filter(v => v != null);
       const peer = pv.length ? pv.reduce((a, v) => a + v, 0) / pv.length : null;
@@ -557,19 +558,51 @@
   const LENDER_INST = { 'Secured NCDs': /ncd|debenture|bond/i, 'Unsecured NCDs': /ncd|debenture|bond/i, 'Commercial paper': /\bcp\b|commercial/i,
     'Bank term loans': /term\s*loan|bank|\btl\b/i, 'FI & NHB loans': /nhb|sidbi|nabard|refinance|institution/i, 'Cash credit & WCDL': /cash\s*credit|wcdl|overdraft|working/i,
     'ECB loans': /ecb|external/i, 'ECB bonds': /ecb|external|bond|note/i, 'Securitisation': /securiti|ptc|assignment/i, 'Subordinated debt': /sub-?ord|tier/i };
+  const V = x => x == null ? null : (typeof x === 'object' ? x.v : x);
+  // the latest KID lists for a company (secured / unsecured facilities, NCDs by ISIN, CP / NCD holders, foreign)
+  function kidLists(c) {
+    const q = c.quarterly; if (!q) return null;
+    const ps = Object.keys(q.detail || {}).filter(p => q.detail[p].lists).sort((a, b) => qKey(a) - qKey(b));
+    const p = ps[ps.length - 1];
+    return p ? { p, ...q.detail[p].lists } : null;
+  }
   function lenderPanel(c, cat) {
-    const q = c.quarterly, ps = q ? Object.keys(q.detail || {}).sort((a, b) => qKey(a) - qKey(b)) : [];
-    const p = ps[ps.length - 1], d = p && q.detail[p];
-    const re = LENDER_INST[cat];
-    const list = d && re ? d.top_lenders.filter(t => re.test(t.instrument || '') || (!t.instrument && cat === 'Bank term loans')) : [];
-    if (!list.length) return h('div', { class: 'tpb-xl-lenders' }, `No lender-wise detail for ${cat} in ${c.short}'s latest Key Information Document yet. It appears here once a KID with a lender table has been read.`);
-    const tot = list.reduce((a, t) => a + (t.amount || 0), 0);
-    return h('div', { class: 'tpb-xl-lenders' }, h('b', { text: `${cat}: lenders as disclosed in the KID (${p}${d.as_of ? ', as on ' + d.as_of : ''}) — share of ${c.short}'s ${cat.toLowerCase()} adds to 100% of the lenders listed` }),
-      table([{ label: 'Lender', get: t => t.name }, { label: '₹ crore', num: 1, get: t => t.amount != null ? cr(t.amount) : '—' }, { label: `% of listed ${cat}`, num: 1, get: t => tot && t.amount != null ? pct(t.amount / tot) : (t.share != null ? pct(t.share) + ' of total' : '—') }], list, { open: true }));
+    const L = kidLists(c);
+    const box = (title, cols, rows) => {
+      const tot = rows.reduce((a, r) => a + (r._amt || 0), 0);
+      return h('div', { class: 'tpb-xl-lenders' }, h('b', { text: `${title} — ${c.short}, KID as on ${L.as_of || L.p}${L.filed ? ' (filed ' + L.filed + ')' : ''}. Shares add to 100% of the items listed.` }),
+        table([...cols, { label: '₹ crore', num: 1, get: r => r._amt != null ? cr(r._amt) : '—' }, { label: '% of listed', num: 1, get: r => tot && r._amt != null ? pct(r._amt / tot) : '—' }],
+          rows.sort((x, y) => (y._amt || 0) - (x._amt || 0)), { open: true }),
+        L.url ? h('div', { class: 'tpb-q-src' }, 'Source: ', h('a', { href: L.url, target: '_blank', rel: 'noopener', text: 'KID document' })) : null);
+    };
+    if (L) {
+      const fac = re => [...(L.secured_facilities || []), ...(L.unsecured_facilities || [])].filter(f => re.test(f.facility_type || '') || re.test(f.lender || ''));
+      const groupBy = (rows, key) => { const m = new Map(); for (const r of rows) { const k = r[key]; const o = m.get(k) || { name: k, _amt: 0, n: 0 }; o._amt += V(r.outstanding) || 0; o.n++; m.set(k, o); } return [...m.values()]; };
+      if (cat === 'Bank term loans' || cat === 'Cash credit & WCDL' || cat === 'FI & NHB loans') {
+        const re = cat === 'Bank term loans' ? /term/i : cat === 'Cash credit & WCDL' ? /cash\s*credit|wcdl|working|overdraft|\bcc\b|\bod\b/i : /nhb|sidbi|nabard|refinance|institution/i;
+        const rows = groupBy(fac(re), 'lender');
+        if (rows.length) return box(`${cat}: by lender`, [{ label: 'Lender', get: r => r.name }, { label: 'Facilities', num: 1, get: r => r.n }], rows);
+      }
+      if (/NCDs/.test(cat) && (L.ncd_holders || []).length) return box('Top debt / NCD holders', [{ label: 'Holder', get: r => r.name }], L.ncd_holders.map(r => ({ ...r, _amt: V(r.amount) })));
+      if (/NCDs/.test(cat) && (L.ncds || []).length) {
+        const sec = cat === 'Secured NCDs';
+        const rows = L.ncds.filter(n => n.secured === sec).map(n => ({ ...n, _amt: V(n.amount) }));
+        if (rows.length) return box(`${cat} outstanding, by ISIN`, [{ label: 'ISIN', get: r => r.isin }, { label: 'Coupon', num: 1, get: r => r.coupon ? pct(V(r.coupon), 2) : '—' }, { label: 'Maturity', get: r => r.maturity || '' }], rows);
+      }
+      if (cat === 'Commercial paper' && (L.cp_holders || []).length) return box('Top 10 commercial paper holders', [{ label: 'Holder', get: r => r.name }], L.cp_holders.map(r => ({ ...r, _amt: V(r.amount) })));
+      if (/ECB/.test(cat) && (L.foreign_borrowings || []).length) return box('Borrowings from foreign lenders / FPIs', [{ label: 'Lender', get: r => r.lender }, { label: 'Type', get: r => r.type }], L.foreign_borrowings.map(r => ({ ...r, _amt: V(r.amount) })));
+    }
+    return h('div', { class: 'tpb-xl-lenders' }, `No lender-wise detail for ${cat} in ${c.short}'s latest Key Information Document yet. It appears here once a KID listing it has been read.`);
   }
   function sourceCell(c, part, y) {
     const s0 = c.sources && c.sources[y];
     if (!s0) return '—';
+    const book = part === 'borrowing' ? c.borrowing : c.investments;
+    const noteRow = book && book.rows.find(r => r.src === 'annual-note' && r.values[y] != null);
+    if (noteRow) {
+      const pages = [...new Set(book.rows.filter(r => r.src === 'annual-note' && r.values[y] != null).map(r => r.pages && r.pages[y]).filter(Boolean))].sort((a, b) => a - b);
+      return h('a', { href: noteRow.url + (pages[0] ? '#page=' + pages[0] : ''), target: '_blank', rel: 'noopener', text: `Annual report notes, p.${pages.slice(0, 3).join(', ')}${pages.length > 3 ? '…' : ''}` });
+    }
     const what = s0.via === 'quarterly filings' ? s0.report + ' filing' : 'Annual report' + (s0.pages && (s0.pages[part === 'borrowing' ? 'borrowings' : 'investments']) ? ' p.' + s0.pages[part === 'borrowing' ? 'borrowings' : 'investments'] : '');
     return s0.url ? h('a', { href: s0.url, target: '_blank', rel: 'noopener', text: what }) : what;
   }
@@ -604,7 +637,7 @@
         const sum = {};
         for (const r of list) {
           for (const y of years) if (r.values[y] != null) sum[y] = (sum[y] || 0) + r.values[y];
-          const row = tr(r.label, r.values, '',
+          const row = tr(r.src === 'annual-note' ? h('span', { title: `Note ${r.note || ''}${Object.values(r.pages || {})[0] ? ', page ' + Object.values(r.pages)[0] : ''}`, text: r.label }) : r.label, r.values, '',
             r.category && LENDER_INST[r.category] ? e => {
               const nx = row.nextElementSibling;
               if (nx && nx.classList.contains('tpb-xl-drill')) { nx.remove(); return; }
@@ -1485,21 +1518,36 @@
     const coSel = h('select', { 'aria-label': 'Company', onchange: e => { state.dCompany = list.find(x => x.key === e.target.value); render(); } }, list.map(x => h('option', { value: x.key, text: x.name })));
     coSel.value = c.key;
     view.append(hero(`Borrowing Detail · ${c.short} · ${p}`, `Top lenders and maturity profile from the latest Key Information Document (KID) / information memorandum${d.as_of ? ' · as on ' + d.as_of : ''}`, [
-      d.top_lenders.length ? heroKpi('Top lender', d.top_lenders[0].name, d.top_lenders[0].share != null ? [h('b', { text: pct(d.top_lenders[0].share) }), ' of borrowings'] : (d.top_lenders[0].amount ? cr(d.top_lenders[0].amount) : ''), null, null) : null,
-      d.top_lenders.length ? heroKpi(`Top ${Math.min(10, d.top_lenders.length)} lenders`, pct(d.top_lenders.reduce((a, t) => a + (t.share || 0), 0)), 'of total borrowings', null, null) : null,
-      d.maturity.length ? heroKpi('Due within 1 year', (() => { const m = d.maturity.filter(x => /(?:up\s*to|within|<|less than|0\s*-\s*)\s*(?:1|12)\s*(?:year|yr|month)|^\s*(?:1|one)\s*year/i.test(x.bucket)); return m.length ? pct(m.reduce((a, x) => a + (x.share || 0), 0)) : '—'; })(), 'of borrowings, as bucketed in the KID', null, null) : null,
+      (d.top_lenders || []).length ? heroKpi('Top lender', d.top_lenders[0].name, d.top_lenders[0].share != null ? [h('b', { text: pct(d.top_lenders[0].share) }), ' of borrowings'] : (d.top_lenders[0].amount ? cr(d.top_lenders[0].amount) : ''), null, null) : null,
+      (d.top_lenders || []).length ? heroKpi(`Top ${Math.min(10, d.top_lenders.length)} lenders`, pct(d.top_lenders.reduce((a, t) => a + (t.share || 0), 0)), 'of total borrowings', null, null) : null,
+      (d.maturity || []).length ? heroKpi('Due within 1 year', (() => { const m = d.maturity.filter(x => /(?:up\s*to|within|<|less than|0\s*-\s*)\s*(?:1|12)\s*(?:year|yr|month)|^\s*(?:1|one)\s*year/i.test(x.bucket)); return m.length ? pct(m.reduce((a, x) => a + (x.share || 0), 0)) : '—'; })(), 'of borrowings, as bucketed in the KID', null, null) : null,
     ], null, h('div', { class: 'tpb-hero-pick' }, h('label', { text: 'Company' }), coSel, ...(ps.length > 1 ? yearSelect(ps, p, v => { state.dPeriod = v; render(); }, 'As on') : []))));
     const grid = h('div', { class: 'tpb-grid2' });
-    if (d.top_lenders.length) grid.append(card('Top lenders', 'As listed in the document (amount or share as disclosed).',
+    if ((d.top_lenders || []).length) grid.append(card('Top lenders', 'As listed in the document (amount or share as disclosed).',
       table([{ label: '#', get: r => r.i }, { label: 'Lender', get: r => r.name }, { label: 'Instrument', get: r => r.instrument || '' }, { label: '₹ crore', num: 1, get: r => r.amount != null ? cr(r.amount) : '—' }, { label: 'Share', num: 1, get: r => r.share != null ? pct(r.share) : '—' }],
         d.top_lenders.map((t, i) => ({ ...t, i: i + 1 })), { open: true })));
-    if (d.maturity.length) {
+    if ((d.maturity || []).length) {
       const holder = h('div', { class: 'tpb-chart' });
       grid.append(card('Maturity profile of borrowings', 'Share of borrowings falling due in each bucket, as disclosed.', holder,
         table([{ label: 'Bucket', get: r => r.bucket }, { label: '₹ crore', num: 1, get: r => r.amount != null ? cr(r.amount) : '—' }, { label: 'Share', num: 1, get: r => r.share != null ? pct(r.share) : '—' }], d.maturity)));
       requestAnimationFrame(() => groupedBars(holder, { categories: d.maturity.map(m => m.bucket), series: [{ name: c.short, color: c.color, values: Object.fromEntries(d.maturity.map(m => [m.bucket, m.share || 0])) }], fmt: v => pct(v), axisFmt: v => +(v * 100).toFixed(0) + '%' }));
     }
     view.append(grid);
+    const L = d.lists;
+    if (L) {
+      const amt = x => V(x) != null ? cr(V(x)) : '—';
+      const sumOf = (rows, k) => rows.reduce((a, r) => a + (V(r[k]) || 0), 0);
+      const lcard = (title, sub, cols, rows, totalKey) => rows && rows.length ? view.append(card(`${title} (${rows.length})`, sub + (totalKey ? ` Total listed: ${cr(sumOf(rows, totalKey))}.` : ''), table(cols, rows, { open: rows.length <= 25 }))) : null;
+      view.append(h('h4', { class: 'tpb-section', text: `From the KID${L.as_of ? ' as on ' + L.as_of : ''}${L.filed ? ', filed ' + L.filed : ''}` }));
+      lcard('Outstanding secured loan facilities', 'Each facility as listed: lender, type, sanctioned and outstanding (₹ crore).',
+        [{ label: 'Lender', get: r => r.lender }, { label: 'Facility', get: r => r.facility_type }, { label: 'Sanctioned', num: 1, get: r => amt(r.sanctioned) }, { label: 'Outstanding', num: 1, get: r => amt(r.outstanding) }], L.secured_facilities, 'outstanding');
+      lcard('Outstanding unsecured loan facilities', '', [{ label: 'Lender', get: r => r.lender }, { label: 'Facility', get: r => r.facility_type }, { label: 'Outstanding', num: 1, get: r => amt(r.outstanding) }], L.unsecured_facilities, 'outstanding');
+      lcard('NCDs / bonds outstanding, by ISIN', 'As listed with ISIN.', [{ label: 'ISIN', get: r => r.isin }, { label: 'Secured', get: r => r.secured ? 'Secured' : 'Unsecured' }, { label: '₹ crore', num: 1, get: r => amt(r.amount) }, { label: 'Coupon', num: 1, get: r => r.coupon ? pct(V(r.coupon), 2) : '—' }, { label: 'Maturity', get: r => r.maturity || '' }], L.ncds, 'amount');
+      lcard('Top 10 commercial paper holders', '', [{ label: 'Holder', get: r => r.name }, { label: '₹ crore', num: 1, get: r => amt(r.amount) }, { label: 'Share', num: 1, get: r => r.share ? pct(V(r.share)) : '—' }], L.cp_holders, 'amount');
+      lcard('Top 10 debt / NCD holders', '', [{ label: 'Holder', get: r => r.name }, { label: '₹ crore', num: 1, get: r => amt(r.amount) }, { label: 'Share', num: 1, get: r => r.share ? pct(V(r.share)) : '—' }], L.ncd_holders, 'amount');
+      lcard('Borrowings from foreign lenders / FPIs', '', [{ label: 'Lender', get: r => r.lender }, { label: 'Type', get: r => r.type }, { label: '₹ crore', num: 1, get: r => amt(r.amount) }], L.foreign_borrowings, 'amount');
+      if (L.url) view.append(h('div', { class: 'foot tpb-q-foot' }, 'Source: ', h('a', { href: L.url, target: '_blank', rel: 'noopener', text: 'KID document' })));
+    }
     const inst = qBook(c, 'borrowing');
     if (inst && inst.periods.includes(p)) {
       view.append(card(`Instrument-wise outstanding, ${p}`, 'From the same quarter\u2019s filings.',
