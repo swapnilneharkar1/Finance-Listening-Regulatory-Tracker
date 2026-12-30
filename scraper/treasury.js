@@ -390,7 +390,8 @@ function summaryTables(companies, fy) {
   const build = (part, cats, title) => {
     const rows = [];
     for (const cat of cats) {
-      const share = c => partOf(c, part)?.mix.shares[cat]?.[fy];
+      // a peer that has a book for the year but nothing in this category counts as 0%, not as missing
+      const share = c => { const b = partOf(c, part); return b && b.total && b.total[fy] != null ? (b.mix.shares[cat]?.[fy] ?? 0) : null; };
       const bv = share(base); const pv = peers.map(c => ({ c, v: share(c) })).filter(x => x.v != null);
       const anyData = (bv || 0) > 0 || pv.some(x => x.v > 0);
       if (bv == null || !pv.length || !anyData || /not split/.test(cat)) continue;
@@ -447,6 +448,44 @@ function readouts(c) {
   return out;
 }
 
+/* ── Annual-report notes as text, for the VM's AI reader ──
+   The notes to accounts give the real split (e.g. BFL FY26: Note 16 Debt securities p.306,
+   Note 17 Borrowings p.309, Note 18 Deposits p.312, Investments note). The pages holding them
+   are saved under data/treasury/docs/<KEY>/ (type "annual"); ai-treasury-extract.js reads them
+   on the VM, and only splits that add up to the balance-sheet totals are used. */
+const DOCS_DIR = path.join(OUT_DIR, 'docs');
+const NOTE_HEAD = /debt\s+securities|borrowings\s*\(?\s*other\s+than\s+debt|^\s*(?:\d+\s*[.)]?\s*)?deposits\b|subordinated\s+liabilit|^\s*(?:\d+\s*[.)]?\s*)?investments\b|details\s+of\s+(?:debt|borrowing)|terms\s+of\s+repayment/im;
+const NOTE_BODY = /amortised\s+cost|secured|unsecured|commercial\s+paper|term\s+loans?|debentures|government\s+securities|treasury\s+bills?|mutual\s+funds?|certificates?\s+of\s+deposit|subsidiar/i;
+let annualSaved = 0;
+async function saveAnnualNotes(co, fy, url, buf, standalonePage) {
+  try {
+    const { pdfToPages } = require('./treasury-extract');
+    const pdfs = Array.isArray(buf) ? buf : [buf];
+    const pages = [];
+    for (const b of pdfs) for (const lines of await pdfToPages(b)) pages.push(Array.isArray(lines) ? lines.join('\n') : String(lines || ''));
+    const from = Math.max(0, (standalonePage || 1) - 1), keep = [];
+    for (let i = from; i < Math.min(pages.length, from + 220) && keep.length < 45; i++) {
+      const t = pages[i].replace(/[ \t]+/g, ' ').trim();
+      if (/consolidated\s+(?:balance\s+sheet|financial\s+statements)/i.test(t.slice(0, 300)) && keep.length > 5) break;   // standalone notes end here
+      if (NOTE_HEAD.test(t) && NOTE_BODY.test(t)) keep.push({ page: i + 1, text: t });
+    }
+    if (!keep.length) return false;
+    const idxPath = path.join(DOCS_DIR, 'index.json');
+    const index = fs.existsSync(idxPath) ? JSON.parse(fs.readFileSync(idxPath, 'utf8')) : { docs: [] };
+    const id = sha(url).slice(0, 12), rel = `${co.key}/${fy}__annual__${id}.txt`;
+    fs.mkdirSync(path.join(DOCS_DIR, co.key), { recursive: true });
+    fs.writeFileSync(path.join(DOCS_DIR, rel), `Company: ${co.name}\nType: annual report (standalone notes to accounts)\nPeriod: ${fy}\nSource: ${url}\nPages in document: ${pages.length}\n` +
+      keep.map(p => `\n=== Page ${p.page} ===\n${p.text}`).join('\n'));
+    index.docs = index.docs.filter(d => !(d.key === co.key && d.type === 'annual' && d.period === fy));
+    index.docs.push({ key: co.key, type: 'annual', period: fy, filed: null, url, via: 'annual report', title: `${fy} annual report – notes to accounts`, file: rel, id, pages: pages.length, kept: keep.length, added: new Date().toISOString() });
+    fs.writeFileSync(idxPath, JSON.stringify(index, null, 2));
+    annualSaved++;
+    return true;
+  } catch (e) { console.log(`      (could not save the notes for the AI reader: ${e.message})`); return false; }
+}
+const hasAnnualNotes = (key, fy) => { try { return JSON.parse(fs.readFileSync(path.join(DOCS_DIR, 'index.json'), 'utf8')).docs.some(d => d.key === key && d.type === 'annual' && d.period === fy); } catch (e) { return false; } };
+const MAX_ANNUAL_NOTES = +(process.env.TREASURY_ANNUAL_NOTES_MAX || 12);   // annual reports to re-download per run just for their notes
+
 /* ── Quarterly helpers ── */
 const qKey = p => { const m = String(p).match(/(?:Q([1-4])\s*)?FY\s?(\d{2})/i); return m ? +m[2] * 10 + (m[1] ? +m[1] : 5) : 0; };
 // average cost = finance cost / average of opening and closing borrowings (after quarterly / corrected totals)
@@ -495,7 +534,14 @@ async function main() {
       const cand = found.filter(r => r.fy === fy);
       if (!FORCE && fs.existsSync(cached)) {
         const e = JSON.parse(fs.readFileSync(cached, 'utf8'));
-        if (e.ok && e.extractor === EXTRACTOR_VERSION) { extracted.push(e); log.reports.push({ fy, status: 'cached', url: e.url }); continue; }
+        if (e.ok && e.extractor === EXTRACTOR_VERSION) {
+          extracted.push(e); log.reports.push({ fy, status: 'cached', url: e.url });
+          if (!hasAnnualNotes(co.key, fy) && annualSaved < MAX_ANNUAL_NOTES && e.url && !e.url.startsWith('file://')) {
+            const b2 = await download(e.url);
+            if (b2 && await saveAnnualNotes(co, fy, e.url, b2, (e.standalonePages || [])[0])) console.log(`    ${fy}: notes to accounts saved for the AI reader`);
+          }
+          continue;
+        }
       }
       let done = false;
       for (const r of cand) {
@@ -518,6 +564,7 @@ async function main() {
           if (e.fy !== fy) e.log.push(`report labelled ${fy} but balance sheet is dated ${e.fy}`);
           fs.writeFileSync(cached, JSON.stringify(e, null, 1));
           extracted.push(e); done = true;
+          if (!r.url.startsWith('file://')) await saveAnnualNotes(co, fy, r.url, buf, (e.standalonePages || [])[0]);
           log.reports.push({ fy, status: 'extracted', url: r.url, notes: e.log });
           console.log(`      ✓ ${e.log.join(' | ')}`);
           break;
