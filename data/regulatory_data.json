@@ -1637,7 +1637,9 @@
           "title": "Income Tax | Section 69 Addition Based on Unsigned Third-Party Excel Sheet Unsustainable: ITAT Rajkot",
           "desc": "The post Section 69 Addition Based on Unsigned Third-Party Excel Sheet Unsustainable: ITAT Rajkot appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/section-69-addition-based-unsigned-party-excel-sheet-unsustainable-itat-rajkot.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "This item is not a regulatory change or compliance rule; it is a short case-note headline indicating a tax ruling by the ITAT Rajkot on Section 69 of the Income-tax Act. The stated holding is that an addition under Section 69 cannot be sustained when it is based only on an unsigned Excel sheet prepared by a third party. In practical terms, the tribunal appears to have rejected reliance on an unauthenticated third-party spreadsheet as sufficient evidence of unexplained investment/income for making a Section 69 addition.\n\nNo effective date, filing deadline, threshold, rate, or procedural requirement is provided in the content. The only material takeaway for a compliance team is evidentiary: for tax assessments involving alleged unexplained income or investment, an unsigned third-party electronic record by itself is not described as adequate proof to support an addition.",
+          "summarySource": "desc"
         }
       ],
       "ts": 1798753168998,
@@ -1654,7 +1656,9 @@
           "title": "Cyberattacks put India’s banking system on edge as RBI flags emerging risks",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW5NZU1zamJ2dUxISXN5MXdJTlFkV2cwTVB5blZzZzB6RkRIS2VGd3FyN296dEp0Zzh4TWhweW8zRWJFVWNuVURLdTZEbTJ6cmdWS2pBcjFfMk1oX3Rwc3VNaTRfRXdZdXFsdmREbm5NZDQ3OXltbVNxVm03ZURReXFMSGE5Mk5ydW1pZlJuZ0I5Vk83blRlUmpoUGh3Y3VzN3hjZmdjTzlCUTVaaHZLeGVWMV_SAbsBQVVfeXFMT0t0UDVUdTNwM0dHNVFhMm9qeFQyaGVpRmZFOEZXczN0c3Y0NFBkd3dEVU1ZbG00ak5uaFZLMTZFYnNJUGhNYXlteVNLak14TjQ1V1dqNzZhZU9hQW5oY3lsU1FvUm11R1AzOEg3VGxQNXlsRlNpemVoNnVFaTBDYlpFMFpGaldWMzFxU3c1cHA3N0cxc2VlLU85aTBKeFJpMkxPalJJYWN0bHNCT0ZyZjFSdDVZZTIwSGsxZw?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "I can’t produce a substantive compliance summary from the content provided because the “document content” appears to be page-script/code boilerplate rather than the actual article text. It contains browser JavaScript for image/loading tracking and analytics (`wiz_progress`, `initAft`, `recordIsAboveFold`, etc.), but no regulatory language, no RBI directive, no deadlines, no thresholds, and no compliance obligations to summarize.\n\nIf you paste the actual article or regulatory text, I can turn it into a complete compliance briefing covering: what changed, who is affected, effective dates, numeric limits/thresholds, required actions, reporting obligations, and any deadlines.",
+          "summarySource": "desc"
         },
         {
           "sr": 2,
@@ -1913,7 +1917,9 @@
           "title": "Tata Trusts gives feedback to RBI on proposed changes for trusts-led NBFCs",
           "desc": "Tata Trusts has submitted feedback on RBI proposals requiring prior approval for new trustees and beneficiaries of trusts controlling or significantly holding NBFCs.",
           "link": "https://www.business-standard.com/companies/news/tata-trusts-gives-feedback-to-rbi-on-proposed-changes-for-trusts-led-nbfcs-126123101242_1.html",
-          "isNew": true
+          "isNew": true,
+          "summary": "Tata Trusts has provided feedback to the Reserve Bank of India (RBI) on a proposal that would require **prior RBI approval before appointing new trustees or new beneficiaries** in trusts that **control or hold a significant stake in NBFCs**. The document indicates that the RBI’s contemplated rule is aimed at tightening oversight of trust structures connected to non-banking financial companies, so any trust that is an owner, controller, or material shareholder of an NBFC would need to treat changes in trusteeship or beneficiary composition as a regulated event rather than an internal trust matter.\n\nFor compliance purposes, the key point is that this would create a **pre-approval requirement** before such changes could take effect, meaning trusts and the NBFCs they control would likely need to build a notification and approval workflow around governance changes. The document does not provide the exact threshold for “significant” shareholding, any approval timeline, or an implementation date, but it clearly signals that the RBI is considering a new supervisory control over **changes in trust governance and beneficial ownership** where those trusts have meaningful influence over NBFCs.\n\nTata Trusts’ submission is feedback on the proposal rather than a final rule, so the requirement is **not yet confirmed as binding law** from the information provided. A compliance team monitoring this area should therefore watch for the RBI’s final decision, because if adopted, the rule would directly affect trust-based holding structures in the NBFC sector and require advance regulatory review before adding trustees or beneficiaries.",
+          "summarySource": "desc"
         },
         {
           "sr": 2,
@@ -2050,7 +2056,9 @@
           "title": "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 — and names sectors to buy instead",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUVYYjNidWdQSGtTVk83a2pvVDlmT040RjNGS1J6WTE2MXFoZXhlLWpjWW1YQUgzenVCRWphOEFuMjI1YWo1cnRSYnFGN25lWjIxajY4RWtpN2VYZVh0Z0hfT2IyRGo3bVc0VDdaZzlOTENMSWlqNFRBWkhyNUo0a3dvTE12MG9CLTR3bEFLcw?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document does **not** contain a regulatory or financial filing with compliance requirements; it is essentially a **news headline plus webpage script/code**, and the visible content does not provide the underlying article text, any policy change, or any actionable obligations for a corporate compliance team. The only substantive business statement available is the title, which says Bank of America expects **$1.6 trillion in S&P 500 passive fund outflows by 2030** and is naming sectors to buy instead, but the document itself does **not** include the sectors, the analysis, the methodology, or any specific compliance-relevant directives. There are **no effective dates, deadlines, thresholds, rates, reporting duties, filing requirements, or affected entities** described in the provided content beyond the general reference to passive S&P 500 funds and an outlook through **2030**.\n\nBecause the body content is missing and replaced by browser/javascript code, a compliance officer should treat this as **insufficient for regulatory review**. There is nothing here indicating a new rule, transaction restriction, disclosure requirement, or operational change for the firm. If you want, I can still help by summarizing the **likely investment takeaway from the headline alone**, but I would not treat this document as a compliance item based on the content provided.",
+          "summarySource": "desc"
         },
         {
           "sr": 2,
@@ -2372,7 +2380,9 @@
           "title": "Mortgage and refinance interest rates today, Wednesday, December 30, 2026: Purchase and refinance rates moving in different directions",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNc1dhdkpWZ25yMWxRMXE4elV2ZV8tNmxndUFGTl8xUVFES0VRNDJZQWttR1JDQ1dfV2pyWEYycVhkWnlLSWdpcmlqM0hrN2JISl94Mmk0V05BYXdNT0h0c1hYME93ekxuNTFTeFI5Q1FxdjZyUFhNaTBTMnc5MzV1RmplNVpVbm44S3FwbEFKWjJOUzlTOFpGdkdzSUE1SFYyNmlHTVhQZXlfNmJfYk5pYy02Z1dEdFNwYlFZdUlsRk5tb1VJeVdOZVNjZS03Qjd0S3AtWjZMOFF0cVZCRVVmLVk5NGRIQVRLTTY2MUxPUGxxUWJrZUFCRXFmZWJXZFhXcW9TM1VqbGY3LVhKQjY5NUhPWkFPOU9FdEZPUldzbGFjSjE3ekxINlhqNTMxRmM?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document does not contain a regulatory, legal, or compliance requirement at all; it is just page/code boilerplate from a web article titled “Mortgage and refinance interest rates today, Wednesday, December 30, 2026: Purchase and refinance rates moving in different directions.” The body provided is JavaScript and tracking/measurement code (`window.wiz_progress`, `initAft()`, image-loading and above-the-fold detection logic, and related page-performance hooks), which appears to support webpage rendering and analytics rather than impose obligations on any corporate entity. There are no stated rule changes, no deadlines or effective dates, no rates, thresholds, reporting requirements, filings, or operational procedures for lenders, borrowers, or compliance teams. From a compliance perspective, there is nothing to implement or monitor based on the provided content.",
+          "summarySource": "desc"
         },
         {
           "sr": 29,
@@ -2562,7 +2572,9 @@
           "title": "Toronto Dominion Bank (The) (TD) Stock Forecasts - Yahoo! Finance Canada",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVlFmQjVyQ29rczlkNi1OaE1wTU90M3JVdlpjV0JTandmeThTOER5SkZoZ0wzZ1NwdHo5Qnk5ZG44VHlJbGQ1X3lZVndxckJVMDhGMWdzTUlqQ1dkOFN6Uy1CYmFHcnhOMEQ3VVQ2bFVaYWpsQURveHlNbGt3OWVmREhrVk0zYmd5eHMzcjhJRVBtOS00?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided “document” does not contain a regulatory or financial filing with substantive obligations; it is essentially webpage JavaScript and tracking code from a Yahoo! Finance Canada page for Toronto Dominion Bank stock forecasts. There are no disclosures about TD Bank’s operations, no compliance requirements, no filing deadlines, no effective dates, no numerical thresholds or rates, and no instructions directed to regulated entities, customers, or employees. \n\nWhat the text does show is only browser-side script that initializes Yahoo’s image/lazy-loading and page performance tracking functions (for example, `initAft()`, `recordIsAboveFold`, and related counters/flags). The script records whether images are above the fold, tracks image loading timing, and triggers page-wiz progress callbacks; these are technical website functions, not business or regulatory requirements. \n\nFor a corporate compliance team, this content does not impose any actionable compliance obligations and does not appear to be a meaningful regulatory/financial document at all. If you intended to summarize an actual TD Bank filing, earnings release, prospectus, or regulatory notice, please provide that text or a PDF excerpt and I can summarize the substantive compliance impact.",
+          "summarySource": "desc"
         },
         {
           "sr": 45,
@@ -4258,7 +4270,9 @@
           "title": "Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers Click here to provide your comments",
           "desc": "Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers Click here to provide your comments Aug 27, 2026| Reports : Reports for Public Comments Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers<a href='https://www.sebi.gov.in/sebiweb/publiccommentv2/PublicCommentAction.do?doPublicComments=yes' target='_blank' style='color:#007ffc'> Click here to provide your comments </a>",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/aug-2026/consultation-paper-on-exemption-from-the-requirement-of-mandatory-merchant-banker-appointment-for-small-value-debt-through-private-placement-by-certain-listed-issuers_104040.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is a **consultation paper** issued on **27 Aug 2026** seeking public comments on a proposed **exemption from the mandatory appointment of a merchant banker** for **small-value debt issued through private placement by certain listed issuers**. In other words, the regulator is considering a rule change that would relax the current requirement for a merchant banker to be appointed in connection with these specific debt offerings.\n\nFor a compliance team, the key point is that this is **not yet an operative rule change**; it is a **proposal for public comment**. The document does not, in the text provided, specify the final exemption conditions, the exact “small-value” threshold, the classes of listed issuers covered, or the final procedural steps that would apply once adopted. However, it clearly signals that the current mandatory merchant banker requirement may be removed for at least some **private placement debt issues by listed entities**, so compliance should monitor the consultation outcome closely, especially if the firm acts as an issuer or advisor in listed debt capital markets.\n\nThe document also includes a link inviting stakeholders to **submit comments** through the regulator’s public comment portal. No deadline for submissions is shown in the provided text, and no implementation date is stated because this is still in the consultation stage.",
+          "summarySource": "desc"
         },
         {
           "sr": 18,
@@ -17240,7 +17254,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798754190226,
-          "sr": 62
+          "sr": 62,
+          "summary": "I can’t produce a substantive compliance summary from the content provided because the “document content” appears to be page-script/code boilerplate rather than the actual article text. It contains browser JavaScript for image/loading tracking and analytics (`wiz_progress`, `initAft`, `recordIsAboveFold`, etc.), but no regulatory language, no RBI directive, no deadlines, no thresholds, and no compliance obligations to summarize.\n\nIf you paste the actual article or regulatory text, I can turn it into a complete compliance briefing covering: what changed, who is affected, effective dates, numeric limits/thresholds, required actions, reporting obligations, and any deadlines.",
+          "summarySource": "desc"
         },
         {
           "date": "31 Dec 2026",
@@ -17256,7 +17272,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798754190226,
-          "sr": 63
+          "sr": 63,
+          "summary": "Tata Trusts has provided feedback to the Reserve Bank of India (RBI) on a proposal that would require **prior RBI approval before appointing new trustees or new beneficiaries** in trusts that **control or hold a significant stake in NBFCs**. The document indicates that the RBI’s contemplated rule is aimed at tightening oversight of trust structures connected to non-banking financial companies, so any trust that is an owner, controller, or material shareholder of an NBFC would need to treat changes in trusteeship or beneficiary composition as a regulated event rather than an internal trust matter.\n\nFor compliance purposes, the key point is that this would create a **pre-approval requirement** before such changes could take effect, meaning trusts and the NBFCs they control would likely need to build a notification and approval workflow around governance changes. The document does not provide the exact threshold for “significant” shareholding, any approval timeline, or an implementation date, but it clearly signals that the RBI is considering a new supervisory control over **changes in trust governance and beneficial ownership** where those trusts have meaningful influence over NBFCs.\n\nTata Trusts’ submission is feedback on the proposal rather than a final rule, so the requirement is **not yet confirmed as binding law** from the information provided. A compliance team monitoring this area should therefore watch for the RBI’s final decision, because if adopted, the rule would directly affect trust-based holding structures in the NBFC sector and require advance regulatory review before adding trustees or beneficiaries.",
+          "summarySource": "desc"
         },
         {
           "date": "31 Dec 2026",
@@ -17271,7 +17289,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798754190226,
-          "sr": 64
+          "sr": 64,
+          "summary": "This document does **not** contain a regulatory or financial filing with compliance requirements; it is essentially a **news headline plus webpage script/code**, and the visible content does not provide the underlying article text, any policy change, or any actionable obligations for a corporate compliance team. The only substantive business statement available is the title, which says Bank of America expects **$1.6 trillion in S&P 500 passive fund outflows by 2030** and is naming sectors to buy instead, but the document itself does **not** include the sectors, the analysis, the methodology, or any specific compliance-relevant directives. There are **no effective dates, deadlines, thresholds, rates, reporting duties, filing requirements, or affected entities** described in the provided content beyond the general reference to passive S&P 500 funds and an outlook through **2030**.\n\nBecause the body content is missing and replaced by browser/javascript code, a compliance officer should treat this as **insufficient for regulatory review**. There is nothing here indicating a new rule, transaction restriction, disclosure requirement, or operational change for the firm. If you want, I can still help by summarizing the **likely investment takeaway from the headline alone**, but I would not treat this document as a compliance item based on the content provided.",
+          "summarySource": "desc"
         },
         {
           "date": "31 Dec 2026",
@@ -17286,7 +17306,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798754190226,
-          "sr": 65
+          "sr": 65,
+          "summary": "The provided “document” does not contain a regulatory or financial filing with substantive obligations; it is essentially webpage JavaScript and tracking code from a Yahoo! Finance Canada page for Toronto Dominion Bank stock forecasts. There are no disclosures about TD Bank’s operations, no compliance requirements, no filing deadlines, no effective dates, no numerical thresholds or rates, and no instructions directed to regulated entities, customers, or employees. \n\nWhat the text does show is only browser-side script that initializes Yahoo’s image/lazy-loading and page performance tracking functions (for example, `initAft()`, `recordIsAboveFold`, and related counters/flags). The script records whether images are above the fold, tracks image loading timing, and triggers page-wiz progress callbacks; these are technical website functions, not business or regulatory requirements. \n\nFor a corporate compliance team, this content does not impose any actionable compliance obligations and does not appear to be a meaningful regulatory/financial document at all. If you intended to summarize an actual TD Bank filing, earnings release, prospectus, or regulatory notice, please provide that text or a PDF excerpt and I can summarize the substantive compliance impact.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
@@ -19054,7 +19076,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798754190226,
-          "sr": 165
+          "sr": 165,
+          "summary": "This document does not contain a regulatory, legal, or compliance requirement at all; it is just page/code boilerplate from a web article titled “Mortgage and refinance interest rates today, Wednesday, December 30, 2026: Purchase and refinance rates moving in different directions.” The body provided is JavaScript and tracking/measurement code (`window.wiz_progress`, `initAft()`, image-loading and above-the-fold detection logic, and related page-performance hooks), which appears to support webpage rendering and analytics rather than impose obligations on any corporate entity. There are no stated rule changes, no deadlines or effective dates, no rates, thresholds, reporting requirements, filings, or operational procedures for lenders, borrowers, or compliance teams. From a compliance perspective, there is nothing to implement or monitor based on the provided content.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
