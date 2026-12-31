@@ -1704,7 +1704,9 @@
           "title": "Cyber threats, AI-driven attacks pose fresh risks to financial stability: RBI",
           "desc": "skip to content Advertisement function checkAndLoadWindowSizeScript() { if (window.jQuery) { // jQuery is loaded, include your script jQuery(document).ready(function($) { // Your existing script for checking window width if (window.innerWidth) var page_w = window.innerWidth; else if (document.all) var page_w = document.body.clientWidth; if (page_w > 1024) { $(\".add-left, .add-right\").show(); } else { $(\".add-left, .add-right\").hide(); } }); } else { // jQuery is not loaded, check again after 0.2 seconds setTimeout(checkAndLoadWindowSizeScript, 200); } } // Initial call to the function checkAndLoadWindowSizeScript(); Cyber threats, AI-driven attacks pose fresh risks to financial stability: RBI FSR warns of rising AI-enabled cyberattacks and emerging stress in gold loan portfolios even as banks' bad loans fall to a multi-decade low. Written by: George Mathew5 min readMumbaiDec 30, 2026 07:42 PM IST RBI flags cyber, AI risks despite stronger banking system Add to Favourite on Google Whatsapp twitter Facebook Reddit PRINT AI Narration Listen 00:00 0.5x 0.75x 1x 1.25x 1.5x 2x India’s financial system may be well-capitalised and banks may be reporting improving asset quality, but the growing sophistication of cyberattacks, risks associated with artificial intelligence (AI) and emerging stress in gold loan portfolios have emerged as significant vulnerabilities, the Financial Stability Report (FSR) of the Reserve Bank of India (RBI) has warned. The central bank has flagged the possibility of cyber threats and AI-related vulnerabilities interacting with traditional financial risks, potentially creating new channels of disruption across the banking and financial system. However, the FSR said asset quality of banks improved, with gross non-performing assets (NPA) ratio reaching a multi-decadal low of 1.6% of the advances in September 2026 from the March 2026 level of 1.8%. The improvement in asset quality was broad-based across bank groups. The half-yearly slippage ratio moder",
           "link": "https://indianexpress.com/article/business/cyber-threats-ai-driven-attacks-pose-fresh-risks-to-financial-stability-rbi-11027317/",
-          "isNew": true
+          "isNew": true,
+          "summary": "The RBI’s Financial Stability Report says India’s banking system remains well-capitalised and asset quality has improved, but it identifies three material emerging vulnerabilities that compliance teams should treat as risk priorities: more sophisticated cyberattacks, AI-related risks, and stress in gold loan portfolios. The report does not announce a new rule, filing obligation, or compliance deadline; instead, it is a supervisory warning that these threats could interact with traditional financial risks and create new channels of disruption across banks and the broader financial system.  \n\nOn credit quality, the RBI says banks’ gross non-performing assets fell to a multi-decade low of **1.6% of advances in September 2026**, down from **1.8% in March 2026**, with the improvement described as broad-based across bank groups. It also notes that the **half-yearly slippage ratio moderated**, indicating fewer fresh additions to stressed assets, although the excerpt provided does not include the exact slippage percentage.  \n\nThe specific compliance takeaway is that regulated entities should not view the improved NPA and capitalization data as reducing the need for vigilance: the RBI is explicitly warning that cyber risk and AI-enabled attack vectors may amplify operational and financial instability, while gold loan books merit closer monitoring for emerging stress. Because the document is a stability assessment rather than a directive, the practical obligation is heightened internal risk management, cyber resilience, model/AI governance, and portfolio surveillance, especially for institutions with exposure to digital channels, AI use cases, or gold lending.",
+          "summarySource": "desc"
         }
       ],
       "ts": 1798678434055,
@@ -2306,7 +2308,9 @@
           "title": "Exclusive-Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
           "desc": "Exclusive-Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNmx2dngxYWVuQ0YzU2V2V2tPRU5JOFNYc2tfLVZ3ek02eXlrQXRpdkJGU2gtZmNad2poSk1QQW9Ld3drVmNxdDg4aVdseFpaRjZIRUZIWTZ1TVNJM2VQR2x0aHBLcFphc20tY0c5M0dRV0RmQ0VmUjh6eHo4Q0RwMVhES2hxQl9mMTI4bXBDV0ZsRW00SXZIS3RBZFBXX3g1Mm05QUI0MGF1WGM?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document does not appear to contain the actual regulatory or financial text—it only provides a headline/source line: “Exclusive-Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say” from Yahoo Finance. Based on that limited information alone, the only discernible point is that Chinese banks are expected to increase cybersecurity budgets in 2027 in response to heightened concerns that AI-enabled hacking threats are growing. However, there are no details provided on which banks are affected, the size or percentage of the spending increase, any regulatory mandate versus voluntary action, implementation deadlines, required controls, or compliance procedures.\n\nFor a compliance team, this means the item is currently only a media headline and not enough to establish a concrete obligation. If you can provide the body of the article or the underlying regulatory text, I can produce a full compliance-focused summary with specific requirements, timing, thresholds, and impacted entities.",
+          "summarySource": "desc"
         },
         {
           "sr": 20,
@@ -2328,7 +2332,9 @@
           "title": "China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report",
           "desc": "China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report&nbsp;&nbsp;Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWxHc1hRV0hQN2VMMlVERkc2ei1jWkFhTTFiS1FsUUdhWlk4QWk3Wlh0T1ZZQ2c1a1FocGo5VEFfdkpTMVJlVS1obzRFTEpmd25aeWwwYmdHV213V3hwOV9JcE5PSzlsUE1WcjBUTGZGVXNoaXdqMW9HMERvaTI2OGFRd18tT0FMZW5QQXh6NTA5VGctWnI1QTB3QWJmMEFvVW5lQ2ln?oc=5",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document is only a headline and source line, not a substantive regulatory or financial filing, so there are no detailed rule changes, deadlines, thresholds, or operational requirements stated in the text itself. It indicates that Chinese banks are expected to increase cybersecurity budgets for 2027 in response to artificial intelligence-related threats, according to a report, but it does not identify any specific regulator, mandated amount, compliance deadline, affected institutions beyond “China’s banks,” or concrete control requirements. For a compliance team, the only actionable takeaway from the provided content is that this is a sector-wide cybersecurity spending trend/reporting item rather than an enforceable directive, and the underlying report would be needed to assess any actual obligations or implementation details.",
+          "summarySource": "desc"
         },
         {
           "sr": 22,
@@ -2362,7 +2368,9 @@
           "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczdydE5nZE5rQTNNNENCcm5fNmhTZWZXSDRTbV95QlRnOWExVGs2dTBUM1IwZTEtS0ExdEVheGpuRF9EejlGWmVYSHJrdDROQzk2MXYteUpSODYwUGd0X01CTU1Jc0JIUXJ6WFc0aFNIekdhLWtZdi0zTlhhZlR2ZG9MMTJtc1ZJQXFfNkZ4ZWd2VnFBMmlIZDN4c01fRWxoRXFkQldzUFg?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "This item does not contain a regulatory or financial rule change; it is a news headline and page-script content about markets. The only substantive content conveyed is that global equity markets and Wall Street shares were down ahead of the Federal Reserve minutes, implying investors were waiting for the Fed’s meeting minutes and trading sentiment was weak beforehand. There are no compliance obligations, no affected entities defined by regulation, no deadlines or effective dates, and no numerical thresholds, rates, reporting requirements, or procedural changes described in the text. The remainder of the document is unrelated webpage code and tracking/script markup, not policy content.",
+          "summarySource": "desc"
         },
         {
           "sr": 25,
@@ -2408,7 +2416,9 @@
           "title": "Maybank Singapore's cyberattack exploited two flaws in web banking security - Yahoo Finance Singapore",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzFOU1pZVXB6ZWVjVDZyek9rWTlISlkxaHlncnlWc3NPdEZKMHBfVGpJMmtqVXpldVM2OE5pbmFma2F0M1VXcG0tVk1iSkhfMjRVVzdrbHF5Q0tCQUhTRmxuUGRxSUctcG5NbWJzdGFxbkRORnNNSWFXYmFuUDh5YTJOR2IyRnZydWNVM052d3Uxc2dZbkNSZQ?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "The provided “document content” is not the Yahoo Finance article text itself; it appears to be webpage JavaScript/loading code and tracking functions rather than a substantive report about Maybank Singapore’s cyberattack. As a result, there are no actual regulatory, financial, security, or compliance obligations described in the content to summarize — no facts about the exploit, no affected systems or entities, no dates, no thresholds, no required remediation steps, and no deadlines.  \n\nFor a compliance team, the only accurate conclusion from this input is that the source content is not usable as a basis for a substantive compliance summary because it contains front-end page code such as `initAft()`, `wiz_progress`, and image-loading/visibility tracking logic. If you intended to provide the article text, please resend the actual body of the Yahoo Finance report, and I can produce a complete compliance-focused summary of the cyberattack details and any implications.",
+          "summarySource": "desc"
         },
         {
           "sr": 29,
@@ -2562,7 +2572,9 @@
           "title": "Toronto Dominion Bank (The) (TD) Stock Forecasts",
           "desc": "window.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('lW1Lhc');(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute(\"data-noaft\")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute(\"data-atf\",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute(\"data-iml\")&&(a=Number(a.getAttribute(\"data-iml\")),a>f&&(f=a)))}} c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName(\"img\")).filter(function(a){return!!a.getAttribute(\"data-iml\")});[].forEach.call(document.getElementsByTagName(\"img\"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute(\"data-iid\")?b.message+\"\\nrecordIsAboveFold error for defer inlined image\":b.message+(\"\\nrecordIsAboveFold error for img element with <src: \"+a.src+\">\"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this); initAft()if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa2hTZ0xmSTJ1RXVlOWhvXzUwTng2elo2NElkaFVwclJsMV9GTnlLZjItTndiZDJNUDRuY0ZYeVJSR3ZhM1pua0hIM0JOdHNvTWxXcldxMmZObmRWMHVBbVRLZUZGQjhoWWlERTBUZ3dkNVQ3UUVEWjJ6NWRWeTE0cEpDVnh1QjRYMkpnRExqdw?oc=5",
-          "isNew": true
+          "isNew": true,
+          "summary": "This document does **not** contain a regulatory or financial disclosure with compliance obligations; it appears to be **webpage code/script** from a page titled “Toronto Dominion Bank (The) (TD) Stock Forecasts.” The visible content is JavaScript used for page performance/analytics functions (for example, tracking above-the-fold images and progress ticks), not a stock forecast, filing, policy, or notice with substantive business or legal requirements.\n\nAccordingly, there are **no effective dates, deadlines, thresholds, rates, entity-specific requirements, approval steps, reporting obligations, or compliance procedures** stated in the provided text. No obligations are imposed on Toronto-Dominion Bank, its affiliates, investors, or any other regulated entity based on the content shown. For compliance purposes, this should be treated as **non-substantive page code rather than a regulatory/financial document**.",
+          "summarySource": "desc"
         },
         {
           "sr": 42,
@@ -32801,7 +32813,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798679692486,
-          "sr": 92
+          "sr": 92,
+          "summary": "This item does not contain a regulatory or financial rule change; it is a news headline and page-script content about markets. The only substantive content conveyed is that global equity markets and Wall Street shares were down ahead of the Federal Reserve minutes, implying investors were waiting for the Fed’s meeting minutes and trading sentiment was weak beforehand. There are no compliance obligations, no affected entities defined by regulation, no deadlines or effective dates, and no numerical thresholds, rates, reporting requirements, or procedural changes described in the text. The remainder of the document is unrelated webpage code and tracking/script markup, not policy content.",
+          "summarySource": "desc"
         },
         {
           "date": "30 Dec 2026",
@@ -32817,7 +32831,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798679692486,
-          "sr": 93
+          "sr": 93,
+          "summary": "The provided “document content” is not the Yahoo Finance article text itself; it appears to be webpage JavaScript/loading code and tracking functions rather than a substantive report about Maybank Singapore’s cyberattack. As a result, there are no actual regulatory, financial, security, or compliance obligations described in the content to summarize — no facts about the exploit, no affected systems or entities, no dates, no thresholds, no required remediation steps, and no deadlines.  \n\nFor a compliance team, the only accurate conclusion from this input is that the source content is not usable as a basis for a substantive compliance summary because it contains front-end page code such as `initAft()`, `wiz_progress`, and image-loading/visibility tracking logic. If you intended to provide the article text, please resend the actual body of the Yahoo Finance report, and I can produce a complete compliance-focused summary of the cyberattack details and any implications.",
+          "summarySource": "desc"
         },
         {
           "date": "30 Dec 2026",
@@ -32832,7 +32848,9 @@
           ],
           "isNew": true,
           "firstSeen": 1798679692486,
-          "sr": 94
+          "sr": 94,
+          "summary": "This document does **not** contain a regulatory or financial disclosure with compliance obligations; it appears to be **webpage code/script** from a page titled “Toronto Dominion Bank (The) (TD) Stock Forecasts.” The visible content is JavaScript used for page performance/analytics functions (for example, tracking above-the-fold images and progress ticks), not a stock forecast, filing, policy, or notice with substantive business or legal requirements.\n\nAccordingly, there are **no effective dates, deadlines, thresholds, rates, entity-specific requirements, approval steps, reporting obligations, or compliance procedures** stated in the provided text. No obligations are imposed on Toronto-Dominion Bank, its affiliates, investors, or any other regulated entity based on the content shown. For compliance purposes, this should be treated as **non-substantive page code rather than a regulatory/financial document**.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
@@ -35578,7 +35596,9 @@
           ],
           "isNew": false,
           "firstSeen": 1798679692486,
-          "sr": 250
+          "sr": 250,
+          "summary": "The document does not appear to contain the actual regulatory or financial text—it only provides a headline/source line: “Exclusive-Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say” from Yahoo Finance. Based on that limited information alone, the only discernible point is that Chinese banks are expected to increase cybersecurity budgets in 2027 in response to heightened concerns that AI-enabled hacking threats are growing. However, there are no details provided on which banks are affected, the size or percentage of the spending increase, any regulatory mandate versus voluntary action, implementation deadlines, required controls, or compliance procedures.\n\nFor a compliance team, this means the item is currently only a media headline and not enough to establish a concrete obligation. If you can provide the body of the article or the underlying regulatory text, I can produce a full compliance-focused summary with specific requirements, timing, thresholds, and impacted entities.",
+          "summarySource": "desc"
         },
         {
           "date": "28 Dec 2026",
@@ -35594,7 +35614,9 @@
           ],
           "isNew": false,
           "firstSeen": 1798679692486,
-          "sr": 251
+          "sr": 251,
+          "summary": "The document is only a headline and source line, not a substantive regulatory or financial filing, so there are no detailed rule changes, deadlines, thresholds, or operational requirements stated in the text itself. It indicates that Chinese banks are expected to increase cybersecurity budgets for 2027 in response to artificial intelligence-related threats, according to a report, but it does not identify any specific regulator, mandated amount, compliance deadline, affected institutions beyond “China’s banks,” or concrete control requirements. For a compliance team, the only actionable takeaway from the provided content is that this is a sector-wide cybersecurity spending trend/reporting item rather than an enforceable directive, and the underlying report would be needed to assess any actual obligations or implementation details.",
+          "summarySource": "desc"
         },
         {
           "date": "—",
