@@ -197,20 +197,6 @@
       "added": "2026-12-28T12:10:35.782Z"
     },
     {
-      "key": "ABFL",
-      "type": "presentation",
-      "period": "Q3 FY25",
-      "filed": "2025-02-03",
-      "url": "https://nsearchives.nseindia.in/corporate/rsrai_03022025143915_Investor_presentation_on_unaudited_Financial_Resultsfinalsigned.pdf",
-      "via": "NSE",
-      "title": "Investor Presentation Aditya Birla Capital Limited has informed the Exchange about Investor Presentation",
-      "file": "ABFL/Q3_FY25__presentation__196a9a4732be.txt",
-      "id": "196a9a4732be",
-      "pages": 68,
-      "kept": 68,
-      "added": "2026-12-28T12:10:34.404Z"
-    },
-    {
       "key": "BFL",
       "type": "presentation",
       "period": "Q2 FY27",
@@ -433,34 +419,6 @@
       "pages": 81,
       "kept": 70,
       "added": "2026-12-28T11:53:08.816Z"
-    },
-    {
-      "key": "BFL",
-      "type": "presentation",
-      "period": "Q3 FY25",
-      "filed": "2025-01-29",
-      "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_29012025174328_InvestorPresentationQ3_29012025.pdf",
-      "via": "NSE",
-      "title": "Investor Presentation Bajaj Finance Limited has informed the Exchange about Investor Presentation",
-      "file": "BFL/Q3_FY25__presentation__946b50d34c61.txt",
-      "id": "946b50d34c61",
-      "pages": 99,
-      "kept": 70,
-      "added": "2026-12-28T11:53:01.824Z"
-    },
-    {
-      "key": "BFL",
-      "type": "results",
-      "period": "Q3 FY25",
-      "filed": "2025-01-29",
-      "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_29012025171738_BFL_FinancialResultsQ3_29012025.pdf",
-      "via": "NSE",
-      "title": "Outcome of Board Meeting Bajaj Finance Limited has informed the Exchange regarding Board meeting held on 29 January 2025, for approving unaudited Financial Results of the Company for the quarter and n",
-      "file": "BFL/Q3_FY25__results__e906fb38e2b6.txt",
-      "id": "e906fb38e2b6",
-      "pages": 40,
-      "kept": 40,
-      "added": "2026-12-28T11:53:04.060Z"
     },
     {
       "key": "BFL",
@@ -811,48 +769,6 @@
       "pages": 109,
       "kept": 40,
       "added": "2026-12-30T08:42:36.483Z"
-    },
-    {
-      "key": "CHOLA",
-      "type": "presentation",
-      "period": "Q3 FY25",
-      "filed": "2025-01-31",
-      "url": "https://nsearchives.nseindia.in/corporate/lakshmits_31012025141840_Investor_Presentation_31Jan2025.pdf",
-      "via": "NSE",
-      "title": "Investor Presentation Cholamandalam Investment and Finance Company Limited has informed the Exchange about Investor Presentation",
-      "file": "CHOLA/Q3_FY25__presentation__ec564b727a04.txt",
-      "id": "ec564b727a04",
-      "pages": 106,
-      "kept": 70,
-      "added": "2026-12-28T11:54:49.397Z"
-    },
-    {
-      "key": "CHOLA",
-      "type": "results",
-      "period": "Q3 FY25",
-      "filed": "2025-01-31",
-      "url": "https://nsearchives.nseindia.in/corporate/Outcome_of_Board_JAN2025_31012025140059.pdf",
-      "via": "NSE",
-      "title": "Financial Result Updates Cholamandalam Investment and Finance Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2024.",
-      "file": "CHOLA/Q3_FY25__results__466d54916577.txt",
-      "id": "466d54916577",
-      "pages": 28,
-      "kept": 28,
-      "added": "2026-12-28T11:54:51.440Z"
-    },
-    {
-      "key": "CHOLA",
-      "type": "kid",
-      "period": "Q3 FY25",
-      "filed": "2025-04-04",
-      "url": "https://nsearchives.nseindia.in/content/debt/DPP_NI_INE121A08PU7_04042025.zip",
-      "via": "NSE offer documents",
-      "title": "Cholamandalam Investment and Finance Company Limited | offer document - INE121A08PU7 CI 8.75% 2032 SD76 | 04-Apr-2025 | INE121A08PU7 | NCD-New Issue | PP",
-      "file": "CHOLA/Q3_FY25__kid__ac995fb2435d.txt",
-      "id": "ac995fb2435d",
-      "pages": 127,
-      "kept": 40,
-      "added": "2026-12-30T08:42:41.296Z"
     },
     {
       "key": "CHOLA",
@@ -1318,34 +1234,6 @@
     },
     {
       "key": "IIFL",
-      "type": "presentation",
-      "period": "Q3 FY25",
-      "filed": "2025-02-12",
-      "url": "https://nsearchives.nseindia.in/corporate/IIFL_12022025211318_SE_PR_P_Final.pdf",
-      "via": "NSE",
-      "title": "Investor Presentation IIFL Finance Limited has informed the Exchange about Investor Presentation",
-      "file": "IIFL/Q3_FY25__presentation__3d44464bb6f1.txt",
-      "id": "3d44464bb6f1",
-      "pages": 49,
-      "kept": 49,
-      "added": "2026-12-29T05:05:07.266Z"
-    },
-    {
-      "key": "IIFL",
-      "type": "results",
-      "period": "Q3 FY25",
-      "filed": "2025-02-12",
-      "url": "https://nsearchives.nseindia.in/corporate/Outcome_SE_Final_12022025184427.pdf",
-      "via": "NSE",
-      "title": "Financial Result Updates IIFL Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2024.",
-      "file": "IIFL/Q3_FY25__results__85fe199ab027.txt",
-      "id": "85fe199ab027",
-      "pages": 23,
-      "kept": 23,
-      "added": "2026-12-29T05:05:08.692Z"
-    },
-    {
-      "key": "IIFL",
       "type": "annual",
       "period": "FY24",
       "filed": null,
@@ -1581,34 +1469,6 @@
       "pages": 81,
       "kept": 70,
       "added": "2026-12-28T12:11:04.159Z"
-    },
-    {
-      "key": "LTF",
-      "type": "presentation",
-      "period": "Q3 FY25",
-      "filed": "2025-01-20",
-      "url": "https://nsearchives.nseindia.in/corporate/naguiyer_20012025190149_NSEBSEINTIMATIONSIGNED.pdf",
-      "via": "NSE",
-      "title": "Investor Presentation L&T Finance Limited has informed the Exchange about Investor Presentation",
-      "file": "LTF/Q3_FY25__presentation__f2807c93c3e4.txt",
-      "id": "f2807c93c3e4",
-      "pages": 76,
-      "kept": 70,
-      "added": "2026-12-28T12:11:00.583Z"
-    },
-    {
-      "key": "LTF",
-      "type": "results",
-      "period": "Q3 FY25",
-      "filed": "2025-01-20",
-      "url": "https://nsearchives.nseindia.in/corporate/NSEBSEINTIMATION_20012025182917.pdf",
-      "via": "NSE",
-      "title": "Financial Result Updates L&T Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2024.",
-      "file": "LTF/Q3_FY25__results__58032f3a9543.txt",
-      "id": "58032f3a9543",
-      "pages": 27,
-      "kept": 27,
-      "added": "2026-12-28T12:11:02.471Z"
     },
     {
       "key": "LTF",
@@ -1920,34 +1780,6 @@
     },
     {
       "key": "MAHINDRA",
-      "type": "presentation",
-      "period": "Q3 FY25",
-      "filed": "2025-01-28",
-      "url": "https://nsearchives.nseindia.in/corporate/M_MFIN_28012025174936_Investor_Presentation_Merged_Fsigned.pdf",
-      "via": "NSE",
-      "title": "Investor Presentation Mahindra & Mahindra Financial Services Limited has informed the Exchange about Investor Presentation",
-      "file": "MAHINDRA/Q3_FY25__presentation__047c44529d73.txt",
-      "id": "047c44529d73",
-      "pages": 61,
-      "kept": 61,
-      "added": "2026-12-28T11:53:39.919Z"
-    },
-    {
-      "key": "MAHINDRA",
-      "type": "results",
-      "period": "Q3 FY25",
-      "filed": "2025-01-28",
-      "url": "https://nsearchives.nseindia.in/corporate/20250128OutcomeofBMfinalsigned_28012025174148.pdf",
-      "via": "NSE",
-      "title": "Financial Result Updates Mahindra & Mahindra Financial Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2024.",
-      "file": "MAHINDRA/Q3_FY25__results__db24f324178a.txt",
-      "id": "db24f324178a",
-      "pages": 16,
-      "kept": 16,
-      "added": "2026-12-28T11:53:41.168Z"
-    },
-    {
-      "key": "MAHINDRA",
       "type": "annual",
       "period": "FY23",
       "filed": null,
@@ -2200,34 +2032,6 @@
     },
     {
       "key": "MUTHOOT",
-      "type": "results",
-      "period": "Q3 FY25",
-      "filed": "2025-02-12",
-      "url": "https://nsearchives.nseindia.in/corporate/MFINBMOutcome12022025sd_12022025154158.pdf",
-      "via": "NSE",
-      "title": "Financial Result Updates Muthoot Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2024.",
-      "file": "MUTHOOT/Q3_FY25__results__54706715fac7.txt",
-      "id": "54706715fac7",
-      "pages": 25,
-      "kept": 25,
-      "added": "2026-12-28T12:10:04.734Z"
-    },
-    {
-      "key": "MUTHOOT",
-      "type": "presentation",
-      "period": "Q3 FY25",
-      "filed": "2025-02-12",
-      "url": "https://nsearchives.nseindia.in/corporate/MUTHOOTFIN_12022025155619_MFINBMInvestorPresentation12022025SD.pdf",
-      "via": "NSE",
-      "title": "Investor Presentation Muthoot Finance Limited has informed the Exchange about Investor Presentation",
-      "file": "MUTHOOT/Q3_FY25__presentation__f6adfc7b821d.txt",
-      "id": "f6adfc7b821d",
-      "pages": 96,
-      "kept": 70,
-      "added": "2026-12-28T12:10:06.696Z"
-    },
-    {
-      "key": "MUTHOOT",
       "type": "annual",
       "period": "FY24",
       "filed": null,
@@ -2477,34 +2281,6 @@
       "pages": 40,
       "kept": 40,
       "added": "2026-12-29T05:04:00.648Z"
-    },
-    {
-      "key": "POONAWALLA",
-      "type": "presentation",
-      "period": "Q3 FY25",
-      "filed": "2025-01-31",
-      "url": "https://nsearchives.nseindia.in/corporate/POONAWALLA_31012025165851_Investorpresentation31012025.pdf",
-      "via": "NSE",
-      "title": "Investor Presentation Poonawalla Fincorp Limited has informed the Exchange about Investor Presentation",
-      "file": "POONAWALLA/Q3_FY25__presentation__00ff3a4feebe.txt",
-      "id": "00ff3a4feebe",
-      "pages": 44,
-      "kept": 44,
-      "added": "2026-12-28T12:11:34.820Z"
-    },
-    {
-      "key": "POONAWALLA",
-      "type": "results",
-      "period": "Q3 FY25",
-      "filed": "2025-02-11",
-      "url": "https://nsearchives.nseindia.in/corporate/POONAWALLA_11022025222036_SubmissionofFRinMachinereadableform11022025finalupload.pdf",
-      "via": "NSE",
-      "title": "Updates Poonawalla Fincorp Limited has informed the Exchange regarding 'Machine Readable Form / Legible Copy Of Unaudited Financial Results For The Quarter And Nine Months Ended December 31, 2024.'.",
-      "file": "POONAWALLA/Q3_FY25__results__0bb382198850.txt",
-      "id": "0bb382198850",
-      "pages": 20,
-      "kept": 20,
-      "added": "2026-12-29T05:03:58.064Z"
     },
     {
       "key": "POONAWALLA",
@@ -2771,34 +2547,6 @@
       "pages": 89,
       "kept": 70,
       "added": "2026-12-28T11:54:17.891Z"
-    },
-    {
-      "key": "SHRIRAM",
-      "type": "presentation",
-      "period": "Q3 FY25",
-      "filed": "2025-01-24",
-      "url": "https://nsearchives.nseindia.in/corporate/Mathew_24012025154457_NSEBSEBMOutcomeDecQtr.pdf",
-      "via": "NSE",
-      "title": "Investor Presentation Shriram Finance Limited has informed the Exchange about Investor Presentation",
-      "file": "SHRIRAM/Q3_FY25__presentation__ecd5c63727c8.txt",
-      "id": "ecd5c63727c8",
-      "pages": 77,
-      "kept": 70,
-      "added": "2026-12-28T11:54:10.367Z"
-    },
-    {
-      "key": "SHRIRAM",
-      "type": "results",
-      "period": "Q3 FY25",
-      "filed": "2025-01-24",
-      "url": "https://nsearchives.nseindia.in/corporate/NSEBSEBMOutcomeDecQtr_24012025150831.pdf",
-      "via": "NSE",
-      "title": "Financial Result Updates Shriram Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2024.",
-      "file": "SHRIRAM/Q3_FY25__results__ee5a60f55e44.txt",
-      "id": "ee5a60f55e44",
-      "pages": 77,
-      "kept": 45,
-      "added": "2026-12-28T11:54:11.944Z"
     },
     {
       "key": "SHRIRAM",
@@ -3096,34 +2844,6 @@
     },
     {
       "key": "SUNDARAM",
-      "type": "presentation",
-      "period": "Q3 FY25",
-      "filed": "2025-02-03",
-      "url": "https://nsearchives.nseindia.in/corporate/SUNDARMFIN_03022025161216_INVESTORPRESENTATION.pdf",
-      "via": "NSE",
-      "title": "Updates Sundaram Finance Limited has informed the Exchange regarding 'Investor Presentation'.",
-      "file": "SUNDARAM/Q3_FY25__presentation__fb4e29736be1.txt",
-      "id": "fb4e29736be1",
-      "pages": 45,
-      "kept": 45,
-      "added": "2026-12-29T05:04:24.376Z"
-    },
-    {
-      "key": "SUNDARAM",
-      "type": "results",
-      "period": "Q3 FY25",
-      "filed": "2025-02-03",
-      "url": "https://nsearchives.nseindia.in/corporate/sdUFR_03022025142422.pdf",
-      "via": "NSE",
-      "title": "Financial Result Updates Sundaram Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2024.",
-      "file": "SUNDARAM/Q3_FY25__results__589a26efb90b.txt",
-      "id": "589a26efb90b",
-      "pages": 18,
-      "kept": 9,
-      "added": "2026-12-29T05:04:26.717Z"
-    },
-    {
-      "key": "SUNDARAM",
       "type": "annual",
       "period": "FY24",
       "filed": null,
@@ -3221,15 +2941,15 @@
       "added": "2026-12-30T05:22:06.911Z"
     }
   ],
-  "generated_at": "2026-12-30T08:43:20.262Z",
+  "generated_at": "2026-12-31T08:41:41.769Z",
   "quarters": [
+    "Q3 FY27",
     "Q2 FY27",
     "Q1 FY27",
     "Q4 FY26",
     "Q3 FY26",
     "Q2 FY26",
     "Q1 FY26",
-    "Q4 FY25",
-    "Q3 FY25"
+    "Q4 FY25"
   ]
 }
