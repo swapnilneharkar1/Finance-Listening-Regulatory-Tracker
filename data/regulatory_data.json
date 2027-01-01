@@ -4597,7 +4597,9 @@
           "title": "Provisions relating to Strengthening Governance of Market Infrastructure Institutions (MIIs)",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/dec-2025/provisions-relating-to-strengthening-governance-of-market-infrastructure-institutions-miis-_98329.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a high-level policy or regulatory item titled **“Provisions relating to Strengthening Governance of Market Infrastructure Institutions (MIIs)”**, but **no substantive text was provided**, so only a **general summary** can be given based on the title alone. The likely subject matter is governance reform for **market infrastructure institutions**—typically exchanges, clearing corporations, depositories, and similar critical financial-market entities—and it suggests the document is aimed at improving oversight, accountability, board composition, management controls, conflict management, and related governance standards for those institutions.\n\nBecause the underlying provisions are not included, **no specific changes, effective dates, deadlines, numerical thresholds, or procedural requirements can be reliably identified** from the supplied content. A compliance team should therefore treat this as an indication that governance-related regulatory expectations for MIIs may have been updated or reinforced, but should **not assume any particular obligation** without reviewing the full text, circular, rule amendment, or consultation paper.\n\nIf you share the body of the document, I can produce a compliance-focused summary that states exactly **what changed, who is affected, when it takes effect, and what actions are required**.",
+          "summarySource": "title"
         },
         {
           "sr": 116,
@@ -4607,7 +4609,9 @@
           "title": "Deferment of timeline for implementation of Phase III of Nomination Circular dated January 10, 2025 read with Circular dated February 28, 2025 and July 30, 2025",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/dec-2025/deferment-of-timeline-for-implementation-of-phase-iii-of-nomination-circular-dated-january-10-2025-read-with-circular-dated-february-28-2025-and-july-30-2025_98314.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document announces a deferral of the implementation timeline for Phase III of the Nomination Circular originally dated January 10, 2025, as subsequently read with the Circulars dated February 28, 2025 and July 30, 2025. Based on the title alone, the substantive change is a postponement of when Phase III requirements become operative; no new substantive obligations, thresholds, reporting formats, or procedural changes can be confirmed from the provided text. The affected parties are those entities and activities already covered by the Nomination Circular and its earlier amendments—likely the regulated institutions and operational processes subject to nomination-related compliance under the January and later circulars. Because no content beyond the title was provided, the specific deferred date, revised deadline, and any transitional or interim compliance steps are not stated here and should be verified directly from the full circular. This is therefore a general summary only, intended to flag that implementation has been delayed rather than to describe any new compliance requirement.",
+          "summarySource": "title"
         },
         {
           "sr": 117,
@@ -4617,7 +4621,9 @@
           "title": "Relaxation on geo tagging requirement in India for NRIs while  undertaking re-KYC",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/dec-2025/relaxation-on-geo-tagging-requirement-in-india-for-nris-while-undertaking-re-kyc_98284.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a general notice based only on the title, with no underlying text provided, so the summary below is necessarily limited to the apparent subject matter. The document indicates a relaxation of the geo-tagging requirement in India for non-resident Indians (NRIs) when they undertake re-KYC, meaning the compliance process for updating customer KYC details has been eased for this customer segment. The practical effect is that NRIs undergoing re-KYC in India should no longer be subject to the same geo-tagging expectation, or that this requirement has been modified in some way to reduce friction for their verification process; however, the exact scope of the relaxation, any conditions, and whether it applies to all NRI re-KYC cases or only specified circumstances cannot be confirmed from the title alone.\n\nNo effective date, deadline, threshold, or implementing procedure is available from the provided content, so a compliance team should treat this as an indication that the re-KYC workflow for NRI customers in India may have changed and should verify the operative circular or regulation before updating internal controls. In practice, compliance officers should check whether their current NRI re-KYC process still requires geo-tagging, whether exceptions need to be built into onboarding/KYC systems, and whether any documentation or audit trail requirements remain in place despite the relaxation.",
+          "summarySource": "title"
         },
         {
           "sr": 118,
@@ -4627,7 +4633,9 @@
           "title": "Modalities for migration to AI only schemes and relaxations to Large Value Funds for Accredited Investors under SEBI (Alternative Investment Funds) Regulations, 2012",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/dec-2025/modalities-for-migration-to-ai-only-schemes-and-relaxations-to-large-value-funds-for-accredited-investors-under-sebi-alternative-investment-funds-regulations-2012_98244.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a **general regulatory topic summary based only on the title**, since no document text was provided. The title indicates that SEBI has issued or is considering **modalities for migrating to “AI only” schemes** and **relaxations applicable to Large Value Funds (LVFs) for Accredited Investors** under the **SEBI (Alternative Investment Funds) Regulations, 2012**. From the title alone, the affected population would likely be **Alternative Investment Funds, their sponsors/managers, and accredited investors**, especially those involved in **large value fund structures** or schemes transitioning into a format limited to accredited investors.\n\nBecause the underlying text is not available, I cannot reliably state the exact procedural changes, compliance steps, thresholds, or effective dates without risking inaccuracy. In practice, a compliance officer should treat this as signaling potential requirements around **how existing schemes may migrate into AI-only status**, what approvals or investor-consent mechanics may be needed, and what **regulatory relaxations** may apply to LVFs investing only from accredited investors. If this document is being reviewed for action, the key items to confirm from the full text would be the **eligibility criteria for “accredited investor” treatment, any minimum commitment or corpus thresholds for LVFs, any transition deadlines for migration, and any reporting/disclosure or amended operational requirements** imposed on the fund manager or trustee.\n\nIf you share the actual circular/order text, I can produce a precise compliance-grade summary with the specific obligations, dates, thresholds, and affected entities.",
+          "summarySource": "title"
         },
         {
           "sr": 119,
@@ -4637,7 +4645,9 @@
           "title": "Clarification on the Digital Accessibility circulars of SEBI",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/dec-2025/clarification-on-the-digital-accessibility-circulars-of-sebi_98238.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a **general clarification** regarding SEBI’s **Digital Accessibility circulars**. Based on the title alone and with no text provided, the most likely purpose is to explain how the existing digital accessibility requirements should be interpreted, applied, or implemented by regulated entities, rather than to introduce an entirely new framework.\n\nFor a compliance team, the practical implication is that the clarification likely affects **SEBI-regulated entities that maintain digital interfaces**—for example, websites, mobile apps, investor portals, or other digital channels used for customer or investor interaction—and may address how those interfaces must be made accessible to persons with disabilities. However, because the underlying circular text is not provided, I cannot confirm any **specific obligations, technical standards, implementation timelines, deadlines, penalties, or thresholds**.\n\nNo precise changes, dates, or numerical requirements can be extracted from the title alone. If you share the actual circular text, I can produce a detailed compliance summary covering the exact requirements, who is covered, what changed, and any effective dates or operational steps needed.",
+          "summarySource": "title"
         },
         {
           "sr": 120,
@@ -4647,7 +4657,9 @@
           "title": "Reclassification of Real Estate Investment Trusts (REITs) as equity related instruments for facilitating enhanced participation by Mutual Funds and Specialized Investment Funds (SIFs)",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/nov-2025/reclassification-of-real-estate-investment-trusts-reits-as-equity-related-instruments-for-facilitating-enhanced-participation-by-mutual-funds-and-specialized-investment-funds-sifs-_98031.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "Based on the title alone, this appears to be a regulatory or policy change that reclassifies Real Estate Investment Trusts (REITs) as “equity related instruments” so that Mutual Funds and Specialized Investment Funds (SIFs) can participate more fully in REIT investments. In practical terms, the change likely removes or relaxes a prior classification barrier that may have limited how these funds could treat REIT holdings for investment, exposure, or portfolio-construction purposes.\n\nFor a compliance team, the key implication is that fund managers should review whether their investment policies, scheme documents, internal limits, risk disclosures, and regulatory reporting treatment for REIT exposures need to be updated to reflect the new classification. Because the title specifically references “enhanced participation,” the measure may expand the set of REIT-related transactions or allocations permissible for Mutual Funds and SIFs, but the exact scope, thresholds, and operational conditions cannot be confirmed without the underlying text.\n\nNo effective date, implementation timeline, numerical limits, or procedural requirements are provided in the document content supplied, so those cannot be stated reliably. This is therefore only a general summary based on the title, and compliance should verify the actual regulatory text before making any changes to investment processes or disclosures.",
+          "summarySource": "title"
         },
         {
           "sr": 121,
@@ -4657,7 +4669,9 @@
           "title": "Additional incentives to distributors for onboarding new individual investors from B-30 cities and women investors",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/nov-2025/additional-incentives-to-distributors-for-onboarding-new-individual-investors-from-b-30-cities-and-women-investors_98007.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears, based on the title alone, to describe an **additional incentive program for distributors** tied to **onboarding new individual investors** from **B-30 cities** and **women investors**. Because no body text was provided, I cannot confirm the exact mechanics, eligibility criteria, incentive rates, cap amounts, calculation methodology, reporting obligations, or effective date; the only clear substance is that the program is intended to encourage distributors to expand participation among these two investor segments. A compliance team should treat this as a potentially relevant distribution-related incentive arrangement affecting firms, intermediaries, or agents involved in investor acquisition, particularly where they service or solicit customers outside the top-30 cities or female retail investors.  \n\nFrom a compliance perspective, the key issue implied by the title is that distributors may receive **additional compensation or rewards** for bringing in **new individual investors** in these target categories, which would require monitoring for correct classification of investors, verification that the investors are genuinely new, and appropriate documentation that the onboarding qualifies under the incentive rules once those rules are known. Since the title references both **B-30 cities** and **women investors**, compliance should be attentive to any anti-misrepresentation controls, recordkeeping around investor location and demographics, and any conflicts of interest or sales-practice risks arising from incentive-linked distribution.  \n\nIf you can provide the actual text, I can produce a precise compliance summary with the specific eligibility thresholds, amounts, dates, and operational requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 122,
@@ -4667,7 +4681,9 @@
           "title": "Specification of the terms and conditions for Debenture Trustees for carrying out activities outside the purview of SEBI",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/nov-2025/specification-of-the-terms-and-conditions-for-debenture-trustees-for-carrying-out-activities-outside-the-purview-of-sebi_97944.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general specification of the terms and conditions under which Debenture Trustees may carry out activities that are outside the direct purview of SEBI. Based on the title alone, it is intended to define the permitted scope, conditions, and compliance expectations for debenture trustees when engaging in non-SEBI-regulated activities, likely to ensure that such activities do not conflict with their statutory duties, create conflicts of interest, or dilute investor protection obligations.\n\nBecause no substantive text was provided, the specific obligations, eligibility criteria, approvals, restrictions, timelines, thresholds, reporting requirements, or enforcement mechanisms cannot be identified from the document content itself. A compliance team should treat this as a placeholder summary only and review the full underlying specification before relying on it for operational or legal compliance decisions.\n\nIf you share the actual text, I can produce a detailed compliance-focused summary with the exact requirements, affected entities, deadlines, and any procedural obligations.",
+          "summarySource": "title"
         },
         {
           "sr": 123,
@@ -4677,7 +4693,9 @@
           "title": "Modifications to Chapter IV of the Master Circular for Debenture Trustees dated August 13, 2025",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/nov-2025/modifications-to-chapter-iv-of-the-master-circular-for-debenture-trustees-dated-august-13-2025_97943.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a regulatory update titled **“Modifications to Chapter IV of the Master Circular for Debenture Trustees dated August 13, 2025.”** Because no substantive text was provided, the only reliable takeaway is that **Chapter IV of the Debenture Trustees master circular has been modified**, and the change was issued on **August 13, 2025**. The title indicates the update is directed at **debenture trustees** and therefore likely affects firms or personnel performing trustee functions for debenture issuances, but the specific obligations, thresholds, timelines, reporting steps, or enforcement implications **cannot be determined from the title alone**.\n\nFor compliance purposes, this should be treated as a **potentially material regulatory change requiring review of Chapter IV of the master circular in its updated form** to identify any new or revised duties, documentation standards, monitoring requirements, disclosure obligations, or procedural deadlines. Since no content was supplied, I cannot confirm whether there are any effective dates beyond the issuance date, whether there are transitional provisions, or whether any numerical limits, fee/rate changes, or event-based compliance triggers were introduced. A compliance team should obtain the full circular text and compare the revised Chapter IV against the prior version to determine the exact operational impact on debenture-trustee activities.",
+          "summarySource": "title"
         },
         {
           "sr": 124,
@@ -4687,7 +4705,9 @@
           "title": "Timeline for submission of information by the Issuer to the Debenture Trustee(s)",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/nov-2025/timeline-for-submission-of-information-by-the-issuer-to-the-debenture-trustee-s-_97942.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general timing requirement for an issuer’s submissions to one or more debenture trustees, rather than a detailed rule change or substantive regulatory amendment. Based on the title alone, its purpose is likely to set out when the issuer must provide specified information to the debenture trustee(s) in connection with outstanding debentures, so the compliance focus would be on ensuring internal reporting and disclosure processes deliver the required information on time and in the format expected by the trustee. Because no body text was provided, there are no stated effective dates, deadlines, thresholds, rates, or specific filing contents available to summarize, and no particular issuer type, instrument class, or triggering event can be confirmed from the title alone.\n\nFor a corporate compliance team, the practical takeaway is that this is presumably a schedule or procedural timeline tied to trustee reporting obligations for debenture issuances, and the issuer should verify whether the document requires periodic reporting, event-based notices, or pre-defined submissions before a trustee deadline. Since the content is unavailable, this should be treated as a placeholder/general description only, and the actual compliance obligations, due dates, and affected entities should be confirmed from the full text before relying on it.",
+          "summarySource": "title"
         },
         {
           "sr": 125,
@@ -4697,7 +4717,9 @@
           "title": "Implementation of eligibility criteria for derivatives on existing Non-Benchmark Indices",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/oct-2025/implementation-of-eligibility-criteria-for-derivatives-on-existing-non-benchmark-indices_97564.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a general regulatory item, but no document text was provided beyond the title, so the summary can only be based on that title alone. The measure concerns the **implementation of eligibility criteria for derivatives linked to existing non-benchmark indices**, which suggests a framework is being introduced or applied to determine when such index-based derivatives are permitted, approved, or subject to supervision. A corporate compliance team should infer that the rule likely affects **firms offering, listing, trading, structuring, clearing, or marketing derivatives whose payoff references an existing index that is not classified as a benchmark**, and may require checking whether the underlying index meets specified eligibility standards before products referencing it are used.\n\nBecause the substantive content is missing, **no effective date, deadline, quantitative threshold, or specific procedural obligation can be identified from the material provided**. Compliance should therefore treat this as a notice to review any separate implementing guidance, technical standards, exchange rule changes, or regulator circulars that set out the actual criteria and any transitional arrangements. If you can provide the body of the document, I can produce a complete compliance-focused summary with the exact requirements, dates, thresholds, and impacted entities.",
+          "summarySource": "title"
         },
         {
           "sr": 126,
@@ -4707,7 +4729,9 @@
           "title": "Ease of doing business – Interim arrangement for certified past performance of Investment Advisers and Research Analysts prior to operationalisation of Past Risk and Return Verification Agency (“PaRRVA”)",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/oct-2025/ease-of-doing-business-interim-arrangement-for-certified-past-performance-of-investment-advisers-and-research-analysts-prior-to-operationalisation-of-past-risk-and-return-verification-agency-parrv-_97556.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a general interim regulatory arrangement concerning how certified past performance for Investment Advisers and Research Analysts should be handled before the Past Risk and Return Verification Agency (PaRRVA) becomes operational. Based on the title alone, the practical subject matter is that, until PaRRVA is operationalized, there will be some temporary mechanism or recognition framework for “certified past performance” so that advisers and analysts can continue to make use of performance-related disclosures or verification without waiting for the new agency to begin functioning.  \n\nBecause no document text is provided, I cannot reliably identify the exact compliance obligations, certification procedure, affected thresholds, forms, deadlines, or whether the interim arrangement applies only to certain registrations, disclosures, or marketing materials. I also cannot confirm any effective date, transition period, or sunset date from the title alone.  \n\nFor a compliance team, the key takeaway is only that this is an interim measure tied to the pre-operational period of PaRRVA and is likely relevant to entities regulated as Investment Advisers and Research Analysts that rely on certified historical performance claims. A formal review of the actual circular/notification would be necessary before implementing controls, updating client-facing documents, or changing internal approval workflows.",
+          "summarySource": "title"
         },
         {
           "sr": 127,
@@ -4717,7 +4741,9 @@
           "title": "Ease of doing business measures - Enabling Investment Advisers (“IAs”) to provide second opinion to clients on assets under pre-existing distribution arrangement",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/oct-2025/ease-of-doing-business-measures-enabling-investment-advisers-ias-to-provide-second-opinion-to-clients-on-assets-under-pre-existing-distribution-arrangement_97555.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a **general regulatory easing measure** aimed at improving the ease of doing business by allowing **Investment Advisers (IAs)** to provide a **second opinion to clients on assets that are already subject to a pre-existing distribution arrangement**. Based on the title alone, the substantive change seems to be that IAs would no longer be restricted from commenting on or advising about such assets merely because those assets were originally distributed through another arrangement, which should expand the circumstances in which clients can seek an independent view.\n\nFor a compliance team, the key issue is that this measure likely affects **registered or regulated investment advisers and their client-facing advisory practices**, especially where a client has investments acquired through an existing distribution channel and asks the IA for an independent assessment, review, or second opinion. The title does not provide the detailed operative rule, but the compliance implication is that firms may need to **review internal policies, conflict checks, disclosure language, and engagement procedures** to ensure advisers can provide these second opinions consistently and without violating any distribution-related restrictions that may have previously applied.\n\nNo effective date, implementation deadline, numeric threshold, fee, or rate is stated in the provided material, and no specific procedural filing or reporting obligation is visible from the title alone. Because the content itself is not provided, this should be treated as a **high-level summary only**, and the exact compliance obligations would need to be confirmed from the underlying regulatory text or circular once available.",
+          "summarySource": "title"
         },
         {
           "sr": 128,
@@ -4727,7 +4753,9 @@
           "title": "Further extension of timeline for mandatory implementation of systems and processes by Qualified Stock Brokers (QSBs) with respect to T+0 settlement cycle",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/oct-2025/further-extension-of-timeline-for-mandatory-implementation-of-systems-and-processes-by-qualified-stock-brokers-qsbs-with-respect-to-t-0-settlement-cycle_97551.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document announces a further extension of the timeline for mandatory implementation of the systems and processes that Qualified Stock Brokers (QSBs) must have in place for the T+0 settlement cycle. In practical terms, the regulator is pushing out the deadline by which QSBs are required to operationalize the technology, operational controls, and internal processes needed to support same-day settlement trading, rather than requiring immediate compliance under the earlier timetable.\n\nThe title indicates that the change applies specifically to Qualified Stock Brokers, so the affected firms are those categorized as QSBs rather than the broader broker population. The underlying requirement remains the same: firms in scope must be prepared to handle the T+0 settlement framework, but the implementation timeline has been extended. Because no document body is provided, the exact revised deadline, any interim milestones, and any detailed procedural or reporting obligations cannot be confirmed from the available text.\n\nFor compliance purposes, the key point is that this is not a substantive repeal of the T+0 readiness requirement; it is a timing extension. QSBs should therefore treat this as additional lead time to complete systems development, operational testing, controls validation, and any required coordination with market infrastructure participants, while watching for the formal circular or notice that states the new deadline and any conditions attached to the extension.",
+          "summarySource": "title"
         },
         {
           "sr": 129,
@@ -4737,7 +4765,9 @@
           "title": "Transfer of portfolios of clients (PMS business) by Portfolio Managers.",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/oct-2025/transfer-of-portfolios-of-clients-pms-business-by-portfolio-managers-_97443.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general regulatory item based only on the title “Transfer of portfolios of clients (PMS business) by Portfolio Managers,” and no substantive text was provided, so a detailed rule-by-rule summary is not possible. Based on the title alone, the subject concerns how portfolio managers may transfer client portfolios in a Portfolio Management Services (PMS) context, which likely affects registered portfolio managers and the handling of client accounts/assets when business is moved, assigned, or otherwise transferred. For compliance purposes, the key likely issue is that any transfer of PMS client portfolios would need to be handled in a controlled manner with proper client-account continuity, documentation, and adherence to applicable regulatory requirements governing consent, disclosures, recordkeeping, and custody/asset movement. However, because the underlying document text is absent, there are no confirmable effective dates, deadlines, numeric thresholds, rates, or specific procedural obligations to report. If you can provide the actual document text, I can produce a complete compliance-focused summary with the exact requirements, parties affected, timelines, and any new steps or approvals needed.",
+          "summarySource": "title"
         },
         {
           "sr": 130,
@@ -4747,7 +4777,9 @@
           "title": "Relaxation in timeline for disclosure of allocation methodology by Angel Funds",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/oct-2025/relaxation-in-timeline-for-disclosure-of-allocation-methodology-by-angel-funds_97339.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general summary notice announcing a relaxation in the timeline for disclosure of the allocation methodology used by Angel Funds. Based on the title alone, the substantive change seems to be that Angel Funds are being given more time before they must disclose how investments are allocated, rather than changing the underlying disclosure obligation itself. The affected entities are Angel Funds and, by extension, any managers, trustees, or compliance teams responsible for preparing and publishing the allocation methodology disclosure.\n\nBecause no document text was provided, the exact revised deadline, the prior deadline, the publication channel, and any formatting or procedural requirements cannot be confirmed from the source content. Likewise, no specific numerical threshold, effective date, or implementation mechanics are available in the provided material. A compliance team should therefore treat this as a timing relaxation notice only, and verify the underlying circular or amendment for the precise compliance date, scope, and any conditions attached to the extended timeline.",
+          "summarySource": "title"
         },
         {
           "sr": 131,
@@ -4757,7 +4789,9 @@
           "title": "Minimum information to be provided to the Audit Committee and Shareholders for approval of Related Party Transactions",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/oct-2025/minimum-information-to-be-provided-to-the-audit-committee-and-shareholders-for-approval-of-related-party-transactions_97281.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general policy or regulatory guidance item, but no substantive text was provided beyond the title: **“Minimum information to be provided to the Audit Committee and Shareholders for approval of Related Party Transactions.”** Based on the title alone, the apparent requirement is that when a related party transaction is submitted for approval, the company must furnish a defined minimum set of information to the Audit Committee and, where shareholder approval is required, to shareholders as well. The subject matter suggests the focus is on ensuring decision-makers receive enough detail to assess the nature of the transaction, the related party involved, and whether the transaction is appropriate and at arm’s length before giving approval.\n\nBecause no actual document text was provided, I cannot identify the specific data fields, thresholds, exemptions, effective date, approval levels, or any procedural timelines that may be required. A compliance team should treat this as a placeholder summary only and should review the underlying regulation, circular, or policy text to determine the exact disclosure package, documentation standards, and any conditions under which Audit Committee or shareholder approval is mandatory.",
+          "summarySource": "title"
         },
         {
           "sr": 132,
@@ -4767,7 +4801,9 @@
           "title": "Review of Block Deal Framework",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/oct-2025/review-of-block-deal-framework_97145.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a general review of the Block Deal Framework, but no substantive text or specific regulatory changes were provided beyond the title. Based on the title alone, it likely concerns the rules governing block deals—typically large, negotiated trades executed on an exchange under special price and disclosure conditions—but there are no details available here on any amendments, thresholds, pricing rules, reporting requirements, timelines, or affected entities. Because the content is not supplied, I cannot identify whether the review introduces new compliance obligations, changes effective dates, modifies minimum trade sizes, or imposes additional procedures on brokers, market participants, listed companies, or exchanges.\n\nFor a corporate compliance team, the only reliable conclusion is that the document is a general review rather than a specific directive or finalized rule change. A compliance officer should treat this as a placeholder summary pending the actual text, since no actionable requirements can be confirmed from the information provided.",
+          "summarySource": "title"
         },
         {
           "sr": 133,
@@ -4777,7 +4813,9 @@
           "title": "Extension of timeline for implementation of SEBI Circular dated February 04, 2025 on ‘Safer participation of retail investors in Algorithmic trading’",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/sep-2025/extension-of-timeline-for-implementation-of-sebi-circular-dated-february-04-2025-on-safer-participation-of-retail-investors-in-algorithmic-trading-_96979.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is an extension of the implementation timeline for SEBI’s Circular dated February 04, 2025 on **“Safer participation of retail investors in Algorithmic trading.”** Based on the title alone, the change appears to be procedural rather than a change to the underlying regulatory requirements: SEBI is giving regulated entities more time to put the February 04, 2025 algo-trading safeguards for retail investors into effect. Because no body text was provided, the specific revised deadline, any transitional arrangements, and the exact operational requirements being deferred cannot be confirmed from this document alone.\n\nFor a compliance team, the key takeaway is that this item signals that firms subject to SEBI’s retail algo-trading framework should check whether the original implementation date from the February 04, 2025 circular has been pushed back and whether any associated internal controls, platform changes, broker/exchange processes, or client-facing disclosures need to be synchronized with the new timeline. The title suggests the affected population is **retail investor participation in algorithmic trading**, so brokers, trading members, technology/service providers, and any other market participants implementing retail-facing algo controls should treat this as a timing update to an already-issued SEBI requirement. Since the actual text is not available, this should be treated as a **general summary only**, and the exact compliance obligations and dates must be verified against the full circular or extension notice.",
+          "summarySource": "title"
         },
         {
           "sr": 134,
@@ -4787,7 +4825,9 @@
           "title": "Compliance Guidelines for Digital Accessibility Circular ‘Rights of Persons with Disabilities Act, 2016 and rules made thereunder- mandatory compliance by all Regulated Entities’ dated July 31, 2025 (Circular No. SEBI/HO/ITD-1/ITD_VIAP/P/CIR/2025/111)",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/sep-2025/compliance-guidelines-for-digital-accessibility-circular-rights-of-persons-with-disabilities-act-2016-and-rules-made-thereunder-mandatory-compliance-by-all-regulated-entities-dated-july-31-2025-_96862.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a **SEBI compliance circular on mandatory digital accessibility obligations** for regulated entities under the **Rights of Persons with Disabilities Act, 2016 and the rules made thereunder**, issued as **Circular No. SEBI/HO/ITD-1/ITD_VIAP/P/CIR/2025/111 dated July 31, 2025**. Based on the title alone, the document is requiring **all regulated entities** covered by SEBI to ensure that their digital platforms, services, and communications are made accessible in compliance with the applicable disability-accessibility law framework. The core compliance change is that digital accessibility is being treated as a **mandatory requirement**, not merely a best practice or optional enhancement.\n\nFor a compliance team, the practical implication is that regulated entities should expect obligations around the accessibility of websites, mobile applications, digital client interfaces, and related electronic communications or service delivery channels used to interact with investors or other users. Because the title references compliance “thereunder,” the required standard is likely tied to the legal and technical accessibility requirements under the **2016 Act and its rules**, meaning entities may need to review and remediate design, content, navigation, compatibility with assistive technologies, and related user-access features. The circular likely places responsibility on every regulated entity to assess current gaps, implement fixes, and maintain ongoing compliance rather than treating accessibility as a one-time project.\n\nNo specific implementation deadline, phased timeline, numerical thresholds, or detailed procedural steps can be confirmed from the title alone. Since no document text was provided, this should be treated as a **general summary only**, and a compliance officer should review the full circular to identify any exact deadlines, reporting/attestation requirements, audit expectations, exceptions, or entity-specific obligations.",
+          "summarySource": "title"
         },
         {
           "sr": 135,
@@ -4797,7 +4837,9 @@
           "title": "Ease of doing investment - Smooth transmission of securities from Nominee to Legal Heir",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/sep-2025/ease-of-doing-investment-smooth-transmission-of-securities-from-nominee-to-legal-heir_96711.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a general policy or regulatory item about making it easier to transfer securities from a nominee to a legal heir, but no document text was provided beyond the title, so this summary can only be high-level and should be treated as general rather than definitive. The title indicates a focus on simplifying the transmission process after the death of a security holder, likely by reducing procedural friction for nominees and heirs and making the handoff of investment assets smoother. For a compliance team, the key implication is that firms handling securities transfers, depository processes, and inheritance-related transmissions may need to align their internal procedures, documentation checks, and customer support workflows to any updated transmission requirements that accompany such a change. However, because no substantive content, dates, thresholds, forms, or specific legal requirements are included, there are no confirmed deadlines, affected categories, or operational obligations that can be reliably stated from the provided material alone.",
+          "summarySource": "title"
         },
         {
           "sr": 136,
@@ -4807,7 +4849,9 @@
           "title": "Framework on Social Stock Exchange",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/sep-2025/framework-on-social-stock-exchange_96702.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“Framework on Social Stock Exchange”**, but **no underlying text or provisions were provided**, so a substantive regulatory summary cannot be derived from the document itself. Based on the title alone, it appears to relate generally to the establishment or governance of a **social stock exchange framework**, which would typically concern the listing, trading, disclosure, and oversight of securities or instruments issued by social enterprises, nonprofit entities, or other mission-driven organizations. However, because the actual content is absent, I cannot confirm any **requirements, effective dates, thresholds, covered entities, compliance procedures, or enforcement obligations**.\n\nFor a compliance team, the only accurate takeaway is that this is a **general placeholder summary** and **not a reliable basis for legal or operational action**. If you can provide the full text, I can prepare a complete compliance-focused summary covering the specific obligations, applicability, deadlines, and any numerical criteria in the framework.",
+          "summarySource": "title"
         },
         {
           "sr": 137,
@@ -4817,7 +4861,9 @@
           "title": "Revised regulatory framework for Angel Funds under AIF Regulations",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/sep-2025/revised-regulatory-framework-for-angel-funds-under-aif-regulations_96553.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a **general title-only reference** to a revised regulatory framework for **Angel Funds under the AIF Regulations**, and no underlying text was provided. Based on the title alone, the document would likely concern **changes to the rules governing Angel Funds as a category of Alternative Investment Funds (AIFs)**, meaning compliance teams should expect revisions to the **registration, investor participation, investment conditions, governance, or reporting obligations** applicable to angel investing structures. Because no actual regulatory text is included, I cannot confirm any **specific thresholds, dates, procedural changes, filing requirements, exemptions, or definitions** that may have been amended. \n\nFor compliance purposes, the key takeaway is that this title signals a **potential regulatory update affecting entities operating or advising Angel Funds, fund managers, sponsors, investors, and possibly start-up portfolio companies**, but the exact obligations cannot be determined from the title alone. A review of the full circular, amendment, or notification would be needed to identify the precise changes and any **effective date, transition period, or compliance deadline**.",
+          "summarySource": "title"
         },
         {
           "sr": 138,
@@ -4827,7 +4873,9 @@
           "title": "Ease of regulatory compliances for FPIs investing only in Government Securities",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/sep-2025/ease-of-regulatory-compliances-for-fpis-investing-only-in-government-securities_96549.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a general policy item aimed at making compliance requirements easier for Foreign Portfolio Investors (FPIs) that invest **only in Government Securities**. Based on the title alone, the likely effect is a reduction or simplification of the regulatory burden for this specific class of investors, rather than a broad change applying to all FPIs or all market participants. However, because no document content was provided, I cannot identify the exact procedural changes, compliance filings, thresholds, reporting frequencies, or any effective date/deadline tied to the measure.\n\nFor a compliance team, the key takeaway is that this is specifically about **FPIs limited to Government Securities exposure**, so any internal review should focus on whether the firm or its clients fall into that category and whether any FPI compliance workflow can be simplified or adjusted as a result. Since the substance is unavailable, no confirmed obligations, exemptions, or implementation timeline can be summarized from the provided text.",
+          "summarySource": "title"
         },
         {
           "sr": 139,
@@ -4837,7 +4885,9 @@
           "title": "Framework for AIFs to make co-investment within the AIF structure under SEBI (Alternative Investment Funds) Regulations, 2012",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/sep-2025/framework-for-aifs-to-make-co-investment-within-the-aif-structure-under-sebi-alternative-investment-funds-regulations-2012_96506.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a **general framework** under the SEBI (Alternative Investment Funds) Regulations, 2012 that would permit **Alternative Investment Funds (AIFs)** to make **co-investments within the AIF structure**. Based on the title alone, the likely compliance significance is that it addresses **when and how an AIF, its sponsor/manager, or related investors may participate alongside the fund in the same investment opportunity**, and it would set the operational and governance rules for such arrangements.\n\nBecause no substantive text was provided, I cannot identify the document’s **specific eligibility conditions, caps/thresholds, approval requirements, disclosure obligations, timelines, or effective dates**. I also cannot confirm which AIF categories are covered, whether the framework applies only to certain investments or investor classes, or whether it changes existing restrictions on side-by-side investing, conflict management, or allocation policies.\n\nFor a compliance team, the practical takeaway is that this title suggests a **new or clarified SEBI framework governing co-investment activity inside an AIF vehicle**, and the key issues to verify in the full text would be: the exact parties allowed to co-invest, how investment allocation must be handled, whether conflicts and preferential treatment are restricted, what disclosures/consents are required, and whether any filing, reporting, or internal policy updates are mandatory before implementation.\n\nIf you share the actual circular/regulation text, I can turn it into a detailed compliance summary with the exact requirements, dates, and thresholds.",
+          "summarySource": "title"
         },
         {
           "sr": 140,
@@ -4847,7 +4897,9 @@
           "title": "Format of Disclosure Document for Portfolio Managers",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/circulars/sep-2025/format-of-disclosure-document-for-portfolio-managers_96479.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a **format or template requirement for disclosure documents used by portfolio managers**, but no substantive text was provided beyond the title, so the exact obligations, thresholds, dates, or procedural changes cannot be confirmed from the document itself. Based on the title alone, it likely concerns the **required structure, presentation, and content format** for disclosures that portfolio managers must provide to clients, regulators, or other stakeholders, rather than introducing a new financial rule or numerical requirement. A compliance team should treat this as a **general formatting/compliance reference** and verify the underlying regulation or prescribed template to determine what specific disclosures must be included, how they must be organized, and whether any filing, delivery, or update obligations apply. Because no body text was supplied, there are **no identifiable effective dates, deadlines, rates, thresholds, or affected entities beyond portfolio managers generally**.",
+          "summarySource": "title"
         },
         {
           "sr": 141,
@@ -7832,7 +7884,9 @@
           "title": "Master Circular for Depositories",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-depositories_24618.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is only identified by the title **“Master Circular for Depositories”** and no substantive text, amendments, or operative provisions were provided. Based on the title alone, it appears to be a **general consolidated circular framework** intended for entities operating as **depositories** or otherwise subject to depository regulation, but the specific requirements, changes, deadlines, thresholds, and compliance procedures cannot be determined from the supplied content. Because no body text was included, I cannot identify any effective date, transition period, reporting obligation, procedural change, or quantitative standard that a compliance team would need to implement.  \n\nFor compliance purposes, the only accurate summary is that this is a **placeholder/general reference to a master circular governing depositories**, and a full review of the actual circular text would be required before determining applicability or any action items.",
+          "summarySource": "title"
         },
         {
           "sr": 116,
@@ -7842,7 +7896,9 @@
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-on-matters-relating-to-exchange-traded-derivatives_24548.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“Master Circular on Matters relating to Exchange Traded Derivatives”** and appears, based on the title alone, to be a **general consolidated regulatory circular** covering the rules and compliance expectations applicable to **exchange-traded derivatives**. Because **no document text was provided**, I cannot verify any specific amendments, effective dates, thresholds, reporting deadlines, margin rates, position limits, membership requirements, or procedural changes, and I should not infer them. For a corporate compliance team, the practical takeaway from the title is that the circular likely serves as a **primary reference document** for obligations relating to trading, clearing, risk management, eligibility, and other operational requirements for exchange-traded derivative activity, but the actual substance must be reviewed to determine which entities, products, or market participants are affected. \n\nSince no content is available, there are **no confirmed new requirements or deadlines to report** from the document itself. If you provide the body of the circular, I can produce a full compliance-oriented summary with the exact obligations, affected parties, dates, and any numeric limits or reporting triggers.",
+          "summarySource": "title"
         },
         {
           "sr": 117,
@@ -7852,7 +7908,9 @@
           "title": "Master Circular for Mutual Funds",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/may-2012/master-circular-for-mutual-funds_22774.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“Master Circular for Mutual Funds,”** but **no substantive text or provisions were provided** beyond the title. Based on the title alone, the document appears to be a **general consolidated regulatory circular** intended for **mutual funds and related market participants** to reference the applicable rules, procedures, and compliance expectations governing mutual fund operations.\n\nBecause the actual content is missing, I cannot identify any specific **changes, deadlines, thresholds, rates, procedural requirements, or affected entities/activities** contained in the circular. A corporate compliance team should therefore treat this as a **placeholder summary only** and obtain the full circular text before relying on it for compliance decisions, filings, disclosures, or operational changes.",
+          "summarySource": "title"
         },
         {
           "sr": 118,
@@ -7862,7 +7920,9 @@
           "title": "Master Circular for Depositories",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2012/master-circular-for-depositories_22553.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a **Master Circular for Depositories**, but **no substantive text was provided**, so a true regulatory summary cannot be extracted beyond the title. Based on the title alone, it is likely a consolidated circular intended for depositories and related market participants, potentially bringing together existing instructions, compliance requirements, reporting obligations, operational standards, and any amendments applicable to depository activities. However, because the actual provisions, dates, thresholds, definitions, and procedural requirements are not included, I cannot identify what specifically changed, who is affected, or what deadlines or compliance actions are required.\n\nFor a compliance team, the only defensible takeaway from the provided material is that this is a **general/master circular relevant to depository regulation**, and the operative obligations would need to be confirmed from the full text before any implementation or gap assessment. If you provide the circular text, I can produce a detailed compliance briefing covering the exact requirements, effective dates, and impacted entities.",
+          "summarySource": "title"
         },
         {
           "sr": 119,
@@ -7872,7 +7932,9 @@
           "title": "Master Circular for Stock Exchanges / Cash Market",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2012/master-circular-for-stock-exchanges-cash-market_22556.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is a **Master Circular for Stock Exchanges / Cash Market**, which indicates a consolidated regulatory framework governing the **cash-market operations of stock exchanges** rather than a single new rule. Because no document text was provided, I cannot identify any specific amendments, numeric thresholds, deadlines, or procedural changes; the only reliable takeaway is that this is a **general compliance reference document** likely intended to compile existing requirements applicable to exchanges and related market participants operating in the cash segment.\n\nFor a corporate compliance team, the practical significance is that this type of circular is usually used to locate the current operative obligations for **stock exchanges, trading members, and other cash-market participants**, including rules on trading, surveillance, reporting, settlement, and operational controls. However, since the body of the document is unavailable, there is **no basis to conclude any new requirement, effective date, or enforcement deadline** from the title alone. If you share the text or even an excerpt, I can produce a substantive compliance summary with the exact obligations, dates, and affected entities.",
+          "summarySource": "title"
         },
         {
           "sr": 120,
@@ -7882,7 +7944,9 @@
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2012/master-circular-on-matters-relating-to-exchange-traded-derivatives_21895.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a **general master circular** titled **“Master Circular on Matters relating to Exchange Traded Derivatives”**, but no document text was provided beyond the title, so I cannot identify any specific rule changes, deadlines, thresholds, filing requirements, or obligations contained in the circular itself. Based on the title alone, the circular would be expected to consolidate or organize the regulatory framework governing **exchange-traded derivative products and related market participants**, such as trading, clearing, risk management, margining, reporting, and compliance procedures applicable to entities operating in those markets. However, because the actual content is not available, I cannot say what was changed, what dates apply, which entities are directly affected, or whether any new compliance steps are imposed.\n\nFor a compliance team, the only reliable conclusion from the provided material is that this is a **high-level reference document** concerning exchange-traded derivatives, and it should be reviewed against the full circular or underlying text before determining operational impact. If you provide the full text or even excerpts, I can produce a precise compliance-focused summary with the exact requirements, effective dates, and affected entities.",
+          "summarySource": "title"
         },
         {
           "sr": 121,
@@ -7892,7 +7956,9 @@
           "title": "Master Circular for Mutual Funds",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2011/master-circular-for-mutual-funds_14415.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“Master Circular for Mutual Funds”** and, because no substantive text was provided, only a **general summary** can be given. A master circular of this type is typically a consolidated guidance document issued for the mutual fund industry, bringing together applicable regulatory requirements, compliance procedures, reporting expectations, governance standards, investor-protection rules, and operational obligations into one reference point for fund houses and related market participants. For a corporate compliance team, the key takeaway from the title alone is that the document is intended to govern **mutual fund operations and compliance** broadly, and would likely apply to **asset management companies, trustees, sponsors, registrars, distributors, and other entities involved in mutual fund activities**.\n\nBecause the actual content was not supplied, no specific changes, deadlines, monetary thresholds, rates, filing dates, or procedural updates can be identified from the document itself. Compliance staff should therefore treat this as a **placeholder summary only** and review the full circular to determine the exact obligations, any revised requirements versus prior circulars, and whether there are new or amended duties affecting product launch, disclosure, valuation, investor servicing, risk management, or periodic reporting.",
+          "summarySource": "title"
         },
         {
           "sr": 122,
@@ -7902,7 +7968,9 @@
           "title": "AML/CFT- Master Circular",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/aml-cft-master-circular_14421.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“AML/CFT- Master Circular,”** which indicates it is a **general anti-money laundering and counter-terrorist financing consolidated circular** rather than a specific change notice. Because no body text is provided, there are **no identifiable amendment details, effective dates, deadlines, thresholds, reporting timelines, or procedural changes** that can be summarized from the document itself. The title suggests the circular would be intended for institutions or entities subject to AML/CFT obligations—typically regulated financial institutions and other covered businesses—but the exact scope, requirements, and compliance actions cannot be confirmed without the underlying text. For a compliance team, the only defensible takeaway from the provided content is that this is a **general summary placeholder** and the full circular would need to be reviewed to determine any actual obligations, updates, or enforcement-relevant requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 123,
@@ -7912,7 +7980,9 @@
           "title": "Master Circular for Depositories",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-depositories_14419.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "The document titled **“Master Circular for Depositories”** appears to be a **general consolidated regulatory circular** for depositories, but **no body text was provided**, so no specific amendments, thresholds, deadlines, procedural changes, or new compliance obligations can be identified from the content available. Based on the title alone, it likely serves as an umbrella document compiling and organizing existing requirements applicable to depositories and possibly related market participants, rather than introducing a single discrete rule change.\n\nFor a corporate compliance team, the key point is that **this summary cannot confirm any particular operational impact, effective date, or reporting obligation** because the underlying provisions are missing. If you can provide the text or sections of the circular, I can produce a full compliance-focused summary with the exact requirements, affected entities, deadlines, and any numerical limits or filing procedures.",
+          "summarySource": "title"
         },
         {
           "sr": 124,
@@ -7922,7 +7992,9 @@
           "title": "Master circular for Exchange Traded Derivatives",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-exchange-traded-derivatives_14416.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“Master circular for Exchange Traded Derivatives”**, but no substantive text from the circular was provided, so a detailed regulatory summary of specific requirements, thresholds, dates, or procedural changes cannot be made from the available content. Based on the title alone, this appears to be a **general consolidated circular** covering the rules and compliance framework for **exchange-traded derivative products**—typically the obligations applicable to market participants such as exchanges, brokers, clearing members, and other entities involved in trading, clearing, settlement, margining, reporting, risk controls, and investor protection in derivative markets.  \n\nFor a corporate compliance team, the key point is that this likely functions as an **umbrella document** collecting and organizing existing regulatory requirements into one place, rather than introducing a single standalone requirement. However, because the underlying provisions are not included, it is not possible to identify any **new or changed obligations, effective dates, numeric limits, margin/risk parameters, reporting deadlines, approval requirements, or affected business activities** from the provided material.  \n\nIf you share the actual circular text or excerpts, I can produce a complete compliance-focused summary with the specific duties, deadlines, affected entities, and action items.",
+          "summarySource": "title"
         },
         {
           "sr": 125,
@@ -7932,7 +8004,9 @@
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-stock-exchange-cash-market_14418.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a **Master Circular for Stock Exchange – Cash Market**, but **no document text was provided**, so I can only give a **high-level, title-based general summary** rather than a source-specific compliance briefing. Based on the title alone, the circular is likely an **umbrella or consolidated regulatory document** that brings together existing rules, procedural requirements, and operational standards applicable to the **cash market segment of stock exchanges**—that is, trading in delivery-based equity and other spot-market securities transactions rather than derivatives.\n\nFor a corporate compliance team, the practical significance of a master circular of this kind is usually that it serves as a **single reference point for exchange-level obligations** affecting market infrastructure, trading members, and possibly issuers or participants using the cash segment. It may cover matters such as **trading hours, order entry and matching, settlement processes, risk management, surveillance, reporting, listing-related obligations, investor protection measures, and member compliance requirements**, but I cannot confirm any particular rule, threshold, deadline, or amendment without the actual text.\n\nBecause no body content was supplied, I cannot identify **what specifically changed, whether any new deadlines or effective dates apply, whether any numerical thresholds or rates were revised, or which exact entities are newly impacted**. If you provide the circular text or even a screenshot/PDF excerpt, I can produce a **fully detailed compliance summary** that identifies the operative requirements, dates, exceptions, and action items for your team.",
+          "summarySource": "title"
         },
         {
           "sr": 126,
@@ -7942,7 +8016,9 @@
           "title": "Master Circular for Stock Exchanges and Depositories",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-stock-exchanges-and-depositories_14417.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a **general summary based only on the title** “Master Circular for Stock Exchanges and Depositories,” because no document text was provided. A master circular of this type typically serves as an umbrella compliance instrument that consolidates and organizes existing regulatory directions applicable to **stock exchanges and depositories**, rather than introducing a single isolated rule; it is generally used to bring together ongoing requirements, procedural expectations, and compliance standards in one place for easier reference by regulated market infrastructure institutions.\n\nFor a corporate compliance team, the practical significance is that the circular would likely govern the conduct, systems, oversight, and reporting obligations of **recognized stock exchanges and registered depositories**, and possibly the intermediaries or participants that operate through them, depending on the scope of the underlying provisions. Because no substantive text is available here, I cannot identify specific amendments, numerical thresholds, effective dates, deadlines, filing formats, or new procedural steps; however, in compliance practice, master circulars should be treated as controlling reference documents that may reaffirm prior obligations, supersede older circulars on the same subject, and require periodic checking for updates, annexures, or linked circulars.\n\nIf this document is relevant to your organization, the key action would be to confirm whether your business interacts directly with stock exchanges or depositories, then map any applicable obligations in the full circular against internal controls, reporting calendars, governance procedures, and technology/process ownership. If you can provide the actual circular text or annexures, I can produce a precise compliance summary with all operative requirements, dates, thresholds, and affected entities.",
+          "summarySource": "title"
         },
         {
           "sr": 127,
@@ -7952,7 +8028,9 @@
           "title": "Master Circular on Administration of Stock Exchanges, Arbitration in recognised Stock Exchanges and Stock Exchanges / trading platform for Small & Medium Enterprises including guidelines for Market Makers",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-on-administration-of-stock-exchanges-arbitration-in-recognised-stock-exchanges-and-stock-exchanges-trading-platform-for-small-and-medium-enterprises-including-guidelines-for-market-ma-_14420.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a **Master Circular** covering the administration of **recognised stock exchanges**, the **arbitration framework** applicable to those exchanges, and the rules governing **stock exchanges / trading platforms for Small and Medium Enterprises (SMEs)**, including the **guidelines for market makers**. Based on the title alone, it likely consolidates and standardizes the regulatory requirements that exchanges and related market participants must follow in areas such as exchange governance, dispute resolution/arbitration processes, and the operating framework for SME trading venues and designated market-making arrangements.\n\nBecause no body text was provided, I cannot state the specific amendments, effective dates, thresholds, procedural steps, or compliance deadlines contained in the circular. For a compliance team, the key takeaway from the title is that this is intended to be a **consolidated governing instrument** for recognized exchanges and SME platforms, so any exchange, trading platform operator, market maker, or member subject to these regimes would need to review the full circular to identify updated administrative obligations, arbitration procedures, and market-maker requirements. If you share the text, I can produce a complete, clause-level compliance summary with all dates, numeric criteria, and obligations.",
+          "summarySource": "title"
         },
         {
           "sr": 128,
@@ -7962,7 +8040,9 @@
           "title": "Master Circular for Depositories",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“Master Circular for Depositories”**, but no body text was provided, so a detailed substantive summary of specific regulatory changes, deadlines, thresholds, procedures, or obligations cannot be derived from the document itself. Based on the title alone, it appears to be a **general consolidated circular** intended for **depositories and other market infrastructure participants or regulated entities that interface with depository operations**, likely serving as a reference compilation of applicable rules, instructions, and compliance requirements.\n\nFor a corporate compliance team, the practical takeaway is that this appears to be an umbrella document related to **depository regulation and operations**, but **no specific new requirement, amendment, effective date, or numeric standard can be confirmed from the provided content**. If you share the full text or sections of the circular, I can produce a proper compliance-focused summary with the exact obligations, affected entities, timelines, and any reporting or procedural changes.",
+          "summarySource": "title"
         },
         {
           "sr": 129,
@@ -7972,7 +8052,9 @@
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“Master Circular for Stock Exchange - Cash Market,”** but no body text was provided, so a **substantive regulatory summary cannot be extracted from the document itself**. Based on the title alone, it appears to be a **general umbrella circular** intended for stock exchanges and participants in the **cash/equity market**, likely consolidating or organizing applicable operating, compliance, and surveillance requirements rather than introducing a single narrow rule.\n\nBecause the full content is missing, I cannot identify any **specific changes, deadlines, thresholds, rates, affected entities, or new procedures** that a compliance team would need to implement. A corporate compliance officer should therefore treat this as a **placeholder reference only** and obtain the full circular text before relying on it for obligations, controls, or policy updates.\n\nIf you can provide the actual circular text or attachments, I can produce a complete compliance-focused summary with the exact requirements, effective dates, and impacted activities.",
+          "summarySource": "title"
         },
         {
           "sr": 130,
@@ -7982,7 +8064,9 @@
           "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a **master circular** setting out the regulatory framework for **allotment of codes to stock exchanges, subsidiary management by stock exchanges, governance of recognised stock exchanges, and arbitration procedures within recognised stock exchanges**. Based on the title alone, it is likely intended to consolidate and standardize the rules that apply to **recognised stock exchanges and their subsidiaries**, including how exchange codes are assigned, how subsidiaries are to be managed and controlled, and what governance standards exchange operators must meet.\n\nFor a compliance team, the practical takeaway is that the circular likely governs the **institutional structure and oversight obligations** of recognised stock exchanges rather than day-to-day trading rules. It may impose requirements on how exchanges are organised, how related entities are supervised, and how disputes arising on or through the exchange are to be handled through formal **arbitration mechanisms**.\n\nBecause no document text was provided, I cannot identify any **specific amendments, effective dates, numerical thresholds, or procedural changes** beyond what the title indicates. A compliance officer should treat this as a **general summary only** and review the actual circular text for the exact obligations, deadlines, filing requirements, governance standards, and arbitration procedures that apply.",
+          "summarySource": "title"
         },
         {
           "sr": 131,
@@ -7992,7 +8076,9 @@
           "title": "Master Circular on Oversight of Members (Stock Brokers/Trading Members/Clearing Members of any Segment of Stock Exchanges and Clearing Corporations)",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/mar-2010/master-circular-on-oversight-of-members-stock-brokers-trading-members-clearing-members-of-any-segment-of-stock-exchanges-and-clearing-corporations-_2039.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a **general master circular** on the **oversight of members**—specifically **stock brokers, trading members, and clearing members** operating in **any segment of stock exchanges and clearing corporations**. Because no document text was provided beyond the title, I can only infer the broad subject matter: it likely consolidates or sets out the supervisory, compliance, and monitoring framework that exchanges and clearing corporations must apply to their members, rather than announcing a single narrow amendment or one-off requirement.\n\nFrom the title alone, the compliance significance is that the circular would apply to **all relevant member categories across all market segments**, so firms engaged in brokerage, trading membership, or clearing membership would need to review it for ongoing obligations under the oversight regime. A compliance team would typically expect such a master circular to cover matters such as member surveillance, risk monitoring, reporting, inspections, disciplinary/escalation processes, and any conditions tied to continued membership or activity in exchange and clearing operations.\n\nHowever, **no effective date, deadline, threshold, fee, rate, or specific procedural change is available from the provided content**, so I cannot responsibly state any exact operational requirement. For a complete compliance review, the underlying circular text would be needed to identify the precise obligations, timelines, and whether any new controls, submissions, or certification requirements were introduced. As provided, this can only be summarized as a **general oversight framework notice affecting market intermediaries and clearing participants**.",
+          "summarySource": "title"
         },
         {
           "sr": 132,
@@ -8002,7 +8088,9 @@
           "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a **general master circular** setting out the authority’s **AML/CFT standards**, but no document text was provided, so I cannot identify any specific amendments, thresholds, deadlines, or procedural changes beyond the subject matter indicated by the title. Based on the title alone, the circular would be expected to consolidate or restate the core anti-money laundering and counter-financing of terrorism requirements applicable to regulated entities, such as customer due diligence, transaction monitoring, suspicious activity reporting, record retention, sanctions/terrorism-financing screening, and internal controls/training. It would likely apply to institutions subject to the regulator’s AML/CFT framework, but the exact covered entities, effective date, and compliance deadlines cannot be determined from the information provided. Because no substantive text was included, this should be treated only as a high-level placeholder summary, not a compliance-grade interpretation of any specific obligation.",
+          "summarySource": "title"
         },
         {
           "sr": 133,
@@ -8012,7 +8100,9 @@
           "title": "Master Circular-Mutual Funds",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“Master Circular – Mutual Funds”**, which indicates it is a consolidated or umbrella regulatory circular for the mutual fund sector rather than a single transaction-specific rule. Because no substantive text was provided beyond the title, I cannot identify any actual changes, deadlines, thresholds, fee rates, filing requirements, eligibility rules, or procedural obligations that it imposes. At most, a compliance team should treat this as a general mutual-fund regulatory reference document that would typically be relevant to **mutual fund houses, asset management companies, trustees, custodians, distributors, and other entities involved in the offering, management, or sale of mutual fund schemes**.\n\nFor compliance purposes, the key takeaway from the title alone is that this is likely a **master compilation of applicable requirements** governing mutual funds, and firms in that business line would need to verify the full circular text to determine their specific obligations. Since the body of the document is not available, there is **no confirmed effective date, compliance deadline, monetary threshold, or amended requirement** that can be summarized here. If you provide the actual circular text, I can produce a detailed compliance summary with the exact obligations, dates, and impacted entities.",
+          "summarySource": "title"
         },
         {
           "sr": 134,
@@ -8022,7 +8112,9 @@
           "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
           "desc": "",
           "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is a **Master Circular on Anti Money Laundering (AML) and Combating Financing of Terrorism (CFT) standards**, which indicates it is a consolidating regulatory instrument that gathers and restates the applicable AML/CFT obligations for covered entities. Because no text of the circular is provided, I cannot identify any specific amendments, implementation deadlines, numeric thresholds, reporting timeframes, or new procedures introduced in the document itself; based on the title alone, the safest conclusion is that it serves as a general compliance framework rather than a single transaction- or product-specific rule change.\n\nFor a corporate compliance team, the key relevance is that the circular likely sets out the baseline duties for institutions subject to AML/CFT supervision, such as customer due diligence, ongoing monitoring, suspicious transaction reporting, recordkeeping, internal controls, sanctions-screening, employee training, and governance/oversight expectations. The circular would typically affect regulated financial institutions and any other reporting entities covered under the AML/CFT regime, and compliance teams should treat it as the controlling reference document for aligning internal AML/CFT policies, procedures, and controls.\n\nSince the underlying content is not available, this summary cannot confirm whether there are any new or changed obligations, effective dates, filing deadlines, threshold amounts, or enforcement consequences. A compliance officer should review the full circular text before relying on this summary, especially to determine whether it supersedes prior AML/CFT guidance, introduces updated customer identification or enhanced due diligence requirements, or changes the timing and format of suspicious activity and regulatory reports.",
+          "summarySource": "title"
         }
       ],
       "ts": 1798799338499,
@@ -9702,7 +9794,9 @@
           "title": "Consultation Paper on Measures for Regulation of Activities of Credit Rating Agencies (CRAs)  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jul-2025/consultation-paper-on-measures-for-regulation-of-activities-of-credit-rating-agencies-cras-_95142.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a consultation paper, not a final rule, and it concerns proposed measures for regulating the activities of Credit Rating Agencies (CRAs). Because no substantive text was provided beyond the title, the specific regulatory changes, thresholds, deadlines, procedures, and affected entities cannot be identified from the document content itself. At a minimum, the paper indicates that the regulator is seeking comments on how CRA activities should be regulated, which suggests potential future requirements for rating issuance, oversight, governance, conduct, or compliance controls affecting credit rating firms and possibly market participants that rely on their ratings. For a compliance team, the key takeaway is that this is an early-stage policy consultation only, so no definitive obligations can be extracted yet; the team should review the full paper and comment deadline once available to determine whether current CRA-related policies, disclosures, internal controls, or conflict-management procedures may need to change.",
+          "summarySource": "title"
         },
         {
           "sr": 115,
@@ -9712,7 +9806,9 @@
           "title": "CONSULTATION PAPER ON REVIEW OF REGULATORY FRAMEWORK ON PERMISSIBLE BUSINESS ACTIVITIES FOR ASSET MANAGEMENT COMPANIES (AMCs) UNDER REGULATION 24 OF THE SEBI (MUTUAL FUNDS) REGULATIONS, 1996  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jul-2025/consultation-paper-on-review-of-regulatory-framework-on-permissible-business-activities-for-asset-management-companies-amcs-under-regulation-24-of-the-sebi-mutual-funds-regulations-1996_95166.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a consultation paper from SEBI reviewing the regulatory framework governing the permissible business activities of Asset Management Companies (AMCs) under Regulation 24 of the SEBI (Mutual Funds) Regulations, 1996. Based on the title alone, the document appears to be seeking public comments on whether the current restrictions and allowed activities for AMCs should be revised, expanded, or otherwise clarified, but no specific proposed amendments, thresholds, implementation dates, or compliance deadlines are provided in the supplied content. Because no body text is included, there are no identifiable changes to summarize regarding particular activities, entities, reporting procedures, or operational requirements beyond the fact that the review concerns AMC business permissions under the mutual fund regulatory regime.  \n\nFor a compliance team, the practical takeaway is that this is a policy consultation affecting AMCs and their permitted lines of business under Regulation 24, and it may lead to future rule changes that could alter what ancillary or non-core activities AMCs may undertake. Since the text provided contains no substantive provisions, this should be treated as a general notice to monitor SEBI’s consultation process and any subsequent circular, amendment, or final regulatory decision once issued.",
+          "summarySource": "title"
         },
         {
           "sr": 116,
@@ -9722,7 +9818,9 @@
           "title": "Electronic Book Provider platform for issuance of instruments by Not for Profit Organizations on Social Stock Exchange   Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jul-2025/electronic-book-provider-platform-for-issuance-of-instruments-by-not-for-profit-organizations-on-social-stock-exchange_95029.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a title-only notice, so the substance cannot be determined from the document text itself. Based on the title alone, it seems to relate to an “Electronic Book Provider” platform used for the issuance of instruments by Not for Profit Organizations on a Social Stock Exchange, which likely concerns the process or infrastructure through which such organizations issue eligible instruments and have them recorded/managed electronically. Because no body text, circular language, dates, thresholds, procedural steps, or compliance requirements are provided, I cannot confirm what has changed, what entities are specifically affected, whether any filing, onboarding, disclosure, or reporting obligations are being imposed, or whether there are any effective dates or deadlines.\n\nFor a corporate compliance team, the only defensible takeaway is that this is a potentially relevant market-infrastructure/regulatory item for organizations involved in Social Stock Exchange issuances, but the actual requirements are not available in the provided content. If you share the full document text, I can produce a proper compliance summary with the exact obligations, dates, and affected parties.",
+          "summarySource": "title"
         },
         {
           "sr": 117,
@@ -9732,7 +9830,9 @@
           "title": "Consultation on Draft Circular on Review of Framework for Conversion of Private Listed InvIT into Public InvIT  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jul-2025/consultation-on-draft-circular-on-review-of-framework-for-conversion-of-private-listed-invit-into-public-invit_94936.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is a **consultation notice** on a **draft circular** concerning the **review of the framework for converting a private listed Infrastructure Investment Trust (InvIT) into a public InvIT**. Based on the title alone, it appears to be part of a regulatory proposal rather than an already-effective rule, so the immediate compliance significance is that affected market participants may need to review the draft and potentially submit comments before the framework is finalized. The title indicates the focus is specifically on the **conversion process** from **private listed InvIT status to public InvIT status**, which would be relevant to InvIT sponsors, investment managers, trustees, and other entities involved in structuring or advising on listed infrastructure vehicles.\n\nBecause no substantive body text was provided, **no specific changes, thresholds, procedural steps, effective dates, or deadlines can be confirmed from the document content itself**. There is also no information available here on whether the draft circular introduces new eligibility conditions, disclosure requirements, lock-in provisions, pricing rules, approval mechanics, or investor-protection safeguards. For compliance purposes, the only certain takeaway is that this is a **regulatory consultation on possible revisions to the conversion framework**, and any organization with current or planned exposure to listed InvIT conversions should review the draft circular directly and assess whether to provide comments through the consultation mechanism referenced in the title (“Click here to provide your comments”).",
+          "summarySource": "title"
         },
         {
           "sr": 118,
@@ -9742,7 +9842,9 @@
           "title": "Revised Guidelines for Capacity Planning and Real Time Performance Monitoring framework of Market Infrastructure Institutions with Commodity Derivative Segment  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jun-2025/revised-guidelines-for-capacity-planning-and-real-time-performance-monitoring-framework-of-market-infrastructure-institutions-with-commodity-derivative-segment_94864.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be a **general guidance/revision notice**, but because no substantive text was provided, the only reliable basis for summary is the title: **“Revised Guidelines for Capacity Planning and Real Time Performance Monitoring framework of Market Infrastructure Institutions with Commodity Derivative Segment.”** On that basis, it indicates that **market infrastructure institutions (MIIs) that operate a commodity derivative segment** are subject to a revised framework governing how they must plan for capacity and how they must monitor performance in real time. The likely compliance focus is on ensuring such exchanges/clearing systems have adequate infrastructure, monitoring tools, and operational resilience so that trading and related systems can handle current and projected activity without degradation.\n\nBecause the underlying document content was not provided, I **cannot confirm any specific rule changes, thresholds, reporting formats, implementation deadlines, or numerical requirements**. No effective date, transition period, or filing obligation is available from the title alone. A compliance team should treat this as a signal to review the full revised guidelines directly to identify the precise requirements for capacity assessment, monitoring frequency, escalation procedures, and any operational or governance obligations imposed on affected MIIs.",
+          "summarySource": "title"
         },
         {
           "sr": 119,
@@ -9752,7 +9854,9 @@
           "title": "Consultation Paper on Strengthening Governance of Market Infrastructure Institutions (MIIs)  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jun-2025/consultation-paper-on-strengthening-governance-of-market-infrastructure-institutions-miis-_94773.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a consultation paper titled **“Consultation Paper on Strengthening Governance of Market Infrastructure Institutions (MIIs)”** and, based on the title alone, it appears to be a **general proposal/consultation rather than a final binding rule**. The document suggests that the regulator is seeking feedback on **governance enhancements for market infrastructure institutions**, which would typically include entities such as exchanges, clearing corporations, and depositories, but **the specific changes, thresholds, deadlines, implementation timetable, and compliance procedures are not available because the document content was not provided**.\n\nFor a corporate compliance team, the key takeaway is that this paper likely signals **potential future changes to board oversight, independence, internal controls, accountability, or governance standards** for MIIs, and affected entities should review the proposal once the substantive text is available and consider submitting comments. Since no body text was supplied, **no exact obligations, effective dates, numerical limits, or procedural requirements can be confirmed from this record**.",
+          "summarySource": "title"
         },
         {
           "sr": 120,
@@ -9762,7 +9866,9 @@
           "title": "Modification of Unique Client Code by Market Makers (MMs) of ETFs and certain institutional and non-institutional clients including clients clearing through custodians without levy of penalty  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jun-2025/modification-of-unique-client-code-by-market-makers-mms-of-etfs-and-certain-institutional-and-non-institutional-clients-including-clients-clearing-through-custodians-without-levy-of-penalty_94719.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a rule/relief update concerning the modification of Unique Client Code (UCC) by market makers in exchange-traded funds (ETFs) and by certain institutional and non-institutional clients, including clients that clear through custodians. Based on the title alone, the key compliance point is that the framework permits UCC changes for these specified participant groups without the imposition of a penalty, suggesting a carve-out or relaxation from the usual penalty regime that would otherwise apply to UCC modification activity.\n\nFor compliance purposes, the affected entities are market makers in ETFs, along with certain institutional and non-institutional clients, specifically including those whose trades are cleared through custodians. The practical implication is that these participants may be allowed to update or modify their UCC under the specified conditions without triggering penalty exposure, but the title does not provide the exact procedural requirements, eligibility criteria, timing, or documentation standards.\n\nNo effective date, deadline, threshold, or rate is provided in the supplied content, so those details cannot be confirmed from this record. Because the document content is not included, this should be treated as a high-level, general summary only, and a compliance team would need the full text to determine the exact scope, conditions, and reporting/process changes.",
+          "summarySource": "title"
         },
         {
           "sr": 121,
@@ -9772,7 +9878,9 @@
           "title": "Consultation Paper on guidelines for responsible usage of AI/ML In Indian Securities Markets  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jun-2025/consultation-paper-on-guidelines-for-responsible-usage-of-ai-ml-in-indian-securities-markets_94687.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a consultation paper, not a final rule, and it proposes guidelines for the responsible use of artificial intelligence and machine learning in Indian securities markets. Based on the title alone, the document appears aimed at market participants and regulated entities operating in India’s securities sector, signaling that AI/ML tools used for trading, investment decision-making, compliance, risk management, client interaction, or other market-related functions may be brought under an explicit governance framework. Because no document text is provided, no specific requirements, thresholds, deadlines, effective dates, penalties, or procedural obligations can be confirmed from the source content; however, the paper likely seeks public comments on how such systems should be designed, controlled, monitored, and used responsibly. For a compliance team, the key takeaway is that this is an early-stage regulatory proposal indicating future expectations around oversight of AI/ML use in securities markets, and it may lead to obligations relating to accountability, transparency, auditability, fairness, risk controls, and oversight of automated decision systems. This should be treated as a signal to review any current or planned AI/ML deployments in India-facing securities activities and monitor the consultation process for the actual proposed rules once the full text is available.",
+          "summarySource": "title"
         },
         {
           "sr": 122,
@@ -9782,7 +9890,9 @@
           "title": "Consultation Paper on extending certain flexibilities under accreditation framework",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jun-2025/consultation-paper-on-extending-certain-flexibilities-under-accreditation-framework_94631.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a **general summary based only on the title**, since no document text was provided. The consultation paper appears to propose **extending certain temporary flexibilities under an accreditation framework**, which suggests the regulator is seeking views on whether existing relaxed or alternative accreditation rules should continue for some period rather than expire. For a compliance team, the key implication is that the paper likely affects **entities operating under that accreditation regime** and may change how they evidence eligibility, maintain accreditation, or comply with ongoing conditions if the flexibilities are prolonged.\n\nBecause no content was provided, **no specific requirements, thresholds, deadlines, effective dates, or procedural changes can be confirmed** from the document itself. A compliance officer should treat this as a **consultation-stage policy proposal**, meaning there is not necessarily an immediate binding rule change yet; instead, the practical task is to monitor the outcome of the consultation for any extension period, revised conditions, or sunset dates affecting accredited firms or applicants. If you share the full paper, I can produce a precise compliance-focused summary with the actual obligations, dates, and impacted activities.",
+          "summarySource": "title"
         },
         {
           "sr": 123,
@@ -9792,7 +9902,9 @@
           "title": "Consultation paper on draft circular mandating periodic disclosure requirements for Securitised Debt Instruments (SDIs)  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jun-2025/consultation-paper-on-draft-circular-mandating-periodic-disclosure-requirements-for-securitised-debt-instruments-sdis-_94612.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This consultation paper announces a draft circular that would create mandatory periodic disclosure requirements for Securitised Debt Instruments (SDIs). Based on the title alone, the document appears aimed at improving ongoing transparency for SDI issuers or market participants by requiring regular reporting/disclosure rather than only one-time issuance disclosures. Because no body text was provided, the specific disclosure items, frequency, filing format, responsible entity, thresholds, and implementation timeline are not available and should be confirmed from the draft circular itself before assessing compliance impact.\n\nFor a compliance team, the key takeaway is that this is a rulemaking consultation rather than an immediately effective obligation, so the current action item is to review the proposed periodic disclosure framework and submit comments if relevant. At this stage, there are no stated effective dates, deadlines, numerical thresholds, or procedural requirements in the provided content. The document title does indicate that the subject matter is SDIs specifically, so any entity issuing, servicing, managing, listing, or otherwise responsible for SDIs should monitor the consultation closely for the final disclosure duties that may be imposed.",
+          "summarySource": "title"
         },
         {
           "sr": 124,
@@ -9802,7 +9914,9 @@
           "title": "Consultation paper on draft circular on Frequently Asked Questions (FAQs) related to regulatory provisions for Research Analysts  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/jun-2025/consultation-paper-on-draft-circular-on-frequently-asked-questions-faqs-related-to-regulatory-provisions-for-research-analysts_94473.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is a **consultation paper** issuing a **draft circular of Frequently Asked Questions (FAQs)** that clarify the **regulatory provisions applicable to Research Analysts**. Based on the title alone, it appears to be intended to help regulated entities understand how existing research analyst rules should be interpreted and applied in practice, rather than introducing a wholly new regulatory framework. Because the document content was not provided, I cannot identify the specific FAQs, any exact rule changes, thresholds, procedural requirements, or the compliance dates/deadlines contained in the draft circular.\n\nFrom a compliance perspective, the key point is that this is a **request for public comments** on proposed clarification material, so firms that act as research analysts, publish research reports, or otherwise fall within the relevant research analyst regulatory perimeter should review the draft circular once available and assess whether their current policies, disclosures, registration status, conflict-management controls, and distribution practices need adjustment. Any final obligations would depend on the final circular after consultation and should be tracked for implementation once the regulator issues the definitive version.",
+          "summarySource": "title"
         },
         {
           "sr": 125,
@@ -9812,7 +9926,9 @@
           "title": "Consultation Paper on proposal to facilitate relaxation in regulatory compliances for  FPI applicants investing only in Indian Government Bonds  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/may-2025/consultation-paper-on-proposal-to-facilitate-relaxation-in-regulatory-compliances-for-fpi-applicants-investing-only-in-indian-government-bonds_93906.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a **consultation paper**, not a final rule or binding circular, and based on the title alone it proposes **relaxing regulatory compliance requirements for Foreign Portfolio Investor (FPI) applicants that invest only in Indian Government Bonds (IGBs)**. The apparent policy intent is to make the FPI registration/compliance framework easier for a narrower class of investors whose activity is limited solely to Indian sovereign debt, rather than to the broader FPI universe that can invest across Indian securities markets.\n\nBecause no document text was provided, **no specific compliance changes, thresholds, deadlines, effective dates, procedural steps, or filing requirements can be confirmed from the source available here**. A compliance team should therefore treat this only as a notice that a relaxation is being considered, and monitor the consultation for the actual proposed rule changes, any eligibility conditions defining “investing only in Indian Government Bonds,” and whether existing or new FPIs would be affected differently. The title also indicates there is a comment opportunity (“Click here to provide your comments”), so affected firms may need to review the draft proposal and submit feedback within the consultation window once the full paper is available.",
+          "summarySource": "title"
         },
         {
           "sr": 126,
@@ -9822,7 +9938,9 @@
           "title": "Consultation Paper on providing flexibility to AIFs to offer Co-Investment opportunities to investors within the AIF structure under AIF Regulations  Click here to see rationale for rejection of comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/may-2025/consultation-paper-on-providing-flexibility-to-aifs-to-offer-co-investment-opportunities-to-investors-within-the-aif-structure-under-aif-regulations_93883.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a consultation paper, not a final rule, and it proposes giving Alternative Investment Funds (AIFs) greater flexibility to offer co-investment opportunities to investors within the AIF structure under the AIF Regulations. Based on the title alone, the core issue appears to be whether and how an AIF can let its investors participate alongside the fund in investments, without requiring those co-investments to be structured outside the AIF framework. The proposal would therefore affect AIF managers, sponsors, and investors in AIF schemes that want to allocate opportunities on a co-investment basis, and it is aimed at clarifying or expanding the permissible structure under the existing AIF regulatory regime.\n\nNo specific operative requirements, deadlines, thresholds, procedural steps, or effective dates are provided in the content you supplied, so none can be stated with confidence. Because this is only the consultation paper title and no body text is available, the safest compliance takeaway is that the document signals a potential future regulatory change rather than an immediately binding obligation. A compliance team would need to review the full consultation paper and any final regulatory amendment to determine the exact eligibility conditions, investor rights, allocation mechanics, disclosure obligations, and implementation timeline.",
+          "summarySource": "title"
         },
         {
           "sr": 127,
@@ -9832,7 +9950,9 @@
           "title": "Consultation Paper on use of liquid mutual funds for compliance with deposit requirement by Investment Advisers and Research Analysts  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/may-2025/consultation-paper-on-use-of-liquid-mutual-funds-for-compliance-with-deposit-requirement-by-investment-advisers-and-research-analysts_93881.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This consultation paper concerns a proposed regulatory change allowing Investment Advisers and Research Analysts to use liquid mutual funds to satisfy the prescribed “deposit requirement” applicable to them. Based on the title alone, the document appears to seek public comments on whether and how this compliance mechanism should be permitted, rather than announcing an immediately effective rule change.\n\nFor a compliance team, the key point is that the affected entities are Investment Advisers and Research Analysts, and the subject matter is their regulatory deposit obligation. The proposal likely concerns substituting or supplementing the existing deposit method with investment in liquid mutual funds, which could affect how firms structure compliance reserves or collateral-like deposits. Because no body text was provided, no effective date, deadline, thresholds, procedural steps, or exact conditions can be confirmed from the source material.\n\nThe document should therefore be treated as a consultation-stage item only, meaning there may be a future rule or circular after comments are reviewed. A compliance team would want to monitor for the final version to determine the exact eligibility criteria, any limits on the amount that can be maintained in liquid mutual funds, valuation or lock-in rules, and whether the deposit must be held through a particular intermediary or reported in a specific way.",
+          "summarySource": "title"
         },
         {
           "sr": 128,
@@ -9842,7 +9962,9 @@
           "title": "DRAFT CIRCULAR FOR PUBLIC COMMENTS - Modification to Chapter VII of the Master Circular for listing obligations and disclosure requirements for Non-Convertible Securities, Securitized Debt Instruments and Commercial Paper  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/may-2025/draft-circular-for-public-comments-modification-to-chapter-vii-of-the-master-circular-for-listing-obligations-and-disclosure-requirements-for-non-convertible-securities-securitized-debt-instruments-_93872.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a **draft circular issued for public comments** proposing a **modification to Chapter VII of the Master Circular on listing obligations and disclosure requirements** applicable to **non-convertible securities, securitized debt instruments, and commercial paper**. Based on the title alone, the document appears to signal that the regulator is considering changes to the existing listing/disclosure framework for these instruments, but **the specific rule changes, compliance steps, thresholds, dates, and affected procedural requirements are not provided in the content supplied**.\n\nFor a corporate compliance team, the key takeaway is that this is **not yet a final operative rule**, but a consultation draft that may lead to amended ongoing obligations for issuers, listed entities, and other regulated participants involved in these instruments. Since the text provided contains no substantive provisions, there are **no confirmed effective dates, deadlines, numerical thresholds, or new filing/disclosure procedures** to summarize from the document itself.\n\nCompliance teams should treat this as a **watch item**: monitor the consultation process, review the eventual redline or final circular once issued, and assess whether any existing issuance, listing, reporting, or disclosure controls for debt securities, securitized instruments, or commercial paper need to be updated. If you share the full circular text, I can produce a precise compliance summary with the actual amendments and obligations.",
+          "summarySource": "title"
         },
         {
           "sr": 129,
@@ -9852,7 +9974,9 @@
           "title": "Consultation Paper on Separate carve out for Voluntary Delisting of Public Sector Undertakings  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/may-2025/consultation-paper-on-separate-carve-out-for-voluntary-delisting-of-public-sector-undertakings_93820.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a consultation paper proposing a separate carve-out framework for the voluntary delisting of Public Sector Undertakings (PSUs). Because no document text was provided beyond the title, there are no specific operative provisions, thresholds, timelines, procedural steps, or compliance obligations to summarize in detail; the only clear point is that the paper appears to seek comments on whether PSUs should be treated differently from other listed companies when they seek to voluntarily delist. For a corporate compliance team, the practical takeaway is that the paper may signal possible future changes to delisting rules applicable to government-owned listed entities, but the exact impact, eligibility criteria, approval process, pricing requirements, shareholder protections, or effective dates cannot be determined from the supplied content. At this stage, the document should be treated as a policy consultation only, not as an enacted rule, and any compliance response would depend on the detailed proposals contained in the full text.",
+          "summarySource": "title"
         },
         {
           "sr": 130,
@@ -9862,7 +9986,9 @@
           "title": "Consultation Paper on Rationalization of Placement Document for Qualified Institutions Placement  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/may-2025/consultation-paper-on-rationalization-of-placement-document-for-qualified-institutions-placement_93777.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a consultation paper, not a final rule or binding circular, and it concerns the rationalization of the placement document used for a Qualified Institutions Placement (QIP). Based on the title alone, the document appears to be seeking stakeholder comments on simplifying or revising the disclosure/documentation requirements associated with QIP issuances to qualified institutional investors. Because no substantive text was provided, there are no confirmed changes, effective dates, thresholds, procedural steps, or compliance deadlines that can be reported from the document itself.  \n\nFor a corporate compliance team, the key takeaway is that this appears to be a policy-development document affecting companies or issuers that access capital through the QIP route and the associated placement document preparation process. The practical implication is that compliance, legal, and capital markets teams should review the eventual final framework once issued, since any rationalization of the placement document could alter required disclosures, document structure, approval workflows, or verification obligations for QIP transactions. At this stage, however, the only definite action indicated by the title is that comments are being solicited.",
+          "summarySource": "title"
         },
         {
           "sr": 131,
@@ -9872,7 +9998,9 @@
           "title": "Consultation Paper on Regulatory Amendments for REITs and InvITs  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/may-2025/consultation-paper-on-regulatory-amendments-for-reits-and-invits_93776.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a **consultation paper** rather than a final rule or binding circular, and the only information provided is the title: **“Consultation Paper on Regulatory Amendments for REITs and InvITs.”** Based on the title alone, the document indicates that a regulator is seeking comments on proposed changes to the rules governing **Real Estate Investment Trusts (REITs)** and **Infrastructure Investment Trusts (InvITs)**. Because no text, proposed amendment language, timelines, thresholds, or implementation details were provided, it is **not possible to identify the exact regulatory changes, affected entities, compliance deadlines, or new obligations** from the supplied content.  \n\nFor a corporate compliance team, the practical takeaway is that this is a **public consultation stage** document that may lead to future compliance changes for entities involved in REIT/InvIT management, sponsorship, investment, issuance, disclosure, or operational requirements, but the substance of those changes is not available here. If you can provide the body of the paper or the proposed amendments, I can produce a precise compliance summary with the actual requirements, dates, and thresholds.",
+          "summarySource": "title"
         },
         {
           "sr": 132,
@@ -9882,7 +10010,9 @@
           "title": "Consultation paper on amendment to Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018 with the objective of mandatory de-materialization of existing securities of select shareholders prior to IPO  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/apr-2025/consultation-paper-on-amendment-to-securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-regulations-2018-with-the-objective-of-mandatory-de-materialization-of-existin-_93728.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This consultation paper from the Securities and Exchange Board of India (SEBI) proposes an amendment to the SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018 to make dematerialization of existing securities mandatory for certain shareholders before an issuer proceeds with an initial public offering (IPO). Based on the title alone, the apparent regulatory objective is to ensure that “select shareholders” hold their pre-IPO securities in demat form before the IPO process can move forward, which would affect companies preparing to list as well as the identified shareholders whose securities are currently held in physical form.  \n\nThe proposal appears aimed at reducing settlement, transfer, and recordkeeping risks by requiring a conversion from physical to electronic holdings ahead of the public issue, but the exact categories of shareholders covered are not stated in the title and would need to be confirmed in the full paper. No effective date, transition period, compliance deadline, or threshold number of shareholders is provided in the available content, so a compliance team should treat this as a policy proposal rather than an implemented rule unless and until SEBI finalizes and notifies the amendment.  \n\nFor compliance purposes, the practical implication is that IPO readiness would likely need to include verification that the relevant existing securities are dematerialized in advance of filing or launch, along with a process to identify any shareholders still holding physical certificates and coordinate conversion before the offer. Since the underlying document content is not available, no further obligations, exceptions, or procedural details can be confirmed from the title alone.",
+          "summarySource": "title"
         },
         {
           "sr": 133,
@@ -9892,7 +10022,9 @@
           "title": "Consultation paper on Framework for Orderly Winding Down of Critical Operations and Services of a KYC (Know Your Client) Registration Agency (KRA)  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/apr-2025/consultation-paper-on-framework-for-orderly-winding-down-of-critical-operations-and-services-of-a-kyc-know-your-client-registration-agency-kra-_93696.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be a consultation paper, not a finalized rule, and no document text was provided beyond the title. Based on the title alone, it is proposing a framework for the orderly winding down of the critical operations and services of a Know Your Client (KYC) Registration Agency (KRA), which would likely affect KRAs and any regulated market participants or intermediaries that rely on KRA services for client onboarding and KYC record maintenance. The core compliance significance is that the regulator is considering requirements to ensure that if a KRA must shut down or cease operations, its essential functions are wound down in an orderly way rather than abruptly, presumably to protect continuity of KYC records, client service, and market infrastructure.\n\nBecause no body text was provided, I cannot identify the specific obligations, timelines, thresholds, transition steps, reporting requirements, or effective dates, and I should not invent them. The only concrete procedural detail visible from the title is that the paper is open for comments, as indicated by “Click here to provide your comments,” so stakeholders would likely be expected to review the proposal and submit feedback during the consultation period. If you share the actual consultation text, I can produce a precise compliance-focused summary covering the exact requirements and deadlines.",
+          "summarySource": "title"
         },
         {
           "sr": 134,
@@ -9902,7 +10034,9 @@
           "title": "DRAFT CIRCULAR FOR PUBLIC COMMENTS - Limited relaxation from compliance with certain provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/apr-2025/draft-circular-for-public-comments-limited-relaxation-from-compliance-with-certain-provisions-of-the-sebi-listing-obligations-and-disclosure-requirements-regulations-2015_93498.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This draft SEBI circular is a public-comments proposal that would provide a limited relaxation from compliance with certain provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (LODR). Because no substantive text is provided, the only concrete information available is that the document is not an enacted rule but a draft invitation for stakeholder feedback, so compliance teams should treat it as a potential future change rather than an immediate obligation. The title indicates that the relief would be narrow and provision-specific rather than a broad waiver, meaning only certain LODR requirements would be temporarily or conditionally relaxed if the proposal is finalized. At this stage, there are no disclosed effective dates, deadlines, affected thresholds, or named classes of issuers/activities in the provided content, so the compliance relevance is limited to monitoring the comment process and any final circular for the exact scope of relaxation. In practical terms, listed entities and their compliance officers should review the eventual final SEBI issuance carefully to determine which LODR obligations are being softened, for what period, and whether any new conditions, disclosures, or filing procedures accompany the relaxation.",
+          "summarySource": "title"
         },
         {
           "sr": 135,
@@ -9912,7 +10046,9 @@
           "title": "Draft Circular on 'Amendments to Master Circular on Online Resolution of Disputes in the Indian Securities Market'  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/apr-2025/draft-circular-on-amendments-to-master-circular-on-online-resolution-of-disputes-in-the-indian-securities-market-_93496.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This draft circular proposes amendments to the existing Master Circular on online resolution of disputes in the Indian securities market, but no substantive text was provided beyond the title, so only a high-level summary is possible. Based on the title alone, the document appears to be aimed at updating the framework for handling disputes electronically in the Indian securities market, which would matter to market intermediaries, listed entities, investors, and any regulated participants subject to the online dispute-resolution process.\n\nBecause the actual amendment language is not included, the specific rule changes, affected entities, procedural steps, and any new deadlines, thresholds, or compliance obligations cannot be identified from the provided content. The only clear action indicated is that comments are being solicited on the draft circular, suggesting the amendments are not yet final and may change before issuance. A compliance team should review the final text of the draft circular and the underlying Master Circular once available to determine whether any new filing, response-time, escalation, or platform-use requirements are being imposed.",
+          "summarySource": "title"
         },
         {
           "sr": 136,
@@ -9922,7 +10058,9 @@
           "title": "Consultation Paper on investment by Mutual Funds in REITs and InvITs  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/apr-2025/consultation-paper-on-investment-by-mutual-funds-in-reits-and-invits_93488.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a consultation paper, not a final rule, and based on the title alone it appears to seek comments on whether mutual funds should be allowed to invest in REITs (Real Estate Investment Trusts) and InvITs (Infrastructure Investment Trusts). No specific regulatory change, threshold, deadline, or implementation date is provided in the document content you supplied, so there is no confirmed compliance obligation yet beyond monitoring the consultation and, if relevant, submitting comments. The likely affected entities would be mutual funds and their asset management/compliance teams, with potential implications for portfolio construction, investment policy limits, valuation, risk management, and disclosure practices if such investments are later permitted or constrained. Because the underlying paper text is not provided, no further substantive requirements can be reliably summarized, and this should be treated as a high-level notice only rather than an actionable rule.",
+          "summarySource": "title"
         },
         {
           "sr": 137,
@@ -9932,7 +10070,9 @@
           "title": "Investor Charter for Registrars to an Issue and Share Transfer Agents (RTAs)  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/apr-2025/investor-charter-for-registrars-to-an-issue-and-share-transfer-agents-rtas-_93423.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be an **Investor Charter for Registrars to an Issue and Share Transfer Agents (RTAs)**, but no substantive text was provided beyond the title, so this can only be summarized at a high level as a **general, non-specific framework** rather than a detailed rule change. Based on the title alone, it likely sets out the service standards, responsibilities, and expected conduct of RTAs in their dealings with investors and issuers, with the aim of improving transparency, timeliness, grievance handling, and overall investor protection.\n\nBecause the actual document content is not available, I cannot identify any specific **new requirements, effective dates, deadlines, thresholds, rates, procedures, or compliance obligations** that were introduced. I also cannot determine which particular entities, transactions, or operational processes are directly affected beyond the general category of **registrars to an issue and share transfer agents**. A compliance team should treat this as a placeholder summary only and review the full text before relying on it for implementation, since the document may contain binding obligations, reporting expectations, or investor-facing service commitments that are not visible here.",
+          "summarySource": "title"
         },
         {
           "sr": 138,
@@ -9942,7 +10082,9 @@
           "title": "Investor Charter for Research Analysts  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/apr-2025/investor-charter-for-research-analysts_93421.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be an **Investor Charter for Research Analysts**, but **no body text was provided**, so a substantive regulatory summary cannot be extracted from the document itself. Based on the title alone, it likely refers to a framework describing the service standards, responsibilities, grievance-handling expectations, and investor-facing conduct requirements applicable to **research analysts** and their interaction with investors; however, **no specific obligations, dates, thresholds, procedural steps, or amendments can be confirmed** from the available content.\n\nFor compliance purposes, treat this as a **placeholder/general charter reference only** unless and until the full text is reviewed. I cannot identify any new requirements, effective date, filing deadline, quantitative thresholds, affected entities, or mandated procedures from the provided material. If you share the full document text, I can produce a precise compliance-focused summary covering all material requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 139,
@@ -9952,7 +10094,9 @@
           "title": "Investor Charter for Investment Advisers  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/apr-2025/investor-charter-for-investment-advisers_93419.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be an **Investor Charter for Investment Advisers**, but **no substantive text was provided**, so a precise regulatory summary is not possible. Based on the title alone, it is likely a **general investor-facing charter or disclosure framework** describing the rights, expectations, and service standards applicable to clients of investment advisers, rather than a rule with specific numerical thresholds, deadlines, or transaction-based requirements.\n\nFor a corporate compliance team, the safest interpretation is that this is likely meant to clarify **how investment advisers should communicate with and serve investors**, including transparency around advisory services, grievance handling, disclosures, and standards of conduct. However, because the actual document content is missing, I cannot confirm whether it imposes any **new obligations, effective dates, compliance timelines, reporting requirements, or impacted entities beyond investment advisers generally**.\n\nIf you can provide the text of the charter, I can produce a complete compliance-grade summary covering the exact obligations, dates, thresholds, and affected parties.",
+          "summarySource": "title"
         },
         {
           "sr": 140,
@@ -9962,7 +10106,9 @@
           "title": "Consultation paper on Investor Charter for KYC (Know Your Client) Registration Agencies (KRAs)  Click here to provide your comments",
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/apr-2025/consultation-paper-on-investor-charter-for-kyc-know-your-client-registration-agencies-kras-_93308.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is a **consultation paper** proposing an **Investor Charter for KYC Registration Agencies (KRAs)**, so it appears to be seeking stakeholder feedback rather than announcing an immediately effective rule. Based on the title alone, the subject matter is the standards and disclosures that would apply to **KRAs**, which are the entities that perform **Know Your Client (KYC) registration and related investor identity verification functions** in the securities market. For a compliance team, the key takeaway is that SEBI or the relevant regulator is likely setting out an investor-facing charter that would define **service expectations, responsibilities, complaint-handling commitments, and transparency obligations** for KRAs, and potentially for market intermediaries that rely on KRA records.\n\nBecause no body text was provided, the document does **not** disclose the specific obligations, implementation mechanics, reporting requirements, timelines, thresholds, or effective dates; those cannot be inferred from the title alone. At this stage, the practical compliance action is to treat it as a **draft policy proposal under consultation** and review how any eventual charter could affect KYC onboarding, data maintenance, client communication, grievance resolution, and record-update processes involving KRAs. Since the content is unavailable, this should be treated as a **general summary only** and not as a basis for compliance timing or procedural changes.",
+          "summarySource": "title"
         },
         {
           "sr": 141,
@@ -14401,7 +14547,9 @@
           "title": "Adjudication Order in respect of Grand Dealtrade Private Limited in the matter of Illiquid Stock Options",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-grand-dealtrade-private-limited-in-the-matter-of-illiquid-stock-options_100980.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "Based on the title alone, this appears to be an **adjudication order issued against Grand Dealtrade Private Limited** concerning **“illiquid stock options.”** Because no document text was provided, I cannot identify the specific findings, penalty amount, compliance directions, dates, or factual allegations; however, the title indicates that a regulator has formally examined the firm’s conduct in relation to transactions or dealings involving illiquid stock options and has issued an enforcement order based on that matter. For a compliance team, the key takeaway is that this is likely a **regulatory enforcement proceeding focused on derivatives/options activity and possible market-conduct or trading-compliance issues**, and the order may involve sanctions, instructions to cease certain conduct, reporting obligations, or other remedial directions directed at the named company. \n\nAt minimum, a corporate compliance officer should treat this as a signal to review any historical or current trading, broking, client-advisory, or proprietary activity involving **illiquid options** to confirm that appropriate controls, surveillance, risk checks, and regulatory permissions were in place. Since the document text is unavailable, there are **no confirmed effective dates, deadlines, thresholds, or monetary penalties** that can be summarized from the title alone. If you can provide the body of the order, I can produce a precise compliance summary with the actual violations, findings, timelines, and obligations.",
+          "summarySource": "title"
         },
         {
           "sr": 115,
@@ -14411,7 +14559,9 @@
           "title": "Adjudication Order in respect of Rajwadi Retail Trade Systems Private Limited in the matter of Illiquid Stock Options",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-rajwadi-retail-trade-systems-private-limited-in-the-matter-of-illiquid-stock-options_100982.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is an **adjudication order** concerning **Rajwadi Retail Trade Systems Private Limited** in relation to **illiquid stock options**. Based on the title alone, it appears to be a regulatory enforcement or penalty determination tied to the company’s involvement with stock option transactions that were considered illiquid, potentially implying issues such as improper trading activity, valuation, disclosure, reporting, or market conduct concerns. Because no body text was provided, the specific facts, findings, violations, penalty amount, or remedial directions cannot be confirmed from the document content.\n\nFor a compliance team, the key takeaway from the title is that this is a **company-specific enforcement action** and may signal regulatory scrutiny over transactions involving **illiquid stock options**, which could affect entities engaged in similar activities, especially if they handle structured equity instruments, employee stock option transactions, or secondary transfers in thinly traded securities. However, **no effective date, deadline, monetary amount, threshold, or procedural requirement is available from the provided material**, so any substantive compliance obligations would need to be verified from the full order text before being relied on. If you can share the actual order text, I can produce a precise compliance summary with the findings, obligations, and any penalties or deadlines.",
+          "summarySource": "title"
         },
         {
           "sr": 116,
@@ -14421,7 +14571,9 @@
           "title": "Adjudication Order in respect of Rose Securities Limited in the matter of Illiquid Stock Options",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-rose-securities-limited-in-the-matter-of-illiquid-stock-options_100978.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is an adjudication order involving **Rose Securities Limited** and concerns the handling of **illiquid stock options**. Based on the title alone, the order appears to be a formal regulatory decision addressing conduct, obligations, or enforcement findings related to Rose Securities Limited’s activities in relation to these options. Because no body text was provided, the specific facts, violations, remedial directions, penalties, deadlines, or operational requirements cannot be identified from the document content itself.\n\nFor a corporate compliance team, the key takeaway from the title is that this is a **case-specific enforcement/adjudication matter**, not a general policy update. It may be relevant to firms that trade, intermediate, clear, or otherwise handle illiquid stock options, especially where customer treatment, valuation, disclosure, execution, or internal controls are at issue. However, the exact requirements, affected entities, and any compliance dates or monetary consequences are **not available** in the supplied material.\n\nAccordingly, this should be treated as a **general summary only**, based solely on the title, and it would be important to review the full order before relying on it for compliance action or legal analysis.",
+          "summarySource": "title"
         },
         {
           "sr": 117,
@@ -14431,7 +14583,9 @@
           "title": "Adjudication Order in respect of SIC Stocks Services Private Limited in the matter of Illiquid Stock Options",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-sic-stocks-services-private-limited-in-the-matter-of-illiquid-stock-options_100984.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is an **adjudication order concerning SIC Stocks Services Private Limited** in relation to **illiquid stock options**. Based on the title alone, the order appears to address regulatory action arising from the firm’s involvement in trades or transactions classified as illiquid stock options, likely examining whether the company complied with applicable market conduct, surveillance, or trading rules in that segment.\n\nBecause no body text was provided, I cannot identify the specific findings, monetary penalty, corrective actions, deadlines, or compliance obligations imposed in the order. A compliance team should treat this as a signal that the regulator viewed SIC Stocks Services Private Limited’s conduct in illiquid stock options as significant enough to require formal adjudication, and should review the full order to determine whether it sets any precedent, names specific violations, or requires remediation, reporting, or payment within a stated timeframe.\n\nIf you share the full text of the order, I can provide a complete compliance-focused summary with the exact violations, penalties, dates, and required actions.",
+          "summarySource": "title"
         },
         {
           "sr": 118,
@@ -14441,7 +14595,9 @@
           "title": "Adjudication order in the matter of Lypsa Gems and Jewellery Limited",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-the-matter-of-lypsa-gems-and-jewellery-limited_100939.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be an adjudication order concerning Lypsa Gems and Jewellery Limited, but no underlying text or order details were provided, so only a general summary can be given based on the title alone. An adjudication order is typically a formal regulatory determination that a person or company has violated a legal or regulatory requirement and may result in a monetary penalty, compliance direction, or other enforcement action; however, the specific alleged breach, facts, findings, and any penalty amount are not available here. Because the document content is missing, there is no way to confirm which provisions were implicated, whether any deadline for payment or remediation was imposed, or whether the order affects only Lypsa Gems and Jewellery Limited or also its directors, officers, or related entities. For compliance purposes, the only reliable takeaway is that this is an enforcement/order document involving the named company and should be reviewed against the full text before any internal conclusions are drawn.",
+          "summarySource": "title"
         },
         {
           "sr": 119,
@@ -14451,7 +14607,9 @@
           "title": "Adjudication Order in the matter of Growthlift Investment Advisories Private Limited",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-the-matter-of-growthlift-investment-advisories-private-limited_100941.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is a general summary based on the title only, because no document text was provided. The matter is an adjudication order concerning **Growthlift Investment Advisories Private Limited**, which indicates a formal regulatory/enforcement proceeding in which a regulator has examined alleged non-compliance and issued an order determining liability and any resulting penalty or corrective direction. Because the full order text is unavailable, the specific violation(s), factual findings, penalty amount, compliance deadlines, and any remedial instructions cannot be identified from the title alone.\n\nFrom a corporate compliance perspective, the key takeaway is that this is likely a **precedent or enforcement action affecting an investment advisory firm**, so compliance teams in advisory, brokerage, and financial services businesses should treat it as a signal to review their own controls around regulatory registration, client disclosures, conduct obligations, recordkeeping, and any activity subject to the applicable securities regulator. However, without the body of the order, it is not possible to state which rule was breached, what conduct was sanctioned, or whether the order imposes ongoing obligations beyond the adjudication itself. If you share the text, I can provide a complete compliance-focused summary with the exact findings, dates, thresholds, penalties, and required actions.",
+          "summarySource": "title"
         },
         {
           "sr": 120,
@@ -14461,7 +14619,9 @@
           "title": "Adjudication Order in respect of Asan Steels Private Limited in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-asan-steels-private-limited-in-the-matter-of-illiquid-stock-options-on-bse_100922.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is only a title-level reference, so the best that can be provided is a general summary rather than a document-specific compliance analysis. The order appears to concern **Asan Steels Private Limited** and an **adjudication proceeding related to illiquid stock options on the BSE (Bombay Stock Exchange)**, which suggests the regulator reviewed trading activity in a low-liquidity derivatives segment and took formal action under the applicable securities law framework. Because no body text is provided, the exact findings, penalty amount, period of misconduct, and any specific directions or deadlines cannot be confirmed from the supplied material.\n\nFor a compliance team, the practical takeaway is that this type of order usually signals heightened regulatory scrutiny of **illiquid options trading, possible manipulation or misuse of illiquidity, and exchange-traded derivative activity on BSE**. If your firm, clients, traders, brokers, or counterparties were involved in trading or facilitating transactions in these contracts, the full order would need to be reviewed to determine whether it imposes penalties, trading restrictions, disgorgement, reporting obligations, or other remedial actions. Since no operative text is available, no firm conclusion can be drawn on what conduct was sanctioned, who was directly responsible, or whether there are any future compliance deadlines.",
+          "summarySource": "title"
         },
         {
           "sr": 121,
@@ -14471,7 +14631,9 @@
           "title": "Adjudication Order in respect of Ashwin Chunibhai Shah in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-ashwin-chunibhai-shah-in-the-matter-of-illiquid-stock-options-on-bse_100918.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be an adjudication order concerning **Ashwin Chunibhai Shah** in relation to **illiquid stock options traded on the BSE (Bombay Stock Exchange)**, but **no document text was provided**, so only a limited, title-based summary is possible. Based on the title alone, the order likely addresses alleged regulatory issues arising from trading in illiquid stock options—typically a market-abuse or manipulation-related matter where low-liquidity derivative contracts can be used in improper trading patterns—but the specific findings, violations, penalties, dates, and compliance obligations cannot be confirmed from the material available.\n\nBecause the content is missing, I cannot reliably state **what conduct was found improper, what section(s) of law or regulation were applied, whether any monetary penalty, disgorgement, trading restriction, or other sanction was imposed, or what deadlines and remedial actions were ordered**. I also cannot identify whether the order affects only the named individual or has broader implications for brokers, intermediaries, or participants in BSE options markets. For a corporate compliance team, the only defensible takeaway from the title is that this is a **formal enforcement/adjudication matter involving illiquid stock options on BSE**, and the full text would be needed to determine any actionable compliance requirements.",
+          "summarySource": "title"
         },
         {
           "sr": 122,
@@ -14481,7 +14643,9 @@
           "title": "Adjudication Order in respect of Bimla Devi Killa in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-bimla-devi-killa-in-the-matter-of-illiquid-stock-options-on-bse_100920.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is an adjudication order concerning **Bimla Devi Killa** in relation to **illiquid stock options traded on the Bombay Stock Exchange (BSE)**. Based on the title alone, the document appears to be a **regulatory enforcement/action order**, not a rulemaking notice or policy circular, and it likely addresses alleged misconduct, non-compliance, or trading irregularities involving the trading of illiquid options. The order would therefore be relevant to firms, traders, intermediaries, and compliance teams monitoring market-abuse, manipulation, or abnormal trading-risk issues in thinly traded derivatives on the BSE.\n\nBecause the document text is not provided, **no specific findings, penalties, dates, thresholds, directions, or procedural requirements can be confirmed from the title alone**. A compliance officer should treat this as a **general enforcement matter tied to illiquid stock option trading activity on BSE**, but should not infer any particular obligation beyond the possibility that the order may discuss prohibited trading patterns, due-process steps, or sanctions applicable to the named individual. If you share the full order, I can provide a precise compliance summary with the exact conduct, legal basis, amount of any penalty, and any deadlines or remedial instructions.",
+          "summarySource": "title"
         },
         {
           "sr": 123,
@@ -14491,7 +14655,9 @@
           "title": "Adjudication Order in respect of Nitin Jain in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-nitin-jain-in-the-matter-of-illiquid-stock-options-on-bse_100916.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is an **adjudication order involving Nitin Jain** in connection with the **Illiquid Stock Options matter on the Bombay Stock Exchange (BSE)**. Based on the title alone, it appears to be a **regulatory enforcement decision** concerning alleged misconduct, compliance failure, or market abuse related to trading in illiquid stock option contracts on BSE, and it likely addresses whether Mr. Jain violated applicable securities market rules or exchange regulations. Because the full text is not provided, I cannot state the exact findings, penalties, directions, or factual allegations, and I cannot identify any specific effective date, deadline, monetary amount, or remedial obligation beyond the fact that an adjudication order was issued. For compliance purposes, the key takeaway is that this is the type of order that may establish enforcement expectations around trading conduct in illiquid derivatives, monitoring for suspicious or manipulative activity, and adherence to exchange and securities-law requirements in BSE-listed options activity.\n\nSince no substantive content is included, this should be treated as a **high-level placeholder summary only**, not a complete legal or compliance analysis. If you share the full order text, I can produce a detailed summary covering the exact violation(s), parties affected, sanctions, dates, and any compliance steps required.",
+          "summarySource": "title"
         },
         {
           "sr": 124,
@@ -14501,7 +14667,9 @@
           "title": "Adjudication Order in respect of S K Garments Private Limited in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-s-k-garments-private-limited-in-the-matter-of-illiquid-stock-options-on-bse_100914.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is an adjudication order concerning **S K Garments Private Limited** in relation to **illiquid stock options traded on BSE**. Based on the title alone, the document appears to be a regulatory enforcement action rather than a new rulemaking instrument, so the likely compliance relevance is that it addresses alleged non-compliance or misconduct connected to trading activity in illiquid options contracts on the Bombay Stock Exchange. Because no body text was provided, I cannot reliably identify the underlying facts, the specific violation, any penalty amount, any settlement terms, or any corrective directions issued by the adjudicating authority.\n\nFor a corporate compliance team, the key takeaway is that this order signals regulatory scrutiny of **derivatives/stock options activity on BSE, particularly illiquid contracts**, and it may have implications for entities that trade, broker, facilitate, monitor, or manage exposure in such instruments. However, the document content itself is unavailable, so there are **no confirmable effective dates, deadlines, thresholds, rate changes, or procedural requirements** that can be extracted from the title alone. If you can provide the full order text, I can produce a precise compliance summary covering the exact conduct at issue, findings, sanctions, and any required remediation.",
+          "summarySource": "title"
         },
         {
           "sr": 125,
@@ -14511,7 +14679,9 @@
           "title": "Adjudication Order in respect of Sagarotharaka Vanijya Private Limited in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-sagarotharaka-vanijya-private-limited-in-the-matter-of-illiquid-stock-options-on-bse_100912.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is an adjudication order concerning Sagarotharaka Vanijya Private Limited in relation to “illiquid stock options” traded on the BSE, so it appears to be an enforcement/regulatory proceeding focused on alleged trading or market-conduct issues in that segment. Because no document text was provided, I cannot state the specific findings, penalties, dates, or remedial directions actually imposed; a compliance team should treat this only as a general indicator that the order likely addresses violations tied to illiquid options activity on BSE and may involve firm-specific regulatory consequences. The title suggests the affected entity is Sagarotharaka Vanijya Private Limited, and the subject matter is limited to illiquid stock options rather than the broader securities market. If you share the body of the order, I can produce a complete compliance-grade summary including the exact violations, legal basis, monetary penalty if any, and any deadlines or operational restrictions.",
+          "summarySource": "title"
         },
         {
           "sr": 126,
@@ -14521,7 +14691,9 @@
           "title": "Adjudication Order in the matter of Trdez Investment Private Limited",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-the-matter-of-trdez-investment-private-limited_100846.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is titled **“Adjudication Order in the matter of Trdez Investment Private Limited,”** which indicates it is a formal regulatory enforcement order involving that named entity. However, **no document text or order details were provided**, so the substance of the violation, any findings, penalties, directions, deadlines, or compliance obligations cannot be determined from the title alone. Based only on the title, the only reliable conclusion is that the matter concerns an adjudication proceeding against **Trdez Investment Private Limited** and may involve regulatory non-compliance that resulted in an order issued by the relevant authority.\n\nFor a compliance team, the practical takeaway is that this is **potentially an enforcement-action document** and should be reviewed in full before drawing any conclusions about scope, required remediation, or precedent for similar entities or activities. Since there is no underlying content, there are **no ascertainable effective dates, monetary amounts, thresholds, or procedural requirements** to summarize.",
+          "summarySource": "title"
         },
         {
           "sr": 127,
@@ -14531,7 +14703,9 @@
           "title": "Adjudication Order in respect of Diganta Agencies Pvt Ltd in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-diganta-agencies-pvt-ltd-in-the-matter-of-illiquid-stock-options-on-bse_100822.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be an **adjudication order** issued in relation to **Diganta Agencies Pvt Ltd** concerning **illiquid stock options traded on BSE (Bombay Stock Exchange)**. Based on the title alone, the order likely addresses alleged regulatory non-compliance or market conduct issues involving transactions in a very low-liquidity derivatives product, where such instruments are often scrutinized for misuse, price manipulation, circular trading, or artificial volume creation. Because the full text is not provided, the specific findings, penalties, directions, dates, and any monetary amounts cannot be confirmed from the source available here.\n\nFor a compliance team, the key takeaway from the title is that **BSE illiquid stock option activity can attract formal adjudication proceedings against market participants or related entities**, and that such proceedings may arise from trading patterns or conduct deemed inconsistent with securities law or exchange rules. If Diganta Agencies Pvt Ltd was found responsible, the order could have included sanctions such as a monetary penalty, a cease-and-desist direction, or other regulatory action, but no precise obligation or deadline can be stated without the underlying order text. This should therefore be treated as a **general notice of regulatory enforcement in the illiquid stock options segment**, not a detailed compliance change or rule amendment.",
+          "summarySource": "title"
         },
         {
           "sr": 128,
@@ -14541,7 +14715,9 @@
           "title": "Adjudication Order in respect of Rupee Services Private Limited in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-rupee-services-private-limited-in-the-matter-of-illiquid-stock-options-on-bse_100824.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be an adjudication order concerning Rupee Services Private Limited in relation to alleged or examined misconduct involving illiquid stock options traded on the BSE (Bombay Stock Exchange). Based on the title alone, it likely addresses regulatory findings, enforcement action, or penalties tied to trading practices in the illiquid stock options segment, but no specifics are provided about the facts, violations, amount of any penalty, or remedial directions. Because the document content was not supplied, I cannot confirm what conduct was found non-compliant, which provisions were cited, whether any monetary penalty or other sanction was imposed, or whether there are deadlines for payment, appeal, or corrective action.\n\nFor a compliance team, the only defensible takeaway from the title is that this order concerns a specific enforcement proceeding involving Rupee Services Private Limited and BSE illiquid stock options, which may be relevant if the firm participates in equity derivatives or has exposure to similar trading patterns. No effective date, compliance deadline, threshold, rate, or new procedural obligation can be identified from the title alone. This should be treated as a general placeholder summary, not a substitute for reviewing the full order.",
+          "summarySource": "title"
         },
         {
           "sr": 129,
@@ -14551,7 +14727,9 @@
           "title": "Adjudication Order in respect of Prachi Tradevine Pvt Ltd in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-prachi-tradevine-pvt-ltd-in-the-matter-of-illiquid-stock-options-on-bse_100813.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is an adjudication order concerning Prachi Tradevine Pvt Ltd in relation to illiquid stock options traded on the BSE. Based on the title alone, the document appears to be a regulatory/enforcement action rather than a rulemaking notice, so the likely focus is on whether the company engaged in conduct that violated securities market regulations in connection with trading in unusually illiquid options contracts on the exchange.\n\nBecause no document text was provided, I cannot reliably identify the specific findings, penalties, time periods, trade patterns, legal provisions invoked, or any compliance deadlines imposed by the order. I also cannot confirm whether the order requires payment of a monetary penalty, disgorgement, trading restrictions, enhanced controls, or any other remedial steps. For a compliance team, the safe takeaway is that the matter relates to enforcement risk around illiquid stock option activity on BSE and should be treated as a targeted regulatory action affecting the named entity, but the exact obligations and consequences must be confirmed by reviewing the full order.",
+          "summarySource": "title"
         },
         {
           "sr": 130,
@@ -14561,7 +14739,9 @@
           "title": "Adjudication Order in respect of Saffire Exports And Agency Private Limited in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-saffire-exports-and-agency-private-limited-in-the-matter-of-illiquid-stock-options-on-bse_100811.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be an adjudication order concerning **Saffire Exports and Agency Private Limited** in relation to **illiquid stock options on the BSE (Bombay Stock Exchange)**. Based on the title alone, the document likely addresses alleged regulatory non-compliance, misconduct, or market abuse connected to trading activity in a specific derivatives/option segment that was considered illiquid, and it likely determines whether the company violated applicable securities laws or exchange rules. An adjudication order of this kind typically results from an enforcement proceeding and may include findings of fact, a conclusion on liability, and the imposition of a monetary penalty or other sanction, although the exact outcome cannot be confirmed here because the document text was not provided.\n\nFor a compliance team, the key takeaway is that the matter concerns **trading in illiquid stock options**, which is a red-flag area for exchange surveillance and securities enforcement because such instruments can be more susceptible to manipulation, artificial volume, or other abusive trading practices. The title indicates the affected entity is **Saffire Exports And Agency Private Limited**, so the order likely applies specifically to that company’s trading or related conduct on BSE. No effective date, penalty amount, threshold, or procedural deadline can be reliably extracted from the title alone, and no specific remedial actions can be confirmed without the full order text.\n\nBecause the content is unavailable, this should be treated only as a **general summary based on the title**, not as a substitute for the actual adjudication findings, directions, or compliance obligations stated in the order. If you share the full text, I can provide a precise compliance-focused summary including the exact violation, legal provisions cited, penalty, dates, and any required actions.",
+          "summarySource": "title"
         },
         {
           "sr": 131,
@@ -14571,7 +14751,9 @@
           "title": "Adjudication Order in respect of Amritphal Mercantile Private Limited in the matter of Illiquid Stock Options",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-amritphal-mercantile-private-limited-in-the-matter-of-illiquid-stock-options_100808.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is an **adjudication order** concerning **Amritphal Mercantile Private Limited** in connection with **illiquid stock options**. Because no body text was provided, the specific facts, violations, penalties, directions, deadlines, and any remedial or compliance obligations **cannot be determined from the supplied content**. Based on the title alone, the document appears to be a regulatory enforcement action focused on whether the company’s trading or handling of illiquid stock options complied with applicable securities-law requirements.\n\nFor a compliance team, the only reliable takeaway from the title is that this is **not a general policy circular**, but a **case-specific order** that may address alleged misconduct, market abuse, reporting failures, or other violations related to illiquid stock options. It could therefore be relevant to any entity involved in options trading, brokerage operations, market access controls, surveillance, order-routing, or compliance oversight of derivatives activity, but the exact scope cannot be confirmed without the order text. No effective date, compliance deadline, monetary penalty, or specific required action can be extracted from the provided information.\n\nIf you share the full text of the order, I can produce a proper compliance summary with the specific findings, obligations, dates, and financial implications.",
+          "summarySource": "title"
         },
         {
           "sr": 132,
@@ -14581,7 +14763,9 @@
           "title": "Adjudication Order in respect of Longview Suppliers Private Limited in the matter of Illiquid Stock Options",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-longview-suppliers-private-limited-in-the-matter-of-illiquid-stock-options_100810.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be an adjudication order concerning **Longview Suppliers Private Limited** in connection with **“Illiquid Stock Options.”** Based on the title alone, the document likely reflects a regulatory enforcement or penalty proceeding related to the company’s handling, reporting, or compliance obligations for stock options that could not be readily traded or valued on a liquid market. Because no body text was provided, I cannot state the specific findings, violations, penalty amounts, deadlines, remedial directions, or any mandated compliance steps with certainty.\n\nFor a corporate compliance team, the key takeaway is that this is a **company-specific adjudication order** and therefore may indicate that the regulator identified some deficiency or breach involving employee equity/stock option arrangements, disclosure, valuation, accounting, or related securities-law compliance. If your organization issues or administers stock options, this title suggests you should review whether your option grants, vesting, valuation, reporting, and disclosures are aligned with the applicable regulatory framework for illiquid securities or unlisted instruments.\n\nNo effective date, deadline, monetary amount, threshold, or procedural requirement can be reliably extracted from the title alone. If you can provide the body of the order, I can prepare a precise compliance summary including the exact conduct at issue, the regulator’s findings, penalties, and any required corrective actions.",
+          "summarySource": "title"
         },
         {
           "sr": 133,
@@ -14591,7 +14775,9 @@
           "title": "Adjudication Order in respect of Ritu Overseas Private Limited in the matter of Illiquid Stock Options",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-ritu-overseas-private-limited-in-the-matter-of-illiquid-stock-options_100806.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be an adjudication order concerning **Ritu Overseas Private Limited** in relation to **illiquid stock options**, but **no document text was provided**, so a substantive compliance summary cannot be reliably prepared from the title alone. Based only on the title, the order likely addresses a regulatory finding or penalty tied to how the company handled, reported, or disclosed transactions involving illiquid stock options, but the specific conduct, legal provisions, sanctions, deadlines, or corrective actions are not available. Because the underlying content is missing, I cannot confirm what was alleged, what was decided, whether any monetary penalty or compliance directive was imposed, or whether there are any ongoing obligations or deadlines for the company or related parties. If you share the full order text, I can produce a complete compliance-focused summary covering the exact violations, amounts, dates, required actions, and affected entities.",
+          "summarySource": "title"
         },
         {
           "sr": 134,
@@ -14601,7 +14787,9 @@
           "title": "Adjudication Order in respect of Bimal Jha in the matter of Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/apr-2026/adjudication-order-in-respect-of-bimal-jha-in-the-matter-of-illiquid-stock-options-on-bse_100742.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be an **adjudication order** concerning **Bimal Jha** in connection with **illiquid stock options traded on the BSE (Bharat Stock Exchange)**. Based on the title alone, the document likely relates to regulatory findings or penalties arising from trading activity in illiquid options, which typically draws scrutiny because such contracts can be more susceptible to manipulation, artificial volume creation, or other market abuse concerns. For a compliance team, the key takeaway is that the matter involves **a named individual and a specific market-conduct issue tied to options on BSE**, suggesting the order may address prohibited trading patterns, investor protection concerns, or violation of securities-market rules.\n\nBecause the full text is not provided, I cannot identify the **exact violation, penalty amount, timeline, affected dates, procedural directions, or any remedial/compliance obligations** imposed by the order. I also cannot confirm whether the order includes a monetary penalty, trading restriction, disclosure requirement, appeal right, or deadlines for payment/compliance. If you can provide the body of the order, I can produce a precise compliance summary with the actual findings, sanctions, and action items.",
+          "summarySource": "title"
         },
         {
           "sr": 135,
@@ -14611,7 +14799,9 @@
           "title": "Adjudication Order in respect of Rashmi Chandak in the matter of dealings in Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/mar-2026/adjudication-order-in-respect-of-rashmi-chandak-in-the-matter-of-dealings-in-illiquid-stock-options-on-bse_100656.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This is only a **general summary based on the title**, because no body text or order details were provided. The document appears to be an **adjudication order issued by a regulatory authority concerning Rashmi Chandak** in connection with **dealings in illiquid stock options on the Bombay Stock Exchange (BSE)**. For a corporate compliance team, the key takeaway is that the order likely addresses **alleged misconduct, market abuse, or non-compliant trading activity in illiquid options contracts**, and it may involve findings, penalties, directions, or other enforcement action against the named individual.\n\nBecause the content is not available, I cannot confirm the **specific violations, facts, penalty amount, dates, legal provisions, or remedial obligations** imposed by the order. Based on the title alone, the document is relevant to firms involved in **derivatives trading, surveillance, brokerage oversight, or client trade monitoring**, especially where **illiquid options** could be used to create artificial volumes, manipulate prices, or otherwise distort market activity. A compliance team should treat it as a signal to review internal controls around **options trading surveillance, order placement patterns, client activity review, and escalation of unusual trades in low-liquidity contracts**, but no document-specific deadline or threshold can be extracted from the title alone.",
+          "summarySource": "title"
         },
         {
           "sr": 136,
@@ -14621,7 +14811,9 @@
           "title": "Adjudication Order in respect of Ravindra Kumar Gupta HUF in the matter of dealings in Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/mar-2026/adjudication-order-in-respect-of-ravindra-kumar-gupta-huf-in-the-matter-of-dealings-in-illiquid-stock-options-on-bse_100654.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document appears to be an **adjudication order** concerning **Ravindra Kumar Gupta HUF** and its **dealings in illiquid stock options on the BSE (Bombay Stock Exchange)**. Based on the title alone, it likely relates to regulatory scrutiny or enforcement action concerning trading activity in an illiquid options segment, which is often associated with concerns such as misuse of the market, non-genuine trades, or violations of securities law or exchange rules. Because no body text was provided, the exact facts, findings, penalty, directions, and compliance timeline are **not available** from the source supplied.\n\nFor a corporate compliance team, the only reliably identifiable substance is that the order is specific to a **Hindu Undivided Family (HUF) entity**—Ravindra Kumar Gupta HUF—and concerns **stock options trading on BSE**, specifically in the **illiquid** category. That means the document is likely relevant to firms monitoring client trading behavior, surveillance around derivatives in low-liquidity contracts, and regulatory risk where trades may attract scrutiny due to price/volume impact or suspected impropriety. However, **no effective date, deadline, monetary penalty, trading restriction, or procedural requirement can be confirmed from the title alone**.\n\nIf you want, I can also help you draft a **cautious compliance note** based strictly on the title, or review the full text if you provide it.",
+          "summarySource": "title"
         },
         {
           "sr": 137,
@@ -14631,7 +14823,9 @@
           "title": "Adjudication Order in respect of Mange Lal Agarwal in the matter of dealings in Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/mar-2026/adjudication-order-in-respect-of-mange-lal-agarwal-in-the-matter-of-dealings-in-illiquid-stock-options-on-bse_100652.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This document is an adjudication order concerning **Mange Lal Agarwal** in relation to **dealings in illiquid stock options on the Bombay Stock Exchange (BSE)**. Based on the title alone, it appears to be a regulatory enforcement action addressing potentially improper trading activity in a specific segment of the derivatives market—namely, illiquid stock options—rather than a broad rule change affecting all market participants.\n\nBecause no body text was provided, the document’s **specific findings, penalties, directions, dates, and compliance obligations cannot be confirmed** from the supplied content. A compliance team should therefore treat this as a signal that the order likely involves **individual conduct, surveillance concerns, or market-abuse allegations** tied to illiquid option trades on BSE, but should not assume any particular sanction, threshold, or operational requirement without reviewing the full order. In practical terms, the relevant compliance focus would be to determine whether the order identifies prohibited trading patterns, manipulation concerns, client-account misuse, or similar violations in illiquid derivatives and whether it imposes any reporting, payment, disgorgement, suspension, or appeal-related deadlines once the full text is available.\n\n**General summary note:** This summary is based on the title only and is necessarily limited; no substantive order terms were provided.",
+          "summarySource": "title"
         },
         {
           "sr": 138,
@@ -14641,7 +14835,9 @@
           "title": "Adjudication Order in respect of Rajeev Chandak HUF in the matter of dealings in Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/mar-2026/adjudication-order-in-respect-of-rajeev-chandak-huf-in-the-matter-of-dealings-in-illiquid-stock-options-on-bse_100650.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be an adjudication order concerning **Rajeev Chandak HUF** and its **dealings in illiquid stock options on the BSE (Bombay Stock Exchange)**. Based on the title alone, the document likely addresses regulatory findings or penalties related to trading activity in a specific options segment that was considered illiquid, meaning low-volume or potentially vulnerable to misuse. Because no text of the order is provided, I cannot identify the exact violation alleged, the factual findings, the specific trades or periods involved, the amount of any penalty, or any formal directions issued to the party.\n\nFor a corporate compliance team, the practical takeaway from the title is that **trading in illiquid exchange-traded options may attract regulatory scrutiny and adjudication**, especially where the regulator or exchange suspects improper conduct, market manipulation, or non-compliant trading patterns. However, there are **no confirmed operative requirements, deadlines, amounts, or procedural obligations available from the provided content**. If you need a compliance-grade summary, the full order text would be necessary to determine what conduct was found problematic, what sanctions were imposed, and whether any broader compliance lessons or reporting obligations arise.",
+          "summarySource": "title"
         },
         {
           "sr": 139,
@@ -14651,7 +14847,9 @@
           "title": "Adjudication Order in respect of Bhagat Ram Agarwal HUF in the matter of dealings in Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/mar-2026/adjudication-order-in-respect-of-bhagat-ram-agarwal-huf-in-the-matter-of-dealings-in-illiquid-stock-options-on-bse_100639.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be an adjudication order concerning **Bhagat Ram Agarwal HUF** in relation to **dealings in illiquid stock options on the BSE (Bombay Stock Exchange)**. Based on the title alone, the document likely addresses alleged non-compliance or misconduct tied to trading activity in an illiquid options segment, and it is framed as an enforcement action rather than a rulemaking or policy circular. Because no body text is provided, there is **no way to confirm the specific findings, penalties, directions, dates, thresholds, or procedural requirements** imposed in the order.  \n\nFor compliance purposes, the only reliable takeaway from the title is that this is a **case-specific adjudication involving a Hindu Undivided Family (HUF) entity and trading in illiquid stock options on BSE**, which may indicate scrutiny of trading patterns, market manipulation concerns, or violations related to illiquid derivatives activity. A compliance officer would need the full order to determine whether any **monetary penalty, disgorgement, trading restriction, reporting obligation, or appeal timeline** was ordered, and whether the decision has broader implications for other clients or trading accounts.  \n\nThis is therefore only a **general summary based on the title**, and it does **not** establish any specific ongoing obligation unless the full text of the adjudication order confirms one.",
+          "summarySource": "title"
         },
         {
           "sr": 140,
@@ -14661,7 +14859,9 @@
           "title": "Adjudication Order in respect of Late Juneja Ranjitsingh in the matter of dealings in Illiquid Stock Options on BSE",
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/orders/mar-2026/adjudication-order-in-respect-of-late-juneja-ranjitsingh-in-the-matter-of-dealings-in-illiquid-stock-options-on-bse_100637.html",
-          "isNew": false
+          "isNew": false,
+          "summary": "This appears to be an adjudication order concerning alleged misconduct by **Late Juneja Ranjitsingh** in relation to **dealings in illiquid stock options on the BSE (Bombay Stock Exchange)**. Because no document text was provided beyond the title, I can only give a limited, general summary: the order likely addresses whether trading activity in illiquid options on BSE breached securities law, exchange rules, or anti-manipulation provisions, and it may impose a regulatory finding, penalty, or other enforcement consequence tied to those dealings.\n\nFor a corporate compliance team, the key takeaway from the title alone is that **illiquid derivatives trading on exchange platforms can be the subject of enforcement action**, especially where the regulator suspects abusive, manipulative, or non-genuine trades. The title does not provide the factual findings, the specific legal provisions applied, the amount of any penalty, the date of the conduct, or any compliance deadline or remedial requirement. It also does not identify whether the action was against an individual, a firm, or associated parties beyond the named person.\n\nBecause the content is not available, this should be treated as a **general, non-substantive summary only** rather than a reliable statement of the order’s operative requirements. If you provide the full order text, I can summarize the exact violations, findings, sanctions, dates, and any compliance implications in detail.",
+          "summarySource": "title"
         },
         {
           "sr": 141,
