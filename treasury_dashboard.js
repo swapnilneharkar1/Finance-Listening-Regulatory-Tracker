@@ -407,14 +407,23 @@
   }
 
   // 100% stacked bars: one row per company (or per year), segments = instruments
-  function mixStack(holder, part, year) {
+  function mixStack(holder, part, year, unit) {
     return stackRows(holder, companies.map(c => {
       const p = partOf(c, part);
       return { label: c.short, bold: c === base, title: `${c.name} · ${year}`, m: mixValues(c, part, year, 'share'),
         amount: k => p && p.mix.amounts[k] && p.mix.amounts[k][year], missing: `not available for ${year}` };
-    }), part);
+    }), part, unit);
   }
-  function stackRows(holder, rowsC, part) {
+  // label inside a bar segment: ₹ crore when the ₹ view is on (shortened to fit), else the share
+  const segText = (unit, share, amount, w) => {
+    if (unit !== 'amount') return w > 40 ? (share * 100).toFixed(0) + '%' : '';
+    if (amount == null) return '';
+    const full = Math.round(amount).toLocaleString('en-IN');
+    if (full.length * 6.6 + 10 < w) return full;
+    const k = amount >= 100000 ? (amount / 100000).toFixed(1) + 'L' : amount >= 1000 ? (amount / 1000).toFixed(amount >= 10000 ? 0 : 1) + 'k' : String(Math.round(amount));
+    return k.length * 6.6 + 8 < w ? k : '';
+  };
+  function stackRows(holder, rowsC, part, unit) {
     const totals = {};
     rowsC.forEach(({ m }) => m && Object.entries(m).forEach(([k, v]) => { totals[k] = (totals[k] || 0) + (v || 0); }));
     const cats = Object.keys(totals).filter(k => totals[k] > 0).sort((a, b) => totals[b] - totals[a]);
@@ -439,9 +448,10 @@
           : last ? `M${x},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + barH - r}Q${x + w},${y + barH} ${x + w - r},${y + barH}H${x}Z`
           : `M${x},${y}H${x + w}V${y + barH}H${x}Z`;
         g.append(s('path', { d: path, fill: color(seg.k), class: 'bar' }));
-        if (w > 40) g.append(s('text', { x: x + w / 2, y: y + barH / 2 + 4, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 600, fill: inkOn(color(seg.k)), 'pointer-events': 'none' }, (seg.v / sum * 100).toFixed(0) + '%'));
-        const hit = s('rect', { x, y: y - 3, width: w + 2, height: barH + 6, class: 'hit' });
         const amount = row.amount ? (seg.k === 'Other' ? rest.reduce((a, r) => a + (row.amount(r) || 0), 0) : row.amount(seg.k)) : null;
+        const lab = segText(unit, seg.v / sum, amount, w);
+        if (lab) g.append(s('text', { x: x + w / 2, y: y + barH / 2 + 4, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 600, fill: inkOn(color(seg.k)), 'pointer-events': 'none' }, lab));
+        const hit = s('rect', { x, y: y - 3, width: w + 2, height: barH + 6, class: 'hit' });
         hit.addEventListener('mousemove', e => { g.classList.add('hl'); showTip(e, row.title || row.label, [{ color: color(seg.k), value: pct(seg.v / sum), label: seg.k + (seg.k === 'Other' ? ` (${rest.join(', ')})` : '') }, ...(amount ? [{ value: cr(amount), label: 'amount' }] : [])]); });
         hit.addEventListener('mouseleave', () => { g.classList.remove('hl'); hideTip(); });
         g.append(hit); svg.append(g);
@@ -647,15 +657,40 @@
     const num = v => v == null ? '' : Math.abs(v) < 0.005 ? '–' : v.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     const shr = (v, y) => v == null || !tot(y) ? '' : Math.abs(v) < 0.005 ? '–' : (v / tot(y) * 100).toFixed(1) + '%';
     const first = years[0], last = years[years.length - 1];
-    const head = h('tr', {}, h('th', { text: part === 'borrowing' ? 'Instrument' : 'Instrument / bucket' }),
-      ...years.map(y => h('th', { class: 'n', text: y })),
-      h('th', { class: 'tpb-xl-gap' }), ...years.map(y => h('th', { class: 'n', text: y + ' %' })),
-      h('th', { class: 'n', text: `${last} vs ${first} (share)` }));
+    // each year once, with its ₹ crore and/or % of total; header and first column stay in view.
+    // View: ₹ and % / ₹ only / % only, and all years or the latest 3 (state kept while the page is open)
+    const mode = state.xlCols || 'both', showA = mode !== 'pct', showP = mode !== 'amt';
+    const shownYears = state.xlYears === 'recent' ? years.slice(-3) : years;
+    const per = (showA ? 1 : 0) + (showP ? 1 : 0);
+    const NCOL = shownYears.length * per + 2;
+    // shorter label on screen (numbering and note references dropped); the full wording on hover and in the download
+    const shortLabel = t => String(t || '').replace(/^\s*\((?:[ivx]{1,4}|[a-h])\)\s+/i, '').replace(/^\s*(?:[a-h]|[ivx]{1,4})[.)]\s+/i, '')
+      .replace(/\s*\((?:refer|see)[^()]*(?:\([^()]*\)[^()]*)*\)?/ig, '').replace(/\s*refer\s+notes?\s+below/ig, '').replace(/\*+/g, '').replace(/\s{2,}/g, ' ').trim();
+    const f0 = shownYears[0];
+    const head = [h('tr', { class: 'tpb-xl-h1' }, h('th', { class: 'tpb-xl-corner', text: part === 'borrowing' ? 'Instrument' : 'Instrument / bucket' }),
+        ...shownYears.map(y => h('th', { class: 'c tpb-xl-yr', colspan: String(per), text: y })),
+        h('th', { class: 'n', text: `${last} vs ${f0}` })),
+      h('tr', { class: 'tpb-xl-h2' }, h('th', { class: 'tpb-xl-corner' }), ...shownYears.flatMap(y => [...(showA ? [h('th', { class: 'n tpb-xl-yr', text: '₹ cr' })] : []), ...(showP ? [h('th', { class: 'n' + (showA ? '' : ' tpb-xl-yr'), text: '%' })] : [])]), h('th', { class: 'n', text: 'share' }))];
+    const cells = (vals, y) => [...(showA ? [h('td', { class: 'n tpb-xl-yr', text: num(vals[y]) })] : []), ...(showP ? [h('td', { class: 'n tpb-xl-pc' + (showA ? '' : ' tpb-xl-yr'), text: shr(vals[y], y) })] : [])];
     const tr = (label, vals, cls, onclick) => {
-      const row = h('tr', { class: cls || '' }, h('td', { class: 'tpb-xl-label' + (onclick ? ' tpb-xl-click' : ''), title: onclick ? 'Show lenders' : '', onclick }, label),
-        ...years.map(y => h('td', { class: 'n', text: num(vals[y]) })), h('td', { class: 'tpb-xl-gap' }),
-        ...years.map(y => h('td', { class: 'n', text: shr(vals[y], y) })),
-        h('td', { class: 'n', text: vals[first] != null && vals[last] != null && tot(first) && tot(last) ? pp(vals[last] / tot(last) - vals[first] / tot(first)) : '' }));
+      const full = typeof label === 'string' ? label : (label.getAttribute && label.getAttribute('data-full')) || label.textContent;
+      const row = h('tr', { class: cls || '' }, h('td', { class: 'tpb-xl-label' + (onclick ? ' tpb-xl-click' : ''), title: (onclick ? 'Show lenders · ' : '') + full, 'data-full': full, onclick }, typeof label === 'string' ? shortLabel(label) : label),
+        ...shownYears.flatMap(y => cells(vals, y)),
+        h('td', { class: 'n', text: vals[f0] != null && vals[last] != null && tot(f0) && tot(last) ? pp(vals[last] / tot(last) - vals[f0] / tot(f0)) : '' }));
+      return row;
+    };
+    // a section's lines can be folded away (its total stays); state kept while the page is open
+    state.xlFold = state.xlFold || {};
+    const foldKey = sec => `${c.key}|${part}|${sec}`;
+    const secRow = sec => {
+      const btn = h('button', { type: 'button', class: 'tpb-xl-fold', 'aria-expanded': String(!state.xlFold[foldKey(sec)]), text: state.xlFold[foldKey(sec)] ? '+' : '−' });
+      const row = h('tr', { class: 'tpb-xl-sec' }, h('td', { class: 'tpb-xl-label' }, btn, ' ', sec), h('td', { colspan: String(NCOL - 1) }));
+      const toggle = () => {
+        const shut = !state.xlFold[foldKey(sec)]; state.xlFold[foldKey(sec)] = shut;
+        btn.textContent = shut ? '+' : '−'; btn.setAttribute('aria-expanded', String(!shut));
+        row.closest('tbody').querySelectorAll(`tr[data-sec="${CSS.escape(sec)}"]`).forEach(x => { x.hidden = shut; });
+      };
+      row.addEventListener('click', toggle);
       return row;
     };
     const body = h('tbody');
@@ -666,16 +701,17 @@
       const secSum = {};
       for (const sec of SECTIONS_ORDER) {
         const list = rowsBySec.get(sec); if (!list) continue;
-        body.append(h('tr', { class: 'tpb-xl-sec' }, h('td', { colspan: String(years.length * 2 + 3), text: sec })));
+        body.append(secRow(sec));
         const sum = {};
         for (const r of list) {
           for (const y of years) if (r.values[y] != null) sum[y] = (sum[y] || 0) + r.values[y];
-          const row = tr(r.src === 'annual-note' ? h('span', { title: `Note ${r.note || ''}${Object.keys(r.pages || {}).length ? ' · ' + Object.entries(r.pages).map(([y, p]) => y + ' p.' + p).join(', ') : ''}`, text: r.label }) : r.label, r.values, '',
+          const row = tr(r.src === 'annual-note' ? h('span', { 'data-full': r.label, title: `${r.label} — Note ${r.note || ''}${Object.keys(r.pages || {}).length ? ' · ' + Object.entries(r.pages).map(([y, p]) => y + ' p.' + p).join(', ') : ''}`, text: shortLabel(r.label) }) : r.label, r.values, '',
             r.category && LENDER_INST[r.category] ? e => {
               const nx = row.nextElementSibling;
               if (nx && nx.classList.contains('tpb-xl-drill')) { nx.remove(); return; }
-              row.after(h('tr', { class: 'tpb-xl-drill' }, h('td', { colspan: String(years.length * 2 + 3) }, lenderPanel(c, r.category))));
+              row.after(h('tr', { class: 'tpb-xl-drill', 'data-sec': sec }, h('td', { colspan: String(NCOL) }, lenderPanel(c, r.category))));
             } : null);
+          row.setAttribute('data-sec', sec); row.hidden = !!state.xlFold[foldKey(sec)];
           body.append(row);
         }
         secSum[sec] = sum;
@@ -686,7 +722,7 @@
       if (Object.keys(diff).length) body.append(tr('Difference to reported total (not split)', diff, 'tpb-xl-diff'));
       body.append(tr('Total borrowings', Object.fromEntries(years.map(y => [y, tot(y)])), 'tpb-xl-total'));
       const extra = (label, obj, fmt) => body.append(h('tr', { class: 'tpb-xl-extra' }, h('td', { class: 'tpb-xl-label', text: label }),
-        ...years.map(y => h('td', { class: 'n', text: obj && obj[y] != null ? fmt(obj[y]) : '' })), h('td', { colspan: String(years.length + 2) })));
+        ...shownYears.flatMap(y => [h('td', { class: 'n tpb-xl-yr', text: obj && obj[y] != null ? fmt(obj[y]) : '' }), ...(per > 1 ? [h('td', {})] : [])]), h('td', {})));
       extra('Finance cost', book.finance_cost, num);
       extra('Average borrowing', book.avg_borrowing, num);
       extra('Average borrowing cost (%)', book.avg_cost, v => (v * 100).toFixed(2) + '%');
@@ -698,9 +734,18 @@
       body.append(tr('Total investments', Object.fromEntries(years.map(y => [y, tot(y)])), 'tpb-xl-total'));
       if (book.net) body.append(tr('Total net investments (after impairment allowance)', book.net, 'tpb-xl-extra'));
     }
-    const srcRow = h('tr', { class: 'tpb-xl-src' }, h('td', { class: 'tpb-xl-label', text: 'Source' }), ...years.map(y => h('td', { class: 'n' }, sourceCell(c, part, y))), h('td', { colspan: String(years.length + 2) }));
+    const srcRow = h('tr', { class: 'tpb-xl-src' }, h('td', { class: 'tpb-xl-label', text: 'Source' }), ...shownYears.map(y => h('td', { class: 'n tpb-xl-yr', colspan: String(per) }, sourceCell(c, part, y))), h('td', {}));
     body.append(srcRow);
-    return h('div', { class: 'tpb-table-wrap tpb-xl-wrap' }, h('table', { class: 'tpb-xl' }, h('thead', {}, head), body));
+    const tableEl = h('table', { class: 'tpb-xl tpb-xl-compact' }, h('thead', {}, ...head), body);
+    const secs = [...body.querySelectorAll('tr.tpb-xl-sec')];
+    const foldAll = shut => secs.forEach(r => { const sec = r.textContent.replace(/^[+−]\s*/, '').trim(); if (!!state.xlFold[foldKey(sec)] !== shut) r.click(); });
+    const tools = h('div', { class: 'tpb-xl-tools' },
+      seg([{ value: 'both', label: '₹ and %' }, { value: 'amt', label: '₹ only' }, { value: 'pct', label: '% only' }], mode, v => { state.xlCols = v; render(); }),
+      years.length > 3 ? seg([{ value: 'all', label: `All years (${years.length})` }, { value: 'recent', label: 'Latest 3' }], state.xlYears === 'recent' ? 'recent' : 'all', v => { state.xlYears = v; render(); }) : null,
+      secs.length ? h('button', { type: 'button', class: 'tpb-edit', onclick: () => foldAll(false), text: '⊞ Expand all' }) : null,
+      secs.length ? h('button', { type: 'button', class: 'tpb-edit', onclick: () => foldAll(true), text: '⊟ Collapse all' }) : null,
+      h('span', { class: 'foot', text: 'Hover a line for its full wording as printed. Header and instrument column stay in view while scrolling.' }));
+    return h('div', {}, tools, h('div', { class: 'tpb-table-wrap tpb-xl-wrap' }, tableEl));
   }
   /* ══ Download as Excel ══
      The detailed tables (and summary / league table) as a real .xlsx, built in the browser. */
@@ -749,11 +794,15 @@
   }
   // a rendered table -> rows of cells (numbers as numbers, % as fractions)
   function tableToAoa(tbl) {
-    const out = [];
+    const out = [], carry = [];          // carry[i] = rows a rowspan cell still covers in column i
     for (const tr of tbl.querySelectorAll('tr')) {
+      if (tr.classList.contains('tpb-xl-drill')) continue;   // lender panels opened on screen
       const row = [];
+      const fill = () => { while (carry[row.length] > 0) { carry[row.length]--; row.push(''); } };
       for (const cell of tr.children) {
-        let t = (cell.textContent || '').replace(/\s+/g, ' ').trim().replace(/ \(auto\)$/, '');
+        fill();
+        const rs = +(cell.getAttribute('rowspan') || 1); if (rs > 1) carry[row.length] = rs - 1;
+        let t = ((cell.getAttribute && cell.getAttribute('data-full')) || cell.textContent || '').replace(/\s+/g, ' ').trim().replace(/ \(auto\)$/, '').replace(/^[+−] (?=\D)/, '');
         const span = +(cell.getAttribute('colspan') || 1);
         let v = t;
         const n = t.replace(/[₹,\s]|cr$/g, '').replace(/^−/, '-').replace(/✔$/, '');
@@ -763,6 +812,7 @@
         row.push(v);
         for (let i = 1; i < span && span < 6; i++) row.push('');
       }
+      fill();
       out.push(row);
     }
     return out;
@@ -1071,7 +1121,9 @@
           gRank ? (gRank.n === 1 ? 'Fastest' : `${ord(gRank.n)} fastest`) + ` of ${gRank.of}` : null, null) : null,
        inv ? heroKpi('Investment book', cr(inv.total[yr]), inv.total[prevYear(inv.years, yr)] ? [h('b', { text: growth(inv.total[yr], inv.total[prevYear(inv.years, yr)]) }), ` vs ${prevYear(inv.years, yr)}`] : '',
           null, sparkline(series(inv.total, inv.years), { fmt: cr })) : null],
-      null, h('div', { class: 'tpb-hero-pick' }, ...yearSelect(ovYears, yr, v => { state.ovYear = v; render(); }), editButton(), fixButton(), dlButton('⬇ Download (Excel)', downloadAll))));
+      null, h('div', { class: 'tpb-hero-pick' }, ...yearSelect(ovYears, yr, v => { state.ovYear = v; render(); }),
+        seg([{ value: 'share', label: '% of total' }, { value: 'amount', label: '₹ crore' }], state.unit, v => { state.unit = v; render(); }),
+        editButton(), fixButton(), dlButton('⬇ Download (Excel)', downloadAll))));
     const missing = Object.entries(T.missing || {}).filter(([, v]) => v && v.length);
     if (missing.length) {
       const names = Object.fromEntries((T.companies || []).map(c => [c.key, c.short]));
@@ -1086,11 +1138,13 @@
 
     // Funding mix of every NBFC side by side
     const stackHolder = h('div', { class: 'tpb-chart' }), stackLegend = h('div');
-    view.append(card(`Funding mix at a glance, ${yr}`, 'Share of total borrowings by instrument, every NBFC on the same scale. Hover a segment for the amount.',
+    const ovUnit = state.unit;
+    view.append(card(`Funding mix at a glance, ${yr}${ovUnit === 'amount' ? ' (₹ crore)' : ''}`, ovUnit === 'amount' ? 'Borrowings by instrument, ₹ crore (L = lakh crore), every NBFC on the same 0–100% scale. Hover a segment for the amount and share.' : 'Share of total borrowings by instrument, every NBFC on the same scale. Hover a segment for the amount.',
       stackLegend, stackHolder,
-      table([{ label: 'NBFC', get: r => r.c.short }, ...base.borrowing.mix.categories.map(k => ({ label: k, num: 1, get: r => { const m = mixValues(r.c, 'borrowing', yr, 'share'); return m && m[k] ? pct(m[k]) : '—'; } }))],
+      table([{ label: 'NBFC', get: r => r.c.short }, ...base.borrowing.mix.categories.map(k => ({ label: k, num: 1, get: r => { const m = mixValues(r.c, 'borrowing', yr, ovUnit); return m && m[k] ? (ovUnit === 'amount' ? cr(m[k]) : pct(m[k])) : '—'; } })),
+             ...(ovUnit === 'amount' ? [{ label: 'Total', num: 1, get: r => cr(r.c.borrowing.total[yr]) }] : [])],
         companies.map(c => ({ c })))));
-    requestAnimationFrame(() => stackLegend.replaceChildren(legend(mixStack(stackHolder, 'borrowing', yr))));
+    requestAnimationFrame(() => stackLegend.replaceChildren(legend(mixStack(stackHolder, 'borrowing', yr, ovUnit))));
 
     view.append(card('Peer league table', `Sorted by size of borrowing book, ${yr} vs ${prevFY(yr)}${latestQ('borrowing') ? ' and the latest quarter (' + latestQ('borrowing') + ')' : ''}. Figures are read from each company's filings; Treasury corrections are marked ✔.`,
       (() => { const lt = leagueTable(yr); return h('div', {}, h('div', { class: 'tpb-dl-row' }, dlButton('⬇ Download league table (Excel)', () => download(`League_table_${yr}_${stamp()}`, [{ name: 'League table', title: `Peer league table, ${yr}`, table: lt.querySelector('table') }]))), lt); })()));
@@ -1153,8 +1207,8 @@
 
     view.append(aiCard(part === 'borrowing' ? 'summary:borrowing_mix' : 'summary:investment_mix', `${what}: summary`, ruleMix(part, year), `the ${what.toLowerCase()} dashboard`));
     const stackHolder = h('div', { class: 'tpb-chart' }), stackLegend = h('div');
-    view.append(card(`${what} at a glance, ${year}`, `Share of each NBFC's total ${book}, on the same 0–100% scale. Hover a segment for the amount.`, stackLegend, stackHolder));
-    requestAnimationFrame(() => stackLegend.replaceChildren(legend(mixStack(stackHolder, part, year))));
+    view.append(card(`${what} at a glance, ${year}${unit === 'amount' ? ' (₹ crore)' : ''}`, `Each NBFC's total ${book}, on the same 0–100% scale${unit === 'amount' ? '; the figures are ₹ crore (L = lakh crore)' : ''}. Hover a segment for the amount and share.`, stackLegend, stackHolder));
+    requestAnimationFrame(() => stackLegend.replaceChildren(legend(mixStack(stackHolder, part, year, unit))));
 
     view.append(card(`Instrument heatmap, ${year}`, `Darker = larger share of the company's ${book}. ${base.short}'s column is outlined.`, heatTable(part, year, cats)));
 
