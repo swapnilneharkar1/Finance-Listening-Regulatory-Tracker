@@ -456,8 +456,24 @@ function readouts(c) {
 const DOCS_DIR = path.join(OUT_DIR, 'docs');
 const NOTE_HEAD = /debt\s+securities|borrowings\s*\(?\s*other\s+than\s+debt|^\s*(?:\d+\s*[.)]?\s*)?deposits\b|subordinated\s+liabilit|^\s*(?:\d+\s*[.)]?\s*)?investments\b|details\s+of\s+(?:debt|borrowing)|terms\s+of\s+repayment/im;
 const NOTE_BODY = /amortised\s+cost|secured|unsecured|commercial\s+paper|term\s+loans?|debentures|government\s+securities|treasury\s+bills?|mutual\s+funds?|certificates?\s+of\s+deposit|subsidiar/i;
+const NOTE_HEAD_FLAT = /debtsecurities|borrowings\(?otherthandebt|subordinatedliabilit|detailsof(debt|borrowing)|termsofrepayment/;
+const NOTE_BODY_FLAT = /amortisedcost|secured|commercialpaper|termloan|debenture|governmentsecurities|mutualfund/;
+// note pages named by the balance-sheet reader ("note p.446"), with the page after each
+const notePagesOf = e => [...new Set(((e && e.log) || []).join(' ').match(/note p\.(\d+)/g) || [])].map(x => +x.slice(7)).flatMap(p => [p, p + 1]);
+// saved notes that miss a page the reader found the note on: saved again
+function notesMissPages(key, fy, type, e) {
+  const need = notePagesOf(e).filter((p, i) => i % 2 === 0);
+  if (!need.length) return false;
+  try {
+    const idx = JSON.parse(fs.readFileSync(path.join(DOCS_DIR, 'index.json'), 'utf8'));
+    const d = idx.docs.find(x => x.key === key && x.type === type && x.period === fy);
+    if (!d || !d.file) return false;
+    const have = new Set((fs.readFileSync(path.join(DOCS_DIR, d.file), 'utf8').match(/=== Page (\d+) ===/g) || []).map(x => +x.match(/\d+/)[0]));
+    return need.some(p => !have.has(p));
+  } catch (err) { return false; }
+}
 let annualSaved = 0;
-async function saveAnnualNotes(co, fy, url, buf, standalonePage, basis = 'standalone') {
+async function saveAnnualNotes(co, fy, url, buf, standalonePage, basis = 'standalone', mustPages = []) {
   const consol = basis === 'consolidated', type = consol ? 'annual_consol' : 'annual';
   try {
     const { pdfToPages } = require('./treasury-extract');
@@ -468,8 +484,13 @@ async function saveAnnualNotes(co, fy, url, buf, standalonePage, basis = 'standa
     for (let i = from; i < Math.min(pages.length, from + 220) && keep.length < 45; i++) {
       const t = pages[i].replace(/[ \t]+/g, ' ').trim();
       if (!consol && /consolidated\s+(?:balance\s+sheet|financial\s+statements)/i.test(t.slice(0, 300)) && keep.length > 5) break;   // standalone notes end here
-      if (NOTE_HEAD.test(t) && NOTE_BODY.test(t)) keep.push({ page: i + 1, text: t });
+      // pages the balance-sheet reader found the notes on are always kept (some PDFs space their
+      // text oddly, so the headings are also looked for with the spaces taken out)
+      const flat = t.toLowerCase().replace(/\s+/g, '');
+      if (mustPages.includes(i + 1) || (NOTE_HEAD.test(t) && NOTE_BODY.test(t)) || (NOTE_HEAD_FLAT.test(flat) && NOTE_BODY_FLAT.test(flat))) keep.push({ page: i + 1, text: t });
     }
+    for (const p of mustPages) if (p >= 1 && p <= pages.length && !keep.some(k => k.page === p)) keep.push({ page: p, text: pages[p - 1].replace(/[ \t]+/g, ' ').trim() });
+    keep.sort((a, b) => a.page - b.page);
     if (!keep.length) return false;
     const idxPath = path.join(DOCS_DIR, 'index.json');
     const index = fs.existsSync(idxPath) ? JSON.parse(fs.readFileSync(idxPath, 'utf8')) : { docs: [] };
@@ -501,7 +522,7 @@ async function doConsolidated(co, fy, url, via, buf) {
   delete e.debug;
   fs.writeFileSync(consolCache(co.key, fy), JSON.stringify(e, null, 1));
   console.log(`    ${fy} consolidated: ${e.ok ? '✓ ' + e.log.join(' | ') : '✗ ' + e.error}`);
-  if (e.ok && !url.startsWith('file://') && !hasAnnualNotes(co.key, fy, 'annual_consol')) await saveAnnualNotes(co, fy, url, buf, (e.statementPages || [])[0], 'consolidated');
+  if (e.ok && !url.startsWith('file://') && !hasAnnualNotes(co.key, fy, 'annual_consol')) await saveAnnualNotes(co, fy, url, buf, (e.statementPages || [])[0], 'consolidated', notePagesOf(e));
   return e;
 }
 const MAX_ANNUAL_NOTES = +(process.env.TREASURY_ANNUAL_NOTES_MAX || 150);   // annual reports to re-download per run just for their notes
@@ -617,11 +638,13 @@ async function main() {
         if (e.ok && e.extractor === EXTRACTOR_VERSION) {
           extracted.push(e); log.reports.push({ fy, status: 'cached', url: e.url });
           const cd = consolDone(co.key, fy);
-          const needStd = !hasAnnualNotes(co.key, fy), needCon = !cd || (cd.ok && !hasAnnualNotes(co.key, fy, 'annual_consol'));
+          const needStd = !hasAnnualNotes(co.key, fy) || notesMissPages(co.key, fy, 'annual', e);
+          const needCon = !cd || (cd.ok && (!hasAnnualNotes(co.key, fy, 'annual_consol') || notesMissPages(co.key, fy, 'annual_consol', cd)));
           if ((needStd || needCon) && annualSaved < MAX_ANNUAL_NOTES && e.url && !e.url.startsWith('file://')) {
             const b2 = await download(e.url);
-            if (b2 && needStd && await saveAnnualNotes(co, fy, e.url, b2, (e.standalonePages || [])[0])) console.log(`    ${fy}: notes to accounts saved for the AI reader`);
-            if (b2 && needCon) { const c2 = await doConsolidated(co, fy, e.url, e.via, b2); if (c2.ok) extractedC.push(c2); }
+            if (b2 && needStd && await saveAnnualNotes(co, fy, e.url, b2, (e.standalonePages || [])[0], 'standalone', notePagesOf(e))) console.log(`    ${fy}: notes to accounts saved for the AI reader`);
+            if (b2 && needCon && cd && cd.ok) { if (await saveAnnualNotes(co, fy, e.url, b2, (cd.statementPages || [])[0], 'consolidated', notePagesOf(cd))) console.log(`    ${fy}: consolidated notes saved again (pages were missing)`); extractedC.push(cd); }
+            else if (b2 && needCon) { const c2 = await doConsolidated(co, fy, e.url, e.via, b2); if (c2.ok) extractedC.push(c2); }
             else if (cd && cd.ok) extractedC.push(cd);
           } else if (cd && cd.ok) extractedC.push(cd);
           continue;
@@ -648,7 +671,7 @@ async function main() {
           if (e.fy !== fy) e.log.push(`report labelled ${fy} but balance sheet is dated ${e.fy}`);
           fs.writeFileSync(cached, JSON.stringify(e, null, 1));
           extracted.push(e); done = true;
-          if (!r.url.startsWith('file://')) await saveAnnualNotes(co, fy, r.url, buf, (e.standalonePages || [])[0]);
+          if (!r.url.startsWith('file://')) await saveAnnualNotes(co, fy, r.url, buf, (e.standalonePages || [])[0], 'standalone', notePagesOf(e));
           { const c2 = await doConsolidated(co, fy, r.url, r.via, buf); if (c2.ok) extractedC.push(c2); }
           log.reports.push({ fy, status: 'extracted', url: r.url, notes: e.log });
           console.log(`      ✓ ${e.log.join(' | ')}`);
