@@ -20693,7 +20693,9 @@
           "cat": "Circular",
           "title": "Relaxation from the requirement of minimum vesting period in case of death of employee(s) under SEBI (Share Based Employee Benefit) Regulations, 2014",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_16062021.pdf"
+          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_16062021.pdf",
+          "summary": "This document appears to be a general regulatory relaxation under the SEBI (Share Based Employee Benefit) Regulations, 2014, and the title indicates that it concerns the minimum vesting period applicable to employee share-based benefit plans when an employee dies. Based on the title alone, the substantive change is that the usual minimum vesting period requirement is being relaxed in the specific case of death of an employee, meaning companies administering SEBI-regulated share-based employee benefit schemes may be permitted to vest benefits earlier than ordinarily required for that deceased employee’s entitlement. The relief appears to apply only to employee share-based benefit arrangements governed by the SEBI (Share Based Employee Benefit) Regulations, 2014, and specifically only where the relevant participant has died; it does not suggest a broader waiver for other separations, terminations, or plan participants generally.\n\nBecause no body text was provided, I cannot identify the exact effective date, procedural steps, reporting requirements, approval conditions, or any numerical thresholds, but a compliance team should treat the title as indicating a targeted exception to plan vesting rules in death cases. In practice, this likely means reviewing existing employee stock option, restricted stock, or other share-based benefit plan documents to confirm how vesting is handled on death, and ensuring administration procedures align with the SEBI relaxation once the exact circular/order text is obtained.",
+          "summarySource": "title"
         }
       ],
       "ts": 1798874743547,
