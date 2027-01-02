@@ -221,3 +221,5 @@
 .tpb-card .tpb-dl { background: #fff; color: #1a56db; border: 1px solid #c7d7f5; }
 .tpb-card .tpb-dl:hover { background: #eef4ff; }
 .tpb-dl[disabled] { opacity: .6; cursor: wait; }
+
+.tpb-league td.tpb-prev{color:#64748b}
