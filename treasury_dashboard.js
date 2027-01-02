@@ -601,7 +601,7 @@
     const noteRow = book && book.rows.find(r => r.src === 'annual-note' && r.values[y] != null);
     if (noteRow) {
       const pages = [...new Set(book.rows.filter(r => r.src === 'annual-note' && r.values[y] != null).map(r => r.pages && r.pages[y]).filter(Boolean))].sort((a, b) => a - b);
-      return h('a', { href: noteRow.url + (pages[0] ? '#page=' + pages[0] : ''), target: '_blank', rel: 'noopener', text: `Annual report notes, p.${pages.slice(0, 3).join(', ')}${pages.length > 3 ? '…' : ''}` });
+      return h('a', { href: ((noteRow.urls && noteRow.urls[y]) || noteRow.url) + (pages[0] ? '#page=' + pages[0] : ''), target: '_blank', rel: 'noopener', text: `Annual report notes, p.${pages.slice(0, 3).join(', ')}${pages.length > 3 ? '…' : ''}` });
     }
     const what = s0.via === 'quarterly filings' ? s0.report + ' filing' : 'Annual report' + (s0.pages && (s0.pages[part === 'borrowing' ? 'borrowings' : 'investments']) ? ' p.' + s0.pages[part === 'borrowing' ? 'borrowings' : 'investments'] : '');
     return s0.url ? h('a', { href: s0.url, target: '_blank', rel: 'noopener', text: what }) : what;
@@ -637,7 +637,7 @@
         const sum = {};
         for (const r of list) {
           for (const y of years) if (r.values[y] != null) sum[y] = (sum[y] || 0) + r.values[y];
-          const row = tr(r.src === 'annual-note' ? h('span', { title: `Note ${r.note || ''}${Object.values(r.pages || {})[0] ? ', page ' + Object.values(r.pages)[0] : ''}`, text: r.label }) : r.label, r.values, '',
+          const row = tr(r.src === 'annual-note' ? h('span', { title: `Note ${r.note || ''}${Object.keys(r.pages || {}).length ? ' · ' + Object.entries(r.pages).map(([y, p]) => y + ' p.' + p).join(', ') : ''}`, text: r.label }) : r.label, r.values, '',
             r.category && LENDER_INST[r.category] ? e => {
               const nx = row.nextElementSibling;
               if (nx && nx.classList.contains('tpb-xl-drill')) { nx.remove(); return; }
