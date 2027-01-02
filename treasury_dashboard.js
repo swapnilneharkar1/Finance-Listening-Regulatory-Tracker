@@ -1404,21 +1404,26 @@
     ], null, h('div', { class: 'tpb-hero-pick' }, ...yearSelect(qPeriodsFor('borrowing'), p, v => { state.qPeriod = v; render(); }, 'Quarter'), fixButton())));
 
     // League table for the quarter
-    const rows = companies.filter(c => Q(c)).map(c => ({ c, tot: tot(c, p), qoq: g(tot(c, p), tot(c, pq)), yoy: g(tot(c, p), tot(c, py)), cost: cof(c, p), inv: invT(c, p) }))
+    const rows = companies.filter(c => Q(c)).map(c => ({ c, prevTot: tot(c, pq), tot: tot(c, p), qoq: g(tot(c, p), tot(c, pq)), prevCost: cof(c, pq), cost: cof(c, p), prevInv: invT(c, pq), inv: invT(c, p) }))
       .sort((a, b) => (b.tot || 0) - (a.tot || 0));
     const baseCost = cof(base, p);
-    view.append(card(`Peer league table, ${p}`, 'Totals from the quarter\u2019s financial results (balance sheet, where published) or investor presentation; cost of funds as reported by each company.',
-      h('div', { class: 'tpb-table-wrap' }, h('table', { class: 'tpb-league' },
-        h('thead', {}, h('tr', {}, ['NBFC', `Total borrowings, ${p}`, 'QoQ', 'YoY', 'Cost of funds', `vs ${base.short}`, 'Investment book', 'Source'].map((t, i) => h('th', { class: i && i < 7 ? 'n' : '', text: t })))),
+    const qHead = ['NBFC', `Borrowings ${pq}`, `Borrowings ${p}`, 'QoQ', `Cost of funds ${pq}`, `Cost of funds ${p}`, `vs ${base.short}`, `Investments ${pq}`, `Investments ${p}`, 'Source'];
+    const qTable = h('table', { class: 'tpb-league' },
+        h('thead', {}, h('tr', {}, qHead.map((t, i) => h('th', { class: i && i < qHead.length - 1 ? 'n' : '', text: t })))),
         h('tbody', {}, rows.map(r => h('tr', { class: r.c === base ? 'is-base' : '' },
           h('td', {}, h('span', { class: 'tpb-dot', style: `background:${r.c.color}` }), h('b', { text: r.c.short }), validatedNote(r.c)),
+          h('td', { class: 'n tpb-prev', text: r.prevTot != null ? cr(r.prevTot) : '—' }),
           h('td', { class: 'n', text: r.tot != null ? cr(r.tot) : '—' }),
           h('td', { class: 'n ' + (r.qoq == null ? '' : r.qoq >= 0 ? 'pos' : 'neg'), text: gTxt(r.qoq) }),
-          h('td', { class: 'n ' + (r.yoy == null ? '' : r.yoy >= 0 ? 'pos' : 'neg'), text: gTxt(r.yoy) }),
+          h('td', { class: 'n tpb-prev', text: pct(r.prevCost, 2) }),
           h('td', { class: 'n', text: pct(r.cost, 2) }),
           h('td', { class: 'n', text: r.c === base || r.cost == null || baseCost == null ? '—' : bps(r.cost - baseCost) }),
+          h('td', { class: 'n tpb-prev', text: r.prevInv != null ? cr(r.prevInv) : '—' }),
           h('td', { class: 'n', text: r.inv != null ? cr(r.inv) : '—' }),
-          h('td', { class: 'tpb-q-srccell' }, docLinks(r.c, p) || '—'))))))));
+          h('td', { class: 'tpb-q-srccell' }, docLinks(r.c, p) || '—')))));
+    view.append(card(`Peer league table, ${pq} vs ${p}`, `Totals from each quarter\u2019s financial results (balance sheet, where published) or investor presentation, checked against the company\u2019s audited year-end totals; cost of funds as reported by each company. "—" = not in that quarter\u2019s filings.`,
+      h('div', { class: 'tpb-dl-row' }, dlButton('⬇ Download this table (Excel)', () => download(`Quarterly_league_${p.replace(' ', '_')}_${stamp()}`, [{ name: 'League table', title: `Peer league table, ${pq} vs ${p}`, table: qTable }]))),
+      h('div', { class: 'tpb-table-wrap' }, qTable)));
 
     // Mix for the quarter
     const segBar = filters(h('label', { text: 'Show' }), seg([{ value: 'borrowing', label: 'Borrowing mix' }, { value: 'investments', label: 'Investment mix' }], part === 'investments' ? 'investments' : 'borrowing', v => { state.qPart = v; render(); }));
