@@ -270,6 +270,61 @@ function applyOverrides(c, ov, cats, mixFn) {
   return applied;
 }
 
+/* A quarter's total borrowings must fit the company's own audited year-end totals. Some documents
+   print a part (deposits only, one segment) or another unit where the AI read "total borrowings";
+   the figure that reads most like the trend between year-ends (from the period's own documents) is
+   kept, and a quarter with no believable figure shows no total rather than a wrong one. */
+function checkQuarterTotals(c, qc, docs, key) {
+  const fixed = [], annual = (c.borrowing && c.borrowing.total) || {};
+  const fyNum = p => +String(p).match(/FY(\d{2})/)[1], qNum = p => +String(p)[1];
+  const quarterTotal = x => {
+    const bo = (x && x.borrowing) || {}, inst = Object.fromEntries(Object.entries(bo.instruments || {}).map(([k, v]) => [k, v.v]));
+    return settle(inst, bo.total, 'Borrowings (not split)').total || null;
+  };
+  const qps = Object.keys(qc.periods || {}).filter(p => /^Q[1-4] FY\d{2}$/.test(p));
+  const combined = Object.fromEntries(qps.map(p => [p, quarterTotal(qc.periods[p])]));
+  const vals = Object.values(combined).filter(v => v > 0).sort((a, b) => a - b);
+  const median = vals.length ? vals[Math.floor(vals.length / 2)] : null;
+  for (const p of qps) {
+    const y = fyNum(p), n = qNum(p), prev = annual['FY' + (y - 1)], cur = annual['FY' + y], prev2 = annual['FY' + (y - 2)];
+    let expected = null, tol = 0.25;
+    if (prev && cur) { expected = prev + (cur - prev) * n / 4; tol = 0.15; }
+    else if (prev) expected = prev * (1 + Math.min(0.4, Math.max(0, prev2 ? prev / prev2 - 1 : 0.15)) * n / 4);
+    else if (cur) expected = cur;
+    else if (median) { expected = median; tol = 0.5; }
+    if (!expected) continue;
+    const cands = [{ v: combined[p], from: 'combined' }, ...Object.values(docs)
+      .filter(d => d.key === key && d.period === p && d.result && d.result.borrowing_total && d.result.borrowing_total.v > 0)
+      .map(d => ({ v: d.result.borrowing_total.v, from: d.type }))].filter(x => x.v > 0);
+    if (combined[p] > 0 && Math.abs(combined[p] / expected - 1) <= tol) continue;   // the filing's own figure fits
+    const ok = cands.filter(x => Math.abs(x.v / expected - 1) <= tol).sort((a, b) => Math.abs(a.v - expected) - Math.abs(b.v - expected));
+    const best = ok[0] ? ok[0].v : null, was = combined[p];
+    if (best != null && was != null && Math.abs(best - was) <= Math.max(1, was * 0.005)) continue;
+    const bo = qc.periods[p].borrowing = { ...(qc.periods[p].borrowing || {}) };
+    if (best == null) {
+      if (was == null) continue;
+      delete bo.total; bo.instruments = {};
+      fixed.push(`${p} ${Math.round(was)} dropped (no document figure near ${Math.round(expected)})`);
+    } else {
+      bo.total = best;
+      const sum = Object.values(bo.instruments || {}).reduce((a, v) => a + ((v && v.v) || 0), 0);
+      if (sum > best * 1.02) bo.instruments = {};             // that split belonged to the figure just replaced
+      fixed.push(`${p} ${was == null ? 'none' : Math.round(was)} -> ${Math.round(best)} (${ok[0].from})`);
+    }
+  }
+  // the same total in two quarters running = one document filed under the wrong quarter; keep the later
+  const tot = p => { const bo = qc.periods[p].borrowing || {}; return settle(Object.fromEntries(Object.entries(bo.instruments || {}).map(([k, v]) => [k, v.v])), bo.total, 'x').total; };
+  const sorted = qps.slice().sort((a, b) => periodKey(a) - periodKey(b));
+  for (let i = 0; i < sorted.length - 1; i++) {
+    const a = sorted[i], b = sorted[i + 1], va = tot(a), vb = tot(b);
+    if (va && vb && (fyNum(b) * 4 + qNum(b)) - (fyNum(a) * 4 + qNum(a)) === 1 && Math.abs(va - vb) < 0.5) {
+      qc.periods[a].borrowing = { ...qc.periods[a].borrowing, instruments: {} }; delete qc.periods[a].borrowing.total;
+      fixed.push(`${a} dropped (same figure as ${b})`);
+    }
+  }
+  return fixed;
+}
+
 /**
  * @param companies  benchmark companies from treasury.js (changed in place; may be added to)
  * @param config     treasury-sources.js
@@ -294,6 +349,8 @@ function applyQuarterly(companies, config, quarterly, overrides, cats, mixFn) {
     if (qc) {
       const nd = applyAnnualNotes(c, qc, cats, mixFn);     // the notes to accounts first: they are the audited split
       if (nd.length) notes.push(`${co.key}: split from annual-report notes for ${nd.join(', ')}`);
+      const fixed = checkQuarterTotals(c, qc, quarterly.docs || {}, co.key);
+      if (fixed.length) notes.push(`${co.key}: quarter totals checked against the annual balance sheets: ${fixed.join('; ')}`);
       c.quarterly = buildQuarterly(qc, cats, config.quarters || 8);
       const allQ = buildQuarterly(qc, cats, 99);          // year-ends older than the quarter window too
       for (const p of Object.keys(qc.periods || {})) {
@@ -378,4 +435,4 @@ function applyValidated(companies, config, wb, cats, mixFn) {
   return notes;
 }
 
-module.exports = { mergeYearRows, applyQuarterly, applyValidated, applyAnnualNotes, periodKey, buildQuarterly, settle };
+module.exports = { checkQuarterTotals, mergeYearRows, applyQuarterly, applyValidated, applyAnnualNotes, periodKey, buildQuarterly, settle };
