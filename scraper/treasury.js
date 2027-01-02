@@ -457,7 +457,8 @@ const DOCS_DIR = path.join(OUT_DIR, 'docs');
 const NOTE_HEAD = /debt\s+securities|borrowings\s*\(?\s*other\s+than\s+debt|^\s*(?:\d+\s*[.)]?\s*)?deposits\b|subordinated\s+liabilit|^\s*(?:\d+\s*[.)]?\s*)?investments\b|details\s+of\s+(?:debt|borrowing)|terms\s+of\s+repayment/im;
 const NOTE_BODY = /amortised\s+cost|secured|unsecured|commercial\s+paper|term\s+loans?|debentures|government\s+securities|treasury\s+bills?|mutual\s+funds?|certificates?\s+of\s+deposit|subsidiar/i;
 let annualSaved = 0;
-async function saveAnnualNotes(co, fy, url, buf, standalonePage) {
+async function saveAnnualNotes(co, fy, url, buf, standalonePage, basis = 'standalone') {
+  const consol = basis === 'consolidated', type = consol ? 'annual_consol' : 'annual';
   try {
     const { pdfToPages } = require('./treasury-extract');
     const pdfs = Array.isArray(buf) ? buf : [buf];
@@ -466,25 +467,44 @@ async function saveAnnualNotes(co, fy, url, buf, standalonePage) {
     const from = Math.max(0, (standalonePage || 1) - 1), keep = [];
     for (let i = from; i < Math.min(pages.length, from + 220) && keep.length < 45; i++) {
       const t = pages[i].replace(/[ \t]+/g, ' ').trim();
-      if (/consolidated\s+(?:balance\s+sheet|financial\s+statements)/i.test(t.slice(0, 300)) && keep.length > 5) break;   // standalone notes end here
+      if (!consol && /consolidated\s+(?:balance\s+sheet|financial\s+statements)/i.test(t.slice(0, 300)) && keep.length > 5) break;   // standalone notes end here
       if (NOTE_HEAD.test(t) && NOTE_BODY.test(t)) keep.push({ page: i + 1, text: t });
     }
     if (!keep.length) return false;
     const idxPath = path.join(DOCS_DIR, 'index.json');
     const index = fs.existsSync(idxPath) ? JSON.parse(fs.readFileSync(idxPath, 'utf8')) : { docs: [] };
-    const id = sha(url).slice(0, 12), rel = `${co.key}/${fy}__annual__${id}.txt`;
+    const id = sha(url + (consol ? '#consolidated' : '')).slice(0, 12), rel = `${co.key}/${fy}__${type}__${id}.txt`;
     fs.mkdirSync(path.join(DOCS_DIR, co.key), { recursive: true });
-    fs.writeFileSync(path.join(DOCS_DIR, rel), `Company: ${co.name}\nType: annual report (standalone notes to accounts)\nPeriod: ${fy}\nSource: ${url}\nPages in document: ${pages.length}\n` +
+    fs.writeFileSync(path.join(DOCS_DIR, rel), `Company: ${co.name}\nType: annual report (${consol ? 'consolidated' : 'standalone'} notes to accounts)\nPeriod: ${fy}\nSource: ${url}\nPages in document: ${pages.length}\n` +
       keep.map(p => `\n=== Page ${p.page} ===\n${p.text}`).join('\n'));
-    index.docs = index.docs.filter(d => !(d.key === co.key && d.type === 'annual' && d.period === fy));
-    index.docs.push({ key: co.key, type: 'annual', period: fy, filed: null, url, via: 'annual report', title: `${fy} annual report – notes to accounts`, file: rel, id, pages: pages.length, kept: keep.length, added: new Date().toISOString() });
+    index.docs = index.docs.filter(d => !(d.key === co.key && d.type === type && d.period === fy));
+    index.docs.push({ key: co.key, type, period: fy, filed: null, url, via: 'annual report', title: `${fy} annual report – ${consol ? 'consolidated' : 'standalone'} notes to accounts`, file: rel, id, pages: pages.length, kept: keep.length, added: new Date().toISOString() });
     fs.writeFileSync(idxPath, JSON.stringify(index, null, 2));
     annualSaved++;
     return true;
   } catch (e) { console.log(`      (could not save the notes for the AI reader: ${e.message})`); return false; }
 }
-const hasAnnualNotes = (key, fy) => { try { return JSON.parse(fs.readFileSync(path.join(DOCS_DIR, 'index.json'), 'utf8')).docs.some(d => d.key === key && d.type === 'annual' && d.period === fy); } catch (e) { return false; } };
-const MAX_ANNUAL_NOTES = +(process.env.TREASURY_ANNUAL_NOTES_MAX || 60);   // annual reports to re-download per run just for their notes
+const hasAnnualNotes = (key, fy, type = 'annual') => { try { return JSON.parse(fs.readFileSync(path.join(DOCS_DIR, 'index.json'), 'utf8')).docs.some(d => d.key === key && d.type === type && d.period === fy); } catch (e) { return false; } };
+
+/* Consolidated statements of the same annual report. A report without them (no subsidiaries, or
+   not readable) is recorded as such: the standalone figures are never used in their place. */
+const consolCache = (key, fy) => path.join(EXTRACTED_DIR, `${key}_${fy}_consol.json`);
+function consolDone(key, fy) {
+  try { const e = JSON.parse(fs.readFileSync(consolCache(key, fy), 'utf8')); return e.extractor === EXTRACTOR_VERSION ? e : null; } catch (e) { return null; }
+}
+async function doConsolidated(co, fy, url, via, buf) {
+  let e;
+  try { e = await extractReport(buf, { fyHint: fy, basis: 'consolidated' }); }
+  catch (err) { e = { ok: false, basis: 'consolidated', error: err.message }; }
+  Object.assign(e, { url, via, reportFy: fy, extractor: EXTRACTOR_VERSION, extractedAt: new Date().toISOString() });
+  if (e.ok && !['debt_securities', 'borrowings', 'deposits', 'subordinated'].some(k => e.statement[k])) { e.ok = false; e.error = 'no borrowing lines on the consolidated balance sheet'; }
+  delete e.debug;
+  fs.writeFileSync(consolCache(co.key, fy), JSON.stringify(e, null, 1));
+  console.log(`    ${fy} consolidated: ${e.ok ? '✓ ' + e.log.join(' | ') : '✗ ' + e.error}`);
+  if (e.ok && !url.startsWith('file://') && !hasAnnualNotes(co.key, fy, 'annual_consol')) await saveAnnualNotes(co, fy, url, buf, (e.statementPages || [])[0], 'consolidated');
+  return e;
+}
+const MAX_ANNUAL_NOTES = +(process.env.TREASURY_ANNUAL_NOTES_MAX || 150);   // annual reports to re-download per run just for their notes
 
 /* ── Quarterly helpers ── */
 const qKey = p => { const m = String(p).match(/(?:Q([1-4])\s*)?FY\s?(\d{2})/i); return m ? +m[2] * 10 + (m[1] ? +m[1] : 5) : 0; };
@@ -515,12 +535,72 @@ async function loadOverrides() {
   } catch (e) { console.log('  (could not read Treasury corrections: ' + e.message + ')'); return null; }
 }
 
+/* The consolidated side of quarterly.json: each quarter's "consolidated" figures and each year's
+   consolidated notes. Nothing standalone is carried over (KID lenders are the issuer's own). */
+function consolidatedQuarterly(q) {
+  const out = { ...q, companies: {} };
+  for (const [k, qc] of Object.entries(q.companies || {})) {
+    const periods = {};
+    for (const [p, per] of Object.entries(qc.periods || {})) {
+      if (/^FY\d{2}$/.test(p)) { if (per.annual_consol) periods[p] = { documents: per.documents, annual: per.annual_consol, borrowing: {}, investments: {} }; continue; }
+      if (per.consolidated) periods[p] = { ...JSON.parse(JSON.stringify(per.consolidated)), documents: per.documents };
+    }
+    if (Object.keys(periods).length) out.companies[k] = { ...qc, periods };
+  }
+  // document-level figures (used to check quarter totals): the consolidated ones only
+  out.docs = Object.fromEntries(Object.entries(q.docs || {}).filter(([, d]) => d.result && d.result.consolidated && d.type !== 'kid')
+    .map(([id, d]) => [id, { ...d, result: d.result.consolidated }]));
+  return out;
+}
+
+async function writeBenchmark(basis, companies, quarterly, overrides, runLog) {
+  const consol = basis === 'consolidated';
+  const cfgNow = { ...CONFIG, companies: CONFIG.companies.filter(c => !ONLY.length || ONLY.includes(c.key)) };
+  const qNotes = applyQuarterly(companies, cfgNow, quarterly, overrides,
+    { borrowing: BORROWING_CATEGORIES, investments: INVESTMENT_CATEGORIES, lenders: LENDER_CATEGORIES }, mix);
+  if (qNotes.length) { console.log('\nQuarterly figures / corrections applied:'); qNotes.forEach(n => console.log('  ' + n)); }
+  runLog[consol ? 'quarterly_consolidated' : 'quarterly'] = qNotes;
+  for (const c of companies) recomputeCost(c);
+
+  const ord = Object.fromEntries(CONFIG.companies.map((c, i) => [c.key, i]));
+  companies.sort((a, b) => ord[a.key] - ord[b.key]);
+  const allYears = [...new Set(companies.flatMap(c => c.borrowing.years))].sort((a, b) => fyNum(a) - fyNum(b));
+  const base = companies.find(c => c.base);
+  // Default year: the latest year with data for the base company and at least one peer.
+  const defYear = allYears.slice().reverse().find(fy => base?.borrowing.total[fy] != null && companies.filter(c => c !== base && c.borrowing.total[fy] != null).length) || allYears[allYears.length - 1];
+  for (const c of companies) c.readouts = readouts(c);
+  // fingerprint of the figures: AI summaries are shown only while it matches what they were written from
+  const fingerprint = crypto.createHash('sha256').update(JSON.stringify(companies.map(c => [c.key, c.borrowing, c.investments, c.quarterly || null]))).digest('hex').slice(0, 16);
+  const out = {
+    basis, source: quarterly ? `Annual reports (${basis} financial statements), quarterly results, investor presentations${consol ? '' : ' and KIDs'}` : `Annual reports (${basis} financial statements)`, method: 'auto',
+    quarters: [...new Set(companies.flatMap(c => (c.quarterly && c.quarterly.periods) || []))].sort((a, b) => qKey(a) - qKey(b)),
+    lender_categories: LENDER_CATEGORIES,
+    quarterly_status: (() => { try {
+      const idx = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'docs', 'index.json'), 'utf8'));
+      return { documents: (idx.docs || []).length, collected_at: idx.generated_at, extracted_at: quarterly && quarterly.generated_at };
+    } catch (e) { return { documents: null, extracted_at: quarterly && quarterly.generated_at }; } })(), generated_at: new Date().toISOString(), fingerprint,
+    companies, summary: defYear ? summaryTables(companies, defYear) : [], studies: [],
+    years: allYears, default_year: defYear,
+    borrowing_categories: BORROWING_CATEGORIES, investment_categories: INVESTMENT_CATEGORIES,
+    missing: Object.fromEntries(Object.entries(runLog.companies).map(([k, v]) => [k, v.missing]).filter(([, v]) => v.length)),
+    no_consolidated: consol ? CONFIG.companies.map(c => c.key).filter(k => !companies.some(c => c.key === k)) : undefined,
+  };
+  // Keep the previous file's studies (e.g. STRIPS notes) if any were added by hand.
+  const outFile = path.join(OUT_DIR, consol ? 'benchmark_consolidated.json' : 'benchmark.json');
+  if (fs.existsSync(outFile)) { try { out.studies = JSON.parse(fs.readFileSync(outFile, 'utf8')).studies || []; } catch (e) {} }
+  if (!companies.length) { console.log(`\nNo company produced ${basis} data — ${path.basename(outFile)} left unchanged.`); }
+  else fs.writeFileSync(outFile, JSON.stringify(out, null, 1));
+  console.log(`  ${path.basename(outFile)}: ${companies.length} companies, years ${allYears.join(', ')}, default ${defYear}.`);
+  if (consol && out.no_consolidated.length) console.log(`  no consolidated figures: ${out.no_consolidated.join(', ')}`);
+  for (const [k, v] of Object.entries(out.missing)) if (!consol) console.log(`  missing ${k}: ${v.join(', ')}`);
+}
+
 /* ── Main ── */
 async function main() {
   console.log('=== Treasury Peer Benchmarking — ' + new Date().toISOString() + (LOCAL_DIR ? ` (local test: ${LOCAL_DIR})` : '') + ' ===');
   fs.mkdirSync(EXTRACTED_DIR, { recursive: true });
   const runLog = { started: new Date().toISOString(), companies: {} };
-  const companies = [];
+  const companies = [], companiesC = [];
   for (const co of CONFIG.companies) {
     if (ONLY.length && !ONLY.includes(co.key)) continue;
     console.log(`\n▶ ${co.name}`);
@@ -528,7 +608,7 @@ async function main() {
     if (fs.existsSync(DEBUG_DIR)) for (const f of fs.readdirSync(DEBUG_DIR)) if (f.startsWith(co.key + '_')) fs.unlinkSync(path.join(DEBUG_DIR, f));
     const found = await discover(co);
     const years = wantedYears(found, CONFIG.years);
-    const extracted = [];
+    const extracted = [], extractedC = [];
     for (const fy of years) {
       const cached = path.join(EXTRACTED_DIR, `${co.key}_${fy}.json`);
       const cand = found.filter(r => r.fy === fy);
@@ -536,10 +616,14 @@ async function main() {
         const e = JSON.parse(fs.readFileSync(cached, 'utf8'));
         if (e.ok && e.extractor === EXTRACTOR_VERSION) {
           extracted.push(e); log.reports.push({ fy, status: 'cached', url: e.url });
-          if (!hasAnnualNotes(co.key, fy) && annualSaved < MAX_ANNUAL_NOTES && e.url && !e.url.startsWith('file://')) {
+          const cd = consolDone(co.key, fy);
+          const needStd = !hasAnnualNotes(co.key, fy), needCon = !cd || (cd.ok && !hasAnnualNotes(co.key, fy, 'annual_consol'));
+          if ((needStd || needCon) && annualSaved < MAX_ANNUAL_NOTES && e.url && !e.url.startsWith('file://')) {
             const b2 = await download(e.url);
-            if (b2 && await saveAnnualNotes(co, fy, e.url, b2, (e.standalonePages || [])[0])) console.log(`    ${fy}: notes to accounts saved for the AI reader`);
-          }
+            if (b2 && needStd && await saveAnnualNotes(co, fy, e.url, b2, (e.standalonePages || [])[0])) console.log(`    ${fy}: notes to accounts saved for the AI reader`);
+            if (b2 && needCon) { const c2 = await doConsolidated(co, fy, e.url, e.via, b2); if (c2.ok) extractedC.push(c2); }
+            else if (cd && cd.ok) extractedC.push(cd);
+          } else if (cd && cd.ok) extractedC.push(cd);
           continue;
         }
       }
@@ -565,6 +649,7 @@ async function main() {
           fs.writeFileSync(cached, JSON.stringify(e, null, 1));
           extracted.push(e); done = true;
           if (!r.url.startsWith('file://')) await saveAnnualNotes(co, fy, r.url, buf, (e.standalonePages || [])[0]);
+          { const c2 = await doConsolidated(co, fy, r.url, r.via, buf); if (c2.ok) extractedC.push(c2); }
           log.reports.push({ fy, status: 'extracted', url: r.url, notes: e.log });
           console.log(`      ✓ ${e.log.join(' | ')}`);
           break;
@@ -582,6 +667,8 @@ async function main() {
     if (!found.length) log.missing.push('no annual reports found — add links in treasury-sources.js');
     if (extracted.length) companies.push(mergeCompany(co, extracted));
     else console.log('    ✗ no usable report');
+    if (extractedC.length) companiesC.push(mergeCompany(co, extractedC));
+    log.consolidated = extractedC.map(e => e.fy);
   }
   if (_browser) await _browser.close();
 
@@ -590,46 +677,14 @@ async function main() {
   const quarterly = fs.existsSync(qPath) ? (() => { try { return JSON.parse(fs.readFileSync(qPath, 'utf8')); } catch (e) { return null; } })() : null;
   const store = await loadOverrides();
   const overrides = store && store.treasury_overrides;
-  const cfgNow = { ...CONFIG, companies: CONFIG.companies.filter(c => !ONLY.length || ONLY.includes(c.key)) };
-  const qNotes = applyQuarterly(companies, cfgNow, quarterly, overrides,
-    { borrowing: BORROWING_CATEGORIES, investments: INVESTMENT_CATEGORIES, lenders: LENDER_CATEGORIES }, mix);
-  if (qNotes.length) { console.log('\nQuarterly figures / corrections applied:'); qNotes.forEach(n => console.log('  ' + n)); }
-  runLog.quarterly = qNotes;
-  for (const c of companies) recomputeCost(c);
-
-  const ord = Object.fromEntries(CONFIG.companies.map((c, i) => [c.key, i]));
-  companies.sort((a, b) => ord[a.key] - ord[b.key]);
-  const allYears = [...new Set(companies.flatMap(c => c.borrowing.years))].sort((a, b) => fyNum(a) - fyNum(b));
-  const base = companies.find(c => c.base);
-  // Default year: the latest year with data for the base company and at least one peer.
-  const defYear = allYears.slice().reverse().find(fy => base?.borrowing.total[fy] != null && companies.filter(c => c !== base && c.borrowing.total[fy] != null).length) || allYears[allYears.length - 1];
-  for (const c of companies) c.readouts = readouts(c);
-  // fingerprint of the figures: AI summaries are shown only while it matches what they were written from
-  const fingerprint = crypto.createHash('sha256').update(JSON.stringify(companies.map(c => [c.key, c.borrowing, c.investments, c.quarterly || null]))).digest('hex').slice(0, 16);
-  const out = {
-    source: quarterly ? 'Annual reports (standalone financial statements), quarterly results, investor presentations and KIDs' : 'Annual reports (standalone financial statements)', method: 'auto',
-    quarters: [...new Set(companies.flatMap(c => (c.quarterly && c.quarterly.periods) || []))].sort((a, b) => qKey(a) - qKey(b)),
-    lender_categories: LENDER_CATEGORIES,
-    quarterly_status: (() => { try {
-      const idx = JSON.parse(fs.readFileSync(path.join(OUT_DIR, 'docs', 'index.json'), 'utf8'));
-      return { documents: (idx.docs || []).length, collected_at: idx.generated_at, extracted_at: quarterly && quarterly.generated_at };
-    } catch (e) { return { documents: null, extracted_at: quarterly && quarterly.generated_at }; } })(), generated_at: new Date().toISOString(), fingerprint,
-    companies, summary: defYear ? summaryTables(companies, defYear) : [], studies: [],
-    years: allYears, default_year: defYear,
-    borrowing_categories: BORROWING_CATEGORIES, investment_categories: INVESTMENT_CATEGORIES,
-    missing: Object.fromEntries(Object.entries(runLog.companies).map(([k, v]) => [k, v.missing]).filter(([, v]) => v.length)),
-  };
-  // Keep the previous file's studies (e.g. STRIPS notes) if any were added by hand.
-  const outFile = path.join(OUT_DIR, 'benchmark.json');
-  if (fs.existsSync(outFile)) { try { out.studies = JSON.parse(fs.readFileSync(outFile, 'utf8')).studies || []; } catch (e) {} }
-  if (!companies.length) { console.log('\nNo company produced data — benchmark.json left unchanged.'); }
-  else fs.writeFileSync(outFile, JSON.stringify(out, null, 1));
+  await writeBenchmark('standalone', companies, quarterly && JSON.parse(JSON.stringify(quarterly)), overrides, runLog);
+  // consolidated: the group's own figures only; Treasury's corrections are standalone, so not applied
+  await writeBenchmark('consolidated', companiesC, quarterly && consolidatedQuarterly(quarterly), null, runLog);
   runLog.finished = new Date().toISOString();
   fs.writeFileSync(path.join(OUT_DIR, 'run-log.json'), JSON.stringify(runLog, null, 1));
-  console.log(`\nDone: ${companies.length} companies, years ${allYears.join(', ')}, default ${defYear}.`);
-  for (const [k, v] of Object.entries(out.missing)) console.log(`  missing ${k}: ${v.join(', ')}`);
+  console.log(`\nDone: ${companies.length} companies standalone, ${companiesC.length} consolidated.`);
 }
 
 if (require.main === module) main().catch(async e => { console.error(e); if (_browser) await _browser.close(); process.exit(1); });
-module.exports = { mergeCompany, summaryTables, readouts, reportsFromJson, siteReports, fyFromText, publicUrl, unzipPdfs, mix, recomputeCost,
+module.exports = { consolidatedQuarterly, mergeCompany, summaryTables, readouts, reportsFromJson, siteReports, fyFromText, publicUrl, unzipPdfs, mix, recomputeCost,
   BORROWING_CATEGORIES, INVESTMENT_CATEGORIES, LENDER_CATEGORIES };
