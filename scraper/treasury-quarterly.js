@@ -143,14 +143,7 @@ function applyAnnualNotes(c, qc, cats, mixFn) {
     const ok = sec => {
       const all = lines.filter(l => l.section === sec), t = st[sec] && st[sec].v;
       if (!all.length || !t) return null;
-      const fits = ls => Math.abs(ls.reduce((a, l) => a + l.amount.v, 0) - t) <= Math.max(1, t * 0.015);
-      if (fits(all)) return all;
-      // the same lines repeated (e.g. "In India / Outside India", or a second table): drop exact repeats,
-      // else take the first run of lines that adds up to the printed total
-      const seen = new Set(), uniq = all.filter(l => { const k = l.label.toLowerCase() + '|' + l.amount.v; return !seen.has(k) && seen.add(k); });
-      if (fits(uniq)) return uniq;
-      for (let n = all.length - 1; n >= 1; n--) if (fits(all.slice(0, n))) return all.slice(0, n);
-      return null;
+      return pickLines(all, t);
     };
     const label = `${fy} annual report, note`;
     // borrowings
@@ -193,6 +186,30 @@ function applyAnnualNotes(c, qc, cats, mixFn) {
     if (c.investments) mergeYearRows(c.investments);
   }
   return done;
+}
+
+/* Note lines the reader returned for one section -> the set that adds up to the note's printed total.
+   Notes often print more than one breakdown of the same total (by instrument, then "In India /
+   Outside India", "At amortised cost" sub-totals) or the previous year's column as well, so the
+   breakdown is looked for among those shapes; a figure is never changed, only chosen. */
+const SUBTOTAL_RE = /^\s*(\(?[a-z0-9]{1,3}[.)]\s*)?(total|sub-?\s*total|at amortised cost|at fair value|in india|outside india|borrowings in india|borrowings outside india|carried at amortised cost|gross|net)\b/i;
+function pickLines(all, t) {
+  const sum = ls => ls.reduce((a, l) => a + l.amount.v, 0);
+  const fits = (ls, tol = 0.015) => ls.length && Math.abs(sum(ls) - t) <= Math.max(1, t * tol);
+  const useful = ls => !(ls.length === 1 && SUBTOTAL_RE.test(ls[0].label));   // a lone sub-total is not a split
+  const seen = new Set(), uniq = all.filter(l => { const k = l.label.toLowerCase() + '|' + l.amount.v; return !seen.has(k) && seen.add(k); });
+  const noSub = all.filter(l => !SUBTOTAL_RE.test(l.label));
+  const bases = [all, uniq, noSub];
+  for (const ls of bases) if (fits(ls) && useful(ls)) return ls;
+  // one run of consecutive lines (first table, or the current-year half), longest first
+  for (const src of [noSub, all]) {
+    for (let len = src.length - 1; len >= 2; len--)
+      for (let i = 0; i + len <= src.length; i++) { const w = src.slice(i, i + len); if (fits(w, 0.003)) return w; }   // tighter: a chosen run must match closely
+  }
+  // current / previous year alternating line by line
+  for (const src of [noSub, all]) for (const off of [0, 1]) { const w = src.filter((_, i) => i % 2 === off); if (w.length >= 2 && fits(w, 0.003)) return w; }
+  const one = all.find(l => Math.abs(l.amount.v - t) <= Math.max(1, t * 0.015) && !SUBTOTAL_RE.test(l.label));
+  return one ? [one] : null;
 }
 
 /* Each year's note arrives as its own rows; put the same line of different years on one row
@@ -435,4 +452,4 @@ function applyValidated(companies, config, wb, cats, mixFn) {
   return notes;
 }
 
-module.exports = { checkQuarterTotals, mergeYearRows, applyQuarterly, applyValidated, applyAnnualNotes, periodKey, buildQuarterly, settle };
+module.exports = { pickLines, checkQuarterTotals, mergeYearRows, applyQuarterly, applyValidated, applyAnnualNotes, periodKey, buildQuarterly, settle };
