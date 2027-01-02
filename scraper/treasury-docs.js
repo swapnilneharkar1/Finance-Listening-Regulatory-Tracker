@@ -412,7 +412,7 @@ async function main() {
       const samePeriod = index.docs.filter(x => x.key === d.key && x.type === 'kid' && isDebt(x) && x.period === d.period).sort((a, b) => String(b.filed).localeCompare(String(a.filed)));
       const inWindow = periodKey(d.period) >= oldestKey || (/^Q4 /.test(d.period) && periodKey(d.period) >= periodKey(window[0]) - YEARS * 10 - 1);
       if (inWindow && samePeriod[0] === d) keepDocs.push(d); else fs.rmSync(path.join(OUT, d.file), { force: true });
-    } else if (d.type === 'annual') keepDocs.push(d);          // annual-report notes: kept with their year (treasury.js manages them)
+    } else if (d.type === 'annual' || d.type === 'annual_consol') keepDocs.push(d);          // annual-report notes: kept with their year (treasury.js manages them)
     else if (periodKey(d.period) >= oldestKey) keepDocs.push(d);
     else fs.rmSync(path.join(OUT, d.file), { force: true });
   }
