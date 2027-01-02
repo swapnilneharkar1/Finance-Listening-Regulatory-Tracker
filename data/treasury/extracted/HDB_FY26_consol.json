@@ -1,0 +1,11 @@
+{
+ "ok": false,
+ "basis": "consolidated",
+ "error": "Consolidated balance sheet not found",
+ "pages": 334,
+ "url": "https://nsearchives.nseindia.com/annual_reports/AR_29323_HDBFS_2025_2026_A_14173828_01062026192621.pdf",
+ "via": "NSE",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:57:32.930Z"
+}

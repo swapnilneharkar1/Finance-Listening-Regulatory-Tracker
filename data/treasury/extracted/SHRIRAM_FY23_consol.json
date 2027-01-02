@@ -1,0 +1,372 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY23",
+ "prevFy": "FY22",
+ "unit": "crore",
+ "pages": 466,
+ "standalonePages": [
+  320,
+  466
+ ],
+ "statementPages": [
+  320,
+  466
+ ],
+ "statement": {
+  "investments": {
+   "cy": 7430.07,
+   "py": 6971.23,
+   "note": "14",
+   "page": 320
+  },
+  "debt_securities": {
+   "cy": 44924.03,
+   "py": 41256.55,
+   "note": "23",
+   "page": 320
+  },
+  "borrowings": {
+   "cy": 78544.75,
+   "py": 46676.93,
+   "note": "24",
+   "page": 320
+  },
+  "deposits": {
+   "cy": 36139.83,
+   "py": 21948.98,
+   "note": "25",
+   "page": 320
+  },
+  "subordinated": {
+   "cy": 4593.63,
+   "py": 4614.25,
+   "note": "26",
+   "page": 320
+  },
+  "finance_cost": {
+   "cy": 12931.27,
+   "py": 9734.31,
+   "note": "38",
+   "page": 321
+  }
+ },
+ "borrowing": {
+  "FY23": [
+   {
+    "label": "Public issue ¥",
+    "category": "Secured NCDs",
+    "value": 2508.89,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately placed ¥ ¥",
+    "category": "Secured NCDs",
+    "value": 28840.67,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "External commercial bond",
+    "category": "ECB bonds",
+    "value": 12513.28,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Senior secured notes",
+    "category": "ECB bonds",
+    "value": 894.73,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately placed",
+    "category": "Unsecured NCDs",
+    "value": 147.34,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial papers",
+    "category": "Commercial paper",
+    "value": 19.12,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term loan from banks - INR",
+    "category": "Bank term loans",
+    "value": 36352.93,
+    "page": 366,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term loan from financial institutions/corporates - INR",
+    "category": "FI & NHB loans",
+    "value": 9427.8,
+    "page": 366,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowing - FCNR",
+    "category": "ECB loans",
+    "value": 9828.01,
+    "page": 366,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loans repayable on demand from banks (Cash credit from banks)",
+    "category": "Cash credit & WCDL",
+    "value": 459.1,
+    "page": 366,
+    "section": "borrowings"
+   },
+   {
+    "label": "Other loans - INR -Securitisation liabilities",
+    "category": "Securitisation",
+    "value": 22476.91,
+    "page": 366,
+    "section": "borrowings"
+   },
+   {
+    "label": "unsecured i. Public deposits (refer note 65) *",
+    "category": "Deposits",
+    "value": 34671.99,
+    "page": 366,
+    "section": "deposits"
+   },
+   {
+    "label": "ii. From Banks",
+    "category": "Deposits",
+    "value": 0,
+    "page": 366,
+    "section": "deposits"
+   },
+   {
+    "label": "iii. From Others deposits from corporates **",
+    "category": "Deposits",
+    "value": 1467.84,
+    "page": 366,
+    "section": "deposits"
+   },
+   {
+    "label": "Inter-corporate deposits ***",
+    "category": "Deposits",
+    "value": 0,
+    "page": 366,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated debts - debentures #",
+    "category": "Subordinated debt",
+    "value": 4593.63,
+    "page": 366,
+    "section": "subordinated"
+   }
+  ],
+  "FY22": [
+   {
+    "label": "Public issue ¥",
+    "category": "Secured NCDs",
+    "value": 2500.63,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately placed ¥ ¥",
+    "category": "Secured NCDs",
+    "value": 18768.05,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "External commercial bond",
+    "category": "ECB bonds",
+    "value": 19011.29,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Senior secured notes",
+    "category": "ECB bonds",
+    "value": 891.4,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately placed",
+    "category": "Unsecured NCDs",
+    "value": 85.18,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial papers",
+    "category": "Commercial paper",
+    "value": 0,
+    "page": 365,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term loan from banks - INR",
+    "category": "Bank term loans",
+    "value": 16755.62,
+    "page": 366,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term loan from financial institutions/corporates - INR",
+    "category": "FI & NHB loans",
+    "value": 5685.24,
+    "page": 366,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowing - FCNR",
+    "category": "ECB loans",
+    "value": 4243.13,
+    "page": 366,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loans repayable on demand from banks (Cash credit from banks)",
+    "category": "Cash credit & WCDL",
+    "value": 454.86,
+    "page": 366,
+    "section": "borrowings"
+   },
+   {
+    "label": "Other loans - INR -Securitisation liabilities",
+    "category": "Securitisation",
+    "value": 19538.08,
+    "page": 366,
+    "section": "borrowings"
+   },
+   {
+    "label": "unsecured i. Public deposits (refer note 65) *",
+    "category": "Deposits",
+    "value": 20190.08,
+    "page": 366,
+    "section": "deposits"
+   },
+   {
+    "label": "ii. From Banks",
+    "category": "Deposits",
+    "value": 0,
+    "page": 366,
+    "section": "deposits"
+   },
+   {
+    "label": "iii. From Others deposits from corporates **",
+    "category": "Deposits",
+    "value": 1729.76,
+    "page": 366,
+    "section": "deposits"
+   },
+   {
+    "label": "Inter-corporate deposits ***",
+    "category": "Deposits",
+    "value": 29.14,
+    "page": 366,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated debts - debentures #",
+    "category": "Subordinated debt",
+    "value": 4614.25,
+    "page": 366,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY23": [
+   {
+    "label": "Investments in",
+    "category": "Other investments",
+    "value": 1523.02,
+    "page": 355
+   },
+   {
+    "label": "mutual funds ii ) Investments",
+    "category": "Mutual funds",
+    "value": 3154.39,
+    "page": 355
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 23.89,
+    "page": 355
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 175.44,
+    "page": 355
+   },
+   {
+    "label": "Investments in",
+    "category": "Other investments",
+    "value": 1106.88,
+    "page": 355
+   },
+   {
+    "label": "Investments in",
+    "category": "Other investments",
+    "value": 822.29,
+    "page": 355
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 199.79,
+    "page": 355
+   },
+   {
+    "label": "Investment in",
+    "category": "Other investments",
+    "value": 0,
+    "page": 355
+   },
+   {
+    "label": "Others",
+    "category": "Other investments",
+    "value": 1.53,
+    "page": 355
+   },
+   {
+    "label": "Investment",
+    "category": "Other investments",
+    "value": 0,
+    "page": 355
+   }
+  ]
+ },
+ "totals": {
+  "FY23": 164202.24,
+  "FY22": 114496.70999999999
+ },
+ "finance_cost": {
+  "FY23": 12931.27,
+  "FY22": 9734.31
+ },
+ "log": [
+  "debt_securities: 6 lines from note p.365, reconciles to balance sheet",
+  "borrowings: 5 lines from note p.366, reconciles to balance sheet",
+  "deposits: 4 lines from note p.366, reconciles to balance sheet",
+  "subordinated: 1 lines from note p.366, reconciles to balance sheet",
+  "investments: 10 lines from note p.355"
+ ],
+ "investment_total": {
+  "FY23": 7430.07,
+  "FY22": 6971.23
+ },
+ "url": "https://nsearchives.nseindia.com/annual_reports/AR_21945_SHRIRAMFIN_2022_2023_31052023233852_06012023070001.zip",
+ "via": "NSE",
+ "reportFy": "FY23",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:56:30.662Z"
+}

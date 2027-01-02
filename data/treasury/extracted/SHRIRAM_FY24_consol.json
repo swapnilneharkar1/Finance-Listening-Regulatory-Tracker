@@ -1,0 +1,372 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY24",
+ "prevFy": "FY23",
+ "unit": "crore",
+ "pages": 512,
+ "standalonePages": [
+  342,
+  512
+ ],
+ "statementPages": [
+  342,
+  512
+ ],
+ "statement": {
+  "investments": {
+   "cy": 9471.82,
+   "py": 7430.07,
+   "note": "14",
+   "page": 342
+  },
+  "debt_securities": {
+   "cy": 46450.68,
+   "py": 44924.03,
+   "note": "22",
+   "page": 342
+  },
+  "borrowings": {
+   "cy": 100152.44,
+   "py": 78544.75,
+   "note": "23",
+   "page": 342
+  },
+  "deposits": {
+   "cy": 44443.66,
+   "py": 36139.83,
+   "note": "24",
+   "page": 342
+  },
+  "subordinated": {
+   "cy": 4449.3,
+   "py": 4593.63,
+   "note": "25",
+   "page": 342
+  },
+  "finance_cost": {
+   "cy": 15521.76,
+   "py": 12931.27,
+   "note": "37",
+   "page": 343
+  }
+ },
+ "borrowing": {
+  "FY24": [
+   {
+    "label": "Public issue ¥",
+    "category": "Secured NCDs",
+    "value": 1128.46,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately placed ¥ ¥",
+    "category": "Secured NCDs",
+    "value": 31568.47,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "External commercial bond",
+    "category": "ECB bonds",
+    "value": 10948.31,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Senior secured notes",
+    "category": "ECB bonds",
+    "value": 0,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately placed",
+    "category": "Unsecured NCDs",
+    "value": 125.13,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial papers",
+    "category": "Commercial paper",
+    "value": 2680.31,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term loan from banks - INR",
+    "category": "Bank term loans",
+    "value": 42205.39,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term loan from financial institutions/corporates - INR",
+    "category": "FI & NHB loans",
+    "value": 10539.23,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowing - FCNR",
+    "category": "ECB loans",
+    "value": 14467.05,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loans repayable on demand from banks (Cash credit from banks)",
+    "category": "Cash credit & WCDL",
+    "value": 906.04,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "Bank Overdrafts",
+    "category": "Cash credit & WCDL",
+    "value": 1999.87,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "Other loans - INR -Securitisation liabilities",
+    "category": "Securitisation",
+    "value": 30034.86,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "Unsecured i. Public deposits (refer note 62) *",
+    "category": "Deposits",
+    "value": 42802.28,
+    "page": 403,
+    "section": "deposits"
+   },
+   {
+    "label": "ii. From Banks",
+    "category": "Deposits",
+    "value": 0,
+    "page": 403,
+    "section": "deposits"
+   },
+   {
+    "label": "Deposits from corporates **",
+    "category": "Deposits",
+    "value": 1641.38,
+    "page": 403,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated debts - Debentures #",
+    "category": "Subordinated debt",
+    "value": 4449.3,
+    "page": 403,
+    "section": "subordinated"
+   }
+  ],
+  "FY23": [
+   {
+    "label": "Public issue ¥",
+    "category": "Secured NCDs",
+    "value": 2508.89,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately placed ¥ ¥",
+    "category": "Secured NCDs",
+    "value": 28840.67,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "External commercial bond",
+    "category": "ECB bonds",
+    "value": 12513.28,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Senior secured notes",
+    "category": "ECB bonds",
+    "value": 894.73,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately placed",
+    "category": "Unsecured NCDs",
+    "value": 147.34,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial papers",
+    "category": "Commercial paper",
+    "value": 19.12,
+    "page": 391,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term loan from banks - INR",
+    "category": "Bank term loans",
+    "value": 36352.93,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term loan from financial institutions/corporates - INR",
+    "category": "FI & NHB loans",
+    "value": 9427.8,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowing - FCNR",
+    "category": "ECB loans",
+    "value": 9828.01,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loans repayable on demand from banks (Cash credit from banks)",
+    "category": "Cash credit & WCDL",
+    "value": 459.1,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "Bank Overdrafts",
+    "category": "Cash credit & WCDL",
+    "value": 0,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "Other loans - INR -Securitisation liabilities",
+    "category": "Securitisation",
+    "value": 22476.91,
+    "page": 398,
+    "section": "borrowings"
+   },
+   {
+    "label": "Unsecured i. Public deposits (refer note 62) *",
+    "category": "Deposits",
+    "value": 34671.99,
+    "page": 403,
+    "section": "deposits"
+   },
+   {
+    "label": "ii. From Banks",
+    "category": "Deposits",
+    "value": 0,
+    "page": 403,
+    "section": "deposits"
+   },
+   {
+    "label": "Deposits from corporates **",
+    "category": "Deposits",
+    "value": 1467.84,
+    "page": 403,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated debts - Debentures #",
+    "category": "Subordinated debt",
+    "value": 4593.63,
+    "page": 403,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY24": [
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 587.35,
+    "page": 382
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 5318.01,
+    "page": 382
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 63.35,
+    "page": 382
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 25.4,
+    "page": 382
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 183.74,
+    "page": 382
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 1218.64,
+    "page": 382
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 19.07,
+    "page": 382
+   },
+   {
+    "label": "Investment in",
+    "category": "Other investments",
+    "value": 47.32,
+    "page": 382
+   },
+   {
+    "label": "Investment",
+    "category": "Other investments",
+    "value": 6.44,
+    "page": 382
+   },
+   {
+    "label": "Venture",
+    "category": "Other investments",
+    "value": 1.53,
+    "page": 382
+   }
+  ]
+ },
+ "totals": {
+  "FY24": 195496.08,
+  "FY23": 164202.24
+ },
+ "finance_cost": {
+  "FY24": 15521.76,
+  "FY23": 12931.27
+ },
+ "log": [
+  "debt_securities: 6 lines from note p.391, reconciles to balance sheet",
+  "borrowings: 6 lines from note p.398, reconciles to balance sheet",
+  "deposits: 3 lines from note p.403, reconciles to balance sheet",
+  "subordinated: 1 lines from note p.403, reconciles to balance sheet",
+  "investments: 10 lines from note p.382"
+ ],
+ "investment_total": {
+  "FY24": 9471.82,
+  "FY23": 7430.07
+ },
+ "url": "https://nsearchives.nseindia.com/annual_reports/AR_24341_SHRIRAMFIN_2023_2024_06072024172245.pdf",
+ "via": "NSE",
+ "reportFy": "FY24",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:56:20.875Z"
+}

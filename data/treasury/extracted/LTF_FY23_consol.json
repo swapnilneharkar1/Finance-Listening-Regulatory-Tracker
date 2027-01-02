@@ -1,0 +1,207 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY23",
+ "prevFy": "FY22",
+ "unit": "crore",
+ "pages": 563,
+ "standalonePages": [
+  449,
+  563
+ ],
+ "statementPages": [
+  449,
+  563
+ ],
+ "statement": {
+  "investments": {
+   "cy": 14366.2,
+   "py": 11916.94,
+   "note": "7",
+   "page": 449
+  },
+  "debt_securities": {
+   "cy": 36105.38,
+   "py": 42194.1,
+   "note": "14",
+   "page": 449
+  },
+  "borrowings": {
+   "cy": 44139.59,
+   "py": 39323.81,
+   "note": "15",
+   "page": 449
+  },
+  "subordinated": {
+   "cy": 2798.48,
+   "py": 3683.32,
+   "note": "16",
+   "page": 450
+  },
+  "finance_cost": {
+   "cy": 5797.24,
+   "py": 5753.79,
+   "note": "28",
+   "page": 451
+  }
+ },
+ "borrowing": {
+  "FY23": [
+   {
+    "label": "Commercial paper (net)",
+    "category": "Commercial paper",
+    "value": 7426.45,
+    "page": 490,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Non convertible debentures",
+    "category": "Secured NCDs",
+    "value": 28678.93,
+    "page": 490,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From banks / financial institutions",
+    "category": "FI & NHB loans",
+    "value": 26317.04,
+    "page": 491,
+    "section": "borrowings"
+   },
+   {
+    "label": "From banks",
+    "category": "Bank term loans",
+    "value": 15520.56,
+    "page": 491,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowings",
+    "category": "ECB loans",
+    "value": 1802.52,
+    "page": 491,
+    "section": "borrowings"
+   },
+   {
+    "label": "Collateralized borrowing and lending obligation",
+    "category": "Other borrowings",
+    "value": 499.47,
+    "page": 491,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual debt instruments to the extent that do not qualify as",
+    "category": "Subordinated debt",
+    "value": 404.8,
+    "page": 491,
+    "section": "subordinated"
+   },
+   {
+    "label": "Preference shares other than those that qualify as equity",
+    "category": "Subordinated debt",
+    "value": 0,
+    "page": 491,
+    "section": "subordinated"
+   },
+   {
+    "label": "Subordinate debt instruments",
+    "category": "Subordinated debt",
+    "value": 2393.68,
+    "page": 491,
+    "section": "subordinated"
+   }
+  ],
+  "FY22": [
+   {
+    "label": "Commercial paper (net)",
+    "category": "Commercial paper",
+    "value": 6338.01,
+    "page": 490,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Non convertible debentures",
+    "category": "Secured NCDs",
+    "value": 35856.09,
+    "page": 490,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From banks / financial institutions",
+    "category": "FI & NHB loans",
+    "value": 18746.6,
+    "page": 491,
+    "section": "borrowings"
+   },
+   {
+    "label": "From banks",
+    "category": "Bank term loans",
+    "value": 16456.21,
+    "page": 491,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowings",
+    "category": "ECB loans",
+    "value": 4121,
+    "page": 491,
+    "section": "borrowings"
+   },
+   {
+    "label": "Collateralized borrowing and lending obligation",
+    "category": "Other borrowings",
+    "value": 0,
+    "page": 491,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual debt instruments to the extent that do not qualify as",
+    "category": "Subordinated debt",
+    "value": 404.39,
+    "page": 491,
+    "section": "subordinated"
+   },
+   {
+    "label": "Preference shares other than those that qualify as equity",
+    "category": "Subordinated debt",
+    "value": 385.73,
+    "page": 491,
+    "section": "subordinated"
+   },
+   {
+    "label": "Subordinate debt instruments",
+    "category": "Subordinated debt",
+    "value": 2893.2,
+    "page": 491,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY23": []
+ },
+ "totals": {
+  "FY23": 83043.45,
+  "FY22": 85201.23
+ },
+ "finance_cost": {
+  "FY23": 5797.24,
+  "FY22": 5753.79
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.490, reconciles to balance sheet",
+  "borrowings: 4 lines from note p.491, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 3 lines from note p.491, reconciles to balance sheet",
+  "investments: note p.481; breakdown not readable (sum 7482.91 vs balance sheet 14366.2) -> book size only"
+ ],
+ "investment_total": {
+  "FY23": 14366.2,
+  "FY22": 11916.94
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_22159_L&TFH_2022_2023_04072023122603_07042023130001.zip",
+ "via": "NSE",
+ "reportFy": "FY23",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:01:38.914Z"
+}

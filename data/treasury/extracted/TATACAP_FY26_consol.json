@@ -1,0 +1,198 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY26",
+ "prevFy": "FY25",
+ "unit": "crore",
+ "pages": 584,
+ "standalonePages": [
+  364,
+  584
+ ],
+ "statementPages": [
+  364,
+  584
+ ],
+ "statement": {
+  "debt_securities": {
+   "cy": 90481.44,
+   "py": 80141.57,
+   "note": "15",
+   "page": 364
+  },
+  "borrowings": {
+   "cy": 136886.6,
+   "py": 118620.4,
+   "note": "16",
+   "page": 364
+  },
+  "subordinated": {
+   "cy": 8608.82,
+   "py": 9652.96,
+   "note": "17",
+   "page": 364
+  },
+  "finance_cost": {
+   "cy": 15985.31,
+   "py": 15029.64,
+   "note": "28",
+   "page": 365
+  }
+ },
+ "borrowing": {
+  "FY26": [
+   {
+    "label": "Privately Placed Non-Convertible Debentures (Refer note 15.1 below)",
+    "category": "Secured NCDs",
+    "value": 73760.18,
+    "page": 413,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Public issue of Non-Convertible Debentures (Refer note 15.2 below)",
+    "category": "Secured NCDs",
+    "value": 868.86,
+    "page": 413,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately Placed Non-Convertible Debentures",
+    "category": "Unsecured NCDs",
+    "value": 2026.43,
+    "page": 413,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper (Refer note 15.3 below)",
+    "category": "Commercial paper",
+    "value": 10019.39,
+    "page": 413,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Medium Term Notes (Refer note 15.4 below)",
+    "category": "Unsecured NCDs",
+    "value": 3806.58,
+    "page": 413,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 136886.6,
+    "page": 364,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Non-Convertible Subordinated Debentures (Refer note 17.4 below)",
+    "category": "Subordinated debt",
+    "value": 7673.28,
+    "page": 426,
+    "section": "subordinated"
+   },
+   {
+    "label": "Non-Convertible Perpetual Debentures (Refer note 17.5 below)",
+    "category": "Subordinated debt",
+    "value": 714.73,
+    "page": 426,
+    "section": "subordinated"
+   },
+   {
+    "label": "Cumulative Redeemable Preference Shares (Refer note 17.6 below)",
+    "category": "Subordinated debt",
+    "value": 220.81,
+    "page": 426,
+    "section": "subordinated"
+   }
+  ],
+  "FY25": [
+   {
+    "label": "Privately Placed Non-Convertible Debentures (Refer note 15.1 below)",
+    "category": "Secured NCDs",
+    "value": 58865.43,
+    "page": 413,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Public issue of Non-Convertible Debentures (Refer note 15.2 below)",
+    "category": "Secured NCDs",
+    "value": 867.06,
+    "page": 413,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately Placed Non-Convertible Debentures",
+    "category": "Unsecured NCDs",
+    "value": 2474.95,
+    "page": 413,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper (Refer note 15.3 below)",
+    "category": "Commercial paper",
+    "value": 14484.62,
+    "page": 413,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Medium Term Notes (Refer note 15.4 below)",
+    "category": "Unsecured NCDs",
+    "value": 3449.51,
+    "page": 413,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 118620.4,
+    "page": 364,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Non-Convertible Subordinated Debentures (Refer note 17.4 below)",
+    "category": "Subordinated debt",
+    "value": 8197.77,
+    "page": 426,
+    "section": "subordinated"
+   },
+   {
+    "label": "Non-Convertible Perpetual Debentures (Refer note 17.5 below)",
+    "category": "Subordinated debt",
+    "value": 1124.67,
+    "page": 426,
+    "section": "subordinated"
+   },
+   {
+    "label": "Cumulative Redeemable Preference Shares (Refer note 17.6 below)",
+    "category": "Subordinated debt",
+    "value": 330.52,
+    "page": 426,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY26": []
+ },
+ "totals": {
+  "FY26": 235976.86,
+  "FY25": 208414.92999999996
+ },
+ "finance_cost": {
+  "FY26": 15985.31,
+  "FY25": 15029.64
+ },
+ "log": [
+  "debt_securities: 5 lines from note p.413, reconciles to balance sheet",
+  "borrowings: note not found; breakdown not readable -> using balance-sheet total",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 3 lines from note p.426, reconciles to balance sheet"
+ ],
+ "url": "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/25-26/tata-capital-limited-annual-report-fy-2025-26.pdf",
+ "via": "company website",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:59:53.325Z"
+}

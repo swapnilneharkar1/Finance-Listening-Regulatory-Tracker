@@ -1,0 +1,194 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY23",
+ "prevFy": "FY22",
+ "unit": "million",
+ "pages": 430,
+ "standalonePages": [
+  308,
+  430
+ ],
+ "statementPages": [
+  308,
+  430
+ ],
+ "statement": {
+  "investments": {
+   "cy": 545.712,
+   "py": 523.306,
+   "note": "9",
+   "page": 308
+  },
+  "debt_securities": {
+   "cy": 14604.579000000002,
+   "py": 13174.035000000002,
+   "note": "17",
+   "page": 308
+  },
+  "borrowings": {
+   "cy": 40597.458000000006,
+   "py": 40855.324,
+   "note": "18",
+   "page": 308
+  },
+  "deposits": {
+   "cy": 331.47600000000006,
+   "py": 223.52600000000004,
+   "note": "19",
+   "page": 308
+  },
+  "subordinated": {
+   "cy": 254.65500000000003,
+   "py": 299.733,
+   "note": "20",
+   "page": 308
+  },
+  "finance_cost": {
+   "cy": 4209.178,
+   "py": 4255.852,
+   "note": "30",
+   "page": 309
+  }
+ },
+ "borrowing": {
+  "FY23": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 14604.579000000002,
+    "page": 308,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 40597.458000000006,
+    "page": 308,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Deposits (balance sheet total)",
+    "category": "Deposits",
+    "value": 331.47600000000006,
+    "page": 308,
+    "section": "deposits",
+    "unsplit": false
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 254.65500000000003,
+    "page": 308,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ],
+  "FY22": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 13174.035000000002,
+    "page": 308,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 40855.324,
+    "page": 308,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Deposits (balance sheet total)",
+    "category": "Deposits",
+    "value": 223.52600000000004,
+    "page": 308,
+    "section": "deposits",
+    "unsplit": false
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 299.733,
+    "page": 308,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ]
+ },
+ "investments": {
+  "FY23": [
+   {
+    "label": "Mutual funds",
+    "category": "Mutual funds",
+    "value": 4.569,
+    "page": 343
+   },
+   {
+    "label": "Government securities",
+    "category": "Government securities",
+    "value": 187.462,
+    "page": 343
+   },
+   {
+    "label": "Other approved securities",
+    "category": "Other investments",
+    "value": 17.956,
+    "page": 343
+   },
+   {
+    "label": "Debt securities",
+    "category": "Bonds & NCDs",
+    "value": 29.820999999999998,
+    "page": 343
+   },
+   {
+    "label": "Equity instruments",
+    "category": "Equity",
+    "value": 187.56900000000002,
+    "page": 343
+   },
+   {
+    "label": "Investment in reverse re-purchase against treasury",
+    "category": "Other investments",
+    "value": 61.047000000000004,
+    "page": 343
+   },
+   {
+    "label": "Investment in Security Receipts",
+    "category": "Other investments",
+    "value": 76.59500000000001,
+    "page": 343
+   }
+  ]
+ },
+ "totals": {
+  "FY23": 55788.16800000001,
+  "FY22": 54552.618
+ },
+ "finance_cost": {
+  "FY23": 4209.178,
+  "FY22": 4255.852
+ },
+ "log": [
+  "debt_securities: note p.350; breakdown sums to 0.00 vs balance sheet 146045.79 -> using balance-sheet total",
+  "borrowings: note p.357; breakdown sums to 0.00 vs balance sheet 405974.58 -> using balance-sheet total",
+  "deposits: note p.362; breakdown sums to 0.00 vs balance sheet 3314.76 -> using balance-sheet total",
+  "subordinated: note p.363; breakdown sums to 0.00 vs balance sheet 2546.55 -> using balance-sheet total",
+  "investments: 7 lines from note p.343"
+ ],
+ "investment_total": {
+  "FY23": 545.712,
+  "FY22": 523.306
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_23731_MUTHOOTFIN_2022_2023_07092023132020_09072023140003.zip",
+ "via": "NSE",
+ "reportFy": "FY23",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:00:26.664Z"
+}

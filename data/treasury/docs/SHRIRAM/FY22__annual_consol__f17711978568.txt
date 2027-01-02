@@ -1,0 +1,1522 @@
+Company: Shriram Finance
+Type: annual report (consolidated notes to accounts)
+Period: FY22
+Source: https://nsearchives.nseindia.com/annual_reports/AR_21840_SRTRANSFIN_2021_2022_12102022150846_10122022160001.zip
+Pages in document: 360
+
+=== Page 244 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+In making this assessment, the Company considers whether the contractual cash flows are consistent with a basic
+lending arrangement i.e. interest includes only consideration for the time value of money, credit risk, other basic
+lending risks and a profit margin that is consistent with a basic lending arrangement. Where the contractual terms
+introduce exposure to risk or volatility that are inconsistent with a basic lending arrangement, the related financial asset
+is classified and measured at fair value through profit or loss.
+The Company classifies its financial liabilities at amortised costs unless it has designated liabilities at fair value through
+the profit and loss or is required to measure liabilities at fair value through profit or loss such as derivative liabilities.
+(ii) Financial assets measured at amortised cost
+Debt instruments
+These financial assets comprise bank balances, Loans, Trade receivables, investments and other financial assets.
+Debt instruments are measured at amortised cost where they have:
+a) contractual terms that give rise to cash flows on specified dates, that represent solely payments of principal and
+interest on the principal amount outstanding; and
+b) are held within a business model whose objective is achieved by holding to collect contractual cash flows.
+These debt instruments are initially recognised at fair value plus directly attributable transaction costs and subsequently
+measured at amortised cost.
+(iii) Financial assets measured at fair value through other comprehensive income
+Debt instruments
+Investments in debt instruments are measured at fair value through other comprehensive income where they have:
+a) contractual terms that give rise to cash flows on specified dates, that represent solely payments of principal and
+interest on the principal amount outstanding; and
+b) are held within a business model whose objective is achieved by both collecting contractual cash flows and selling
+financial assets.
+These debt instruments are initially recognised at fair value plus directly attributable transaction costs and subsequently
+measured at fair value. Gains and losses arising from changes in fair value are included in other comprehensive income
+within a separate component of equity. Impairment losses or reversals, interest revenue and foreign exchange gains and
+losses are recognised in the statement of profit and loss. Upon disposal, the cumulative gain or loss previously recognised
+in other comprehensive income is reclassified from equity to the statement of profit and loss. As at the reporting date,
+the Company does not have any financial instruments measured at fair value through other comprehensive income.
+Equity instruments
+Investment in equity instruments that are neither held for trading nor contingent consideration recognised by the
+Company in a business combination to which Ind AS 103 ‘Business Combination’ applies, are measured at fair value
+through other comprehensive income, where an irrevocable election has been made by management and when such
+instruments meet the definition of Equity under Ind AS 32 Financial Instruments: Presentation. Such classification is
+determined on an instrument-by-instrument basis. As at reporting date, there are no equity instruments measured at
+fair value through other comprehensive income (FVOCI).
+Amounts presented in other comprehensive income are not subsequently transferred to the statement of profit and loss.
+Dividends on such investments are recognised in the statement of profit and loss.
+(iv) Financial assets measured at fair value through profit or loss
+Items at fair value through profit or loss comprise:
+• Investments (including equity shares) held for trading;
+• Items specifically designated as fair value through profit or loss on initial recognition; and
+• Debt instruments with contractual terms that do not represent solely payments of principal and interest.
+Financial instruments held at fair value through profit or loss are initially recognised at fair value, with transaction costs
+recognised in the statement of profit and loss as incurred. Subsequently, they are measured at fair value and any gains or
+losses are recognised in the statement of profit and loss as they arise.
+Financial instruments held for trading
+A financial instrument is classified as held for trading if it is acquired or incurred principally for selling or repurchasing in the
+near term, or forms part of a portfolio of financial instruments that are managed together and for which there is evidence of
+short-term profit taking, or it is a derivative not in a qualifying hedge relationship. Trading derivatives and trading securities
+are classified as held for trading and recognised at fair value.
+Annual Report 2021-22
+240
+
+=== Page 246 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+If the hybrid contract contains a host that is a financial asset within the scope of Ind AS 109, the Company does not
+separate embedded derivatives. Rather, it applies the classification requirements contained in Ind AS 109 to the entire
+hybrid contract.
+(vii) debt securities and other borrowed funds
+After initial measurement, debt issued and other borrowed funds are subsequently measured at amortised cost.
+Amortised cost is calculated by taking into account any discount or premium on issue funds, and transaction costs that
+are an integral part of the Effective Interest Rate (EIR).
+(viii)Financial guarantees
+Financial guarantees are initially recognised in the financial statements at fair value, being the premium received.
+Subsequent to initial recognition, the Company’s liability under each guarantee is measured at the higher of the amount
+initially recognised less cumulative amortisation recognised in the statement of profit and loss.
+The premium is recognised in the statement of profit and loss on a straight-line basis over the life of the guarantee.
+(ix) reclassification of financial assets and liabilities
+The Company does not reclassify its financial assets subsequent to their initial recognition. Financial liabilities are never
+reclassified. The Company did not reclassify any of its financial assets or liabilities in 2020-21 and until the year ended
+March 31, 2022.
+(x) recognition and derecognition of financial assets and liabilities
+Recognition:
+a) Loans and Advances are initially recognised when the funds are transferred to the customers’ account or delivery
+of assets by the dealer, whichever is earlier.
+b) Investments are initially recognised on the settlement date.
+c) Debt securities, deposits and borrowings are initially recognised when funds reach the Company.
+d) Other Financial assets and liabilities are initially recognised on the trade date, i.e., the date that the Company
+becomes a party to the contractual provisions of the instrument. This includes regular way trades: purchases or
+sales of financial assets that require delivery of assets within the time frame generally established by regulation or
+convention in the marketplace.
+Derecognition of financial assets due to substantial modification of terms and conditions:
+The Company derecognises a financial asset, such as a loan to a customer, when the terms and conditions have been
+renegotiated to the extent that, substantially, it becomes a new loan, with the difference recognised as a derecognition
+gain or loss, to the extent that an impairment loss has not already been recorded. The newly recognised loans are
+classified as Stage 1 for ECL measurement purposes, unless the new loan is deemed to be Purchased or Originated as
+Credit Impaired (POCI).
+If the modification does not result in cash flows that are substantially different, the modification does not result in
+derecognition. Based on the change in cash flows discounted at the original EIR, the Company records a modification
+gain or loss, to the extent that an impairment loss has not already been recorded.
+Derecognition of financial assets other than due to substantial modification
+a) Financial assets:
+A financial asset (or, where applicable, a part of a financial asset or part of a group of similar financial assets)
+is derecognised when the rights to receive cash flows from the financial asset have expired. The Company
+also derecognises the financial asset if it has both transferred the financial asset and the transfer qualifies for
+derecognition.
+The Company has transferred the financial asset if, and only if, either:
+i. The Company has transferred its contractual rights to receive cash flows from the financial asset, or
+ii. It retains the rights to the cash flows, but has assumed an obligation to pay the received cash flows in full
+without material delay to a third party under a ‘pass–through’ arrangement.
+Pass-through arrangements are transactions whereby the Company retains the contractual rights to receive the
+cash flows of a financial asset (the ‘original asset’), but assumes a contractual obligation to pay those cash flows to
+one or more entities (the ‘eventual recipients’), when all of the following three conditions are met:
+i. The Company has no obligation to pay amounts to the eventual recipients unless it has collected equivalent
+amounts from the original asset, excluding short-term advances with the right to full recovery of the amount
+lent plus accrued interest at market rates.
+Annual Report 2021-22
+242
+
+=== Page 266 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+13 inVestments
+(Rs. in crores)
+As at march 31, 2022 As at march 31, 2021
+Amortised At Fair others total Amortised At Fair others total
+Cost value (at cost) Cost value (at cost)
+Through Through
+profit or profit or
+particulars loss loss
+i) Investments in mutual funds - 1,523.02 - 1,523.02 - - - -
+ii) Investments in government 3,154.39 - - 3,154.39 2,058.34 - - 2,058.34
+securities (refer note 65)
+iii) Investments in equity - 23.89 - 23.89 - 6.74 - 6.74
+instruments
+iv) Investments in associates (at - - 175.44 175.44 - - 162.29 162.29
+cost)
+v) Investments in pass through 1,106.88 - - 1,106.88 1,155.87 - - 1,155.87
+certificates (unquoted)
+vi) Investments in certificate of - 822.29 - 822.29 - - - -
+deposits
+vii) Investments in commercial 199.79 - - 199.79 - - - -
+papers
+viii) Others (venture capital fund) - 1.53 - 1.53 - 1.54 - 1.54
+total Gross (A) 4,461.06 2,370.73 175.44 7,007.23 3,214.21 8.28 162.29 3,384.78
+i) Investments outside India - - - - - - - -
+ii) Investments in India 4,461.06 2,370.73 175.44 7,007.23 3,214.21 8.28 162.29 3,384.78
+total Gross (B) 4,461.06 2,370.73 175.44 7,007.23 3,214.21 8.28 162.29 3,384.78
+Less : Allowance for impairment (36.00) - - (36.00) (38.01) - - (38.01)
+loss (C)
+total - net d = (A) - (C ) 4,425.06 2,370.73 175.44 6,971.23 3,176.20 8.28 162.29 3,346.77
+More information regarding the valuation methodologies can be found in Note 52.09.
+There is no investments measured at FVOCI or designated at FVTPL.
+investments carried at amortised cost
+The table below shows the credit quality and the maximum exposure to credit risk per based on the Company’s internal credit
+rating system and year-end stage classification. The amounts presented are gross of impairment allowances. Details of the
+Company’s internal grading system for investments carried at amortised cost are explained in note 53.02.
+(Rs. in crores)
+As at march 31, 2022 As at march 31, 2021
+stage 1 stage 2 stage 3 total stage 1 stage 2 stage 3 total
+particulars individual individual individual individual
+internal rating grade
+performing
+High grade 4,461.06 - - 4,461.06 3,214.21 - - 3,214.21
+Standard grade - - - - - - - -
+non-performing
+Individually Impaired - - - - - - - -
+total 4,461.06 - - 4,461.06 3,214.21 - - 3,214.21
+Annual Report 2021-22
+262
+
+=== Page 267 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+13 inVestments (Contd.)
+An analysis of changes in gross carrying amount and the corresponding eCLs on investments carried at amortised cost
+which are subject to eCL is as follows:
+(Rs. in crores)
+Year ended march 31, 2022 Year ended march 31, 2021
+particulars stage 1 stage 2 stage 3 total stage 1 stage 2 stage 3 total
+Gross carrying amount – 3,214.21 - - 3,214.21 2,767.25 52.67 - 2,819.92
+opening balance
+New assets originated or 2,141.55 - - 2,141.55 1,093.04 2.08 - 1,095.12
+purchased
+Assets derecognised or (894.71) - - (894.71) (646.08) (54.75) - (700.83)
+matured (excluding write-
+offs)
+Closing balance 4,461.06 - - 4,461.06 3,214.21 - - 3,214.21
+reconciliation of eCL balance is given below:
+(Rs. in crores)
+Year ended march 31, 2022 Year ended march 31, 2021
+particulars stage 1 stage 2 stage 3 total stage 1 stage 2 stage 3 total
+opening balance ineCL 38.01 - - 38.01 23.79 18.44 - 42.23
+New assets originated or - - - - - - - -
+purchased
+Changes to models and (2.00) - - (2.00) 14.22 - - 14.22
+inputs used for ECL
+calculations
+Recoveries - - - - - (18.44) - (18.44)
+Closing balance in eCL 36.00 - - 36.00 38.01 - - 38.01
+reconciliation of gross carrying value of investment in associate is given below:
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2022 march 31, 2021
+opening balance 162.29 150.52
+Share of profit of associate 13.17 11.57
+Share of other comprehensive income from associates (net of tax) (0.02) 0.20
+Closing balance 175.44 162.29
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+14 other FinAnCiAL Assets
+Security deposits * 51.45 46.96
+Other financial assets - 2.07
+total 51.45 49.03
+* Net of allowance for impairment loss recognised on security deposit Rs. 0.39 crores (March 31, 2021: Rs. 0.51 crores).
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+15 Current tAX Assets (net)
+Advance income tax 228.24 171.73
+[net of provision for income tax Rs. 5,577.72 crores (March 31, 2021:
+Rs. 5,168.83 crores)]
+total 228.24 171.73
+Shriram Transport Finance Company Limited
+263
+
+=== Page 273 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+22 deBt seCurities
+At amortised cost
+secured
+Redeemable non-convertible debentures
+- Public issue ¥ 2,500.63 5,776.24
+- Privately placed ¥ ¥ 18,768.05 15,153.29
+External commercial bond 19,011.29 17,779.55
+Senior secured notes 891.40 888.35
+unsecured
+Redeemable non-convertible debentures
+- Privately placed 85.18 464.44
+total 41,256.55 40,061.87
+Debt securities in India 21,353.86 21,393.97
+Debt securities outside India 19,902.69 18,667.90
+total 41,256.55 40,061.87
+There are no debt securities measured at FVTPL or designated at FVTPL.
+¥ includes Rs. 29.40 crores (March 31, 2021 Rs. 69.20 crores) issued to related parties including Directors.
+¥¥ includes Rs. 27.96 crores (March 31, 2021 Rs. 10.01 crores) issued to related parties.
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+23 BorrowinGs (other thAn deBt seCurities)
+At amortised cost
+secured
+Term loan from banks - INR 16,755.62 13,304.70
+Term loan from financial institutions/corporates - INR 5,685.24 3,783.20
+External commercial borrowing - FCNR 4,243.13 4,122.49
+Loans repayable on demand from banks (Cash credit from banks) 454.86 667.38
+Other loans - INR -Securitisation liabilities 19,538.08 23,403.60
+total 46,676.93 45,281.37
+Borrowings in India 42,433.80 41,158.88
+Borrowings outside India 4,243.13 4,122.49
+total 46,676.93 45,281.37
+There are no borrowings measured at FVTPL or designated at FVTPL.
+The borrowings have not been guaranteed by directors or others. The Company has not defaulted in repayment of principal
+and interest to its lenders.
+The Company has utilised the funds raised from banks and financial institutions for the specific purpose for which they
+were borrowed.
+The Company has borrowed funds from banks and financial institutions on the basis of security of current assets. It has
+filed quarterly returns or statements of current assets with banks and financial institutions and the said returns/statements
+are in agreement with books of accounts.
+Shriram Transport Finance Company Limited
+269
+
+=== Page 274 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+24 deposits
+At amortised cost
+unsecured
+i. Public deposits (refer note 65) * 20,190.08 15,790.71
+ii. From Banks - -
+iii. From Others
+- Deposits from corporates ** 1,729.76 392.11
+- Inter-corporate deposits *** 29.14 49.59
+total 21,948.98 16,232.41
+There are no deposits measured at FVTPL or designated at FVTPL.
+* includes Rs. 3.01 crores (March 31, 2021 Rs. 1.89 crores) accepted from related parties including Director.
+** includes Rs. 118.94 crores (March 31, 2021 Rs. 34.34 crores) accepted from related parties.
+*** includes Rs. 27.45 crores (March 31, 2021 Rs. 49.59 crores) accepted from associate.
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+25 suBordinAted LiABiLities
+At amortised cost
+others
+unsecured
+Subordinated debts - Debentures # 4,614.25 4,620.76
+total 4,614.25 4,620.76
+Subordinated debts in India 4,614.25 4,620.76
+Subordinated debts outside India - -
+total 4,614.25 4,620.76
+There are no subordinated liabilities measured at FVTPL or designated at FVTPL.
+# includes Rs. 516.07 crores (March 31, 2021 Rs. 495.36 crores) issued to related parties.
+i deBt seCurities
+A) redeemable non-convertible debenture (nCd) -secured
+i) public issue of redeemable non-convertible debentures of rs. 1,000/- each-(2014)
+terms of repayment as on march 31, 2022
+outstanding as on march 31, 2022: nil
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+12 months - 240.22 - 240.22
+total - 240.22 - 240.22
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company had utilised the entire sum of Rs. 1,974.85 crores raised from public issue (net off expenses) towards asset
+financing activities as per the objects stated in the prospectus for the issue.
+Annual Report 2021-22
+270
+
+=== Page 275 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+i deBt seCurities (Contd.)
+Debentures may be bought back subject to applicable statutory and/or regulatory requirements, upon the terms and
+conditions as may be decided by the Company.
+As per the terms of the issue Rs. 199.37 crores were redeemed on July 15, 2021.
+As per the terms of the issue Rs. 427.15 crores were redeemed on July 15, 2019.
+As per the terms of the issue Rs. 1,348.33 crores were redeemed on July 15, 2017.
+ii) public issue of non-convertible debentures (nCd) of rs. 1,000/- each-(ipo 2018 - 1)
+terms of repayment as on march 31, 2022 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+over 60 months 497.98 - - 497.98
+12-24 months 850.87 - - 850.87
+total 1,348.85 - - 1,348.85
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+over 60 months 497.03 - - 497.03
+24-36 months 837.55 - - 837.55
+upto 12 months 2,447.63 - - 2,447.63
+total 3,782.21 - - 3,782.21
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company had utilised the entire sum of Rs. 3,648.52 crores raised from public issue (net off expenses) towards repayment
+of borrowings as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 2,285.45 crores were redeemed on July 12, 2021.
+As per the terms of the issue Rs. 107.40 crores were redeemed on December 26, 2019.
+iii)publicissueofnon-convertibledebentures(nCd)ofrs.1,000/-each-(ipo2018 -2)
+terms of repayment as on march 31, 2022 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+over 60 months 71.82 - - 71.82
+12-24 months 269.30 - - 269.30
+total 341.12 - - 341.12
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+over 60 months 71.67 - - 71.67
+24-36 months 263.13 - - 263.13
+upto 12 months - 310.11 - 310.11
+total 334.80 310.11 - 644.91
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+Shriram Transport Finance Company Limited
+271
+
+=== Page 276 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+i deBt seCurities (Contd.)
+The Company had utilised the entire sum of Rs. 606.79 crores raised from public issue (net off expenses) for the purpose of
+onward disbursements as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 107.40 crores were redeemed on November 2, 2021.
+iv)public issue ofnon-convertible debentures (nCd) ofrs. 1,000/- each-(ipo2018 - 3)
+terms of repayment as on march 31, 2022 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+over 60 months 60.13 - - 60.13
+12-24 months 243.38 - - 243.38
+total 303.51 - - 303.51
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+over 60 months 59.99 - - 59.99
+24-36 months 237.50 - - 237.50
+upto 12 months - 262.55 - 262.55
+total 297.49 262.55 - 560.04
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company had utilised the entire sum of Rs. 537.32 crores raised from public issue (net off expenses) for the purpose of
+onward disbursements as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 247.04 crores were redeemed on February 6, 2022.
+v) public issue of non-convertible debentures (nCd) of rs. 1,000/- each-(ipo 2019 - 1)
+terms of repayment as on march 31, 2022 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+48-60 Months 20.65 45.16 - 65.81
+24-36 months 33.87 71.47 - 105.34
+upto 12 months 41.91 94.28 - 136.19
+total 96.43 210.91 - 307.34
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+over 60 months 20.57 43.38 - 63.95
+36-48 months 33.67 69.12 - 102.79
+12-24 months 41.56 90.45 - 132.01
+upto 12 months - 55.59 - 55.59
+total 95.80 258.54 - 354.34
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company has utilised the entire sum of Rs. 339.94 crores raised from public issue (net off expenses) for the purpose of
+onward disbursements as per the objects stated in the prospectus for the issue.
+As per the terms of the issue Rs. 53.11 crores were redeemed on February 22, 2022.
+Annual Report 2021-22
+272
+
+=== Page 277 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+i deBt seCurities (Contd.)
+vi) public issue of non-convertible debentures (nCd) of rs. 1,000/- each-(ipo 2019 - 2)
+terms of repayment as on march 31, 2022 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+48-60 months 26.44 - - 26.44
+24-36 months 68.61 - - 68.61
+upto 12 months 79.87 24.89 - 104.76
+total 174.92 24.89 - 199.81
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par/premium (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+over 60 months 26.31 - - 26.31
+36-48 months 66.64 - - 66.64
+12-24 months 78.97 22.60 - 101.57
+total 171.92 22.60 - 194.52
+nature of security
+Secured by specific assets covered under hypothecation loan agreements and by way of exclusive charge and equitable
+mortgage of immovable property.
+The Company has utilised the entire sum of Rs. 193.67 crores raised from public issue (net off expenses) for the purpose of
+onward disbursements as per the objects stated in the prospectus for the issue.
+vii) privately placed redeemable non-convertible debenture of rs. 1,000,000/- each
+terms of repayment as on march 31, 2022 (Rs. in crores)
+redeemable at par/premium (from rate of interest
+total
+the date of the Balance sheet) < 10% ^ $ >= 10% < 12% ^ # >= 12% < 14% >=14% <16%
+over 60 months 6,374.70 - - - 6,374.70
+48-60 months 338.75 - - - 338.75
+36-48 months 352.54 - - - 352.54
+24-36 months ^ 461.91 1,301.21 - - 1,763.12
+12-24 months^ # $ 4,610.29 304.39 - - 4,914.68
+upto 12 months ^ $ 3,637.44 1,179.96 154.56 52.30 5,024.26
+total 15,775.63 2,785.56 154.56 52.30 18,768.05
+^ NCD amounting to Rs. 2,396.30 crores issued at zero coupon rates and redeemable at premium are included in above on
+the basis of IRR.
+# includes 1 NCD of Rs. 250 crores partly paid to the extend of Rs. 116.67 crores.
+$ out of above nCd having put / call option are as under
+(Rs. in crores)
+sr no. rate of interest Amount put / Call option date
+1 7.46% 1,000.00 April 29, 2022
+2 7.15% 1,585.00 June 17, 2022
+total 2,585.00
+Shriram Transport Finance Company Limited
+273
+
+=== Page 278 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+i deBt seCurities (Contd.)
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par/premium (from rate of interest
+total
+the date of the Balance sheet) < 10%^ >= 10% < 12% ^ >= 12% < 14% >=14% <16%
+over 60 months 3,613.48 - - - 3,613.48
+48-60 months 302.37 - - - 302.37
+36-48 months 154.79 1,299.99 - - 1,454.78
+24-36 months ^ 863.19 172.21 - - 1,035.40
+12-24 months^ 1,970.82 1,086.19 151.27 45.73 3,254.01
+upto 12 months ^ 4,627.44 865.81 - - 5,493.25
+total 11,532.09 3,424.20 151.27 45.73 15,153.29
+^ NCD amounting to Rs. 2,692.60 crores issued at zero coupon rates and redeemable at premium are included in above on
+the basis of IRR.
+nature of security
+Secured by specific assets covered under hypothecation loan and by way of exclusive charge and equitable mortgage of
+immovable property.
+Debentures may be bought back subject to applicable statutory and/or regulatory requirements, upon the terms and
+conditions as may be decided by the Company.
+(Rs. in crores)
+total non-convertible debentures- secured As at As at
+march 31, 2022 march 31, 2021
+Public issue (i+ii+iii+iv+v+vi) 2,500.63 5,776.24
+Privately placed (vii) 18,768.05 15,153.29
+total non-convertible debentures- secured 21,268.68 20,929.53
+B) external commercial bond (ed) secured
+privately placed redeemable external commercial bond of rs. 100,000/- each
+terms of repayment as on march 31, 2022 (Rs. in crores)
+detail rate of interest total
+< 10% >= 10% < 12%
+36-48 months 3,622.91 - 3,622.91
+12-24 months 9,564.27 - 9,564.27
+upto 12 months 5,824.11 - 5,824.11
+total 19,011.29 - 19,011.29
+terms of repayment as on march 31, 2021 (Rs. in crores)
+detail rate of interest total
+< 10% >= 10% < 12%
+24-36 months 9,182.92 - 9,182.92
+12-24 months 5,638.17 - 5,638.17
+upto 12 months - 2,958.46 2,958.46
+total 14,821.09 2,958.46 17,779.55
+On January 18, 2022, the Company issued and allotted USD 475,000,000 4.15% senior secured notes due 2025 in offshore
+market (Social Bonds) for sum of Rs. 3,512.86 crores under USD 3.5 Billion Global Medium Term Note Programme. The
+said Social Bonds were listed on Singapore Stock Exchange (SGX- ST) on January 19, 2022. The proceeds of the issue of the
+Social Bonds are being utilised as per the Company’s Social Finance Framework, for onward lending and other activities as
+permitted by the RBI Master Direction — External Commercial Borrowings, Trade Credits and Structured Obligations.
+On March 31, 2021, the Company issued and allotted USD 225,000,000 4.40% senior secured notes due 2024 in offshore
+market (Social Bonds) for sum of Rs.1,630.35 crores to be consolidated and form a single series with the U.S.$500,000,000
+4.40 per cent Senior Secured Notes due 2024 issued on January 13, 2021 under USD 3 Billion Global Medium Term Note
+Programme. The said Social Bonds were listed on Singapore Stock Exchange (SGX- ST) on April 01, 2021. The proceeds of
+the issue of the Social Bonds are being utilised as per the Company’s Social Finance Framework, for onward lending and
+other activities as permitted by the RBI Master Direction — External Commercial Borrowings, Trade Credits and Structured
+Obligations.
+Annual Report 2021-22
+274
+
+=== Page 279 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+i deBt seCurities (Contd.)
+On January 13, 2021, the Company issued and allotted USD 500,000,000 4.40% Senior Secured Notes due 2024 in
+offshore market (Social Bonds) for sum of USD 499,950,000 equivalent to Rs. 3,672.50 crores under USD 3 Billion GMTN
+Programme. The said Social Bonds were listed on Singapore Stock Exchange (SGX-ST) on January 14, 2021. The proceeds
+of the issue of the Social Bonds are being utilised as per the Company’s Social Finance Framework, for onward lending
+and other activities as permitted by the RBI Master Direction – External Commercial Borrowings, Trade Credits, and
+Structured Obligations.
+During the year ended March 31, 2020, the Company issued and allotted USD 250,000,000 5.3750% senior secured notes
+due 2022 in offshore market (notes) equivalent to Rs. 1,714.38 crores under USD 2,000,000,000 Global Medium Term
+Note Programme. The said notes are listed on Singapore Stock Exchange (SGX- ST). The proceeds of the issue of the notes
+have been utilised for the purpose of onward lending and other activities as may be permitted by the ECB Directions.
+During the year ended March 31, 2020, the Company issued and allotted USD 500,000,000 5.100% senior secured notes
+due 2023 in offshore market (Social Bonds) equivalent to Rs. 3,541.75 crores under USD 3,000,000,000 Global Medium
+Term Note Programme. The said Social Bonds are listed on Singapore Stock Exchange (SGX- ST). The proceeds of the
+issue of the Social Bonds have been utilised for the purpose of onward lending and other activities as per the Company’s
+Social Finance Framework and as may be permitted by the ECB Directions.
+During the year ended March 31, 2019, the Company issued and allotted senior secured notes in offshore market (notes)
+aggregating to INR 2,849.90 crores consisting of 5.70% notes due 2022 under INR 5,000 crores Medium Term Note
+Programme. The notes issued by the Company are listed on Singapore Stock Exchange (SGX- ST). The proceeds of the
+issue have been utilised for the purpose of onward disbursements.
+As per the terms of the issue, Rs. 2,849.90 crores were redeemed on February 28, 2022.
+nature of security
+Secured by way of an exclusive fixed charge over hypothecation loan receivables of the Company.
+C) senior secured notes
+senior secured notes of rs. 10,000,000/- each
+terms of repayment (Rs. in crores)
+As at As at
+detail rate of interest
+march 31, 2022 march 31, 2021
+36-48 months <10% - -
+24-36 months <10% - 888.35
+12-24 months <10% 891.40 -
+upto 12 months <10% - -
+total 891.40 888.35
+During the year ended March 31, 2018, the Company had issued senior secured notes in offshore market (notes) aggregating
+to INR 1,160 crores consisting of INR 840 crores 8.10% notes due 2023 and INR 320 crores 7.90% notes due 2021 payable
+in US dollars under INR 5,000 crores Medium Term Note Programme. The notes issued by the Company are listed on
+Singapore Stock Exchange (SGX- ST).
+The Company had utilised the entire sum of Rs. 1,160.00 crores raised from Senior secured notes towards asset financing
+activities as per the objects stated in the prospectus for the issue.
+During the year ended March 31, 2017, the Company had issued Rs. 1,350.00 crores 8.25 % senior secured notes at the
+price of 100.18% that are due for repayment on February 18, 2020. The said notes (with ISIN - XS 1549374475) are listed
+and traded on the Singapore Exchange (SGX-ST) with a minimum board lot size of S $200,000.
+The Company had utilised the entire sum of Rs. 1,350.00 crores raised from Senior secured notes towards asset financing
+activities as per the objects stated in the prospectus for the issue.
+As per the terms of the issue, Rs. 1,350.00 crores were redeemed on February 18, 2020.
+As per the terms of the issue, Rs. 320.00 crores were redeemed on March 12, 2021.
+Shriram Transport Finance Company Limited
+275
+
+=== Page 280 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+i deBt seCurities (Contd.)
+nature of security
+Secured by way of an exclusive fixed charge over hypothecation loan receivables of the Company.
+d) redeemable non-convertible debenture (nCd) -unsecured
+i) privately placed redeemable non-convertible debenture of rs. 1,000,000/- each
+terms of repayment as on march 31, 2022 (Rs. in crores)
+redeemable at par/premium (from the date of rate of interest
+total
+the Balance sheet)
+< 10% >= 10% < 12% >= 12% < 14%
+24-36 months - - 85.18 85.18
+total - - 85.18 85.18
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par/premium (from the date of rate of interest
+total
+the Balance sheet) < 10% >= 10% < 12% >= 12% < 14%
+36-48 months - - 464.44 464.44
+total - - 464.44 464.44
+ii BorrowinGs (other thAn deBt seCurities)
+A) term loans from banks -secured (inr)
+As at march 31, 2022
+terms of repayment # (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+48-60 months 7.45% to 8.90% 20 to 60 instalments of monthly and quarterly 3,318.09
+frequency
+36-48 months 5.50% to 8.56% 14 to 60 instalments of monthly and quarterly 2,874.22
+frequency
+24-36 months 5.70% to 9.56% 1 to 48 instalments of bullet, monthly, quarterly 3,539.61
+and half-yearly frequency
+12-24 months 6.61% to 10.14% 1 to 36 instalments of bullet, monthly and 1,603.16
+quarterly frequency
+upto 12 months 5.60% to 10.34% 1 to 36 instalments of bullet, monthly, quarterly 5,420.54
+and specific frequency
+total 16,755.62
+# Loans are classified in respective time buckets based on option date.
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+Annual Report 2021-22
+276
+
+=== Page 281 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+ii BorrowinGs (other thAn deBt seCurities) (Contd.)
+As at march 31, 2021
+terms of repayment # (Rs. in crores)
+tenure (from the date of rate of interest repayment details Amount
+the Balance sheet)
+48-60 months 7.73% to 8.71% 20 to 60 instalments of monthly and quarterly 1,345.25
+frequency
+36-48 months 8.15% to 10.98% 20 to 48 instalments of monthly, quarterly and 2,809.75
+specific frequency
+24-36 months 7.00% to 10.10% 1 to 36 instalments of bullet and quarterly 2,150.23
+frequency
+12-24 months 7.30% to 10.07% 1 to 36 instalments of bullet, monthly, quarterly 1,536.39
+and specific frequency
+upto 12 months 6.65% to 10.01% 1 to 20 instalments of bullet, quarterly and 5,463.08
+specific frequency
+total 13,304.70
+# Loans are classified in respective time buckets based on option date.
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+B) term loans from financial institutions/corporates -secured (inr)
+As at march 31, 2022
+terms of repayment # (Rs. in crores)
+tenure (from the date of rate of interest repayment details Amount
+the Balance sheet)
+48-60 months 7.34% to 8.95% 19 to 20 instalments of quarterly frequency 1,227.32
+36-48 months 8.23% to 9.00% 1 to 20 instalments of bullet and quarterly 1,898.70
+frequency
+24-36 months 7.25% to 10.20% 11 instalments of quarterly, half-yearly and 2,229.80
+specific frequency
+12-24 months 9.70% to 10.50% 11 to 12 instalments of quarterly, half-yearly and 197.15
+specific frequency
+upto 12 months 7.44% to 9.07% 11 to 20 instalments of quarterly, half-yearly and 132.27
+specific frequency
+total 5,685.24
+# Loans are classified in respective time buckets based on option date.
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+Shriram Transport Finance Company Limited
+277
+
+=== Page 282 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+ii BorrowinGs (other thAn deBt seCurities) (Contd.)
+As at march 31, 2021
+terms of repayment # (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+over 60 months 8.95% 20 instalments of quarterly frequency 389.57
+48-60 months 8.23% to 9.00% 20 instalments of quarterly frequency 2,385.43
+36-48 months 10.20% 11 instalments of specific frequency 130.11
+24-36 months 9.70% to 10.50% 11 to 12 instalments of quarterly and specific 404.35
+frequency
+12-24 months 7.02% to 9.01% 11 to 20 instalments of quarterly and specific 343.41
+frequency
+upto 12 months 6.21% to 6.31% 1 to 9 instalments of bullet and monthly 130.33
+frequency
+total 3,783.20
+# Loans are classified in respective time buckets based on option date.
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+C) external commercial borrowing
+As at march 31, 2022
+terms of repayment (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+Over 60 months 4.59% 11 instalments of half-yearly frequency 531.25
+48-60 Months 8.63% to 10.86% 11 to 13 instalments of half-yearly and 873.29
+specific frequency
+24-36 months 8.12% Bullet frequency 191.59
+12-24 months 9.83% to 10.02% Bullet frequency 2,647.00
+total 4,243.13
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+As at march 31, 2021
+terms of repayment (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+over 60 months 4.59% to 10.87% 11 to 13 instalments of half-yearly and 1,566.94
+specific frequency
+24-36 months 9.83% to 10.02% Bullet frequency 2,555.55
+total 4,122.49
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+Annual Report 2021-22
+278
+
+=== Page 283 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+ii BorrowinGs (other thAn deBt seCurities) (Contd.)
+d) Loans repayable on demand from banks (Cash credit from banks)
+As at march 31, 2022
+terms of repayment (Rs. in crores)
+particulars rate of interest Amount
+Secured by hypothecation of specific assets covered 7.30% to 10.45% 454.86
+under hypothecation loan agreements
+total 454.86
+As at march 31, 2021
+terms of repayment (Rs. in crores)
+particulars rate of interest Amount
+Secured by hypothecation of specific assets covered 8.20% to 11.70% 667.38
+under hypothecation loan agreements
+total 667.38
+e) other loans - inr -securitisation liabilities
+As at march 31, 2022
+terms of repayment (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+48-60 months 5.90% to 9.00% 1 to 86 instalments monthly frequency 11,209.94
+36-48 months 5.50% to 9.00% 1 to 67 instalments monthly frequency 3,565.64
+24-36 months 6.31% to 9.40% 1 to 65 instalments monthly frequency 1,166.14
+12-24 months 8.00% to 9.70% 1 to 61 instalments monthly frequency 3,092.50
+upto 12 months 6.97% to 10.20% 1 to 61 instalments monthly frequency 503.86
+total 19,538.08
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+As at march 31, 2021
+terms of repayment (Rs. in crores)
+tenure (from the date of the rate of interest repayment details Amount
+Balance sheet)
+over 60 months 8.93% to 9.98% 1 to 88 instalments monthly frequency 3,297.86
+48-60 months 8.38% to 11.15% 1 to 69 instalments monthly frequency 8,056.62
+36-48 months 7.99% to 11.00% 1 to 63 instalments monthly frequency 7,347.62
+24-36 months 8.31% to 10.53% 1 to 61 instalments monthly frequency 3,482.40
+12-24 months 6.90% to 8.84% 1 to 60 instalments monthly frequency 1,219.10
+total 23,403.60
+nature of security
+Secured by an exclusive charge by way of hypothecation of specific movable assets being fixed/current assets relating
+to hypothecation loans.
+Shriram Transport Finance Company Limited
+279
+
+=== Page 284 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+iii deposits
+A) deposits from public - unsecured -[refer note 65]
+terms of repayment as on march 31, 2022 (Rs. in crores)
+redeemable at par (from the date of the rate of interest total
+Balance sheet) < 10% >= 10% < 12%
+48-60 months 2,446.18 - 2,446.18
+36-48 months 2,030.40 - 2,030.40
+24-36 months 5,523.97 - 5,523.97
+12-24 months 4,631.55 - 4,631.55
+upto 12 months 5,557.98 - 5,557.98
+total 20,190.08 - 20,190.08
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par (from the date of the rate of interest total
+Balance sheet) < 10% >= 10% < 12%
+48-60 months 1,906.84 - 1,906.84
+36-48 months 1,122.74 - 1,122.74
+24-36 months 3,967.54 - 3,967.54
+12-24 months 3,595.91 - 3,595.91
+upto 12 months 5,197.68 - 5,197.68
+total 15,790.71 - 15,790.71
+(Rs. in crores)
+As at As at
+particulars
+march 31, 2022 march 31, 2021
+Total Deposits from public 20,190.08 15,790.71
+B) deposits from corporates - unsecured
+terms of repayment as on march 31, 2022 (Rs. in crores)
+redeemable at par (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12%
+48-60 months 30.21 - 30.21
+36-48 months 13.24 - 13.24
+24-36 months 367.23 - 367.23
+12-24 months 150.65 - 150.65
+upto 12 months 1,168.43 - 1,168.43
+total 1,729.76 - 1,729.76
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par (from the date of the rate of interest
+total
+Balance sheet) < 10% >= 10% < 12%
+48-60 months 13.33 - 13.33
+36-48 months 4.73 - 4.73
+24-36 months 87.95 - 87.95
+12-24 months 38.44 - 38.44
+upto 12 months 247.66 - 247.66
+total 392.11 - 392.11
+C) inter-corporate deposits
+terms of repayment as on march 31, 2022 (Rs. in crores)
+tenure (from the date of the Balance sheet) rate of interest repayment details total
+upto 12 months 4.50% to 7.00% Bullet repayment 29.14
+total 29.14
+Annual Report 2021-22
+280
+
+=== Page 285 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+iii deposits (Contd.)
+terms of repayment as on march 31, 2021 (Rs. in crores)
+tenure (from the date of the Balance sheet) rate of interest repayment details total
+upto 12 months 7.50% Bullet repayment 49.59
+total 49.59
+iV suBordinAted LiABiLities
+A) subordinated liabilities -unsecured - debentures
+privately placed subordinated liabilities of rs. 1,000,000/- each
+terms of repayment as on march 31, 2022 (Rs. in crores)
+redeemable at par (from the date of the rate of interest total
+Balance sheet) <10% >=10% <12% >=12% <14%
+over 60 months 1,395.11 78.94 - 1,474.05
+48-60 months 137.64 - - 137.64
+36-48 months 39.87 56.94 - 96.81
+24-36 months 41.04 541.92 1,680.52 2,263.48
+12-24 months - 332.92 - 332.92
+upto 12 months - 309.35 - 309.35
+total 1,613.66 1,320.07 1,680.52 4,614.25
+terms of repayment as on march 31, 2021 (Rs. in crores)
+redeemable at par (from the date of the rate of interest total
+Balance sheet) <10% >=10% <12% >=12% <14%
+over 60 months 1,531.88 78.89 - 1,610.77
+48-60 months 39.82 56.79 - 96.61
+36-48 months 41.00 536.25 1,642.51 2,219.76
+24-36 months - 332.62 - 332.62
+12-24 months - 309.06 - 309.06
+upto 12 months - - 51.94 51.94
+total 1,612.70 1,313.61 1,694.45 4,620.76
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+26 other FinAnCiAL LiABiLities
+Investor education and protection fund shall be credited by the following
+amounts (as and when due)
+- Unclaimed dividend 9.72 9.81
+- Unclaimed matured deposits and interest accrued thereon 111.07 106.74
+- Unclaimed matured debentures and interest accrued thereon 13.09 15.62
+- Unclaimed matured subordinated debts and interest accrued thereon 9.08 36.43
+Temporary credit balance in bank accounts 30.12 57.27
+Payable on account of assignment 132.00 178.07
+Payable to dealers 0.86 2.63
+Payable to employees 132.59 134.51
+Retention money and other sundry liabilities 303.48 342.15
+Interim dividend payable - 151.84
+Other liabilities * 117.63 114.75
+total 859.64 1,149.82
+* Other liabilities include amount payable to Banks for credit card payments, settlement dues payable to resigned employees,
+etc.
+Shriram Transport Finance Company Limited
+281
+
+=== Page 291 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+31 other eQuitY (Contd.)
+retained earnings
+opening balance 10,532.51 9,394.54
+Add: Profit for the current year 2,721.10 2,498.83
+Add /(Less): Appropriations
+Transfer to statutory reserve as per Section 45-IC of The RBI Act, 1934 (541.59) (497.46)
+Transfer to general reserve (270.80) (248.73)
+Transfer (to)/from debenture redemption reserve 614.13 (311.00)
+Interim dividend [March 31, 2022: Rs. 20.00 per share (March 31, 2021: Rs. 12.00 (539.65) (303.67)
+per share)]
+Final dividend (March 31, 2021: Rs. 6.00 per share) (160.23) -
+total appropriations (898.14) (1,360.86)
+retained earnings 12,355.47 10,532.51
+total 25,823.74 21,464.23
+nature and purpose of reserves
+securities premium: The amount received in excess of face value of the equity shares is recognised in Securities premium.
+In case of equity-settled share based payment transactions, the difference between fair value on grant date and nominal
+value of share is accounted as securities premium. The reserve can be utilised only for limited purposes such as issuance of
+bonus shares in accordance with the provisions of the Companies Act, 2013.
+Capital reserve: Capital reserve is the excess of net assets taken over cost of consideration paid during amalgamation.
+Capital redemption reserve: The Company has recognised Capital redemption reserve on redemption of non-convertible
+redeemable preference shares from its retained earnings. The amount in Capital redemption reserve is equal to nominal
+amount of the non-convertible redeemable preference shares redeemed. The Company may issue fully paid up bonus
+shares to its members out of the capital redemption reserve.
+debenture redemption reserve:
+(1) Pursuant to Section 71 of the Companies Act, 2013 and circular 04/2013, read with notification issued date June 19,
+2016 issued by Ministry of Corporate Affairs, the Company is required to transfer 25% of the value of the outstanding
+debentures issued through public issue as per the present SEBI (Issue and Listing of Debt Securities) Regulation,
+2008 to Debenture redemption reserve (DRR) and no DRR is required in case of privately placed debenture. Also the
+Company is required before 30th day of April of each year to deposit or invest, as the case may be, a sum which shall
+not be less than 15% of the amount of its debenture issued through public issue maturing within one year from the
+Balance sheet date.
+(2) As per the notification G.S.R. 574(E) dated August 16, 2019, the Ministry of Corporate Affairs has amended the
+Companies (Share Capital & Debentures) Rules, DRR need not be created for debentures issued by a Non-Banking
+Finance Company subsequent to the notification date. The Company has not created DRR on public issue of non-
+convertible debentures issued after the date of said notification.
+(3) In respect of the debentures issued through public issue, the Company has created DRR of Rs. 170.31 crores (March
+31, 2021: Rs. 337.87 crores). The Company subsequent to the year end has deposited a sum of Rs. 37.00 crores (March
+31, 2021: Rs. 498.41 crores) in the form of fixed deposits with scheduled banks, representing 15% of the debenture
+issued through public issue, which are due for redemption within one year from the balance sheet date.
+(4) On redemption of the debentures for which the DRR is created, the amounts no longer necessary to be retained in
+this account need to be transferred to the Retained earnings.
+General reserve: Under the erstwhile Companies Act, 1956, general reserve was created through an annual transfer of
+net income at a specified percentage in accordance with applicable regulations. Consequent to introduction of Companies
+Act, 2013, the requirement to mandatorily transfer a specified percentage of the net profit to general reserve has been
+withdrawn. However, the amount previously transferred to the general reserve can be utilised only in accordance with the
+specific requirements of Companies Act, 2013.
+statutory reserve: Every year the Company transfers a sum of not less than twenty per cent of net profit of that year as
+disclosed in the statement of profit and loss to its Statutory Reserve pursuant to Section 45-IC of the RBI Act, 1934.
+Shriram Transport Finance Company Limited
+287
+
+=== Page 294 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2022 march 31, 2021
+34 net GAin/ (Loss) on FAir VALue ChAnGes (Contd.)
+Fair value changes:
+- Realised 183.34 18.95
+- Unrealised 38.36 2.85
+total net gain/(loss) on fair value changes (d) 221.70 21.80
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2022 march 31, 2021
+35 other operAtinG inCome
+Bad debt recovery 69.22 95.59
+total 69.22 95.59
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2022 march 31, 2021
+36 other inCome
+Interest others 0.15 1.74
+Miscellaneous income 18.91 14.21
+total 19.06 15.95
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2022 march 31, 2021
+37 FinAnCe Costs
+on Financial liabilities measured at amortised cost
+interest on deposits 1,710.15 1,169.47
+interest on borrowings (other than debt securities)
+- Loans from banks 1,042.07 1,239.18
+- Loans from institutions and others 377.99 153.59
+- External commercial borrowings 368.27 381.57
+- Interest paid on securitisation 1,766.19 2,161.71
+interest on debt securities
+- Debentures 1,780.59 1,768.36
+- Senior secured notes 90.86 102.06
+- External commercial bond 2,016.66 1,517.36
+- Commercial paper 40.90 3.63
+interest on subordinated liabilities 508.66 525.27
+other interest expense
+- Interest on lease liability 31.97 32.06
+total 9,734.31 9,054.26
+Annual Report 2021-22
+290
+
+=== Page 295 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2022 march 31, 2021
+38 Fees And Commission eXpenses
+Brokerage 44.79 31.34
+Professional charges-resource mobilisation 24.14 28.47
+Processing charges on loans 4.52 1.85
+Professional charges on securitisation 18.29 17.23
+total 91.74 78.89
+(Rs. in crores)
+Year ended Year ended
+particulars march 31, 2022 march 31, 2021
+39 impAirment onFinAnCiALinstruments
+on financial instruments measured at amortised cost
+Loans (refer note 63)* 3,865.02 3,128.29
+Investments (2.00) (4.22)
+others
+- Undrawn commitments (4.00) (5.45)
+- Other assets 1.84 (0.22)
+total 3,860.86 3,118.40
+* Includes loss on disposal of repossessed vehicles Rs. 492.30 crores for the year ended March 31, 2022 (March 31, 2021:
+Rs. 557.30 crores).
+The table below shows the eCL charges on financial instruments for the year recorded in the statement of profit and
+loss based on evaluation stage:
+Year ended march 31, 2022 (Rs. in crores)
+General approach simplified total
+stage 1 stage 2 stage 3 approach
+Collective Collective Collective
+particulars
+Loans and advances to customers measured at 1,228.00 76.37 2,560.65 - 3,865.02
+amortised cost
+Debt instruments measured at amortised (2.00) - - - (2.00)
+cost
+Others
+- Undrawn commitments (4.00) - - - (4.00)
+- Others assets - - - 1.84 1.84
+total impairment loss 1,222.00 76.37 2,560.65 1.84 3,860.86
+Year ended march 31, 2021 (Rs. in crores)
+General approach simplified total
+Approach
+stage 1 stage 2 stage 3
+Collective Collective Collective
+particulars
+Loans and advances to customers measured at 1,290.89 538.51 1,298.89 - 3,128.29
+amortised cost
+Debt instruments measured at amortised 14.22 (18.44) - - (4.22)
+cost
+Others
+- Undrawn commitments (5.45) - - - (5.45)
+- Others assets - - - (0.22) (0.22)
+total impairment loss 1,299.66 520.07 1,298.89 (0.22) 3,118.40
+Shriram Transport Finance Company Limited
+291
+
+=== Page 301 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+46 retirement BeneFit pLAn (Contd.)
+Change in the Fair value of plan assets :
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+Fair value of plan assets at the beginning of the year 70.80 59.88
+Interest income 4.48 3.93
+Contributions by the employer 9.77 8.25
+Benefits paid from the fund (5.10) (1.92)
+Return on plan assets excluding interest income 0.01 0.66
+Fair value of plan assets at the end of the year 79.96 70.80
+Calculation of benefit liability/(asset) :
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+Defined benefit obligation/ liability 82.20 72.88
+Fair value of plan assets 79.96 70.80
+Benefit liability 2.24 2.08
+The principal assumptions used in determining gratuity obligations for the Company’s plans are shown below:
+As at As at
+particulars march 31, 2022 march 31, 2021
+Expected return on plan assets 6.90% 6.33%
+Rate of discounting 6.90% 6.33%
+Expected rate of salary increase 5.00% 5.00%
+Rate of employee turnover For service 4 For service 4
+years and below years and below
+25.00% p.a. and 25.00% p.a. and
+for service 5 for service 5
+years and above years and above
+7.25% p.a. 6.50% p.a.
+Mortality rate during employment Indian Assured Indian Assured
+Lives mortality Lives mortality
+(2012-14) (2006-08)
+Mortality rate after employment N.A. N.A.
+investments quoted in active markets:
+(Rs. in crores)
+particulars As at As at
+march 31, 2022 march 31, 2021
+Government securities 75.16 60.76
+Debt and other instruments 4.80 10.04
+total 79.96 70.80
+Shriram Transport Finance Company Limited
+297
+
+=== Page 308 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+1.23 8.162.73 1.89 0.830.16 0.160.180.170.18
+84.15 34.34 69.2110.0149.59 43.9924.37
+arch 495.36 arch 173.35
+m m
+31, 2021 31, 2021
+(Rs. in crores)otal - (Rs. in crores)otal
+t t
+0.91 4.67 3.02 3.220.43 0.310.260.300.28 8.91
+47.3610.0127.45 46.19
+arch 100.25 118.94516.07 arch 187.67
+m m
+31, 2022 31, 2022
+- - - - - - - - - - - - - - - - - -
+0.19
+arch arch
+m m
+31, 2021 31, 2021
+- - - - - - - - - - - - - - - - -
+1.55 0.09
+elative of key elative of key
+r arch r arch
+m m
+31, 2022 31, 2022
+management personnel management personnel
+- - - - - - - - - - -
+1.70 2.86 0.830.16 0.160.180.170.18
+arch arch
+m m
+31, 2021 31, 2021
+- - - - - - - - - - -
+personnel 1.47 0.13 personnel 3.220.43 0.310.260.300.28
+arch arch
+Key management Key management
+m m
+31, 2022 31, 2022
+- - - - - - - - - - - - - - - - - - -
+arch arch
+m m
+31, 2021 31, 2021
+- - - - - - - - - - - - - - - - - - -
+arch arch
+m m
+mployees’ benefit plan31, 2022 mployees’ benefit plan31, 2022
+e e
+- - - - - - - - - - - - - -
+1.23 0.03
+20.00 23.1749.59
+arch arch
+m m
+31, 2021 31, 2021
+- - - - - - - - - - - - - - -
+Associates 0.91 Associates
+89.37 17.8627.45
+arch arch
+m m
+31, 2022 31, 2022
+- - - - - - - - - -
+8.162.73
+72.96 14.34 43.1810.01 24.37
+arch 495.36 arch 173.35
+m m
+31, 2021 31, 2021
+- - - - - - - - - - -
+4.67 8.91
+romoter group 88.84 29.57516.07 29.2810.01 romoter group 187.67
+p arch p arch
+m m
+31, 2022 31, 2022
+- - - - - - - - - - - - - - - - -
+11.16 43.99
+arch arch
+m m
+31, 2021 31, 2021
+osures (Contd.)- - - - - - - - - - - - - - - - -
+romoter romoter
+CL p 11.41 p 46.19
+arch arch
+m m
+dis 31, 2022 31, 2022
+Y
+rt
+A
+ted p
+LA
+e xpenses
+r e
+50 Public depositDeposit from corporatesPublic issuePrivately placed
+articularsayments/mployee benefits for key Shriram Value ServicesLimited Novac Technology Solutions(P) Limited
+articulars Breakup of related party transactionsp p e management personnel- Short term benefits- Post employment benefitsCommission & sitting fee paidto directors- Mr. S. Lakshminarayanan- Mrs. Kishori Udeshi- Mr. S. Sridhar- Mr. Pradeep Kumar PanjaLicense fees- service charges- Shriram Capital LimitedVoice call services-
+p Unsecured loan and advancespayableCommission receivablePrepaid for insurance premiumOutstanding expensesFixed deposit *Subordinated debt *Non-convertible debenture(secured)*Inter-corporate deposits *Income /expenses are presented excluding GSTAmounts less than Rs. 1.00 lac are presented as Rs. 0.00 crores in the above statement.There were no guarantees given on behalf of related parties during the year.The Company has not granted loans or advances to promoters, directors, KMPs and the related parties (as defined under the Companies Act, 2013), either severally or jointly with any other person, that is repayable ondemand or without specifying any terms or period of repayment for the financial years ended March 31, 2022 and March 31, 2021.* Refer note 22 Debt securities, note 24 Deposits and note 25 Subordinated liabilities, for terms and conditions of non-convertible debentures, fixed deposit, inter-corporate deposits and subordinated debt respectively.
+Annual Report 2021-22
+304
+
+=== Page 320 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+52 FAir VALue meAsurement (Contd.)
+52.08: Fair value of financial instruments not measured at fair value
+Set out below is a comparison, by class, of the carrying amounts and fair values of the Company’s financial instruments that
+are not carried at fair value in the financial statements. This table does not include the fair values of non–financial assets
+and non-financial liabilities.
+(Rs. in crores)
+As at march 31, 2022 Carrying Fair value
+amount Level-1 Level-2 Level-3 total
+Financial assets:
+Cash and cash equivalents 10,662.44 5,953.99 4,701.32 - 10,655.31
+Bank balance other than cash and 5,692.72 9.72 5,126.81 - 5,136.53
+cash equivalents
+Trade receivables 5.35 - - 5.35 5.35
+Other receivables 192.67 - - 192.67 192.67
+Loans (excluding impairment loss 125,699.03 - - 124,404.71 124,404.71
+allowance)
+Investments at amortised cost 4,461.06 3,155.70 - 1,082.12 4,237.82
+(excluding impairment loss
+allowance)
+Other investments 175.44 - - 175.44 175.44
+Other financial assets 51.45 - - 42.70 42.70
+total financial assets 146,940.16 9,119.41 9,828.13 125,902.99 144,850.53
+Financial liabilities:
+Trade payables 166.03 - - 166.03 166.03
+Other payables 2.67 - - 2.67 2.67
+Debt securities 41,256.55 - 40,467.60 - 40,467.60
+Borrowings (other than debt 46,676.93 - 47,147.82 - 47,147.82
+securities)
+Deposits 21,948.98 - - 23,963.34 23,963.34
+Subordinated liabilities 4,614.25 - 4,962.46 - 4,962.46
+Lease liabilities 349.43 - - 349.43 349.43
+Other financial liabilities 859.64 - - 859.64 859.64
+total financial liabilities 115,874.48 - 92,577.88 25,341.11 117,918.99
+off-balance sheet items
+Other commitments 92.43 - - 92.43 92.43
+total off-balance sheet items 92.43 - - 92.43 92.43
+(Rs. in crores)
+As at march 31, 2021 Carrying Fair value
+amount Level-1 Level-2 Level-3 total
+Financial assets:
+Cash and cash equivalents 11,050.93 7,599.40 3,449.44 - 11,048.84
+Bank balance other than cash and 5,390.89 161.65 5,126.81 - 5,288.46
+cash equivalents
+Trade receivables 8.92 - - 8.92 8.92
+Other receivables 49.90 - - 49.90 49.90
+Loans (excluding impairment loss 116,191.59 - - 114,238.50 114,238.50
+allowance)
+Investments at amortised cost 3,214.21 2,159.91 - 903.27 3,063.18
+(excluding impairment loss
+allowance)
+Other investments 162.29 - - 162.29 162.29
+Other financial assets 49.03 - - 39.68 39.68
+total financial assets 136,117.76 9,920.96 8,576.25 115,402.56 133,899.77
+Financial liabilities:
+Trade payables 152.52 - - 152.52 152.52
+Annual Report 2021-22
+316
+
+=== Page 321 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+52 FAir VALue meAsurement (Contd.)
+(Rs. in crores)
+As at march 31, 2021 Carrying Fair value
+amount Level-1 Level-2 Level-3 total
+Other payables 0.91 - - 0.91 0.91
+Debt securities 40,061.87 - 47,326.64 - 47,326.64
+Borrowings (other than debt 45,281.37 - 51,089.94 - 51,089.94
+securities)
+Deposits 16,232.41 - - 16,559.97 16,559.97
+Subordinated liabilities 4,620.76 - 6,265.88 - 6,265.88
+Lease liabilities 349.49 - - 349.49 349.49
+Other financial liabilities 1,149.82 - - 1,149.82 1,149.82
+total financial liabilities 107,849.15 - 104,682.46 18,212.71 122,895.17
+off-balance sheet items
+Other commitments 148.66 - - 148.66 148.66
+total off-balance sheet items 148.66 - - 148.66 148.66
+note:
+The management assessed that cash and cash equivalents, trade receivables, trade payables, other receivables, other
+payables, bank overdrafts and other financial liabilities approximate their carrying amounts largely due to the short-term
+maturities of these instruments.
+52.09: Valuation methodologies of financial instruments not measured at fair value
+Below are the methodologies and assumptions used to determine fair values for the above financial instruments which
+are not recorded and measured at fair value in the Company’s financial statements. These fair values were calculated for
+disclosure purposes only. The below methodologies and assumptions relate only to the instruments in the above tables.
+short-term financial assets and liabilities
+For financial assets and financial liabilities that have a short-term maturity (less than twelve months), the carrying
+amounts, which are net of impairment, are a reasonable approximation of their fair value. Such instruments include: trade
+receivables, other receivables, balances other than cash and cash equivalents and trade payables without a specific maturity.
+Loans and advances to customers
+The fair values of loans and receivables are estimated by discounted cash flow models based on contractual cash flows using
+actual yields.
+pass through certificates
+These instruments include asset backed securities. The market for these securities is not active. Therefore, the Company
+uses a variety of valuation techniques to measure their fair values. Expected cash flow levels are estimated by using
+quantitative and qualitative measures regarding the characteristics of the underlying assets including prepayment rates,
+default rates and other economic drivers such as loan-to-value ratios, emergence period estimation, indebtedness and
+rental income levels. Instruments with no comparable instruments or valuation inputs are classified as Level 3.
+investment in associate at cost
+Investment in associate: As per Ind AS 28 Interest in associate are recognised at cost and not adjusted to fair value at the
+end of each reporting period. Cost represents amount paid for acquisition of the said investments. Loan and other similar
+arrangements with subsidiaries which are probable to be settled for a fixed number of equity share of the borrower for a
+fixed price are classified as equity investment. The Company assesses at the end of each reporting period, if there are any
+indications that the said investments may be impaired. If so, the Company estimates the recoverable value/amount of the
+investment and provides for impairment, if any i.e. the deficit in the recoverable value over cost.
+investment in government securities at amortised cost
+The fair values financial assets held-to-maturity investments are estimated using a discounted cash flow model based on
+contractual cash flows using actual or estimated yields and discounting by yields incorporating the counterparties’ credit
+risk.
+Shriram Transport Finance Company Limited
+317
+
+=== Page 326 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+5.35 2.67
+51.45
+201.40 192.67 166.03445.46859.64
+5,692.722,370.73 4,461.06 6,206.10
+otal 10,662.44 25,882.7549,345.1152,053.56 37,099.23
+t 148,422.73 172,060.55 134,961.32
+(Rs. in crores)
+- - - - - - - - -
+25.42 51.45 50.61 99.69
+1,792.342,656.02 4,525.23 8,960.671,606.00
+10,716.97(6,191.74)
+ver 5 years
+o
+- - - - - - -
+7.51 5.39
+89.58
+137.84 565.38 521.20
+5,526.915,692.145,307.19 1,127.26
+17,558.94 18,269.67 17,142.41
+ver 3 years &
+upto 5 years
+o
+- - - - -
+0.31
+63.56 81.92 99.19
+559.48 641.28 155.57
+3,323.50
+71,816.77 73,163.0112,642.2121,192.8224,057.35 61,470.9511,692.06
+ver 1 year &
+o upto 3 years
+- - - - - - -
+46.59 48.4258.01
+158.46 466.40
+1,317.79 3,645.559,511.65 4,642.11
+26,984.78 28,507.6210,135.48 23,865.51
+ver 6 months
+o & upto 1 year
+- - - - - - -
+27.62 25.7253.30
+113.89 808.00152.00
+1,031.15 2,127.664,948.26 8,114.947,603.72
+14,546.00 15,718.66
+ver 3 months
+o
+& upto 6 months
+- -
+5.35 2.67
+29.03 26.48
+326.03 137.00165.72 643.75
+2,784.302,345.31 1,940.422,556.008,178.50
+10,662.44 15,723.90
+arch 31, 2022: 31,876.36 13,650.5418,225.82
+m months
+Less than 3
+ement (Contd.)
+AG
+n
+mA
+K
+is
+r
+53 aturity pattern of assets and liabilities as onarticulars otal undiscounted financial assetsotal undiscounted financial liabilitieset undiscounted financial assets/
+Cash and cash equivalentsBank balance other than aboveDerivative assetsFinancial assets at fair value throughprofit and lossLoans *Financial investments at amortised costTrade receivablesOther receivablesOther financial assetsDeposits *Debt securities *Borrowings (other than debt securities) *Subordinated liabilities *Trade payablesOther payablesLease liabilitiesOther financial liabilities
+p Financial assets t Financial liabilities t n (liabilities)
+53.03.01: Analysis of financial assets and liabilities by remaining maturitiesThe table below summarises the maturity profile of the Company’s financial assets and liabilities as at March 31. All derivatives used for hedging and natural hedges are shownby maturity. Repayments which are subject to notice are treated as if notice were to be given immediately. However, the Company expects that many customers will not requestrepayment on the earliest date it could be required to pay and the table does not reflect the expected cash flows indicated by its deposit retention history.m * includes future interest
+Annual Report 2021-22
+322
+
+=== Page 327 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED MARCH 31, 2022 (Contd.) Consolidated aCCounts
+8.28 8.92 0.54
+49.9049.03
+169.25 152.52447.23
+5,390.89 3,214.21 6,716.73 1,149.82
+otal 11,050.93 19,184.8347,270.5652,410.59 33,458.85
+t 140,850.26 160,791.67 127,332.82
+(Rs. in crores)
+- - - - - - -
+8.28 4.09
+30.48 46.96 91.87
+365.83
+3,131.921,689.80 4,907.44 5,428.641,880.28 7,753.77
+(2,846.33)
+ver 5 years
+o
+- - - - - - - -
+53.26 92.8930.91
+169.15
+3,814.503,320.044,790.822,828.52 3,767.18
+18,404.12 18,626.53 14,859.35
+ver 3 years &
+upto 5 years
+o
+- - - - - - -
+38.26 99.85
+450.85 832.05 161.50
+9,090.96 1,493.08 8,877.71
+66,062.15 67,383.3124,240.9523,455.05 58,505.60
+ver 1 year &
+o upto 3 years
+- - - - - -
+0.30
+49.7281.94
+100.51 235.76 341.79
+1,093.35 3,817.225,893.54 3,972.98
+24,695.47 26,125.09 11,980.12 22,152.11
+ver 6 months
+o & upto 1 year
+- - - - - - - -
+8.02
+86.23 25.26
+134.26
+1,543.15 1,541.324,954.305,469.99 4,797.65
+15,198.43 16,875.84 12,078.19
+ver 3 months
+o
+& upto 6 months
+- -
+8.92 2.07 0.54
+49.90 86.83 25.98
+153.19 920.83 152.22 925.01
+2,250.28 3,433.096,348.78
+11,050.93 13,358.17
+arch 31, 2021: 26,873.46 11,803.9515,069.51
+m months
+Less than 3
+ement (Contd.)
+AG
+n
+mA
+K
+is
+r
+53 aturity pattern of assets and liabilities as on et undiscounted financial assets/
+articularsCash and cash equivalentsBank balance other than aboveDerivative assetsFinancial assets at fair value throughprofit and lossLoans *Financial investments at amortised costTrade receivablesOther receivablesOther financial assetsotal undiscounted financial assetsDeposits *Debt securities *Borrowings (other than debt securities) *Subordinated liabilities *Trade payablesOther payablesLease liabilitiesOther financial liabilitiesotal undiscounted financial liabilities
+m p Financial assets t Financial liabilities t n (liabilities)* includes future interest
+Shriram Transport Finance Company Limited
+323
+
+=== Page 332 ===
+notes FORMING PART OF THE CONSOLIDATED FINANCIAL
+STATEMENTS FOR THE YEAR ENDED MARCH 31, 2022 (Contd.)
+54 disCLosure under themsmeACt 2006, (As per the intimAtion reCeiVedFrom theVendor)(Contd.)
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+The amount of interest paid in terms of Section 16, along with the amount of
+- -
+payment made to the supplier beyond the appointed day during the year
+The amount of interest due and payable for the year of delay in making payment
+(which have been paid but beyond the appointed day during the year) but without - -
+adding the interest specified under this Act
+The amount of interest accrued during the year and remaining unpaid at the end
+- -
+of the year
+The amount of further interest remaining due and payable even in the succeeding
+years, until such date when the interest dues as above are actually paid to the
+- -
+small enterprise for the purpose of disallowance as a deductible expenditure under
+section 23 of the Micro, Small and Medium Enterprise Development Act, 2006
+55 disCLosure reGArdinGAuditors remunerAtion disCLosed underLeGALAnd proFessionALFees
+In addition to the auditors remuneration shown in note 42 Other expenses, the Company has also incurred auditors
+remuneration in connection with audit and related statutory services to be performed by auditors in connection with issue
+of senior secured notes of Rs. 0.54 crores (March 31, 2021: Rs. 0.34 crores) shown under Legal and professional fees in note
+42 Other expenses.
+56 disCLosure reGArdinG Auditors remunerAtion disCLosed under shAre issue eXpenses
+In addition to the auditors remuneration shown in note 42 Other expenses, the Company has also incurred auditors
+remuneration in connection with audit and related statutory services to be performed by auditors in connection with issue
+of Qualified institutional placement and preferential issue of equity shares of Rs. 0.33 crores (March 31, 2021: Rs. Nil)
+netted off against Securities premium under Other equity in note 31 Other equity.
+57 disCLosure reGArdinG Auditors remunerAtion disCLosed under riGht issue eXpenses
+In addition to the auditors remuneration shown in note 42 Other expenses, the Company has also incurred auditors
+remuneration in connection with audit and related statutory services to be performed by auditors in connection with issue
+of Right Shares of Rs. Nil crores (March 31, 2021: Rs. 0.27 crores) netted off against Securities premium under Other equity
+in note 31 Other equity.
+58 seGment reportinG
+The Company operates in a single reporting segment i.e. financing. Its associate is primarily engaged in the business
+of facilitation service. Since, it does not meet the quantitative thresholds laid down under the Ind AS 108 – Operating
+Segments for reportable segments, it has not been considered for segment reporting.
+59 trAnsFer oF FinAnCiAL Assets
+note 59.01: transferred financial assets that are not derecognised in their entirety
+The following table provides a summary of financial assets that have been transferred in such a way that part or all of the
+transferred financial assets do not qualify for derecognition, together with the associated liabilities.
+(Rs. in crores)
+As at As at
+particulars march 31, 2022 march 31, 2021
+securitisation
+Carrying amount of transferred assets measured at amortised cost (held as
+21,120.76 25,890.69
+collateral)
+Carrying amount of associated liabilities (Borrowings (other than debt securities)-
+19,538.08 23,403.60
+measured at amortised cost)
+Fair value of assets 21,105.47 25,756.51
+Fair value of associated liabilities 19,765.43 23,960.23
+net position at fair value 1,340.04 1,796.28
+Annual Report 2021-22
+328

@@ -86,6 +86,20 @@
     },
     {
       "key": "ABFL",
+      "type": "annual_consol",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – consolidated notes to accounts",
+      "file": "ABFL/FY26__annual_consol__e0da10f98c65.txt",
+      "id": "e0da10f98c65",
+      "pages": 615,
+      "kept": 26,
+      "added": "2027-01-02T06:00:45.177Z"
+    },
+    {
+      "key": "ABFL",
       "type": "presentation",
       "period": "Q4 FY26",
       "filed": "2026-05-04",
@@ -268,6 +282,20 @@
     },
     {
       "key": "BFL",
+      "type": "annual_consol",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – consolidated notes to accounts",
+      "file": "BFL/FY26__annual_consol__f972746a38c2.txt",
+      "id": "f972746a38c2",
+      "pages": 515,
+      "kept": 11,
+      "added": "2027-01-02T05:52:07.145Z"
+    },
+    {
+      "key": "BFL",
       "type": "presentation",
       "period": "Q4 FY26",
       "filed": "2026-04-29",
@@ -394,6 +422,20 @@
     },
     {
       "key": "BFL",
+      "type": "annual_consol",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_26674_BAJFINANCE_2024_2025_A_02072025000055.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – consolidated notes to accounts",
+      "file": "BFL/FY25__annual_consol__a6a4c8fd61b5.txt",
+      "id": "a6a4c8fd61b5",
+      "pages": 503,
+      "kept": 15,
+      "added": "2027-01-02T05:54:18.388Z"
+    },
+    {
+      "key": "BFL",
       "type": "results",
       "period": "Q4 FY25",
       "filed": "2025-04-29",
@@ -436,6 +478,20 @@
     },
     {
       "key": "BFL",
+      "type": "annual_consol",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – consolidated notes to accounts",
+      "file": "BFL/FY24__annual_consol__63b7d3862547.txt",
+      "id": "63b7d3862547",
+      "pages": 464,
+      "kept": 22,
+      "added": "2027-01-02T05:54:25.821Z"
+    },
+    {
+      "key": "BFL",
       "type": "annual",
       "period": "FY23",
       "filed": null,
@@ -450,6 +506,20 @@
     },
     {
       "key": "BFL",
+      "type": "annual_consol",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_22157_BAJFINANCE_2022_2023_03072023222618.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – consolidated notes to accounts",
+      "file": "BFL/FY23__annual_consol__204760283d50.txt",
+      "id": "204760283d50",
+      "pages": 435,
+      "kept": 20,
+      "added": "2027-01-02T05:54:32.420Z"
+    },
+    {
+      "key": "BFL",
       "type": "annual",
       "period": "FY22",
       "filed": null,
@@ -461,6 +531,20 @@
       "pages": 505,
       "kept": 22,
       "added": "2026-12-30T04:28:25.674Z"
+    },
+    {
+      "key": "BFL",
+      "type": "annual_consol",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20205_BAJFINANCE_2021_2022_04072022220250_07042022230013.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – consolidated notes to accounts",
+      "file": "BFL/FY22__annual_consol__34fcf6c5714a.txt",
+      "id": "34fcf6c5714a",
+      "pages": 505,
+      "kept": 23,
+      "added": "2027-01-02T05:54:44.156Z"
     },
     {
       "key": "CHOLA",
@@ -559,6 +643,20 @@
       "pages": 354,
       "kept": 20,
       "added": "2026-12-30T05:18:45.008Z"
+    },
+    {
+      "key": "CHOLA",
+      "type": "annual_consol",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29596_CHOLAFIN_2025_2026_A_8171029_06072026201106.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – consolidated notes to accounts",
+      "file": "CHOLA/FY26__annual_consol__b97ae81c9046.txt",
+      "id": "b97ae81c9046",
+      "pages": 354,
+      "kept": 20,
+      "added": "2027-01-02T05:56:59.218Z"
     },
     {
       "key": "CHOLA",
@@ -744,6 +842,20 @@
     },
     {
       "key": "CHOLA",
+      "type": "annual_consol",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://files.cholamandalam.com/Annual_Report_for_FY_2024_25_6829876a3e.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – consolidated notes to accounts",
+      "file": "CHOLA/FY25__annual_consol__4de06b2b746a.txt",
+      "id": "4de06b2b746a",
+      "pages": 332,
+      "kept": 21,
+      "added": "2027-01-02T05:57:05.130Z"
+    },
+    {
+      "key": "CHOLA",
       "type": "presentation",
       "period": "Q4 FY25",
       "filed": "2025-04-25",
@@ -786,6 +898,20 @@
     },
     {
       "key": "CHOLA",
+      "type": "annual_consol",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_24313_CHOLAFIN_2023_2024_0407202423375.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – consolidated notes to accounts",
+      "file": "CHOLA/FY24__annual_consol__6a132c465ffd.txt",
+      "id": "6a132c465ffd",
+      "pages": 334,
+      "kept": 21,
+      "added": "2027-01-02T05:57:12.631Z"
+    },
+    {
+      "key": "CHOLA",
       "type": "annual",
       "period": "FY23",
       "filed": null,
@@ -800,6 +926,20 @@
     },
     {
       "key": "CHOLA",
+      "type": "annual_consol",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_22274_CHOLAFIN_2022_2023_10072023223519_07112023070000.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – consolidated notes to accounts",
+      "file": "CHOLA/FY23__annual_consol__8a2573f33de1.txt",
+      "id": "8a2573f33de1",
+      "pages": 330,
+      "kept": 16,
+      "added": "2027-01-02T05:57:17.312Z"
+    },
+    {
+      "key": "CHOLA",
       "type": "annual",
       "period": "FY22",
       "filed": null,
@@ -811,6 +951,20 @@
       "pages": 284,
       "kept": 14,
       "added": "2026-12-30T05:19:01.020Z"
+    },
+    {
+      "key": "CHOLA",
+      "type": "annual_consol",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20279_CHOLAFIN_2021_2022_07072022231803_07082022070003.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – consolidated notes to accounts",
+      "file": "CHOLA/FY22__annual_consol__e7a141210412.txt",
+      "id": "e7a141210412",
+      "pages": 284,
+      "kept": 14,
+      "added": "2027-01-02T05:57:22.566Z"
     },
     {
       "key": "HDB",
@@ -1024,6 +1178,20 @@
     },
     {
       "key": "HDB",
+      "type": "annual_consol",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – consolidated notes to accounts",
+      "file": "HDB/FY25__annual_consol__d6aeb1bd4644.txt",
+      "id": "d6aeb1bd4644",
+      "pages": 320,
+      "kept": 11,
+      "added": "2027-01-02T05:57:38.674Z"
+    },
+    {
+      "key": "HDB",
       "type": "annual",
       "period": "FY24",
       "filed": null,
@@ -1035,6 +1203,20 @@
       "pages": 300,
       "kept": 13,
       "added": "2026-12-30T05:19:42.551Z"
+    },
+    {
+      "key": "HDB",
+      "type": "annual_consol",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – consolidated notes to accounts",
+      "file": "HDB/FY24__annual_consol__cd1c792c6dfe.txt",
+      "id": "cd1c792c6dfe",
+      "pages": 300,
+      "kept": 11,
+      "added": "2027-01-02T05:57:44.404Z"
     },
     {
       "key": "HDB",
@@ -1052,6 +1234,20 @@
     },
     {
       "key": "HDB",
+      "type": "annual_consol",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2022-23.pdf",
+      "via": "annual report",
+      "title": "FY23 annual report – consolidated notes to accounts",
+      "file": "HDB/FY23__annual_consol__13b4e47f0266.txt",
+      "id": "13b4e47f0266",
+      "pages": 268,
+      "kept": 11,
+      "added": "2027-01-02T05:57:55.190Z"
+    },
+    {
+      "key": "HDB",
       "type": "annual",
       "period": "FY22",
       "filed": null,
@@ -1063,6 +1259,20 @@
       "pages": 246,
       "kept": 15,
       "added": "2026-12-30T05:19:52.974Z"
+    },
+    {
+      "key": "HDB",
+      "type": "annual_consol",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://www.hdbfs.com/sites/default/files/reports/HDB_Annual-Report-2021-22.pdf",
+      "via": "annual report",
+      "title": "FY22 annual report – consolidated notes to accounts",
+      "file": "HDB/FY22__annual_consol__9317f33a3169.txt",
+      "id": "9317f33a3169",
+      "pages": 246,
+      "kept": 10,
+      "added": "2027-01-02T05:57:59.875Z"
     },
     {
       "key": "IIFL",
@@ -1206,6 +1416,20 @@
     },
     {
       "key": "IIFL",
+      "type": "annual_consol",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – consolidated notes to accounts",
+      "file": "IIFL/FY25__annual_consol__291f3493a99b.txt",
+      "id": "291f3493a99b",
+      "pages": 568,
+      "kept": 14,
+      "added": "2027-01-02T06:02:58.964Z"
+    },
+    {
+      "key": "IIFL",
       "type": "presentation",
       "period": "Q4 FY25",
       "filed": "2025-05-08",
@@ -1248,6 +1472,20 @@
     },
     {
       "key": "IIFL",
+      "type": "annual_consol",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26331_IIFL_2023_2024_18102024122016.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – consolidated notes to accounts",
+      "file": "IIFL/FY24__annual_consol__1ff8477671c0.txt",
+      "id": "1ff8477671c0",
+      "pages": 504,
+      "kept": 14,
+      "added": "2027-01-02T06:03:07.773Z"
+    },
+    {
+      "key": "IIFL",
       "type": "annual",
       "period": "FY23",
       "filed": null,
@@ -1259,6 +1497,20 @@
       "pages": 491,
       "kept": 14,
       "added": "2026-12-30T05:24:54.372Z"
+    },
+    {
+      "key": "IIFL",
+      "type": "annual_consol",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – consolidated notes to accounts",
+      "file": "IIFL/FY23__annual_consol__f17b6974c1f4.txt",
+      "id": "f17b6974c1f4",
+      "pages": 491,
+      "kept": 14,
+      "added": "2027-01-02T06:03:14.006Z"
     },
     {
       "key": "LTF",
@@ -1329,6 +1581,20 @@
       "pages": 378,
       "kept": 17,
       "added": "2026-12-30T05:23:18.283Z"
+    },
+    {
+      "key": "LTF",
+      "type": "annual_consol",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_29252_LTF_2025_2026_A_21164162_04052026204521.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – consolidated notes to accounts",
+      "file": "LTF/FY26__annual_consol__6d2a37ca1c74.txt",
+      "id": "6d2a37ca1c74",
+      "pages": 378,
+      "kept": 12,
+      "added": "2027-01-02T06:01:16.994Z"
     },
     {
       "key": "LTF",
@@ -1458,6 +1724,20 @@
     },
     {
       "key": "LTF",
+      "type": "annual_consol",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_29098_LTF_2024_2025_A_15970910_16092025150020.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – consolidated notes to accounts",
+      "file": "LTF/FY25__annual_consol__50a7dffee5de.txt",
+      "id": "50a7dffee5de",
+      "pages": 709,
+      "kept": 14,
+      "added": "2027-01-02T06:01:24.987Z"
+    },
+    {
+      "key": "LTF",
       "type": "presentation",
       "period": "Q4 FY25",
       "filed": "2025-04-25",
@@ -1486,6 +1766,20 @@
     },
     {
       "key": "LTF",
+      "type": "annual_consol",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_24054_LTF_2023_2024_30052024123700.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – consolidated notes to accounts",
+      "file": "LTF/FY24__annual_consol__4ed61b136e8c.txt",
+      "id": "4ed61b136e8c",
+      "pages": 678,
+      "kept": 13,
+      "added": "2027-01-02T06:01:35.090Z"
+    },
+    {
+      "key": "LTF",
       "type": "annual",
       "period": "FY23",
       "filed": null,
@@ -1500,6 +1794,20 @@
     },
     {
       "key": "LTF",
+      "type": "annual_consol",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22159_L&TFH_2022_2023_04072023122603_07042023130001.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – consolidated notes to accounts",
+      "file": "LTF/FY23__annual_consol__c651003fdb9c.txt",
+      "id": "c651003fdb9c",
+      "pages": 563,
+      "kept": 13,
+      "added": "2027-01-02T06:01:41.036Z"
+    },
+    {
+      "key": "LTF",
       "type": "annual",
       "period": "FY22",
       "filed": null,
@@ -1511,6 +1819,20 @@
       "pages": 302,
       "kept": 9,
       "added": "2026-12-30T05:23:43.002Z"
+    },
+    {
+      "key": "LTF",
+      "type": "annual_consol",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20060_L&TFH_2021_2022_16062022183221_06162022190002.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – consolidated notes to accounts",
+      "file": "LTF/FY22__annual_consol__cc3711aded91.txt",
+      "id": "cc3711aded91",
+      "pages": 302,
+      "kept": 10,
+      "added": "2027-01-02T06:01:45.642Z"
     },
     {
       "key": "MAHINDRA",
@@ -1581,6 +1903,20 @@
       "pages": 325,
       "kept": 20,
       "added": "2026-12-30T04:28:41.751Z"
+    },
+    {
+      "key": "MAHINDRA",
+      "type": "annual_consol",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – consolidated notes to accounts",
+      "file": "MAHINDRA/FY26__annual_consol__b22e51687b17.txt",
+      "id": "b22e51687b17",
+      "pages": 325,
+      "kept": 15,
+      "added": "2027-01-02T05:55:10.112Z"
     },
     {
       "key": "MAHINDRA",
@@ -1738,6 +2074,20 @@
     },
     {
       "key": "MAHINDRA",
+      "type": "annual_consol",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26610_M&MFIN_2024_2025_A_26062025104048.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – consolidated notes to accounts",
+      "file": "MAHINDRA/FY25__annual_consol__2ad731cf037d.txt",
+      "id": "2ad731cf037d",
+      "pages": 310,
+      "kept": 23,
+      "added": "2027-01-02T05:55:21.259Z"
+    },
+    {
+      "key": "MAHINDRA",
       "type": "results",
       "period": "Q4 FY25",
       "filed": "2025-04-22",
@@ -1794,6 +2144,20 @@
     },
     {
       "key": "MAHINDRA",
+      "type": "annual_consol",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_22127_M&MFIN_2022_2023_01072023204544_07012023210002.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – consolidated notes to accounts",
+      "file": "MAHINDRA/FY23__annual_consol__990790592a7c.txt",
+      "id": "990790592a7c",
+      "pages": 311,
+      "kept": 16,
+      "added": "2027-01-02T05:55:32.522Z"
+    },
+    {
+      "key": "MAHINDRA",
       "type": "kid",
       "period": "Q4 FY23",
       "filed": "2023-06-28",
@@ -1819,6 +2183,20 @@
       "pages": 236,
       "kept": 16,
       "added": "2026-12-30T04:29:00.672Z"
+    },
+    {
+      "key": "MAHINDRA",
+      "type": "annual_consol",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – consolidated notes to accounts",
+      "file": "MAHINDRA/FY22__annual_consol__17b9707f3c9c.txt",
+      "id": "17b9707f3c9c",
+      "pages": 236,
+      "kept": 15,
+      "added": "2027-01-02T05:55:45.179Z"
     },
     {
       "key": "MAHINDRA",
@@ -2004,6 +2382,20 @@
     },
     {
       "key": "MUTHOOT",
+      "type": "annual_consol",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_27357_MUTHOOTFIN_2024_2025_A_08082025173533.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – consolidated notes to accounts",
+      "file": "MUTHOOT/FY25__annual_consol__b9d78164fbb3.txt",
+      "id": "b9d78164fbb3",
+      "pages": 444,
+      "kept": 27,
+      "added": "2027-01-02T06:00:16.110Z"
+    },
+    {
+      "key": "MUTHOOT",
       "type": "results",
       "period": "Q4 FY25",
       "filed": "2025-05-14",
@@ -2046,6 +2438,20 @@
     },
     {
       "key": "MUTHOOT",
+      "type": "annual_consol",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26164_MUTHOOTFIN_2023_2024_0709202418949.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – consolidated notes to accounts",
+      "file": "MUTHOOT/FY24__annual_consol__3aeac809a902.txt",
+      "id": "3aeac809a902",
+      "pages": 428,
+      "kept": 26,
+      "added": "2027-01-02T06:00:23.633Z"
+    },
+    {
+      "key": "MUTHOOT",
       "type": "annual",
       "period": "FY23",
       "filed": null,
@@ -2060,6 +2466,20 @@
     },
     {
       "key": "MUTHOOT",
+      "type": "annual_consol",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_23731_MUTHOOTFIN_2022_2023_07092023132020_09072023140003.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – consolidated notes to accounts",
+      "file": "MUTHOOT/FY23__annual_consol__1a5488a14d89.txt",
+      "id": "1a5488a14d89",
+      "pages": 430,
+      "kept": 20,
+      "added": "2027-01-02T06:00:28.899Z"
+    },
+    {
+      "key": "MUTHOOT",
       "type": "annual",
       "period": "FY22",
       "filed": null,
@@ -2071,6 +2491,20 @@
       "pages": 383,
       "kept": 20,
       "added": "2026-12-30T05:22:36.728Z"
+    },
+    {
+      "key": "MUTHOOT",
+      "type": "annual_consol",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20660_MUTHOOTFIN_2021_2022_08082022131537_08082022140005.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – consolidated notes to accounts",
+      "file": "MUTHOOT/FY22__annual_consol__372f76e3e0c6.txt",
+      "id": "372f76e3e0c6",
+      "pages": 383,
+      "kept": 19,
+      "added": "2027-01-02T06:00:34.018Z"
     },
     {
       "key": "POONAWALLA",
@@ -2127,6 +2561,20 @@
       "pages": 243,
       "kept": 10,
       "added": "2026-12-30T05:23:51.270Z"
+    },
+    {
+      "key": "POONAWALLA",
+      "type": "annual_consol",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_32120_POONAWALLA_2025_2026_A_11722406_05102026190830.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – consolidated notes to accounts",
+      "file": "POONAWALLA/FY26__annual_consol__5a0ce8ea5275.txt",
+      "id": "5a0ce8ea5275",
+      "pages": 243,
+      "kept": 12,
+      "added": "2027-01-02T06:01:55.977Z"
     },
     {
       "key": "POONAWALLA",
@@ -2256,6 +2704,20 @@
     },
     {
       "key": "POONAWALLA",
+      "type": "annual_consol",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26785_POONAWALLA_2024_2025_A_07072025232416.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – consolidated notes to accounts",
+      "file": "POONAWALLA/FY25__annual_consol__d91d64d7b08e.txt",
+      "id": "d91d64d7b08e",
+      "pages": 232,
+      "kept": 12,
+      "added": "2027-01-02T06:02:04.164Z"
+    },
+    {
+      "key": "POONAWALLA",
       "type": "results",
       "period": "Q4 FY25",
       "filed": "2025-07-08",
@@ -2298,6 +2760,20 @@
     },
     {
       "key": "POONAWALLA",
+      "type": "annual_consol",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_24170_POONAWALLA_2023_2024_22062024235748.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – consolidated notes to accounts",
+      "file": "POONAWALLA/FY24__annual_consol__b3f3ae111781.txt",
+      "id": "b3f3ae111781",
+      "pages": 206,
+      "kept": 14,
+      "added": "2027-01-02T06:02:09.018Z"
+    },
+    {
+      "key": "POONAWALLA",
       "type": "annual",
       "period": "FY23",
       "filed": null,
@@ -2312,6 +2788,20 @@
     },
     {
       "key": "POONAWALLA",
+      "type": "annual_consol",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22132_POONAWALLA_2022_2023_01072023223520_07022023070000.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – consolidated notes to accounts",
+      "file": "POONAWALLA/FY23__annual_consol__096b4570daa3.txt",
+      "id": "096b4570daa3",
+      "pages": 398,
+      "kept": 18,
+      "added": "2027-01-02T06:02:13.435Z"
+    },
+    {
+      "key": "POONAWALLA",
       "type": "annual",
       "period": "FY22",
       "filed": null,
@@ -2323,6 +2813,20 @@
       "pages": 418,
       "kept": 14,
       "added": "2026-12-30T05:24:11.828Z"
+    },
+    {
+      "key": "POONAWALLA",
+      "type": "annual_consol",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20258_POONAWALLA_2021_2022_06072022184423_07062022190009.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – consolidated notes to accounts",
+      "file": "POONAWALLA/FY22__annual_consol__534fc2669df8.txt",
+      "id": "534fc2669df8",
+      "pages": 418,
+      "kept": 14,
+      "added": "2027-01-02T06:02:19.699Z"
     },
     {
       "key": "SHRIRAM",
@@ -2393,6 +2897,20 @@
       "pages": 298,
       "kept": 28,
       "added": "2026-12-30T04:29:14.552Z"
+    },
+    {
+      "key": "SHRIRAM",
+      "type": "annual_consol",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29401_SHRIRAMFIN_2025_2026_A_18605156_17062026163904.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – consolidated notes to accounts",
+      "file": "SHRIRAM/FY26__annual_consol__747b4d0374a9.txt",
+      "id": "747b4d0374a9",
+      "pages": 298,
+      "kept": 34,
+      "added": "2027-01-02T05:56:04.821Z"
     },
     {
       "key": "SHRIRAM",
@@ -2522,6 +3040,20 @@
     },
     {
       "key": "SHRIRAM",
+      "type": "annual_consol",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_26597_SHRIRAMFIN_2024_2025_A_24062025170941.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – consolidated notes to accounts",
+      "file": "SHRIRAM/FY25__annual_consol__d2cb48aeebed.txt",
+      "id": "d2cb48aeebed",
+      "pages": 560,
+      "kept": 33,
+      "added": "2027-01-02T05:56:15.989Z"
+    },
+    {
+      "key": "SHRIRAM",
       "type": "results",
       "period": "Q4 FY25",
       "filed": "2025-04-25",
@@ -2564,6 +3096,20 @@
     },
     {
       "key": "SHRIRAM",
+      "type": "annual_consol",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_24341_SHRIRAMFIN_2023_2024_06072024172245.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – consolidated notes to accounts",
+      "file": "SHRIRAM/FY24__annual_consol__1a781a6b21b1.txt",
+      "id": "1a781a6b21b1",
+      "pages": 512,
+      "kept": 31,
+      "added": "2027-01-02T05:56:23.745Z"
+    },
+    {
+      "key": "SHRIRAM",
       "type": "annual",
       "period": "FY23",
       "filed": null,
@@ -2575,6 +3121,20 @@
       "pages": 466,
       "kept": 31,
       "added": "2026-12-30T05:18:22.901Z"
+    },
+    {
+      "key": "SHRIRAM",
+      "type": "annual_consol",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_21945_SHRIRAMFIN_2022_2023_31052023233852_06012023070001.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – consolidated notes to accounts",
+      "file": "SHRIRAM/FY23__annual_consol__83fea9cc8166.txt",
+      "id": "83fea9cc8166",
+      "pages": 466,
+      "kept": 32,
+      "added": "2027-01-02T05:56:33.421Z"
     },
     {
       "key": "SHRIRAM",
@@ -2603,6 +3163,20 @@
       "pages": 360,
       "kept": 30,
       "added": "2026-12-30T05:18:29.411Z"
+    },
+    {
+      "key": "SHRIRAM",
+      "type": "annual_consol",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_21840_SRTRANSFIN_2021_2022_12102022150846_10122022160001.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – consolidated notes to accounts",
+      "file": "SHRIRAM/FY22__annual_consol__f17711978568.txt",
+      "id": "f17711978568",
+      "pages": 360,
+      "kept": 27,
+      "added": "2027-01-02T05:56:42.646Z"
     },
     {
       "key": "SUNDARAM",
@@ -2687,6 +3261,20 @@
       "pages": 339,
       "kept": 11,
       "added": "2026-12-30T05:24:15.875Z"
+    },
+    {
+      "key": "SUNDARAM",
+      "type": "annual_consol",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_29484_SUNDARMFIN_2025_2026_A_8222403_29062026184633.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – consolidated notes to accounts",
+      "file": "SUNDARAM/FY26__annual_consol__dc33f55edde3.txt",
+      "id": "dc33f55edde3",
+      "pages": 339,
+      "kept": 15,
+      "added": "2027-01-02T06:02:25.709Z"
     },
     {
       "key": "SUNDARAM",
@@ -2816,6 +3404,20 @@
     },
     {
       "key": "SUNDARAM",
+      "type": "annual_consol",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26630_SUNDARMFIN_2024_2025_A_27062025200019.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – consolidated notes to accounts",
+      "file": "SUNDARAM/FY25__annual_consol__9f1514cdf03f.txt",
+      "id": "9f1514cdf03f",
+      "pages": 339,
+      "kept": 18,
+      "added": "2027-01-02T06:02:30.685Z"
+    },
+    {
+      "key": "SUNDARAM",
       "type": "results",
       "period": "Q4 FY25",
       "filed": "2025-05-26",
@@ -2858,6 +3460,20 @@
     },
     {
       "key": "SUNDARAM",
+      "type": "annual_consol",
+      "period": "FY24",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_24614_SUNDARMFIN_2023_2024_22072024173436.pdf",
+      "via": "annual report",
+      "title": "FY24 annual report – consolidated notes to accounts",
+      "file": "SUNDARAM/FY24__annual_consol__ffd8cb4d6656.txt",
+      "id": "ffd8cb4d6656",
+      "pages": 331,
+      "kept": 14,
+      "added": "2027-01-02T06:02:33.707Z"
+    },
+    {
+      "key": "SUNDARAM",
       "type": "annual",
       "period": "FY23",
       "filed": null,
@@ -2872,6 +3488,20 @@
     },
     {
       "key": "SUNDARAM",
+      "type": "annual_consol",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22100_SUNDARMFIN_2022_2023_28062023180515.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – consolidated notes to accounts",
+      "file": "SUNDARAM/FY23__annual_consol__983f25924d92.txt",
+      "id": "983f25924d92",
+      "pages": 311,
+      "kept": 11,
+      "added": "2027-01-02T06:02:38.196Z"
+    },
+    {
+      "key": "SUNDARAM",
       "type": "annual",
       "period": "FY22",
       "filed": null,
@@ -2883,6 +3513,20 @@
       "pages": 247,
       "kept": 18,
       "added": "2026-12-30T05:24:25.949Z"
+    },
+    {
+      "key": "SUNDARAM",
+      "type": "annual_consol",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – consolidated notes to accounts",
+      "file": "SUNDARAM/FY22__annual_consol__a6129e7f0b2c.txt",
+      "id": "a6129e7f0b2c",
+      "pages": 247,
+      "kept": 13,
+      "added": "2027-01-02T06:02:40.281Z"
     },
     {
       "key": "TATACAP",
@@ -2914,6 +3558,20 @@
     },
     {
       "key": "TATACAP",
+      "type": "annual_consol",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/25-26/tata-capital-limited-annual-report-fy-2025-26.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – consolidated notes to accounts",
+      "file": "TATACAP/FY26__annual_consol__02d8232f19a7.txt",
+      "id": "02d8232f19a7",
+      "pages": 584,
+      "kept": 25,
+      "added": "2027-01-02T05:59:55.640Z"
+    },
+    {
+      "key": "TATACAP",
       "type": "annual",
       "period": "FY23",
       "filed": null,
@@ -2941,7 +3599,7 @@
       "added": "2026-12-30T05:22:06.911Z"
     }
   ],
-  "generated_at": "2027-01-02T05:13:03.454Z",
+  "generated_at": "2027-01-02T06:05:22.036Z",
   "quarters": [
     "Q3 FY27",
     "Q2 FY27",

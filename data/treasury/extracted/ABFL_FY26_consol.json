@@ -1,0 +1,280 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY26",
+ "prevFy": "FY25",
+ "unit": "crore",
+ "pages": 615,
+ "standalonePages": [
+  455,
+  615
+ ],
+ "statementPages": [
+  455,
+  615
+ ],
+ "statement": {
+  "debt_securities": {
+   "cy": 70133.01,
+   "py": 49751.42,
+   "note": "19",
+   "page": 456
+  },
+  "borrowings": {
+   "cy": 99250.14,
+   "py": 83731.22,
+   "note": "20",
+   "page": 456
+  },
+  "subordinated": {
+   "cy": 9496.5,
+   "py": 5864.75,
+   "note": "21",
+   "page": 456
+  },
+  "finance_cost": {
+   "cy": 11622.19,
+   "py": 9694.18,
+   "note": "33",
+   "page": 457
+  }
+ },
+ "borrowing": {
+  "FY26": [
+   {
+    "label": "Redeemable Non-Convertible Debentures",
+    "category": "Secured NCDs",
+    "value": 52537.32,
+    "page": 505,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Redeemable Non-Convertible Debentures",
+    "category": "Secured NCDs",
+    "value": 1476.74,
+    "page": 505,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Redeemable Non-Convertible Debentures",
+    "category": "Unsecured NCDs",
+    "value": 315.16,
+    "page": 505,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers",
+    "category": "Commercial paper",
+    "value": 15803.79,
+    "page": 505,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Banks",
+    "category": "Other borrowings",
+    "value": 72588.95,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Others",
+    "category": "Other borrowings",
+    "value": 130.26,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Banks",
+    "category": "Other borrowings",
+    "value": 11404.18,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Repo Borrowings",
+    "category": "Repo, TREPS & CBLO",
+    "value": 300.11,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings from Foreign Banks",
+    "category": "ECB loans",
+    "value": 13387.8,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term Loans from Others",
+    "category": "Bank term loans",
+    "value": 29.52,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Banks",
+    "category": "Other borrowings",
+    "value": 18.75,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Others (Inter-Corporate Borrowings)",
+    "category": "Other borrowings",
+    "value": 1390.57,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Subordinated Debt",
+    "category": "Subordinated debt",
+    "value": 7969.43,
+    "page": 506,
+    "section": "subordinated"
+   },
+   {
+    "label": "Perpetual Debt Instruments to the extent they do not qualify as Equity Instruments",
+    "category": "Subordinated debt",
+    "value": 1516.07,
+    "page": 506,
+    "section": "subordinated"
+   },
+   {
+    "label": "Preference Shares",
+    "category": "Subordinated debt",
+    "value": 11,
+    "page": 506,
+    "section": "subordinated"
+   }
+  ],
+  "FY25": [
+   {
+    "label": "Redeemable Non-Convertible Debentures",
+    "category": "Secured NCDs",
+    "value": 38893.13,
+    "page": 505,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Redeemable Non-Convertible Debentures",
+    "category": "Secured NCDs",
+    "value": 182.74,
+    "page": 505,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Redeemable Non-Convertible Debentures",
+    "category": "Unsecured NCDs",
+    "value": 263.77,
+    "page": 505,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers",
+    "category": "Commercial paper",
+    "value": 10411.78,
+    "page": 505,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Banks",
+    "category": "Other borrowings",
+    "value": 66092.24,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Others",
+    "category": "Other borrowings",
+    "value": 30.56,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Banks",
+    "category": "Other borrowings",
+    "value": 9110.74,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Repo Borrowings",
+    "category": "Repo, TREPS & CBLO",
+    "value": 200.13,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings from Foreign Banks",
+    "category": "ECB loans",
+    "value": 6692.56,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term Loans from Others",
+    "category": "Bank term loans",
+    "value": 31.73,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Banks",
+    "category": "Other borrowings",
+    "value": 10.99,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Others (Inter-Corporate Borrowings)",
+    "category": "Other borrowings",
+    "value": 1562.27,
+    "page": 506,
+    "section": "borrowings"
+   },
+   {
+    "label": "Subordinated Debt",
+    "category": "Subordinated debt",
+    "value": 5287.32,
+    "page": 506,
+    "section": "subordinated"
+   },
+   {
+    "label": "Perpetual Debt Instruments to the extent they do not qualify as Equity Instruments",
+    "category": "Subordinated debt",
+    "value": 566.43,
+    "page": 506,
+    "section": "subordinated"
+   },
+   {
+    "label": "Preference Shares",
+    "category": "Subordinated debt",
+    "value": 11,
+    "page": 506,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY26": []
+ },
+ "totals": {
+  "FY26": 178879.65,
+  "FY25": 139347.39
+ },
+ "finance_cost": {
+  "FY26": 11622.19,
+  "FY25": 9694.18
+ },
+ "log": [
+  "debt_securities: 4 lines from note p.505, reconciles to balance sheet",
+  "borrowings: 8 lines from note p.506, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 3 lines from note p.506, reconciles to balance sheet"
+ ],
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf",
+ "via": "NSE",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:00:41.709Z"
+}

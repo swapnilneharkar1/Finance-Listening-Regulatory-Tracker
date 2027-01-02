@@ -1,0 +1,1566 @@
+Company: Aditya Birla Finance (ABCL)
+Type: annual report (consolidated notes to accounts)
+Period: FY26
+Source: https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf
+Pages in document: 615
+
+=== Page 467 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+Debt Instruments at Amortised Cost Debt Instruments at FVTPL
+A ‘Debt Instrument’ is measured at the amortised cost, if FVTPL is a residual category for debt instruments. Any
+both the following conditions are met: debt instrument, which does not meet the criteria for
+categorisation as at amortised cost or as FVTOCI, is classified
+a. The asset is held within a business model whose
+at FVTPL.
+objective is to hold assets for collecting contractual
+cash flows, and In addition, the Group may elect to designate a debt
+instrument, which otherwise meets amortised cost or
+b. Contractual terms of the asset give rise on specified
+FVTOCI criteria, at FVTPL. However, such election is allowed
+dates to cash flows that are Solely Payments
+only if doing so reduces or eliminates a measurement or
+of Principal and Interest (SPPI) on the principal
+recognition inconsistency (referred to as ‘accounting
+amount outstanding.
+mismatch’).
+After initial measurement, such financial assets are
+Debt instruments included within the FVTPL category
+subsequently measured at amortised cost using the
+are measured at fair value with all changes recognised
+Effective Interest Rate (EIR) method. Amortised cost is
+in the Statement of Profit and Loss, except for changes
+calculated by taking into account any discount or premium
+with respect to Policyholders’ investments under the life
+on acquisition and fees or costs that are an integral part of
+insurance business (except for assets held to cover linked
+the EIR. The EIR amortisation is included in finance income
+liabilities) relating to Revenue Account of Life Insurance
+in the Statement of Profit and Loss. The losses arising
+Policyholders, wherein the fair value movements are
+from impairment are recognised in the Statement of Profit
+included under “Policyholders’ Liabilities (Life Insurance
+and Loss.
+Contract Liabilities and Restricted Surplus)” in the
+Balance Sheet.
+Debt Instruments at FVTOCI
+A ‘Debt Instrument’ is classified at FVTOCI, if both of the
+Equity Investments
+following criteria are met:
+Investments in Associates and Joint Ventures are accounted
+a. The objective of the business model is achieved both using the equity method, as explained in item 2.3 above.
+by collecting contractual cash flows and selling the
+All other equity investments are measured at fair value.
+financial assets, and
+Equity instruments, which are held for trading, are classified
+b. The asset’s contractual cash flows represent Solely as at FVTPL. For equity instruments, other than held for
+Payments of Principal and Interest (SPPI). trading, the Group has irrevocable option to present in OCI,
+subsequent changes in the fair value. The Group makes
+Debt instruments, included within the FVTOCI category,
+such election on an instrument-by-instrument basis. The
+are measured initially, as well as at each reporting date
+classification is made on initial recognition, and is irrevocable.
+at fair value. Fair value movements are recognised in the
+other comprehensive income (OCI), except for changes Where the Group classifies equity instruments at FVTOCI,
+with respect to Policyholders’ investments under the life then all fair value changes in the instrument, excluding
+insurance business (except for assets held to cover linked dividends, are recognised in the OCI. There is no recycling
+liabilities) relating to Revenue Account of Life Insurance of the amounts from OCI to the Statement of Profit and
+Policyholders, wherein the fair value movements are Loss, even on sale of investment.
+included under “Policyholders’ Liabilities (Life Insurance
+Equity instruments, included within the FVTPL category,
+Contract Liabilities and Restricted Surplus)” in the Balance
+are measured at fair value with all changes recognised
+Sheet. The Group recognises interest income, impairment
+in the Statement of Profit and Loss, except for changes
+losses and reversals, and foreign exchange gain or loss in
+with respect to Policyholders’ investments under the life
+the Statement of Profit and Loss. On derecognition of the
+insurance business (except for assets held to cover linked
+asset, cumulative gain or loss previously recognised in OCI is
+liabilities) relating to Revenue Account of Life Insurance
+reclassified from the equity to the Statement of Profit and
+Policyholders, wherein the fair value movements are
+Loss. Interest earned whilst holding FVTOCI debt instrument
+included under “Policyholders’ Liabilities (Life Insurance
+is reported as interest income using the EIR method.
+Contract Liabilities and Restricted Surplus)” in the
+Balance Sheet.
+450
+
+=== Page 468 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+Impairment of Financial Assets lifetime ECL associated with the probability of default
+events occurring within the next 12 months is recognised.
+In accordance with Ind AS 109, the Group applies Expected
+Credit Loss (ECL) Model for measurement and recognition
+Stage 2: Lifetime ECL – not credit impaired
+of impairment loss on the following financial instruments
+that are not measured at FVTPL: For exposures where there has been a significant increase
+in credit risk since initial recognition but are not credit
+a) Financial assets, that are debt instruments, are
+impaired, a lifetime ECL (i.e., reflecting the remaining lifetime
+measured at amortised cost, e.g., loans, debt securities,
+of the financial asset) is recognised.
+deposits, and other balances
+b) Financial assets that are measured as at FVTOCI Stage 3: Lifetime ECL – credit impaired
+Exposures are assessed as credit impaired when one
+c) Loan commitments which are not measured as
+or more events that have a detrimental impact on the
+at FVTPL
+estimated future cash flows of that asset have occurred. For
+d) Financial guarantee contracts which are not measured
+exposures that have become credit impaired, a lifetime ECL
+as at FVTPL
+is recognised, and interest revenue is calculated by applying
+the effective interest rate to the amortised cost (net of
+For recognition of impairment loss on other financial assets
+provision) rather than the gross carrying amount.
+and risk exposure, the Group determines whether there
+has been a significant increase in the credit risk since initial
+ECL impairment loss allowance (or reversal) during the
+recognition. If the credit risk has not increased significantly,
+period is recognised as income/expense in the Statement
+12-month ECL is used to provide for impairment loss.
+of Profit and Loss. This amount is reflected under the head
+However, if credit risk has increased significantly, lifetime
+‘Impairment on financial instruments’ in the Statement
+ECL is used. If, in a subsequent period, credit quality of
+of Profit and Loss. On the other side, for financial assets
+the instrument improves such that there is no longer a
+measured as at amortised cost, ECL is presented as an
+significant increase in the credit risk since initial recognition,
+allowance, i.e., as an integral part of the measurement of
+then the Group reverts to recognising impairment loss
+those assets in the Balance Sheet. The allowance reduces
+allowance based on 12-month ECL.
+the net carrying amount. Until the asset meets write-off
+criteria, the Group does not reduce impairment allowance
+The Group has established a policy to perform an assessment
+from the gross carrying amount.
+at the end of each reporting period of whether the credit
+risk has increased significantly since initial recognition by
+Simplified Approach for Trade Receivables
+considering the change in the risk of default occurring over
+the remaining life of the financial instrument. The Group follows simplified approach for recognition of
+impairment loss allowance on trade receivables that do not
+To calculate ECL, the Group estimates the risk of a default
+contain a significant financing component. The application
+occurring on the financial instrument during its expected
+of simplified approach does not require the Group to
+life. ECLs are estimated based on the present value of all
+track changes in credit risk. It recognises impairment loss
+cash shortfalls over the remaining expected life of the
+allowance based on lifetime ECLs at each reporting date,
+financial asset, i.e., the difference between the contractual
+right from its initial recognition. At every reporting date, the
+cash flows, that are due to the Group under the contract,
+observed historical default rates are updated for changes
+and the cash flows that the Group expects to receive are
+in the forward-looking estimates. For trade receivables
+discounted at the effective interest rate of the loan.
+that contain a significant financing component a general
+The Group groups its loans into Stage 1, Stage 2 and Stage approach is followed.
+3, based on the applied impairment methodology, as
+described below: Modification and Derecognition of Financial Assets
+A modification of a financial asset occurs when the
+Stage 1: 12-month ECL
+contractual terms, governing the cash flows of a financial
+For exposures where there has not been a significant asset, are renegotiated, or otherwise modified between
+increase in credit risk since initial recognition and that are initial recognition and maturity of the financial asset. A
+not credit impaired upon origination, the portion of the modification affects the amount and/or timing of the
+contractual cash flows, either immediately or at a future
+451
+
+=== Page 470 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+asset, the Group continues to recognise the financial asset, • For financial assets measured at amortised cost: as
+and also recognises a collateralised borrowing for the a deduction from the gross carrying amount of the
+proceeds received. assets, and;
+On derecognition of a financial asset in its entirety, the • Where a financial instrument includes both a drawn
+difference between the asset’s carrying amount and the and an undrawn component, and the Group cannot
+sum of the consideration received and receivable, and the identify the ECL on the loan commitment component
+cumulative gain/loss that had been recognised in OCI and separately from those on the drawn component, the
+accumulated in equity is recognised in the Statement of Group presents a combined loss allowance for both
+Profit and Loss, with the exception of equity investment components. The combined amount is presented as
+designated as measured at FVTOCI, where the cumulative a deduction from the gross carrying amount of the
+gain/loss previously recognised in OCI is not subsequently drawn component.
+reclassified to the Statement of Profit and Loss.
+Financial Liabilities and Equity Instruments
+On derecognition of a financial asset other than in its entirety
+Classification as Debt or Equity
+(e.g., when the Group retains an option to repurchase part
+of a transferred asset), the Group allocates the previous Debt and equity instruments, issued by the Group,
+carrying amount of the financial asset between the part it are classified as either financial liabilities or as equity
+continues to recognise under continuing involvement and in accordance with the substance of the contractual
+the part it no longer recognises on the basis of the relative arrangements and the definitions of a financial liability and
+fair values of those parts on the date of the transfer. The an equity instrument.
+difference between the carrying amount allocated to
+the part, that is no longer recognised, and the sum of the Equity Instruments
+consideration received for the part no longer recognised,
+An equity instrument is any contract that evidences a
+and any cumulative gain/loss, allocated to it, that had been
+residual interest in the assets of the Group, after deducting
+recognised in OCI, is recognised in the Statement of Profit
+all of its liabilities. Equity instruments issued by the Group
+and Loss. A cumulative gain/loss, that had been recognised
+are recognised at the proceeds received, net of direct
+in OCI, is allocated between the part that continues to be
+issue costs.
+recognised and the part that is no longer recognised on the
+basis of the relative fair values of those parts. This does not
+Financial Liabilities
+apply for equity investments designated as measured at
+Financial liabilities are classified, at initial recognition, as:
+FVTOCI, as the cumulative gain/loss previously recognised
+in OCI is not subsequently reclassified to the Statement of • At fair value through profit or loss,
+Profit and Loss.
+• Loans and borrowings,
+Write-Offs • Payables, or
+Loans and debt securities are written off, when the Group
+• Derivatives designated as hedging instruments in an
+has no reasonable expectations of recovering the financial
+effective hedge, as appropriate.
+asset (either in its entirety or a portion of it). This is the
+All financial liabilities are recognised initially at fair value
+case when the Group determines that the borrower does
+and in the case of loans and borrowings, and payables are
+not have assets or sources of income that could generate
+recognised net of directly attributable transaction costs.
+sufficient cash flows to repay the amounts, subject to the
+write-off. A write-off constitutes a derecognition event.
+The Group’s financial liabilities include trade and
+The Group may apply enforcement activities to financial
+other payables, loans and borrowings, including bank
+assets written off. Recoveries resulting from the Group’s
+overdrafts, financial guarantee contracts and derivative
+enforcement activities will result in impairment gain.
+financial instruments.
+Presentation of Allowance for ECL in the Balance
+Subsequent Measurements
+Sheet
+The measurement of financial liabilities depends on their
+Loss allowances for ECL are presented in the Balance Sheet
+classification, as described below:
+as follows:
+453
+
+=== Page 472 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+When a hedging instrument expires, or is sold or terminated,
+2.6. Fair Value Measurement
+or when a hedge no longer meets the criteria for hedge
+The Group measures financial instruments, such as
+accounting, any cumulative deferred gain or loss, and
+investments (other than equity investments in Subsidiaries,
+deferred costs of hedging in equity at that time remains
+Joint Ventures and Associates), derivatives, etc. at fair
+in equity until the forecast transaction occurs, resulting in
+values at each reporting date.
+the recognition of a non-financial asset.
+Fair value is the price that would be received to sell an
+When the forecast transaction is no longer expected to
+asset or paid to transfer a liability in an orderly transaction
+occur, the cumulative gain or loss and deferred costs of
+between market participants at the measurement date. The
+hedging, that were reported in equity, are immediately
+fair value measurement is based on the presumption that
+reclassified to profit or loss within other gains/(losses).
+the transaction to sell the asset or transfer liability takes
+place either:
+Embedded Derivatives
+a. In the principal market for the asset or liability, or
+An embedded derivative is a component of a hybrid
+(combined) instrument that also includes a non-derivative
+b. In the absence of a principal market, in the most
+host contract – with the effect that some of the cash flows
+advantageous market for the asset or liability. The
+of the combined instrument vary in a way similar to a stand-
+principal or the most advantageous market must be
+alone derivative. An embedded derivative causes some or
+accessible by the Group.
+all of the cash flows that otherwise would be required by
+The fair value of an asset or a liability is measured using
+the contract to be modified according to a specified interest
+the assumptions that market participants would use
+rate, financial instrument price, commodity price, foreign
+when pricing the asset or liability, assuming that market
+exchange rate, index of prices or rates, credit rating or
+participants act in their best economic interest.
+credit index, or other variable, provided in the case of a non-
+financial variable that the variable is not specific to a party
+A fair value measurement of a non-financial asset takes into
+to the contract. Reassessment only occurs if there is either
+account a market participant’s ability to generate economic
+a change in the terms of the contract that significantly
+benefits by using the asset in its highest and best use or by
+modifies the cash flows that would otherwise be required
+selling it to another market participant that would use the
+or a reclassification of a financial asset out of the fair value
+asset in its highest and best use.
+through profit or loss.
+The Group uses valuation techniques that are appropriate
+If the hybrid contract contains a host that is a financial asset
+in the circumstances and for which sufficient data are
+within the scope of Ind AS 109, the Group does not separate
+available to measure fair value, maximising the use of
+embedded derivatives. Rather, it applies the classification
+relevant observable inputs and minimising the use of
+requirements contained in Ind AS 109 to the entire hybrid
+unobservable inputs.
+contract. Derivatives embedded in all other host contracts
+All assets and liabilities (for which fair value is measured
+are accounted for as separate derivatives and recorded at
+or disclosed in the financial statements) are categorised
+fair value, if their economic characteristics and risks are not
+within the fair value hierarchy, described as follows, based
+closely related to those of the host contracts, and the host
+on the lowest level input, that is significant to the fair value
+contracts are not held for trading or designated at fair value
+measurement as a whole:
+through profit or loss. These embedded derivatives are
+measured at fair value with changes in fair value recognised
+Level 1 - Quoted (unadjusted) market prices in active
+in the Statement of Profit and Loss, unless designated as
+markets for identical assets or liabilities.
+effective hedging instruments.
+Level 2 - Valuation techniques for which the lowest
+level input, that is significant to the fair value
+Offsetting of Financial Instruments
+measurement, is directly or indirectly observable.
+Financial assets and financial liabilities are offset, and the
+net amount is reported in the Balance Sheet, if there is a Level 3 - Valuation techniques for which the lowest
+currently enforceable legal right to offset the recognised level input, that is significant to the fair value
+amounts and there is an intention to settle on a net basis or measurement, is unobservable.
+to realise the assets and settle the liabilities simultaneously.
+455
+
+=== Page 498 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+NOTE: 8A INVESTMENTS OF LIFE INSURANCE POLICYHOLDERS
+(₹ crore)
+Particulars As at 31stMarch 2026 As at 31stMarch 2025
+A. Carried at Amortised Cost
+Quoted
+Government or Trust Securities 38,963.56 31,892.62
+Debentures 8,259.82 8,103.75
+Less: Impairment Loss Allowances (6.05) 8,253.77 (5.90) 8,097.85
+Other Investments 592.68 542.50
+B. Carried at Fair Value through Other Comprehensive
+Income
+Quoted
+Government or Trust Securities 3,791.74 5,317.87
+Debentures 6,671.69 6,408.86
+Less: Impairment Loss Allowances (5.35) 6,666.34 (4.77) 6,404.09
+Other Investments 271.05 462.91
+Less: Impairment Loss Allowances (1.03) 270.02 (0.74) 462.17
+Unquoted
+Other Investments 211.99 287.05
+C. Carried at Fair Value through Profit or Loss
+Quoted
+Equity Instruments 4,694.32 4,021.32
+Mutual Funds 29.57 115.75
+Unquoted
+Equity Instruments 429.10 296.35
+Total 63,903.09 57,437.57
+Investments In India 63,903.09 57,437.57
+Investments Outside India - -
+NOTE: 8B INVESTMENTS OF LIFE INSURANCE SHAREHOLDERS
+(₹ crore)
+Particulars As at 31stMarch 2026 As at 31stMarch 2025
+A. Carried at Fair Value through Other Comprehensive
+Income
+Quoted
+Government or Trust Securities 1,631.20 1,447.03
+Debentures 4,013.30 3,255.31
+Less: Impairment Loss Allowances (4.10) 4,009.20 (3.47) 3,251.84
+Equity Instruments 69.64 66.21
+Other Investments 163.17 29.92
+Unquoted
+Equity Instruments 7.53 7.51
+Other Investments 12.65 31.68
+Less: Impairment Loss Allowances (0.06) 12.59 (0.17) 31.51
+481
+
+=== Page 499 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+(₹ crore)
+Particulars As at 31stMarch 2026 As at 31stMarch 2025
+B. Carried at Fair Value through Profit or Loss
+Quoted
+Government Securities 7.75 8.00
+Debentures/Bonds 40.18 37.45
+Equity Instruments 142.34 157.03
+Mutual Funds - 10.01
+Unquoted
+Mutual Funds 22.35 20.87
+Total 6,105.95 5,067.38
+Investments In India 6,105.95 5,067.38
+Investments Outside India - -
+NOTE: 09 OTHER INVESTMENTS
+(₹ crore)
+Particulars As at 31stMarch 2026 As at 31stMarch 2025
+A. Carried at Amortised Cost
+Debentures 1,256.66 364.18
+Less: Impairment Loss Allowances (5.36) 1,251.30 (2.44) 361.74
+Government Securities 144.81 -
+Pass Through Certificate - 4.68
+B. Carried at Fair Value through Other Comprehensive
+Income
+Equity Instruments 34.49 29.97
+C. Carried at Fair Value through Profit or Loss
+Government Securities 3,862.18 4,486.08
+Debentures/Bonds 3,646.57 2,353.63
+Mutual Funds 130.32 452.32
+Security Receipts 526.63 139.60
+Equity Instruments 0.69 0.79
+Total 9,596.99 7,828.81
+Investments In India 9,596.99 7,828.81
+Investments Outside India - -
+NOTE: 10 ASSETS HELD TO COVER LINKED LIABILITIES OF LIFE INSURANCE BUSINESS
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+Carried at Fair Value through Profit or Loss
+Quoted
+Equity Instruments 19,034.54 18,465.25
+Government or Trust Securities 10,094.56 11,478.15
+Debentures 7,424.12 6,340.50
+Mutual Funds 265.73 412.89
+Other Investments 3,382.37 774.02
+Other Assets 216.28 230.13
+Unquoted
+Other Investments - 61.32
+Total 40,417.60 37,762.26
+Investments In India 40,417.60 37,762.26
+Investments Outside India - -
+482
+
+=== Page 505 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+Ageing Schedule of Trade Payables:
+st
+As at 31 March 2026
+(₹ crore)
+Outstanding for the following periods from the Due Date of Payment
+Particulars Unbilled Not Due Less than More than
+1-2 Years 2-3 Years Total
+1 Year 3 Years
+(i) Undisputed Dues - MSME - - 60.80 1.51 0.02 0.17 62.50
+(ii) Undisputed Dues - Others 563.82 4.77 1,194.44 9.19 6.97 0.48 1,779.67
+(iii) Disputed Dues – MSME - - - - - - -
+(iv) Disputed Dues - Others - - - - - - -
+Total 563.82 4.77 1,255.24 10.70 6.99 0.65 1,842.17
+st
+As at 31 March 2025
+(₹ crore)
+Outstanding for the following periods from the Due Date of Payment
+Particulars Unbilled Not Due Less than More than
+1-2 Years 2-3 Years Total
+1 Year 3 Years
+(i) Undisputed Dues - MSME 0.09 0.29 68.68 0.01 0.18 0.05 69.30
+(ii) Undisputed Dues - Others 359.27 19.31 838.26 26.21 4.96 0.93 1,248.94
+(iii) Disputed Dues – MSME - - - - - - -
+(iv) Disputed Dues - Others - - - - - - -
+Total 359.36 19.60 906.94 26.22 5.14 0.98 1,318.24
+NOTE: 19 DEBT SECURITIES
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+Secured
+(At Amortised Cost)
+Redeemable Non-Convertible Debentures 52,537.32 38,893.13
+(Designated at Fair Value through Profit or Loss)
+Redeemable Non-Convertible Debentures 1,476.74 182.74
+Sub-Total 54,014.06 39,075.87
+Unsecured
+(At Amortised Cost)
+Redeemable Non-Convertible Debentures 315.16 263.77
+Commercial Papers 15,803.79 10,411.78
+Sub-Total 16,118.95 10,675.55
+Total 70,133.01 49,751.42
+In India 70,133.01 49,751.42
+Outside India - -
+488
+
+=== Page 506 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+NOTE: 20 BORROWINGS (OTHER THAN DEBT SECURITIES)
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+Secured
+(At Amortised Cost)
+Term Loans from
+Banks 72,588.95 66,092.24
+Others 130.26 30.56
+Loans Repayable on Demand from
+Banks 11,404.18 9,110.74
+Repo Borrowings 300.11 200.13
+External Commercial Borrowings from Foreign Banks 13,387.80 6,692.56
+Sub-Total 97,811.30 82,126.23
+Unsecured
+(At Amortised Cost)
+Term Loans from Others 29.52 31.73
+Loans Repayable on Demand from
+Banks 18.75 10.99
+Others (Inter-Corporate Borrowings) 1,390.57 1,562.27
+Sub-Total 1,438.84 1,604.99
+Total 99,250.14 83,731.22
+In India 85,862.34 77,038.66
+Outside India 13,387.80 6,692.56
+NOTE: 21 SUBORDINATED LIABILITIES
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+Unsecured
+(At Amortised Cost)
+Subordinated Debt 7,969.43 5,287.32
+Perpetual Debt Instruments to the extent they do not qualify as Equity Instruments 1,516.07 566.43
+Preference Shares 11.00 11.00
+Total 9,496.50 5,864.75
+In India 8,946.50 5,165.14
+Outside India 550.00 699.61
+489
+
+=== Page 507 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+Repayment Terms, Interest Rate and Nature of Securities are as under:
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+A Debt Securities
+Secured Redeemable Non-Convertible Debentures
+Redeemable Non-Convertible Debentures are secured by way of mortgage on Immovable Property
+and first pari-passu charge on certain financial assets of the Group:
+The repayment terms and rate of interest of debentures are as under:
+Repayment Terms: Maturing within 1 year, Rate of Interest 6.00% to 8.50% per annum 4,215.12 5,627.24
+(Previous Year: Rate of Interest 6.25% to 9.25% per annum)
+Repayment Terms: Maturing between 1 and 3 years, Rate of Interest 6.00% to 9.15% per annum 26,513.63 10,230.11
+(Previous Year: Rate of Interest 6.00% to 8.50% per annum)
+Repayment Terms: Maturing after 3 years, Rate of Interest 6.00% to 9.00% per annum 23,035.51 22,990.84
+(Previous Year: Rate of Interest 6.00% to 9.15% per annum)
+Repayment linked to the receipt of distribution amount from redemption of Security Receipts (SR), 249.80 227.68
+against which the debentures are issued, Rate of Interest 11.50% per annum (Previous Year: Rate of
+Interest 11.50% per annum)
+Unsecured Redeemable Non-Convertible Debentures
+Repayment Terms: Maturing after 3 years, Rate of Interest 7.57% per annum 315.16 263.77
+(Previous Year: Rate of Interest 7.57% per annum)
+Unsecured Commercial Papers
+Commercial Papers - Rate of Interest 6.71% to 8.50% per annum 15,803.79 10,411.78
+(Previous Year: Rate of Interest 7.65% to 8.27% per annum)
+B Borrowings (Other than Debt Securities)
+Secured Rupee Term Loans from Banks and Others
+The term loans from banks are secured by way of first pari-passu charge on the receivables of the
+Company and Subsidiaries.
+The repayment terms and rate of interest of term loans are as under:
+Repayment Terms: Maturing upto 5 years, Rate of Interest 2.94% to 9.00% per annum 67,001.00 60,951.20
+(Previous Year: Rate of Interest 2.50% to 10.00% per annum)
+Repayment Terms: Maturing after 5 years, Rate of Interest 4.25% to 9.00% per annum 5,688.41 5,141.04
+(Previous Year: Rate of Interest 5.00% to 9.00% per annum)
+st st
+Repayment Terms: Between 1 - 20 Quarterly Instalments from 1 April 2026 till 31 October 2030 29.80 30.56
+with interest ranging from 7.75% to 9.41% per annum (Previous Year: Between 1 - 20 Quarterly
+st st
+Instalments from 1 April 2026 till 31 January 2030 with interest rate 9.41% per annum)
+Secured External Commercial Borrowings from Foreign Banks
+The external commercial borrowings from foreign banks are secured by way of first pari-passu
+charge on the receivables of the Company.
+The repayment terms and rate of interest of external commercial borrowings from foreign banks
+are as under:
+Repayment Terms: Maturing upto 5 years, Rate of Interest 7.01% to 9.00% per annum 13,387.80 5,663.30
+(Previous Year: Rate of Interest 7.01% to 9.00% per annum)
+Repayment Terms: Maturing after 5 years - 1,029.26
+(Previous Year: Rate of Interest 8.01% to 9.00% per annum)
+Secured Loans Repayable on Demand
+Working Capital Demand Loans secured by way of charge on receivables of the Company and 11,404.18 9,110.74
+Subsidiaries - Rate of Interest 5.85% to 9.00% per annum (Previous Year: Rate of Interest 7.00% to
+8.50% per annum)
+Repo Borrowings: Rate of Interest 7.00% - 8.00% per annum (Previous Year: Rate of Interest 7.50% 300.11 200.13
+per annum)
+490
+
+=== Page 508 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+Unsecured Term Loans from Others
+st st
+Repayment Terms: Between 1 - 20 Quarterly Instalments from 1 April 2026 till 31 October 2030 29.52 31.73
+with interest ranging from rate of interest 7.75% to 9.41% per annum (Previous Year: Rate of
+Interest 7.75% to 9.41% per annum)
+Unsecured Loans Repayable on Demand from Banks: Rate of Interest 8.45% to 9.45% per annum 18.75 10.99
+Unsecured Loans Repayable on Demand from Others (Inter-Corporate Borrowings)
+Repayment Terms: Maturing upto 3 years, Rate of Interest 6.00% to 9.00% per annum 1,297.94 1,476.88
+(Previous Year: Rate of Interest 7.00% to 9.00% per annum)
+Repayment Terms: Maturing after 3 years, Rate of Interest 7.00% to 9.00% per annum 92.63 85.39
+(Previous Year: Rate of Interest 7.00% to 9.00% per annum)
+C Subordinated Liabilities (Unsecured)
+The repayment terms and rate of interest of sub-debts are as under:
+Subordinated Debts - Debentures, Rate of Interest 7.34% to 9.76% per annum (Redeemable from 7,969.43 5,287.32
+June 2026 to March 2036) (Previous Year: Rate of Interest 7.00% to 9.76% per annum)
+Perpetual Debt Instruments with Rate of Interest ranging from 8.37% to 8.73% per annum 1,516.07 566.43
+(Previous Year: Rate of Interest 8.70% to 8.73% per annum)
+0.01% Compulsorily Convertible Preference Shares 11.00 11.00
+POLICYHOLDERS' LIABILITIES (LIFE INSURANCE CONTRACT LIABILITIES AND
+NOTE: 22
+RESTRICTED SURPLUS)
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+Insurance Contract Liabilities 92,208.08 83,480.46
+Investment Contract Liabilities 16,027.54 13,510.34
+Fair Value Changes of Policyholders' Investments
+Fair Value through Profit and Loss (126.29) 284.26
+Fair Value through Other Comprehensive Income (792.84) 1,012.08
+Policyholders' Fund - Other Changes
+Fair Value through Profit and Loss 20.97 33.91
+Fair Value through Other Comprehensive Income (9.85) (9.58)
+Amortised Cost 49.98 39.08
+Total 1,07,377.59 98,350.55
+NOTE: 23 OTHER FINANCIAL LIABILITIES
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+Dues to Life Insurance Policyholders 1,922.05 1,533.11
+Payable Related to Employees 649.11 528.81
+Payable for Capex Creditors 44.26 19.05
+Deposits 5.34 5.20
+Book Overdrafts 1,539.92 1,230.24
+Amount Payable to Customers 865.17 430.50
+Advance from Customers 267.86 335.90
+Other Payables 1,802.44 1,505.03
+Total 7,096.15 5,587.84
+491
+
+=== Page 516 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+NOTE: 33 FINANCE COSTS
+(₹ crore)
+Year ended Year ended
+Particulars st st
+31 March 2026 31 March 2025
+Interest on Financial Liabilities Measured at Amortised Cost
+Debt Securities 4,587.77 3,330.72
+Borrowings other than Debt Securities 6,320.47 5,965.93
+Subordinated Liabilities 603.09 345.64
+Other Interest Expense 11.58 11.40
+Finance Costs - Lease Liabilities (Refer Note No. 42) 28.97 29.89
+Interest on Financial Liabilities Measured at Fair Value through Profit or Loss
+Debt Securities 70.31 10.60
+Total 11,622.19 9,694.18
+NOTE: 34 IMPAIRMENT ON FINANCIAL INSTRUMENTS
+(₹ crore)
+Year ended Year ended
+Particulars st st
+31 March 2026 31 March 2025
+On Loans Held at Amortised Cost 1,658.12 1,497.13
+On Trade Receivables and Others 10.09 0.91
+Total 1,668.21 1,498.04
+NOTE: 35 EMPLOYEE BENEFITS EXPENSE
+(₹ crore)
+Year ended Year ended
+Particulars st st
+31 March 2026 31 March 2025
+Salaries and Wages 1,936.79 1,647.11
+Contribution to Provident and Other Funds (Refer Note No. 46) 82.56 66.70
+Contribution to Gratuity Funds 11.85 12.50
+Expenses on Employee Stock Options Schemes 78.95 55.92
+Staff Welfare Expenses 47.67 44.78
+Total 2,157.82 1,827.01
+NOTE: 36 DEPRECIATION AND AMORTISATION EXPENSE
+(₹ crore)
+Year ended Year ended
+Particulars st st
+31 March 2026 31 March 2025
+Depreciation on Property, Plant and Equipment 108.09 88.83
+Depreciation on Investment Property 0.43 0.44
+Amortisation of Intangible Assets 103.31 68.78
+Amortisation of Lease Assets (Refer Note No. 42) 94.80 88.15
+Total 306.63 246.20
+499
+
+=== Page 530 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+(₹ crore)
+Joint Key
+Ventures/ Managerial
+Associate Associates Personnel of Other
+Sr. Holding Fellow
+Particulars and Joint of Holding the Company Related Grand Total
+No. Company Subsidiaries
+Ventures Company and its Parties
+and its Holding
+Subsidiaries Company
+Birla Group Holdings Private Limited - - - - - - -
+- - - - - (0.02) (0.02)
+Vodafone Idea Limited - - - - - 0.99 0.99
+- - - - - - -
+Total 1.90 13.52 0.07 - - 1.06 16.55
+(0.16) (6.64) (0.01) - - (7.15) (13.96)
+(V) Investments Made/Redeemed during
+the Year
+1. Investments Made during the Year
+Aditya Birla Health Insurance Co. Limited - 137.66 - - - - 137.66
+(Equity Investment) - (183.55) - - - - (183.55)
+Aditya Birla Wellness Private Limited (Equity - 2.55 - - - - 2.55
+Investment) - (7.14) - - - - (7.14)
+Chaitanya India Fin Credit Private Limited - - - - - 81.96 81.96
+(Other Investment) - - - - - (33.36) (33.36)
+Total - 140.21 - - - 81.96 222.17
+- (190.69) - - - (33.36) (224.05)
+2. Payment Received on Redemption of
+Investment in NCDs
+Grasim Industries Limited - - - - - - -
+(10.00) - - - - - (10.00)
+Chaitanya India Fin Credit Private Limited - - - - - 87.95 87.95
+- - - - - (33.72) (33.72)
+Total - - - - - 87.95 87.95
+(10.00) - - - - (33.72) (43.72)
+(VI) Asset/Liability Transactions
+1. Loans and Advances Given
+ABREL EPC Limited - - - - - - -
+- - (16.00) - - - (16.00)
+O2 Renewable Energy XXII Private Limited - - - 8.60 - - 8.60
+- - - (115.00) - - (115.00)
+Birla Advanced Knits Private Limited - - - - - - -
+- - - (15.00) - - (15.00)
+Applause Entertainment Private Limited - - - - - - -
+- - - - - (375.00) (375.00)
+Azure Jouel Private Limited - - - - - - -
+- - - - - (120.00) (120.00)
+Vodafone Idea Telecom Infrastructure Limited - - - - - 400.00 400.00
+- - - - - - -
+Total - - - 8.60 - 400.00 408.60
+- - (16.00) (130.00) - (495.00) (641.00)
+2. Repayment of Loans and Advances
+Aditya Birla Renewables Green Power Private - - 2.34 - - - 2.34
+Limited
+- - (2.11) - - - (2.11)
+513
+
+=== Page 532 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+(₹ crore)
+Joint Key
+Ventures/ Managerial
+Associate Associates Personnel of Other
+Sr. Holding Fellow
+Particulars and Joint of Holding the Company Related Grand Total
+No. Company Subsidiaries
+Ventures Company and its Parties
+and its Holding
+Subsidiaries Company
+7. Inter-Corporate Borrowings Repaid
+Grasim Industries Limited - - - - - - -
+(75.00) - - - - - (75.00)
+8. Deposits Given/Paid Back
+Aditya Birla Sun Life AMC Limited - 0.01 - - - - 0.01
+- (0.12) - - - - (0.12)
+9. Deposits Taken/Received Back
+Aditya Birla Sun Life AMC Limited - 0.05 - - - - 0.05
+- (0.98) - - - - (0.98)
+Aditya Birla Health Insurance Co. Limited - 0.09 - - - - 0.09
+- (1.31) - - - - (1.31)
+Total - 0.14 - - - - 0.14
+- (2.29) - - - - (2.29)
+10. Issue of Redeemable Non-Convertible
+Debentures to:
+Grasim Industries Limited 100.00 - - - - - 100.00
+(210.00) - - - - - (210.00)
+Aditya Birla Health Insurance Co. Limited - 45.00 - - - - 45.00
+- (25.00) - - - - (25.00)
+Aditya Birla Sun Life AMC Limited - 100.00 - - - - 100.00
+- - - - - - -
+UltraTech Cement Limited - - 435.00 - - - 435.00
+- - - - - - -
+Total 100.00 145.00 435.00 - - - 680.00
+(210.00) (25.00) - - - - (235.00)
+11. Redemption of Non-Convertible Debentures
+Century Rayon Employees' Provident Fund - - - - - 0.50 0.50
+Trust No. 1
+- - - - - - -
+UltraTech Provident Fund - - - - - 8.00 8.00
+- - - - - - -
+Total - - - - - 8.50 8.50
+- - - - - - -
+(VII) Outstanding Balances
+1. Loans and Advances
+Aditya Birla Renewables Green Power Private - - 49.11 - - - 49.11
+Limited
+- - (51.45) - - - (51.45)
+ABREL EPC Limited - - - - - - -
+- - (33.73) - - - (33.73)
+O2 Renewable Energy XXII Private Limited - - - - - - -
+- - - (115.00) - - (115.00)
+Birla Advanced Knits Private Limited - - - - - - -
+- - - (14.99) - - (14.99)
+Ms. Vishakha Mulye - - - - 4.78 - 4.78
+- - - - (5.20) - (5.20)
+515
+
+=== Page 533 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+(₹ crore)
+Joint Key
+Ventures/ Managerial
+Associate Associates Personnel of Other
+Sr. Holding Fellow
+Particulars and Joint of Holding the Company Related Grand Total
+No. Company Subsidiaries
+Ventures Company and its Parties
+and its Holding
+Subsidiaries Company
+Vodafone Idea Telecom Infrastructure Limited - - - - - 400.00 400.00
+- - - - - - -
+Mr. Rakesh Singh - - - - 3.02 - 3.02
+- - - - (5.90) - (5.90)
+Total - - 49.11 - 7.80 400.00 456.91
+- - (85.18) (129.99) (11.10) - (226.27)
+2. Borrowings including Inter-Corporate
+Borrowings/Non-Convertible Debentures
+(NCDs)
+Aditya Birla Health Insurance Co. Limited - 80.00 - - - - 80.00
+- (35.00) - - - - (35.00)
+Grasim Industries Limited 320.00 - - - - - 320.00
+(210.00) - - - - - (210.00)
+UltraTech Provident Fund - - - - - - -
+- - - - - (8.00) (8.00)
+Century Rayon Employees' Provident Fund - - - - - 0.90 0.90
+Trust No. 2
+- - - - - (0.90) (0.90)
+Century Rayon Employees' Provident Fund - - - - - 3.80 3.80
+Trust No. 1
+- - - - - (4.30) (4.30)
+UltraTech Cement Limited - - 435.00 - - - 435.00
+- - - - - - -
+Aditya Birla Sun Life AMC Limited - 100.00 - - - - 100.00
+- - - - - - -
+Total 320.00 180.00 435.00 - - 4.70 939.70
+(210.00) (35.00) - - - (13.20) (258.20)
+3. Equity Accounted Investments
+Aditya Birla Sun Life AMC Limited - 1,814.30 - - - - 1,814.30
+- (1,674.96) - - - - (1,674.96)
+Aditya Birla Health Insurance Co. Limited - 3,267.56 - - - - 3,267.56
+- (3,169.62) - - - - (3,169.62)
+Aditya Birla Sun Life Trustee Private Limited - 1.09 - - - - 1.09
+- (1.06) - - - - (1.06)
+Aditya Birla Wellness Private Limited - 9.57 - - - - 9.57
+- (11.53) - - - - (11.53)
+Total - 5,092.52 - - - - 5,092.52
+- (4,857.17) - - - - (4,857.17)
+4. Investments - NCDs
+Grasim Industries Limited 24.18 - - - - - 24.18
+(25.11) - - - - - (25.11)
+UltraTech Cement Limited - - 63.56 - - - 63.56
+- - (65.23) - - - (65.23)
+Chaitanya India Fin Credit Private Limited - - - - - 17.83 17.83
+- - - - - (24.16) (24.16)
+Total 24.18 - 63.56 - - 17.83 105.57
+(25.11) - (65.23) - - (24.16) (114.50)
+516
+
+=== Page 534 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+(₹ crore)
+Joint Key
+Ventures/ Managerial
+Associate Associates Personnel of Other
+Sr. Holding Fellow
+Particulars and Joint of Holding the Company Related Grand Total
+No. Company Subsidiaries
+Ventures Company and its Parties
+and its Holding
+Subsidiaries Company
+5. Deposits Receivable
+Aditya Birla Sun Life AMC Limited - 1.74 - - - - 1.74
+- (1.71) - - - - (1.71)
+Aditya Birla Health Insurance Co. Limited - 0.18 - - - - 0.18
+- (0.06) - - - - (0.06)
+Aditya Birla Management Corporation Private - - - - - 6.15 6.15
+Limited
+- - - - - (6.15) (6.15)
+Total - 1.92 - - - 6.15 8.07
+- (1.77) - - - (6.15) (7.92)
+6. Deposits Payable
+Aditya Birla Sun Life AMC Limited - 2.74 - - - - 2.74
+- (2.70) - - - - (2.70)
+Aditya Birla Health Insurance Co. Limited - 3.20 - - - - 3.20
+- (3.12) - - - - (3.12)
+Total - 5.94 - - - - 5.94
+- (5.82) - - - - (5.82)
+7. Amount Receivables
+Aditya Birla Sun Life AMC Limited - 20.25 - - - - 20.25
+- (20.13) - - - - (20.13)
+Aditya Birla Wellness Private Limited - 4.25 - - - - 4.25
+- - - - - - -
+Aditya Birla Health Insurance Co. Limited - 50.00 - - - - 50.00
+- (30.00) - - - - (30.00)
+UltraTech Cement Limited - - - - - - -
+- - (1.76) - - - (1.76)
+Grasim Industries Limited Employees’ - - - - - 20.12 20.12
+Gratuity Fund
+- - - - - (15.80) (15.80)
+Chaitanya India Fin Credit Private Limited - - - - - 0.01 0.01
+- - - - - - -
+Vodafone Idea Telecom Infrastructure Limited - - - - - 13.68 13.68
+- - - - - - -
+Total - 74.50 - - - 33.81 108.31
+- (50.13) (1.76) - - (15.80) (67.69)
+8. Amount Payables
+Grasim Industries Limited 11.66 - - - - - 11.66
+(6.69) - - - - - (6.69)
+Aditya Birla Wellness Private Limited - 0.41 - - - - 0.41
+- (0.61) - - - - (0.61)
+Aditya Birla Sun Life AMC Limited - 9.60 - - - - 9.60
+- (1.64) - - - - (1.64)
+Aditya Birla Health Insurance Co. Limited - 7.89 - - - - 7.89
+- (3.25) - - - - (3.25)
+UltraTech Cement Limited - - 13.40 - - - 13.40
+- - - - - - -
+517
+
+=== Page 561 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+NOTE: 52 DISCONTINUED OPERATIONS
+The Company has sold its entire stake of 50.002% in Aditya Birla Insurance Brokers Limited ("ABIBL") to Edme Services Private Limited,
+th
+part of the Samara Capital Group and an affiliate of Samara Alternate Investment Fund on 30August 2024 and, accordingly, ABIBL
+th
+has ceased to be a Subsidiary of the Company w.e.f. 30 August 2024. The Company has recognised gain of ₹213.79 crore (Net of
+st
+Tax, Gain is ₹ 176.21 crore) during the year ended 31 March 2025. Profits of ABIBL has been presented in the Consolidated Financial
+Statements as discontinued operations.
+th
+Summarised Financial Information of Discontinued Operations as at 30 August 2024 are as follows:
+(₹ crore)
+As at
+Particulars th
+30 August 2024
+Assets
+1. Financial Assets
+Cash and Cash Equivalents 1.86
+Bank Balances other than (a) above 11.28
+Trade Receivables 53.37
+Loans 0.49
+Investments 113.27
+Other Financial Assets 0.82
+Sub Total - Financial Assets 181.09
+2. Non-Financial Assets
+Current Tax Assets 26.05
+Deferred Tax Assets 5.36
+Property, Plant and Equipment 3.71
+Right-of-Use Assets 6.42
+Intangible Assets Under Development 0.20
+Other Intangible Assets 1.82
+Other Non-Financial Assets 35.68
+Sub Total - Non-Financial Assets 79.24
+Total Assets 260.33
+Liabilities
+1. Financial Liabilities
+Trade Payables 101.76
+Lease Liabilities 6.89
+Other Financial Liabilities 23.06
+Sub Total - Financial Liabilities 131.71
+2. Non-Financial Liabilities
+Provisions 12.22
+Other Non-Financial Liabilities 17.89
+Sub Total - Non-Financial Liabilities 30.11
+Total Liabilities 161.82
+544
+
+=== Page 569 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+Note xiv: Other Financial Liabilities
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+(At Amortised Cost)
+Payables for Salaries, Wages, Bonus and other Employee Benefits 296.60 208.69
+Payables for Capital Expenditure - 0.04
+Dues to Policyholders 1,855.85 1,462.74
+Liability for Unclaimed and Terminated Cases 66.20 70.36
+Deposits 5.76 5.10
+Mark-To-Market - FRA Payables - 424.84
+Total 2,224.41 2,171.77
+Note xv: Provisions
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+Provision for Employee Benefits
+Leave Encashment 32.09 34.67
+Long-Term Incentive Plan 13.08 7.31
+Gratuity 133.83 102.61
+Total 179.00 144.59
+Note xvi: Other Non-Financial Liabilities
+(₹ crore)
+As at As at
+Particulars st st
+31 March 2026 31 March 2025
+Advances from Customers 20.74 16.70
+Other Payables
+Deferred Liabilities for Deposits 2.85 3.28
+Statutory Dues 69.00 94.19
+Deposits for Agents Training and Others 1.06 1.07
+Subvention Money Received - 1.95
+Total 93.65 117.19
+INCOME AND EXPENSES OF THE POLICYHOLDERS OF LIFE INSURANCE BUSINESS
+Policyholders' Income from Life Insurance Operations
+(₹ crore)
+Year ended Year ended
+Particulars Note No. st st
+31 March 2026 31 March 2025
+Life Insurance Premium 20,148.76 18,507.63
+Reinsurance Ceded (620.53) (595.96)
+Fees and Commission Income - 0.31
+Interest Income xvii 4,109.71 3,572.51
+Dividend Income 98.00 77.19
+Net Gain/(Loss) on Fair Value Changes xviii (300.01) 53.55
+Other Income xix 39.50 26.79
+Total 23,475.43 21,642.02
+552
+
+=== Page 573 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+NOTE: 54
+A. CARRYING VALUE OF FINANCIAL INSTRUMENTS
+st
+Category-wise Classification of Financial Assets and Financial Liabilities as on 31 March 2026
+(₹ crore)
+Mandatorily at Designated at Total Carrying
+Particulars Amortised Cost FVTOCI
+FVTPL FVTPL Amount
+Financial Assets
+(a) Cash and Cash Equivalents 2,403.33 - - - 2,403.33
+(b) Bank Balances other than (a) above 2,326.65 - - - 2,326.65
+(c) Derivative Financial Instruments - 35.11 1,096.97 52.94 1,185.02
+(d) Receivables
+(i) Trade Receivables 843.34 - - - 843.34
+(ii) Other Receivables 9.76 - - - 9.76
+(e) Loans 1,95,330.75 - - - 1,95,330.75
+(f) Investments
+- Investments of Life Insurance Business
+(i) Investments of Life Insurance Policyholders 47,810.01 5,152.99 10,940.09 - 63,903.09
+(ii) Investments of Life Insurance Shareholders - 212.62 5,893.33 - 6,105.95
+- Other Investments 1,396.11 8,166.39 34.49 - 9,596.99
+(g) Assets Held to Cover Linked Liabilities - 40,417.60 - - 40,417.60
+(h) Other Financial Assets 4,606.37 - - - 4,606.37
+Total Financial Assets 2,54,726.32 53,984.71 17,964.88 52.94 3,26,728.85
+Financial Liabilities
+(a) Derivative Financial Instruments - 1,239.94 1.17 24.01 1,265.12
+(b) Payables
+- Trade Payables
+(i) Total Outstanding Dues of Micro 62.50 - - - 62.50
+Enterprises and Small Enterprises
+(ii) Total Outstanding Dues of Creditors 1,779.67 - - - 1,779.67
+other than Micro Enterprises and
+Small Enterprises
+- Other Payables
+(i) Total Outstanding Dues of Micro - - - - -
+Enterprises and Small Enterprises
+(ii) Total Outstanding Dues of Creditors - - - - -
+other than Micro Enterprises and
+Small Enterprises
+(c) Debt Securities 68,656.27 - - 1,476.74 70,133.01
+(d) Borrowings (other than Debt Securities) 99,250.14 - - - 99,250.14
+(e) Subordinated Liabilities 9,496.50 - - - 9,496.50
+(f) Lease Liabilities 658.10 - - - 658.10
+(g) Policyholders' Liabilities - - - 1,07,377.59 1,07,377.59
+(h) Other Financial Liabilities 7,096.15 - - - 7,096.15
+Total Financial Liabilities 1,86,999.33 1,239.94 1.17 1,08,878.34 2,97,118.78
+556
+
+=== Page 574 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+st
+Category-wise Classification of Financial Assets and Financial Liabilities as on 31 March 2025
+(₹ crore)
+Mandatorily at Designated at Total Carrying
+Particulars Amortised Cost FVTOCI
+FVTPL FVTPL Amount
+Financial Assets
+(a) Cash and Cash Equivalents 4,330.79 - - - 4,330.79
+(b) Bank Balances other than (a) above 1,672.49 - - - 1,672.49
+(c) Derivative Financial Instruments - 503.52 31.01 0.02 534.55
+(d) Receivables
+(i) Trade Receivables 688.25 - - - 688.25
+(ii) Other Receivables 11.43 - - - 11.43
+(e) Loans 1,52,643.80 - - - 1,52,643.80
+(f) Investments
+- Investments of Life Insurance Business
+(i) Investments of Life Insurance 40,532.97 4,433.42 12,471.18 - 57,437.57
+Policyholders
+(ii) Investments of Life Insurance - 233.36 4,834.02 - 5,067.38
+Shareholders
+- Other Investments 366.42 7,432.42 29.97 - 7,828.81
+(g) Assets Held to Cover Linked Liabilities - 37,762.26 - - 37,762.26
+(h) Other Financial Assets 2,882.72 - - - 2,882.72
+Total Financial Assets 2,03,128.87 50,364.98 17,366.18 0.02 2,70,860.05
+Financial Liabilities
+(a) Derivative Financial Instruments - 29.04 128.36 0.02 157.42
+(b) Payables
+- Trade Payables
+(i) Total Outstanding Dues of Micro 69.30 - - - 69.30
+Enterprises and Small Enterprises
+(ii) Total Outstanding Dues of Creditors 1,248.94 - - - 1,248.94
+other than Micro Enterprises and
+Small Enterprises
+- Other Payables
+(i) Total Outstanding Dues of Micro - - - - -
+Enterprises and Small Enterprises
+(ii) Total Outstanding Dues of Creditors - - - - -
+other than Micro Enterprises and
+Small Enterprises
+(c) Debt Securities 49,568.68 - - 182.74 49,751.42
+(d) Borrowings (other than Debt Securities) 83,731.22 - - - 83,731.22
+(e) Subordinated Liabilities 5,864.75 - - - 5,864.75
+(f) Lease Liabilities 661.75 - - - 661.75
+(g) Policyholders' Liabilities - - - 98,350.55 98,350.55
+(h) Other Financial Liabilities 5,587.84 - - - 5,587.84
+Total Financial Liabilities 1,46,732.48 29.04 128.36 98,533.31 2,45,423.19
+557
+
+=== Page 575 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+B. FAIR VALUES
+Set out below is a comparison of the carrying amounts and fair value of the Group’s financial instruments measured at amortised cost
+(₹ crore)
+As at 31stMarch 2026 As at 31stMarch 2025
+Particulars
+Carrying Value Fair Value Carrying Value Fair Value
+Financial Assets at Amortised Cost
+Financial Assets related to Life Insurance Business 47,810.01 45,796.11 40,532.97 42,394.14
+Loans 1,95,330.75 1,92,957.15 1,52,643.80 1,52,643.80
+Investments in Debentures/Bonds 1,251.30 1,157.85 361.74 361.74
+Investments in Government Securities 144.81 145.82 - -
+Investments in Pass Through Securities - - 4.68 4.63
+Total 2,44,536.87 2,40,056.93 1,93,543.19 1,95,404.31
+Financial Liabilities at Amortised Cost
+Debt Securities 68,656.27 68,051.55 49,568.68 49,971.30
+Borrowings other than Debt Securities 99,250.14 99,251.49 83,731.22 83,731.22
+Subordinated Liabilities 9,496.50 9,509.03 5,864.75 5,913.37
+Total 1,77,402.91 1,76,812.07 1,39,164.65 1,39,615.89
+Valuation Methodologies of Financial Instruments Not Measured at Fair Value: Below are the methodologies and assumptions used
+to determine fair values for the above financial instruments, which are not recorded and measured at fair value in the Consolidated
+Financial Statements. These fair values were calculated for disclosure purposes only.
+The Management assessed that leave encashment, advances to related party and others, security deposits, cash and cash equivalents,
+trade receivables, trade payables, bank overdrafts, and other financial liabilities and assets approximate their carrying amounts,
+largely due to the short-term maturities of these instruments.
+Borrowings
+Floating Rate Borrowings: Interest on floating rate borrowings are reset on a periodic basis as per the agreed benchmark rate and
+tenure, hence, the carrying value is considered to be the same as fair value.
+Fixed Rate Borrowings:Fixed rate borrowings are valued on the basis of valuation report shared by ICRA.
+Financial Instruments Measured at Fair Value – Fair Value Hierarchy
+All assets and liabilities, for which fair value is measured or disclosed in the financial statements, are categorised within the fair
+value hierarchy, described as follows, based on the lowest level input that is significant to the fair value measurement as a whole:
+• Level 1: The fair value of Level 1 financial instruments are measured using quoted prices as at the reporting period in active
+markets for identical assets or liabilities.
+• Level 2:The fair value of financial instruments, that are not traded in an active market, is determined using valuation techniques,
+which maximise the use of observable market data and rely as little as possible on entity specific estimates. If all significant
+inputs required to fair value an instrument are observable, the instrument is included in Level 2.
+• Level 3: If one or more of the significant inputs is not based on observable market data, the instrument is included in Level 3.
+For the purpose of fair value disclosures, the Group has determined classes of assets and liabilities on the basis of the nature,
+characteristics and risks of the asset or liability, and the level of the fair value hierarchy as explained above.
+Valuation Technique for Level 2 Instruments
+Investments in Government Securities: The fair values of investments made in Government Securities are based on valuation
+report from CRISIL/Financial Benchmarks India Private Limited as at the reporting period, and the same are classified under Level 2.
+558
+
+=== Page 576 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+Investments in Alternate Funds and Security Receipts:Such instruments are measured based on their published net asset value
+(NAV), taking into account redemption and/or other restrictions. Such instruments are generally Level 2. NAV represents the price
+at which the issuer will issue further units, and the price at which issuers will redeem such units from the investors. For Security
+Receipts classified as Level 3, carrying value has been considered as fair value.
+Investments in Debt Securities:
+a. NBFC
+Fair value of these instruments is derived based on the indicative quote of price and yields prevailing in the market as at reporting
+date. The NBFC business has used quoted price from National Stock Exchange, wherever bonds are traded actively. In cases
+where debt securities are not actively traded, the business has used CRISIL corporate bond valuer model for measuring fair
+value, i.e., fair value has been computed using the Fixed Income Money Market and Derivatives Association of India (‘FIMMDA’)
+data on corporate bond spreads, and such instruments are classified as Level 2.
+b. Life Insurance
+Fair valuation of Non-Convertible Debentures, AT1 Bonds, Non-Convertible Redeemable Preference Shares are carried basis
+yield matrix provided by CRISIL on daily basis using CRISIL Bond Valuer to arrive at security level prices. Similarly, basis the
+available yield matrix valuation is derived for Commercial Paper, Certificate of Deposit, and Treasury Bills. Such instruments
+are classified as Level 2.
+Derivative Financial Instruments:
+A generally accepted framework for the valuation of the swap explains the position in each leg of the swap as a ‘bond’. Therefore, a
+receive floating-pay fixed swap can be viewed as a portfolio consisting a short position in fixed bond and long position in a floating
+rate bond. The value of the swap is the net proceeds from such bond positions, i.e., Receipt – Payment. The swaps were valued on
+and with inputs from the swap providers using the terms of the swap contract.
+The following table analyses financial instruments measured at fair value at the reporting date, by the level in the fair value
+hierarchy into which the fair value measurement is categorised. The amounts are based on the values recognised in the statement
+of financial position.
+st
+Quantitative Disclosures of Fair Value Measurement Hierarchy for Assets as at 31 March 2026:
+(₹ crore)
+Particulars Level 1 Level 2 Level 3 Total
+Assets Measured at Fair Value:
+Reinsurance Assets* - - 2,100.22 2,100.22
+FVTOCI Assets:
+Equity 3.33 - 31.16 34.49
+Derivative Assets - 1,096.97 - 1,096.97
+Financial Assets Related to Life Insurance Business
+Policyholders 3,791.74 7,148.35 - 10,940.09
+Shareholders 1,700.84 4,184.96 7.53 5,893.33
+FVTPL Assets:
+Equity 0.69 - - 0.69
+Mutual Funds 130.32 - - 130.32
+Debentures/Bonds 815.02 2,831.55 - 3,646.57
+Government Securities - 3,862.18 - 3,862.18
+Derivative Assets - 88.05 - 88.05
+Other Investments - 30.83 495.80 526.63
+Financial Assets Related to Life Insurance Business
+Policyholders 32,412.13 12,918.50 23.68 45,354.31
+Shareholders 91.97 120.65 - 212.62
+559
+
+=== Page 577 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+(₹ crore)
+Particulars Level 1 Level 2 Level 3 Total
+FVTOCI Liabilities:
+Derivative Liabilities - 1.17 - 1.17
+FVTPL Liabilities:
+Derivative Liabilities - 1,263.95 - 1,263.95
+Debt Securities - 1,476.74 - 1,476.74
+38,946.04 35,023.90 2,658.39 76,628.33
+Assets Carried at Amortised Cost for which Fair Values are
+disclosed above:
+Loans - - 1,92,957.15 1,92,957.15
+Investments in Debentures/Bonds - 1,157.85 - 1,157.85
+Investments in Government Securities - 145.82 - 145.82
+Financial Assets Related to Life Insurance Business
+Policyholders 36,925.75 8,870.36 - 45,796.11
+Total 75,871.79 45,197.93 1,95,615.54 3,16,685.26
+Liabilities Measured at Fair Value:
+Insurance Contract Liabilities* 24,622.75 - 67,585.33 92,208.08
+Investment Contract Liabilities* 16,016.64 - 10.90 16,027.54
+Liabilities Carried at Amortised Cost for which Fair Values
+are disclosed above:
+Debt Securities - 56,244.43 11,807.12 68,051.55
+Borrowings (other than Debt Securities) - - 99,251.49 99,251.49
+Subordinated Liabilities - 9,498.87 10.16 9,509.03
+Total 40,639.39 65,743.30 1,78,665.00 2,85,047.69
+* Refer Note No. 55 Risk related to Insurance Business for movement and sensitivity analysis.
+There have been no transfers between Level 1 and Level 2 during the period.
+st
+Quantitative Disclosures of Fair Value Measurement Hierarchy for Assets as at 31 March 2025:
+(₹ crore)
+Particulars Level 1 Level 2 Level 3 Total
+Assets Measured at Fair Value:
+Derivative Assets - 534.55 - 534.55
+Reinsurance Assets* - - 1,641.76 1,641.76
+FVTOCI Assets:
+Equity - - 29.97 29.97
+Financial Assets Related to Life Insurance Business
+Policyholders 5,317.87 7,153.31 - 12,471.18
+Shareholders 1,513.24 3,313.28 7.51 4,834.03
+FVTPL Assets:
+Equity 0.79 - - 0.79
+Mutual Funds 452.32 - - 452.32
+Debentures/Bonds 716.76 1,636.87 - 2,353.63
+Government Securities - 4,486.08 - 4,486.08
+Other Investments - 9.80 129.80 139.60
+560
+
+=== Page 578 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+(₹ crore)
+Particulars Level 1 Level 2 Level 3 Total
+Financial Assets Related to Life Insurance Business
+Policyholders 32,815.13 9,103.72 46.71 41,965.56
+Shareholders 112.08 121.29 - 233.37
+FVTPL Liabilities:
+Debt Securities - 182.74 - 182.74
+40,928.19 26,541.64 1,855.75 69,325.58
+Assets Carried at Amortised Cost for which Fair Values are
+disclosed above:
+Loans - - 1,52,643.80 1,52,643.80
+Investments in Debentures/Bonds - 361.74 - 361.74
+Investments in Pass Through Securities - 4.63 - 4.63
+Financial Assets Related to Life Insurance Business
+Policyholders 33,422.48 8,971.66 - 42,394.14
+Total 74,350.67 35,879.67 1,54,499.55 2,64,729.89
+Liabilities Measured at Fair Value:
+Derivative Liabilities - 157.42 - 157.42
+Insurance Contract Liabilities* 24,451.00 - 59,029.46 83,480.46
+Investment Contract Liabilities* 13,497.99 - 12.35 13,510.34
+Liabilities Carried Out at Amortised Cost for which Fair
+Values are disclosed above:
+Debt Securities - 40,860.51 9,110.79 49,971.30
+Borrowings (other than Debt Securities) - - 83,731.22 83,731.22
+Subordinated Liabilities - 5,902.37 11.00 5,913.37
+Total 37,948.99 46,920.30 1,51,894.82 2,36,764.11
+* Refer Note No. 55 Risk related to Insurance Business for movement and sensitivity analysis.
+There have been no transfers between Level 1 and Level 2 during the period.
+Level 3 Financial Instruments Measured at Fair Value
+The below information summarises the valuation techniques together with the significant unobservable inputs used to calculate
+st st
+the fair value of the Group’s Level 3 assets and quantitative sensitivity analysis as at 31 March 2026 and 31 March 2025.
+Financial Assets Related to Life Insurance Business
+Sensitivity of the
+Investment in Centrico Insurance
+Valuation Techniques Significant Unobservable Inputs Range Input to Fair Value
+Repository Limited
+Per Share
+st
+For 31 March 2026
+Private Equity Investment Valuation at 10% Discount 0.45 6.68
+compared to peer group
+Price to Book Value
+Private Equity Investment Valuation at par with peer group 0.50 7.42
+Method
+Private Equity Investment Valuation at 10% Premium 0.55 8.17
+compared to peer group
+st
+For 31 March 2025
+Private Equity Investment Valuation at 10% Discount 0.45 6.58
+compared to peer group
+Price to Book Value
+Private Equity Investment Valuation at par with peer group 0.50 7.31
+Method
+Private Equity Investment Valuation at 10% Premium 0.55 8.04
+compared to peer group
+561
+
+=== Page 586 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+(₹ crore)
+31stMarch 2026 31stMarch 2025
+Sensitivity Parameters Investments Investments Investments Investments
+Insurance Insurance
+with DPF without DPF with DPF without DPF
+Expenses Decreased by 10% 80,891.60 11,002.36 16,027.43 70,833.52 12,141.94 13,362.03
+Interest Rate Increased by 100 bps 81,032.57 11,002.36 16,027.33 71,171.42 12,141.94 13,312.09
+Interest Rate Decreased by 100 bps 81,184.68 11,002.36 16,027.90 71,376.55 12,141.94 13,727.02
+Inflation Rate Increased by 100 bps 81,347.19 11,002.36 16,027.70 71,585.88 12,141.94 13,718.26
+Inflation Rate Decreased by 100 bps 80,869.86 11,002.36 16,027.44 70,926.09 12,141.94 13,377.81
+Financial Risks
+Credit Risk
+Credit risk is the risk that one party to a financial instrument will cause a financial loss to other party by failing to discharge
+an obligation. The Group is subject to credit risk in connection with issuers of securities held in our investment portfolio and
+reinsurers. Losses may occur when a counterparty fails to make timely payments, pursuant to the terms of the underlying
+contractual arrangement or when the counterparty’s credit rating or risk profile otherwise deteriorates. Credit risk can occur
+at multiple levels, as a result of broad economic conditions, challenges within specific sectors of the economy, or from issues
+affecting individual companies. Events that result in defaults, impairments or downgrades of the securities in our investment
+portfolio would cause the Group to record realised or unrealised losses and increase our provisions for asset default, adversely
+impacting earnings.
+Governance structure, in the form of Investment Committee, and well defined investment policies and processes are in place
+to ensure that the risks involved in investments are identified and acceptable levels are defined. Stringent investment norms
+and approval structure ensures healthy portfolio while delivering the expected performance. All regulatory and internal norms
+are built in the investment system, which monitors the investment limits and exposure norms on real-time basis. The Group
+uses systems like MSCI Barra One to evaluate and monitor risks.
+The policyholders’ funds are invested in accordance with regulatory norms, investment policy, fund objective of unit-linked funds
+and risk profile of the respective fund in fixed income segment. Majority of the investments are made in the government securities
+having sovereign rating and debt securities issued by reputed corporate having appropriate rating as per Investment Committee.
+Derivative financial instrument: The settlement risk, the Group is exposed to, is mitigated by an adequate amount of margin money.
+Industry Analysis
+st
+As on 31 March 2026
+(₹ crore)
+Financial and
+Particulars Infrastructure Government IT Services Manufacturing Others Total
+Insurance
+1 Financial Assets at FVTOCI
+Policyholders
+Debt 398.59 5,474.33 - 208.93 569.41 15.08 6,666.34
+Government Securities - - 3,659.73 106.41 - 25.60 3,791.74
+Others - 211.99 270.02 - - - 482.01
+Shareholders
+Debt 681.15 2,892.11 - 47.87 382.77 5.30 4,009.20
+Government Securities - - 1,585.03 20.57 - 25.60 1,631.20
+Equity - 70.57 - 6.60 - - 77.17
+Others - 12.59 163.17 - - - 175.76
+569
+
+=== Page 601 ===
+Aditya Birla Capital Limited | Annual Report 2025-26
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+c) Transferred financial assets that are derecognised in their entirety, but where the Group has continuing involvement
+The Group has not transferred any assets that are derecognised in their entirety where the Group continues to have
+continuing involvement.
+Risk Related to Other Businesses
+Credit Risk of Other Companies
+Credit risk arises when a customer or counterparty does not meet its obligations under a customer contract or financial
+instrument, leading to a financial loss. The Group is exposed to credit risk from its operating activities, primarily trade receivables,
+and from its financing/investing activities, including deposits with banks, mutual fund investments, and investments in debt
+securities, foreign exchange transactions. The Group has no significant concentration of credit risk with any counterparty.
+The carrying amount of financial assets represents the maximum credit risk exposure.
+(₹ crore)
+Neither Past Past Due But Not Impaired
+As at 31stMarch 2026 Due Nor 91 to 120
+Impaired < 30 Days 30 to 60 Days 61 to 90 Days Days > 120 Days Total
+Trade Receivables 33.92 5.44 0.51 2.38 0.28 3.95 46.48
+Total 33.92 5.44 0.51 2.38 0.28 3.95 46.48
+(₹ crore)
+Neither Past Past Due But Not Impaired
+As at 31stMarch 2025 Due Nor 91 to 120
+Impaired < 30 Days 30 to 60 Days 61 to 90 Days Days > 120 Days Total
+Trade Receivables 0.20 25.77 0.24 3.09 0.30 3.23 32.83
+Total 0.20 25.77 0.24 3.09 0.30 3.23 32.83
+(₹ crore)
+Movement of ECL 31stMarch 2026 31stMarch 2025
+Opening 7.71 8.88
+Provided during the Year 1.00 0.85
+Amounts Written Off (0.03) -
+Derecognised on account of Sale of Aditya Birla Insurance Brokers Limited - (2.02)
+Closing 8.68 7.71
+Investments, Derivative Instruments, Cash and Cash Equivalents and Bank Deposits:
+Credit risk on cash and cash equivalents, deposits with banks/financial institutions is generally low, as the said deposits
+have been made with banks/financial institutions, who have been assigned high credit rating by international and domestic
+rating agencies.
+Credit risk on derivative instruments is generally low, as the Group enters into the Derivative Contracts with the reputed banks.
+Investments of surplus funds are made only with approved Financial Institutions/Counterparties. Investments primarily
+include investments in units of Quoted Mutual Funds, Quoted Bonds, Non-Convertible Debentures issued by Government/
+Semi-Government Agencies/PSUs Bonds/High Investment Grade Corporates, etc. These mutual funds and counterparties
+have low credit risk.
+The Group has standard operating procedures and investment policy for deployment of surplus liquidity, which allows investment
+in debt securities and mutual fund schemes of debt and arbitrage categories, and restricts the exposure in equity markets.
+Compliances of these policies and principles are reviewed by internal auditors on periodical basis.
+584
+
+=== Page 602 ===
+CORPORATE STATUTORY FINANCIAL
+OVERVIEW REPORTS STATEMENTS
+Notes forming part of the Consolidated Financial Statements
+st
+for the year ended 31 March 2026
+Margin Trading Facility of Stock and Securities Business
+The business has exposure of margin trading facility of ₹ 1,038.09 crore (Previous Year: ₹ 699.39 crore), which has a maturity
+of upto 12 months. This exposure is secured against market securities.
+Liquidity Risk
+Liquidity risk is defined as the risk that the Group will not be able to settle or meet its obligations on time or at reasonable
+price. Prudent liquidity risk management implies maintaining sufficient cash and marketable securities, and the availability of
+funding through an adequate amount of undrawn credit facilities to meet obligations, when due. The Group's finance team is
+responsible for liquidity, funding as well as settlement management. In addition, processes and policies related to such risks
+are overseen by the Senior Management. The Management monitors the Group’s liquidity position through rolling forecasts
+on the basis of expected cash flows.
+Maturity Profile of Financial Liabilities
+The table below provides details regarding the remaining contractual maturities of financial liabilities at the reporting date
+based on contractual undiscounted payments.
+(₹ crore)
+Less than 3 to 12 More than
+As at 31stMarch 2026 On Demand 1 to 5 Years Total
+3 Months Months 5 Years
+Debt Securities - 2,249.79 - - - 2,249.79
+Borrowings other than Debt Securities 118.75 6.03 14.52 51.72 - 191.02
+Subordinated Liabilities - - - 11.00 - 11.00
+Trade and Other Payables - 57.47 0.01 - - 57.48
+Other Financial Liabilities 871.66 101.15 670.57 7.45 - 1,650.83
+Lease Liabilities - 4.47 13.58 38.04 3.61 59.70
+Total 990.41 2,418.91 698.68 108.21 3.61 4,219.82
+(₹ crore)
+Less than 3 to 12 More than
+As at 31stMarch 2025 On Demand 1 to 5 Years Total
+3 Months Months 5 Years
+Debt Securities - 1,808.39 - - - 1,808.39
+Borrowings other than Debt Securities 10.98 4.44 11.71 46.14 - 73.27
+Subordinated Liabilities - - - - 11.00 11.00
+Trade and Other Payables - 26.71 28.35 - - 55.06
+Other Financial Liabilities 437.00 95.28 601.54 7.04 - 1,140.86
+Lease Liabilities - 5.01 14.21 52.18 3.46 74.86
+Total 447.98 1,939.83 655.81 105.36 14.46 3,163.44
+Capital Management Objectives and Policies
+The primary objective of the Group’s capital management is to maximise the shareholder value, comply to the regulatory
+requirements and maintain an optimal capital structure to reduce the cost of capital to the Group. The Group continues its
+policy of a conservative capital structure, which has ensured that it retains the highest credit rating.
+585

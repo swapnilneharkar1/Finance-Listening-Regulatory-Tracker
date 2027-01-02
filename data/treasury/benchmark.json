@@ -1,4 +1,5 @@
 {
+ "basis": "standalone",
  "source": "Annual reports (standalone financial statements), quarterly results, investor presentations and KIDs",
  "method": "auto",
  "quarters": [
@@ -23,11 +24,11 @@
   "Others"
  ],
  "quarterly_status": {
-  "documents": 210,
-  "collected_at": "2027-01-01T09:00:14.781Z",
+  "documents": 257,
+  "collected_at": "2027-01-02T05:13:03.454Z",
   "extracted_at": "2027-01-02T04:35:43.365Z"
  },
- "generated_at": "2027-01-02T05:10:51.838Z",
+ "generated_at": "2027-01-02T06:03:16.792Z",
  "fingerprint": "9a159cf740293a67",
  "companies": [
   {

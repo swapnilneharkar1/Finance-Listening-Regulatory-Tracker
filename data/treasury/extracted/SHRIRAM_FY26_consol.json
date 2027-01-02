@@ -1,0 +1,332 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY26",
+ "prevFy": "FY25",
+ "unit": "crore",
+ "pages": 298,
+ "standalonePages": [
+  204,
+  298
+ ],
+ "statementPages": [
+  204,
+  298
+ ],
+ "statement": {
+  "investments": {
+   "cy": 14993.05,
+   "py": 15787.96,
+   "note": "14",
+   "page": 204
+  },
+  "debt_securities": {
+   "cy": 52873.19,
+   "py": 54148.86,
+   "note": "22",
+   "page": 204
+  },
+  "borrowings": {
+   "cy": 125919.86,
+   "py": 121448.42,
+   "note": "23",
+   "page": 204
+  },
+  "deposits": {
+   "cy": 69480.34,
+   "py": 56085.99,
+   "note": "24",
+   "page": 204
+  },
+  "subordinated": {
+   "cy": 2418.57,
+   "py": 2513.98,
+   "note": "25",
+   "page": 204
+  },
+  "finance_cost": {
+   "cy": 21521.02,
+   "py": 18454.58,
+   "note": "36",
+   "page": 204
+  }
+ },
+ "borrowing": {
+  "FY26": [
+   {
+    "label": "Public issue ¥",
+    "category": "Secured NCDs",
+    "value": 737.72,
+    "page": 229,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately placed ¥ ¥",
+    "category": "Secured NCDs",
+    "value": 38876.91,
+    "page": 229,
+    "section": "debt_securities"
+   },
+   {
+    "label": "External commercial bond",
+    "category": "ECB bonds",
+    "value": 13258.56,
+    "page": 229,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term loan from banks - INR",
+    "category": "Bank term loans",
+    "value": 36880.41,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term loan from banks - FCNR",
+    "category": "Bank term loans",
+    "value": 5230.03,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term loan from financial institutions/corporates - INR",
+    "category": "FI & NHB loans",
+    "value": 7495.37,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term loan from financial institutions/corporates - FCNR",
+    "category": "FI & NHB loans",
+    "value": 1597.09,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Constituent's subsidiary general ledger loan (CSGL loan)",
+    "category": "Repo, TREPS & CBLO",
+    "value": 2.08,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowing",
+    "category": "ECB loans",
+    "value": 36255.3,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Other loans -Securitisation liabilities- INR",
+    "category": "Securitisation",
+    "value": 38459.58,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Unsecured i. Public deposits *",
+    "category": "Deposits",
+    "value": 64052.77,
+    "page": 233,
+    "section": "deposits"
+   },
+   {
+    "label": "ii. From banks",
+    "category": "Deposits",
+    "value": 82.49,
+    "page": 233,
+    "section": "deposits"
+   },
+   {
+    "label": "Deposits from corporates **",
+    "category": "Deposits",
+    "value": 5345.08,
+    "page": 233,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated debts - Debentures #",
+    "category": "Subordinated debt",
+    "value": 2418.57,
+    "page": 233,
+    "section": "subordinated"
+   }
+  ],
+  "FY25": [
+   {
+    "label": "Public issue ¥",
+    "category": "Secured NCDs",
+    "value": 732.92,
+    "page": 229,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Privately placed ¥ ¥",
+    "category": "Secured NCDs",
+    "value": 37563.97,
+    "page": 229,
+    "section": "debt_securities"
+   },
+   {
+    "label": "External commercial bond",
+    "category": "ECB bonds",
+    "value": 15851.97,
+    "page": 229,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term loan from banks - INR",
+    "category": "Bank term loans",
+    "value": 35348.07,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term loan from banks - FCNR",
+    "category": "Bank term loans",
+    "value": 2702.01,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term loan from financial institutions/corporates - INR",
+    "category": "FI & NHB loans",
+    "value": 9864.34,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term loan from financial institutions/corporates - FCNR",
+    "category": "FI & NHB loans",
+    "value": 1425,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Constituent's subsidiary general ledger loan (CSGL loan)",
+    "category": "Repo, TREPS & CBLO",
+    "value": 402.97,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowing",
+    "category": "ECB loans",
+    "value": 33653.95,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Other loans -Securitisation liabilities- INR",
+    "category": "Securitisation",
+    "value": 38052.08,
+    "page": 231,
+    "section": "borrowings"
+   },
+   {
+    "label": "Unsecured i. Public deposits *",
+    "category": "Deposits",
+    "value": 53355.35,
+    "page": 233,
+    "section": "deposits"
+   },
+   {
+    "label": "ii. From banks",
+    "category": "Deposits",
+    "value": 97.46,
+    "page": 233,
+    "section": "deposits"
+   },
+   {
+    "label": "Deposits from corporates **",
+    "category": "Deposits",
+    "value": 2633.18,
+    "page": 233,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated debts - Debentures #",
+    "category": "Subordinated debt",
+    "value": 2513.98,
+    "page": 233,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY26": [
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 10.01,
+    "page": 225
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 8307.84,
+    "page": 225
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 110.81,
+    "page": 225
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 27.67,
+    "page": 225
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 202.62,
+    "page": 225
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 3191.98,
+    "page": 225
+   },
+   {
+    "label": "Investments",
+    "category": "Other investments",
+    "value": 4038.09,
+    "page": 225
+   },
+   {
+    "label": "Venture",
+    "category": "Other investments",
+    "value": 1.52,
+    "page": 225
+   }
+  ]
+ },
+ "totals": {
+  "FY26": 250691.95999999996,
+  "FY25": 234197.24999999997
+ },
+ "finance_cost": {
+  "FY26": 21521.02,
+  "FY25": 18454.58
+ },
+ "log": [
+  "debt_securities: 3 lines from note p.229, reconciles to balance sheet",
+  "borrowings: 7 lines from note p.231, reconciles to balance sheet",
+  "deposits: 3 lines from note p.233, reconciles to balance sheet",
+  "subordinated: 1 lines from note p.233, reconciles to balance sheet",
+  "investments: 8 lines from note p.225"
+ ],
+ "investment_total": {
+  "FY26": 14993.05,
+  "FY25": 15787.96
+ },
+ "url": "https://nsearchives.nseindia.com/annual_reports/AR_29401_SHRIRAMFIN_2025_2026_A_18605156_17062026163904.pdf",
+ "via": "NSE",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:56:00.767Z"
+}

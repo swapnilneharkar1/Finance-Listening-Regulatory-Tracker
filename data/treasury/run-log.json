@@ -1,5 +1,5 @@
 {
- "started": "2027-01-02T05:07:32.603Z",
+ "started": "2027-01-02T05:51:44.401Z",
  "companies": {
   "BFL": {
    "reports": [
@@ -29,7 +29,14 @@
      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20205_BAJFINANCE_2021_2022_04072022220250_07042022230013.zip"
     }
    ],
-   "missing": []
+   "missing": [],
+   "consolidated": [
+    "FY26",
+    "FY25",
+    "FY24",
+    "FY23",
+    "FY22"
+   ]
   },
   "MAHINDRA": {
    "reports": [
@@ -59,7 +66,13 @@
      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip"
     }
    ],
-   "missing": []
+   "missing": [],
+   "consolidated": [
+    "FY26",
+    "FY25",
+    "FY23",
+    "FY22"
+   ]
   },
   "SHRIRAM": {
    "reports": [
@@ -89,7 +102,14 @@
      "url": "https://nsearchives.nseindia.com/annual_reports/AR_21840_SRTRANSFIN_2021_2022_12102022150846_10122022160001.zip"
     }
    ],
-   "missing": []
+   "missing": [],
+   "consolidated": [
+    "FY26",
+    "FY25",
+    "FY24",
+    "FY23",
+    "FY22"
+   ]
   },
   "CHOLA": {
    "reports": [
@@ -119,7 +139,14 @@
      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20279_CHOLAFIN_2021_2022_07072022231803_07082022070003.zip"
     }
    ],
-   "missing": []
+   "missing": [],
+   "consolidated": [
+    "FY26",
+    "FY25",
+    "FY24",
+    "FY23",
+    "FY22"
+   ]
   },
   "HDB": {
    "reports": [
@@ -149,7 +176,13 @@
      "url": "https://www.hdbfs.com/sites/default/files/reports/HDB_Annual-Report-2021-22.pdf"
     }
    ],
-   "missing": []
+   "missing": [],
+   "consolidated": [
+    "FY25",
+    "FY24",
+    "FY23",
+    "FY22"
+   ]
   },
   "TATACAP": {
    "reports": [
@@ -171,6 +204,9 @@
    ],
    "missing": [
     "FY24"
+   ],
+   "consolidated": [
+    "FY26"
    ]
   },
   "MUTHOOT": {
@@ -203,6 +239,12 @@
    ],
    "missing": [
     "FY26"
+   ],
+   "consolidated": [
+    "FY25",
+    "FY24",
+    "FY23",
+    "FY22"
    ]
   },
   "ABFL": {
@@ -237,6 +279,9 @@
     "FY24",
     "FY23",
     "FY22"
+   ],
+   "consolidated": [
+    "FY26"
    ]
   },
   "LTF": {
@@ -267,7 +312,14 @@
      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20060_L&TFH_2021_2022_16062022183221_06162022190002.zip"
     }
    ],
-   "missing": []
+   "missing": [],
+   "consolidated": [
+    "FY26",
+    "FY25",
+    "FY24",
+    "FY23",
+    "FY22"
+   ]
   },
   "POONAWALLA": {
    "reports": [
@@ -297,7 +349,14 @@
      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20258_POONAWALLA_2021_2022_06072022184423_07062022190009.zip"
     }
    ],
-   "missing": []
+   "missing": [],
+   "consolidated": [
+    "FY26",
+    "FY25",
+    "FY24",
+    "FY23",
+    "FY22"
+   ]
   },
   "SUNDARAM": {
    "reports": [
@@ -327,7 +386,14 @@
      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip"
     }
    ],
-   "missing": []
+   "missing": [],
+   "consolidated": [
+    "FY26",
+    "FY25",
+    "FY24",
+    "FY23",
+    "FY22"
+   ]
   },
   "IIFL": {
    "reports": [
@@ -357,7 +423,12 @@
      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20063_IIFL_2021_2022_16062022204618.zip"
     }
    ],
-   "missing": []
+   "missing": [],
+   "consolidated": [
+    "FY25",
+    "FY24",
+    "FY23"
+   ]
   }
  },
  "quarterly": [
@@ -384,5 +455,6 @@
   "IIFL: split from annual-report notes for FY26 borrowings (3 notes), FY25 borrowings (3 notes), FY25 investments, FY24 borrowings (3 notes), FY23 borrowings (3 notes), FY23 investments",
   "IIFL: quarter totals checked against the annual balance sheets: Q2 FY27 83794 dropped (no document figure near 46792); Q1 FY26 55027 dropped (no document figure near 28283); Q4 FY25 51068 dropped (no document figure near 24713)"
  ],
- "finished": "2027-01-02T05:10:51.845Z"
+ "quarterly_consolidated": [],
+ "finished": "2027-01-02T06:03:16.802Z"
 }

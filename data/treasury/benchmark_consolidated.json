@@ -1,0 +1,8136 @@
+{
+ "basis": "consolidated",
+ "source": "Annual reports (consolidated financial statements), quarterly results, investor presentations",
+ "method": "auto",
+ "quarters": [],
+ "lender_categories": [
+  "Banks",
+  "Mutual funds",
+  "Insurance companies",
+  "Financial institutions (NHB, SIDBI, NABARD)",
+  "Retail & HNI (incl. public NCDs)",
+  "Public deposits",
+  "Corporates & trusts",
+  "Foreign lenders & ECB",
+  "Others"
+ ],
+ "quarterly_status": {
+  "documents": 257,
+  "collected_at": "2027-01-02T05:13:03.454Z",
+  "extracted_at": "2027-01-02T04:35:43.365Z"
+ },
+ "generated_at": "2027-01-02T06:03:16.801Z",
+ "fingerprint": "827a5d8f336814d5",
+ "companies": [
+  {
+   "key": "BFL",
+   "name": "Bajaj Finance",
+   "short": "BFL",
+   "sheet": "annual reports",
+   "base": true,
+   "borrowing": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Debt securities (balance sheet total)",
+      "category": "Debt securities (not split)",
+      "values": {
+       "FY21": 54502.14,
+       "FY22": 76223.07,
+       "FY23": 86845.24,
+       "FY24": 117999.54,
+       "FY25": 154639.73,
+       "FY26": 193131.9
+      },
+      "pages": {
+       "FY21": 305,
+       "FY22": 305,
+       "FY23": 336,
+       "FY24": 368,
+       "FY25": 397,
+       "FY26": 411
+      }
+     },
+     {
+      "label": "Borrowings (other than debt securities) (balance sheet total)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY21": 47429.36,
+       "FY22": 54363.56,
+       "FY23": 81549.4,
+       "FY24": 111617.47,
+       "FY25": 132102.25,
+       "FY26": 170642.53
+      },
+      "pages": {
+       "FY21": 305,
+       "FY22": 305,
+       "FY23": 336,
+       "FY24": 368,
+       "FY25": 397,
+       "FY26": 411
+      }
+     },
+     {
+      "label": "Deposits (balance sheet total)",
+      "category": "Deposits",
+      "values": {
+       "FY21": 25803.43,
+       "FY22": 30799.52,
+       "FY23": 44665.56,
+       "FY24": 60150.92,
+       "FY25": 71403.13,
+       "FY26": 68532.75
+      },
+      "pages": {
+       "FY21": 305,
+       "FY22": 305,
+       "FY23": 336,
+       "FY24": 368,
+       "FY25": 397,
+       "FY26": 411
+      }
+     },
+     {
+      "label": "Subordinated liabilities (balance sheet total)",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 3898.61,
+       "FY22": 3845.77,
+       "FY23": 3630.29,
+       "FY24": 3577.9,
+       "FY25": 3103.54,
+       "FY26": 2805.31
+      },
+      "pages": {
+       "FY21": 305,
+       "FY22": 305,
+       "FY23": 336,
+       "FY24": 368,
+       "FY25": 397,
+       "FY26": 411
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY21": 131633.53999999998,
+     "FY22": 165231.91999999998,
+     "FY23": 216690.49000000002,
+     "FY24": 293345.83,
+     "FY25": 361248.64999999997,
+     "FY26": 435112.49
+    },
+    "mix": {
+     "categories": [
+      "Deposits",
+      "Subordinated debt",
+      "Debt securities (not split)",
+      "Borrowings (not split)"
+     ],
+     "amounts": {
+      "Deposits": {
+       "FY21": 25803.43,
+       "FY22": 30799.52,
+       "FY23": 44665.56,
+       "FY24": 60150.92,
+       "FY25": 71403.13,
+       "FY26": 68532.75
+      },
+      "Subordinated debt": {
+       "FY21": 3898.61,
+       "FY22": 3845.77,
+       "FY23": 3630.29,
+       "FY24": 3577.9,
+       "FY25": 3103.54,
+       "FY26": 2805.31
+      },
+      "Debt securities (not split)": {
+       "FY21": 54502.14,
+       "FY22": 76223.07,
+       "FY23": 86845.24,
+       "FY24": 117999.54,
+       "FY25": 154639.73,
+       "FY26": 193131.9
+      },
+      "Borrowings (not split)": {
+       "FY21": 47429.36,
+       "FY22": 54363.56,
+       "FY23": 81549.4,
+       "FY24": 111617.47,
+       "FY25": 132102.25,
+       "FY26": 170642.53
+      }
+     },
+     "shares": {
+      "Deposits": {
+       "FY21": 0.19602473655270536,
+       "FY22": 0.18640175578665433,
+       "FY23": 0.2061260741068978,
+       "FY24": 0.205051218897504,
+       "FY25": 0.1976564618303764,
+       "FY26": 0.15750582108088876
+      },
+      "Subordinated debt": {
+       "FY21": 0.02961714772693951,
+       "FY22": 0.023274982218932035,
+       "FY23": 0.016753342520938505,
+       "FY24": 0.012196866749392687,
+       "FY25": 0.008591146292172995,
+       "FY26": 0.006447321243295038
+      },
+      "Debt securities (not split)": {
+       "FY21": 0.4140444752910239,
+       "FY22": 0.46130959441735,
+       "FY23": 0.4007801173000255,
+       "FY24": 0.40225402215535155,
+       "FY25": 0.4280700564555744,
+       "FY26": 0.4438665964288913
+      },
+      "Borrowings (not split)": {
+       "FY21": 0.3603136404293314,
+       "FY22": 0.3290136675770638,
+       "FY23": 0.3763404660721381,
+       "FY24": 0.3804978921977517,
+       "FY25": 0.36568233542187634,
+       "FY26": 0.3921802612469249
+      }
+     }
+    },
+    "finance_cost": {
+     "FY21": 9414,
+     "FY22": 9748.24,
+     "FY23": 12559.89,
+     "FY24": 18724.69,
+     "FY25": 24770.79,
+     "FY26": 28665.95
+    },
+    "avg_borrowing": {
+     "FY22": 148432.72999999998,
+     "FY23": 190961.20500000002,
+     "FY24": 255018.16000000003,
+     "FY25": 327297.24,
+     "FY26": 398180.56999999995
+    },
+    "avg_cost": {
+     "FY22": 0.06567446411583214,
+     "FY23": 0.0657719456682314,
+     "FY24": 0.07342492785611815,
+     "FY25": 0.07568285635405908,
+     "FY26": 0.07199233754675675
+    }
+   },
+   "investments": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "In fixed deposits",
+      "category": "Fixed deposits",
+      "values": {
+       "FY22": 1017.6
+      },
+      "pages": {
+       "FY22": 337
+      }
+     },
+     {
+      "label": "In Government securities",
+      "category": "Government securities",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 337
+      }
+     }
+    ],
+    "total": {
+     "FY21": 18396.91,
+     "FY22": 12245.54,
+     "FY23": 22751.84,
+     "FY24": 30880.65,
+     "FY25": 34440.84,
+     "FY26": 30577.8
+    },
+    "mix": {
+     "categories": [
+      "Fixed deposits"
+     ],
+     "amounts": {
+      "Fixed deposits": {
+       "FY21": 0,
+       "FY22": 1017.6,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      }
+     },
+     "shares": {
+      "Fixed deposits": {
+       "FY21": 0,
+       "FY22": 0.08309964280872872,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      }
+     }
+    }
+   },
+   "sources": {
+    "FY21": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_20205_BAJFINANCE_2021_2022_04072022220250_07042022230013.zip",
+     "column": "previous-year comparative",
+     "unit": "crore",
+     "pages": {
+      "investments": 305,
+      "debt_securities": 305,
+      "borrowings": 305,
+      "deposits": 305,
+      "subordinated": 305,
+      "finance_cost": 307
+     }
+    },
+    "FY22": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_20205_BAJFINANCE_2021_2022_04072022220250_07042022230013.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 305,
+      "debt_securities": 305,
+      "borrowings": 305,
+      "deposits": 305,
+      "subordinated": 305,
+      "finance_cost": 307
+     }
+    },
+    "FY23": {
+     "report": "FY23",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_22157_BAJFINANCE_2022_2023_03072023222618.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 336,
+      "debt_securities": 336,
+      "borrowings": 336,
+      "deposits": 336,
+      "subordinated": 336,
+      "finance_cost": 338
+     }
+    },
+    "FY24": {
+     "report": "FY24",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 368,
+      "debt_securities": 368,
+      "borrowings": 368,
+      "deposits": 368,
+      "subordinated": 368,
+      "finance_cost": 370
+     }
+    },
+    "FY25": {
+     "report": "FY25",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_26674_BAJFINANCE_2024_2025_A_02072025000055.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 397,
+      "debt_securities": 397,
+      "borrowings": 397,
+      "deposits": 397,
+      "subordinated": 397,
+      "finance_cost": 399
+     }
+    },
+    "FY26": {
+     "report": "FY26",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 411,
+      "debt_securities": 411,
+      "borrowings": 411,
+      "deposits": 411,
+      "subordinated": 411,
+      "finance_cost": 413
+     }
+    }
+   },
+   "warnings": [
+    "FY21: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY21: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+    "FY22: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY22: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+    "FY23: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY23: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+    "FY24: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY24: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+    "FY25: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY25: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+    "FY26: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY26: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)"
+   ],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹4,35,112 cr in FY26, up 20.4% on FY25; 27.0% a year (CAGR) since FY21 (₹1,31,634 cr).",
+     "key": "readout:BFL:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY26: Deposits (15.8%), Subordinated debt (0.6%).",
+     "key": "readout:BFL:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY21: Deposits −3.9 pp, Subordinated debt −2.3 pp.",
+     "key": "readout:BFL:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 7.20% in FY26 (−37 bps vs FY25).",
+     "key": "readout:BFL:Borrowing cost"
+    },
+    {
+     "area": "Investment book",
+     "text": "Investment book of ₹30,578 cr in FY26.",
+     "key": "readout:BFL:Investment book"
+    },
+    {
+     "area": "Data notes",
+     "text": "FY21: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY21: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY22: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY22: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY23: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY23: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY24: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY24: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY25: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY25: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY26: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY26: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+     "key": "readout:BFL:Data notes"
+    }
+   ]
+  },
+  {
+   "key": "MAHINDRA",
+   "name": "Mahindra Finance",
+   "short": "Mahindra",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Non-convertible debentures (Secured)",
+      "category": "Secured NCDs",
+      "values": {
+       "FY21": 17447.53,
+       "FY22": 17928.09,
+       "FY23": 20985.63,
+       "FY24": 23284.16,
+       "FY25": 25239.18,
+       "FY26": 22351.62
+      },
+      "pages": {
+       "FY21": 202,
+       "FY22": 202,
+       "FY23": 276,
+       "FY24": 237,
+       "FY25": 237,
+       "FY26": 277
+      }
+     },
+     {
+      "label": "Non-convertible debentures (Unsecured)",
+      "category": "Unsecured NCDs",
+      "values": {
+       "FY21": 1379.24,
+       "FY22": 2822.72,
+       "FY23": 2641.36,
+       "FY24": 2632.6,
+       "FY25": 2163.31,
+       "FY26": 1479.49
+      },
+      "pages": {
+       "FY21": 202,
+       "FY22": 202,
+       "FY23": 276,
+       "FY24": 237,
+       "FY25": 237,
+       "FY26": 277
+      }
+     },
+     {
+      "label": "Commercial Papers (Unsecured)",
+      "category": "Commercial paper",
+      "values": {
+       "FY21": 494.52,
+       "FY22": 496.56,
+       "FY23": 3936,
+       "FY24": 5068.15,
+       "FY25": 2459.41,
+       "FY26": 6896.79
+      },
+      "pages": {
+       "FY21": 202,
+       "FY22": 202,
+       "FY23": 276,
+       "FY24": 237,
+       "FY25": 237,
+       "FY26": 277
+      }
+     },
+     {
+      "label": "Rupee Denominated Secured Bonds overseas (Masala Bonds)",
+      "category": "ECB bonds",
+      "values": {
+       "FY21": 349.75,
+       "FY22": 349.78,
+       "FY23": 349.8,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "pages": {
+       "FY21": 202,
+       "FY22": 202,
+       "FY23": 276,
+       "FY24": 237,
+       "FY25": 237,
+       "FY26": 277
+      }
+     },
+     {
+      "label": "Term loans from banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 17071.85,
+       "FY22": 17617.7,
+       "FY24": 48647.02,
+       "FY25": 54837.66
+      },
+      "pages": {
+       "FY21": 203,
+       "FY22": 203,
+       "FY24": 238,
+       "FY25": 238
+      }
+     },
+     {
+      "label": "from banks in foreign currency",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 0,
+       "FY22": 42.29,
+       "FY24": 64.54,
+       "FY25": 110.91,
+       "FY26": 340.31
+      },
+      "pages": {
+       "FY21": 203,
+       "FY22": 203,
+       "FY24": 238,
+       "FY25": 238,
+       "FY26": 278
+      }
+     },
+     {
+      "label": "External Commercial Borrowings",
+      "category": "ECB loans",
+      "values": {
+       "FY21": 3680.55,
+       "FY22": 2177.52,
+       "FY24": 2156.61,
+       "FY25": 7022.09,
+       "FY26": 5722.28
+      },
+      "pages": {
+       "FY21": 203,
+       "FY22": 203,
+       "FY24": 238,
+       "FY25": 238,
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Associated liabilities in respect of securitisation transactions",
+      "category": "Securitisation",
+      "values": {
+       "FY21": 10390.77,
+       "FY22": 8111.81,
+       "FY24": 5614.77,
+       "FY25": 8744.61
+      },
+      "pages": {
+       "FY21": 203,
+       "FY22": 203,
+       "FY24": 238,
+       "FY25": 238
+      }
+     },
+     {
+      "label": "from other parties (National Housing Bank)",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY21": 239.25,
+       "FY22": 175.25
+      },
+      "pages": {
+       "FY21": 203,
+       "FY22": 203
+      }
+     },
+     {
+      "label": "from banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 90,
+       "FY22": 85,
+       "FY24": 2.47,
+       "FY25": 0
+      },
+      "pages": {
+       "FY21": 203,
+       "FY22": 203,
+       "FY24": 238,
+       "FY25": 238
+      }
+     },
+     {
+      "label": "Inter-corporate deposits (ICDs)",
+      "category": "Deposits",
+      "values": {
+       "FY21": 981.86,
+       "FY22": 434.26,
+       "FY24": 94.99,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "pages": {
+       "FY21": 203,
+       "FY22": 203,
+       "FY24": 238,
+       "FY25": 238,
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Loans (other than ICD)",
+      "category": "Other borrowings",
+      "values": {
+       "FY21": 0,
+       "FY22": 8.26,
+       "FY24": 25.05,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "pages": {
+       "FY21": 203,
+       "FY22": 203,
+       "FY24": 238,
+       "FY25": 238,
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Public deposits",
+      "category": "Deposits",
+      "values": {
+       "FY21": 9366.16,
+       "FY22": 8286.26,
+       "FY23": 5458.74
+      },
+      "pages": {
+       "FY21": 205,
+       "FY22": 205,
+       "FY23": 279
+      }
+     },
+     {
+      "label": "Subordinated redeemable non-convertible debentures – private placement",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 1146.92,
+       "FY22": 1179.36
+      },
+      "pages": {
+       "FY21": 205,
+       "FY22": 205
+      }
+     },
+     {
+      "label": "Subordinated redeemable non-convertible debentures – retail public issue",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 2462.55,
+       "FY22": 2410.77
+      },
+      "pages": {
+       "FY21": 205,
+       "FY22": 205
+      }
+     },
+     {
+      "label": "Borrowings (other than debt securities) (balance sheet total)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY23": 44154.4
+      },
+      "pages": {
+       "FY23": 259
+      }
+     },
+     {
+      "label": "Subordinated redeemable non-convertible debentures - private placement",
+      "category": "Subordinated debt",
+      "values": {
+       "FY23": 1489.23,
+       "FY24": 2113.08,
+       "FY25": 3541.57
+      },
+      "pages": {
+       "FY23": 279,
+       "FY24": 240,
+       "FY25": 240
+      }
+     },
+     {
+      "label": "Subordinated redeemable non-convertible debentures - retail public issue",
+      "category": "Subordinated debt",
+      "values": {
+       "FY23": 2413.4,
+       "FY24": 2640.38,
+       "FY25": 2562.27
+      },
+      "pages": {
+       "FY23": 279,
+       "FY24": 240,
+       "FY25": 240
+      }
+     },
+     {
+      "label": "Triparty repo dealing and settlement (TREPs) against Government",
+      "category": "Repo, TREPS & CBLO",
+      "values": {
+       "FY24": 0,
+       "FY25": 999.82
+      },
+      "pages": {
+       "FY24": 238,
+       "FY25": 238
+      }
+     },
+     {
+      "label": "securities from other parties (National Housing Bank)",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY24": 0,
+       "FY25": 0
+      },
+      "pages": {
+       "FY24": 238,
+       "FY25": 238
+      }
+     },
+     {
+      "label": "from other parties",
+      "category": "Other borrowings",
+      "values": {
+       "FY24": 150.82,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "pages": {
+       "FY24": 238,
+       "FY25": 238,
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Loans repayable on demand from banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY24": 0,
+       "FY25": 29.6
+      },
+      "pages": {
+       "FY24": 238,
+       "FY25": 238
+      }
+     },
+     {
+      "label": "Cash credit facilities with banks",
+      "category": "Cash credit & WCDL",
+      "values": {
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "pages": {
+       "FY24": 238,
+       "FY25": 238,
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Inter-corporate deposits (ICDs) other than related parties",
+      "category": "Deposits",
+      "values": {
+       "FY24": 187.6,
+       "FY25": 8.84,
+       "FY26": 23.36
+      },
+      "pages": {
+       "FY24": 238,
+       "FY25": 238,
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Public deposits *",
+      "category": "Deposits",
+      "values": {
+       "FY24": 6035.46,
+       "FY25": 6839.02
+      },
+      "pages": {
+       "FY24": 240,
+       "FY25": 240
+      }
+     },
+     {
+      "label": "Accepted from corporates",
+      "category": "Deposits",
+      "values": {
+       "FY24": 1497.73,
+       "FY25": 4534.95,
+       "FY26": 7145.83
+      },
+      "pages": {
+       "FY24": 240,
+       "FY25": 240,
+       "FY26": 280
+      }
+     },
+     {
+      "label": "Secured from banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY26": 58582.89000000001
+      },
+      "pages": {
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Associated liabilities in respect of securitisation",
+      "category": "Securitisation",
+      "values": {
+       "FY26": 12943.51
+      },
+      "pages": {
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Triparty repo dealing and settlement (TREPs) against",
+      "category": "Repo, TREPS & CBLO",
+      "values": {
+       "FY26": 0
+      },
+      "pages": {
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Government securities from other parties (National Housing Bank)",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY26": 0
+      },
+      "pages": {
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Unsecured from banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY26": 0
+      },
+      "pages": {
+       "FY26": 278
+      }
+     },
+     {
+      "label": "Public deposits*",
+      "category": "Deposits",
+      "values": {
+       "FY26": 6983.78
+      },
+      "pages": {
+       "FY26": 280
+      }
+     },
+     {
+      "label": "Subordinated redeemable non-convertible debentures",
+      "category": "Subordinated debt",
+      "values": {
+       "FY26": 5900.58
+      },
+      "pages": {
+       "FY26": 281
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY21": 65100.95000000001,
+     "FY22": 62125.630000000005,
+     "FY23": 81428.56,
+     "FY24": 100215.43000000002,
+     "FY25": 119093.24000000002,
+     "FY26": 128370.44
+    },
+    "mix": {
+     "categories": [
+      "Secured NCDs",
+      "Unsecured NCDs",
+      "Commercial paper",
+      "Bank term loans",
+      "FI & NHB loans",
+      "ECB loans",
+      "ECB bonds",
+      "Repo, TREPS & CBLO",
+      "Securitisation",
+      "Deposits",
+      "Subordinated debt",
+      "Other borrowings",
+      "Borrowings (not split)"
+     ],
+     "amounts": {
+      "Secured NCDs": {
+       "FY21": 17447.53,
+       "FY22": 17928.09,
+       "FY23": 20985.63,
+       "FY24": 23284.16,
+       "FY25": 25239.18,
+       "FY26": 22351.62
+      },
+      "Unsecured NCDs": {
+       "FY21": 1379.24,
+       "FY22": 2822.72,
+       "FY23": 2641.36,
+       "FY24": 2632.6,
+       "FY25": 2163.31,
+       "FY26": 1479.49
+      },
+      "Commercial paper": {
+       "FY21": 494.52,
+       "FY22": 496.56,
+       "FY23": 3936,
+       "FY24": 5068.15,
+       "FY25": 2459.41,
+       "FY26": 6896.79
+      },
+      "Bank term loans": {
+       "FY21": 17161.85,
+       "FY22": 17744.99,
+       "FY23": 0,
+       "FY24": 48714.03,
+       "FY25": 54978.170000000006,
+       "FY26": 58923.200000000004
+      },
+      "FI & NHB loans": {
+       "FY21": 239.25,
+       "FY22": 175.25,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "ECB loans": {
+       "FY21": 3680.55,
+       "FY22": 2177.52,
+       "FY23": 0,
+       "FY24": 2156.61,
+       "FY25": 7022.09,
+       "FY26": 5722.28
+      },
+      "ECB bonds": {
+       "FY21": 349.75,
+       "FY22": 349.78,
+       "FY23": 349.8,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Repo, TREPS & CBLO": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 999.82,
+       "FY26": 0
+      },
+      "Securitisation": {
+       "FY21": 10390.77,
+       "FY22": 8111.81,
+       "FY23": 0,
+       "FY24": 5614.77,
+       "FY25": 8744.61,
+       "FY26": 12943.51
+      },
+      "Deposits": {
+       "FY21": 10348.02,
+       "FY22": 8720.52,
+       "FY23": 5458.74,
+       "FY24": 7815.780000000001,
+       "FY25": 11382.810000000001,
+       "FY26": 14152.97
+      },
+      "Subordinated debt": {
+       "FY21": 3609.4700000000003,
+       "FY22": 3590.13,
+       "FY23": 3902.63,
+       "FY24": 4753.46,
+       "FY25": 6103.84,
+       "FY26": 5900.58
+      },
+      "Other borrowings": {
+       "FY21": 0,
+       "FY22": 8.26,
+       "FY23": 0,
+       "FY24": 175.87,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Borrowings (not split)": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 44154.4,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      }
+     },
+     "shares": {
+      "Secured NCDs": {
+       "FY21": 0.2680073025048021,
+       "FY22": 0.28857799912854,
+       "FY23": 0.2577182993288841,
+       "FY24": 0.23234106763798743,
+       "FY25": 0.2119278978387018,
+       "FY26": 0.17411812252104145
+      },
+      "Unsecured NCDs": {
+       "FY21": 0.021186173166443802,
+       "FY22": 0.0454356760647739,
+       "FY23": 0.032437758938632835,
+       "FY24": 0.02626940781474469,
+       "FY25": 0.01816484294154731,
+       "FY26": 0.01152516108848735
+      },
+      "Commercial paper": {
+       "FY21": 0.007596202513173769,
+       "FY22": 0.00799283645091406,
+       "FY23": 0.0483368488893823,
+       "FY24": 0.0505725515521911,
+       "FY25": 0.02065113015650594,
+       "FY26": 0.05372568638075868
+      },
+      "Bank term loans": {
+       "FY21": 0.2636190408895722,
+       "FY22": 0.2856307453139711,
+       "FY23": 0,
+       "FY24": 0.4860931096139585,
+       "FY25": 0.46163972027295586,
+       "FY26": 0.4590090989794847
+      },
+      "FI & NHB loans": {
+       "FY21": 0.0036750615774424175,
+       "FY22": 0.0028208969470410196,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "ECB loans": {
+       "FY21": 0.05653604133273016,
+       "FY22": 0.03505026830311419,
+       "FY23": 0,
+       "FY24": 0.02151974002406615,
+       "FY25": 0.05896296045014813,
+       "FY26": 0.04457630588475041
+      },
+      "ECB bonds": {
+       "FY21": 0.005372425440796178,
+       "FY22": 0.005630204474385209,
+       "FY23": 0.004295790076602116,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Repo, TREPS & CBLO": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.00839527079790591,
+       "FY26": 0
+      },
+      "Securitisation": {
+       "FY21": 0.15961011321647378,
+       "FY22": 0.13057107026520295,
+       "FY23": 0,
+       "FY24": 0.05602700103167745,
+       "FY25": 0.07342658575751235,
+       "FY26": 0.1008293653897268
+      },
+      "Deposits": {
+       "FY21": 0.15895344077160162,
+       "FY22": 0.1403691197980608,
+       "FY23": 0.06703716730346208,
+       "FY24": 0.07798978660272174,
+       "FY25": 0.09557897660690061,
+       "FY26": 0.11025100482634476
+      },
+      "Subordinated debt": {
+       "FY21": 0.055444198586963776,
+       "FY22": 0.05778822685580814,
+       "FY23": 0.04792704181432166,
+       "FY24": 0.04743241634546695,
+       "FY25": 0.05125261517782201,
+       "FY26": 0.04596525492940586
+      },
+      "Other borrowings": {
+       "FY21": 0,
+       "FY22": 0.00013295639818863806,
+       "FY23": 0,
+       "FY24": 0.0017549193771857284,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Borrowings (not split)": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0.5422470936487149,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      }
+     }
+    },
+    "finance_cost": {
+     "FY21": 5307.57,
+     "FY22": 4417.37,
+     "FY23": 5094.3,
+     "FY24": 6959.2,
+     "FY25": 8415.43,
+     "FY26": 8933.56
+    },
+    "avg_borrowing": {
+     "FY22": 63613.29000000001,
+     "FY23": 71777.095,
+     "FY24": 90821.99500000001,
+     "FY25": 109654.33500000002,
+     "FY26": 123731.84000000001
+    },
+    "avg_cost": {
+     "FY22": 0.06944099259761599,
+     "FY23": 0.07097389494517715,
+     "FY24": 0.07662461059130003,
+     "FY25": 0.07674507350758179,
+     "FY26": 0.07220097914974835
+    }
+   },
+   "investments": null,
+   "sources": {
+    "FY21": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip",
+     "column": "previous-year comparative",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 187,
+      "borrowings": 187,
+      "deposits": 187,
+      "subordinated": 187,
+      "finance_cost": 187
+     }
+    },
+    "FY22": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 187,
+      "borrowings": 187,
+      "deposits": 187,
+      "subordinated": 187,
+      "finance_cost": 187
+     }
+    },
+    "FY23": {
+     "report": "FY23",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_22127_M&MFIN_2022_2023_01072023204544_07012023210002.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 259,
+      "borrowings": 259,
+      "deposits": 259,
+      "subordinated": 259,
+      "finance_cost": 259
+     }
+    },
+    "FY24": {
+     "report": "FY25",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26610_M&MFIN_2024_2025_A_26062025104048.pdf",
+     "column": "previous-year comparative",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 219,
+      "borrowings": 219,
+      "deposits": 219,
+      "subordinated": 219,
+      "finance_cost": 219
+     }
+    },
+    "FY25": {
+     "report": "FY25",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26610_M&MFIN_2024_2025_A_26062025104048.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 219,
+      "borrowings": 219,
+      "deposits": 219,
+      "subordinated": 219,
+      "finance_cost": 219
+     }
+    },
+    "FY26": {
+     "report": "FY26",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 260,
+      "borrowings": 260,
+      "deposits": 260,
+      "subordinated": 260,
+      "finance_cost": 260
+     }
+    }
+   },
+   "warnings": [
+    "FY23: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)"
+   ],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹1,28,370 cr in FY26, up 7.8% on FY25; 14.5% a year (CAGR) since FY21 (₹65,101 cr).",
+     "key": "readout:MAHINDRA:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY26: Bank term loans (45.9%), Secured NCDs (17.4%), Deposits (11.0%).",
+     "key": "readout:MAHINDRA:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY21: Bank term loans +19.5 pp, Secured NCDs −9.4 pp.",
+     "key": "readout:MAHINDRA:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 7.22% in FY26 (−45 bps vs FY25).",
+     "key": "readout:MAHINDRA:Borrowing cost"
+    },
+    {
+     "area": "Data notes",
+     "text": "FY23: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+     "key": "readout:MAHINDRA:Data notes"
+    }
+   ]
+  },
+  {
+   "key": "SHRIRAM",
+   "name": "Shriram Finance",
+   "short": "Shriram",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Public issue ¥",
+      "category": "Secured NCDs",
+      "values": {
+       "FY21": 5776.24,
+       "FY22": 2500.63,
+       "FY23": 2508.89,
+       "FY24": 1128.46,
+       "FY25": 732.92,
+       "FY26": 737.72
+      },
+      "pages": {
+       "FY21": 273,
+       "FY22": 273,
+       "FY23": 365,
+       "FY24": 391,
+       "FY25": 443,
+       "FY26": 229
+      }
+     },
+     {
+      "label": "Privately placed ¥ ¥",
+      "category": "Secured NCDs",
+      "values": {
+       "FY21": 15153.29,
+       "FY22": 18768.05,
+       "FY23": 28840.67,
+       "FY24": 31568.47,
+       "FY25": 37563.97,
+       "FY26": 38876.91
+      },
+      "pages": {
+       "FY21": 273,
+       "FY22": 273,
+       "FY23": 365,
+       "FY24": 391,
+       "FY25": 443,
+       "FY26": 229
+      }
+     },
+     {
+      "label": "External commercial bond",
+      "category": "ECB bonds",
+      "values": {
+       "FY21": 17779.55,
+       "FY22": 19011.29,
+       "FY23": 12513.28,
+       "FY24": 10948.31,
+       "FY25": 15851.97,
+       "FY26": 13258.56
+      },
+      "pages": {
+       "FY21": 273,
+       "FY22": 273,
+       "FY23": 365,
+       "FY24": 391,
+       "FY25": 443,
+       "FY26": 229
+      }
+     },
+     {
+      "label": "Senior secured notes",
+      "category": "ECB bonds",
+      "values": {
+       "FY21": 888.35,
+       "FY22": 891.4,
+       "FY23": 894.73,
+       "FY24": 0
+      },
+      "pages": {
+       "FY21": 273,
+       "FY22": 273,
+       "FY23": 365,
+       "FY24": 391
+      }
+     },
+     {
+      "label": "Privately placed",
+      "category": "Unsecured NCDs",
+      "values": {
+       "FY21": 464.44,
+       "FY22": 85.18,
+       "FY23": 147.34,
+       "FY24": 125.13,
+       "FY25": 0
+      },
+      "pages": {
+       "FY21": 273,
+       "FY22": 273,
+       "FY23": 365,
+       "FY24": 391,
+       "FY25": 443
+      }
+     },
+     {
+      "label": "Term loan from banks - INR",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 13304.7,
+       "FY22": 16755.62,
+       "FY23": 36352.93,
+       "FY24": 42205.39,
+       "FY25": 35347.15,
+       "FY26": 36880.41
+      },
+      "pages": {
+       "FY21": 273,
+       "FY22": 273,
+       "FY23": 366,
+       "FY24": 398,
+       "FY25": 449,
+       "FY26": 231
+      }
+     },
+     {
+      "label": "Term loan from financial institutions/corporates - INR",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY21": 3783.2,
+       "FY22": 5685.24,
+       "FY23": 9427.8,
+       "FY24": 10539.23,
+       "FY26": 7495.37
+      },
+      "pages": {
+       "FY21": 273,
+       "FY22": 273,
+       "FY23": 366,
+       "FY24": 398,
+       "FY26": 231
+      }
+     },
+     {
+      "label": "External commercial borrowing - FCNR",
+      "category": "ECB loans",
+      "values": {
+       "FY21": 4122.49,
+       "FY22": 4243.13,
+       "FY23": 9828.01,
+       "FY24": 14467.05
+      },
+      "pages": {
+       "FY21": 273,
+       "FY22": 273,
+       "FY23": 366,
+       "FY24": 398
+      }
+     },
+     {
+      "label": "Loans repayable on demand from banks (Cash credit from banks)",
+      "category": "Cash credit & WCDL",
+      "values": {
+       "FY21": 667.38,
+       "FY22": 454.86,
+       "FY23": 459.1,
+       "FY24": 906.04,
+       "FY25": 0.92
+      },
+      "pages": {
+       "FY21": 273,
+       "FY22": 273,
+       "FY23": 366,
+       "FY24": 398,
+       "FY25": 449
+      }
+     },
+     {
+      "label": "Other loans - INR -Securitisation liabilities",
+      "category": "Securitisation",
+      "values": {
+       "FY21": 23403.6,
+       "FY22": 19538.08,
+       "FY23": 22476.91,
+       "FY24": 30034.86
+      },
+      "pages": {
+       "FY21": 273,
+       "FY22": 273,
+       "FY23": 366,
+       "FY24": 398
+      }
+     },
+     {
+      "label": "unsecured i. Public deposits (refer note 65) *",
+      "category": "Deposits",
+      "values": {
+       "FY21": 15790.71,
+       "FY22": 20190.08,
+       "FY23": 34671.99
+      },
+      "pages": {
+       "FY21": 274,
+       "FY22": 274,
+       "FY23": 366
+      }
+     },
+     {
+      "label": "ii. From Banks",
+      "category": "Deposits",
+      "values": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 82.49
+      },
+      "pages": {
+       "FY21": 274,
+       "FY22": 274,
+       "FY23": 366,
+       "FY24": 403,
+       "FY25": 453,
+       "FY26": 233
+      }
+     },
+     {
+      "label": "Deposits from corporates **",
+      "category": "Deposits",
+      "values": {
+       "FY21": 392.11,
+       "FY22": 1729.76,
+       "FY24": 1641.38,
+       "FY26": 5345.08
+      },
+      "pages": {
+       "FY21": 274,
+       "FY22": 274,
+       "FY24": 403,
+       "FY26": 233
+      }
+     },
+     {
+      "label": "Inter-corporate deposits ***",
+      "category": "Deposits",
+      "values": {
+       "FY21": 49.59,
+       "FY22": 29.14,
+       "FY23": 0
+      },
+      "pages": {
+       "FY21": 274,
+       "FY22": 274,
+       "FY23": 366
+      }
+     },
+     {
+      "label": "Subordinated debts - Debentures #",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 4620.76,
+       "FY22": 4614.25,
+       "FY23": 4593.63,
+       "FY24": 4449.3,
+       "FY25": 2513.98,
+       "FY26": 2418.57
+      },
+      "pages": {
+       "FY21": 274,
+       "FY22": 274,
+       "FY23": 366,
+       "FY24": 403,
+       "FY25": 454,
+       "FY26": 233
+      }
+     },
+     {
+      "label": "Commercial papers",
+      "category": "Commercial paper",
+      "values": {
+       "FY23": 19.12,
+       "FY24": 2680.31,
+       "FY25": 0
+      },
+      "pages": {
+       "FY23": 365,
+       "FY24": 391,
+       "FY25": 443
+      }
+     },
+     {
+      "label": "iii. From Others deposits from corporates **",
+      "category": "Deposits",
+      "values": {
+       "FY23": 1467.84
+      },
+      "pages": {
+       "FY23": 366
+      }
+     },
+     {
+      "label": "Bank Overdrafts",
+      "category": "Cash credit & WCDL",
+      "values": {
+       "FY24": 1999.87
+      },
+      "pages": {
+       "FY24": 398
+      }
+     },
+     {
+      "label": "Unsecured i. Public deposits (refer note 62) *",
+      "category": "Deposits",
+      "values": {
+       "FY24": 42802.28
+      },
+      "pages": {
+       "FY24": 403
+      }
+     },
+     {
+      "label": "Term loan from banks - FCNR",
+      "category": "Bank term loans",
+      "values": {
+       "FY25": 2702.01,
+       "FY26": 5230.03
+      },
+      "pages": {
+       "FY25": 449,
+       "FY26": 231
+      }
+     },
+     {
+      "label": "Term loan from financial institutions/ corporates - INR",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY25": 9864.34
+      },
+      "pages": {
+       "FY25": 449
+      }
+     },
+     {
+      "label": "Term loan from financial institutions/ corporates - FCNR",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY25": 1425
+      },
+      "pages": {
+       "FY25": 449
+      }
+     },
+     {
+      "label": "Constituent's Subsidiary General Ledger loan (CSGL loan)",
+      "category": "Repo, TREPS & CBLO",
+      "values": {
+       "FY25": 402.97,
+       "FY26": 2.08
+      },
+      "pages": {
+       "FY25": 449,
+       "FY26": 231
+      }
+     },
+     {
+      "label": "External commercial borrowing",
+      "category": "ECB loans",
+      "values": {
+       "FY25": 33653.95,
+       "FY26": 36255.3
+      },
+      "pages": {
+       "FY25": 449,
+       "FY26": 231
+      }
+     },
+     {
+      "label": "Other loans - securitisation liabilities - INR",
+      "category": "Securitisation",
+      "values": {
+       "FY25": 38052.08
+      },
+      "pages": {
+       "FY25": 449
+      }
+     },
+     {
+      "label": "Unsecured i. Public deposits",
+      "category": "Deposits",
+      "values": {
+       "FY25": 53452.81
+      },
+      "pages": {
+       "FY25": 453
+      }
+     },
+     {
+      "label": "Deposits from corporates**",
+      "category": "Deposits",
+      "values": {
+       "FY25": 2633.18
+      },
+      "pages": {
+       "FY25": 453
+      }
+     },
+     {
+      "label": "Term loan from financial institutions/corporates - FCNR",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY26": 1597.09
+      },
+      "pages": {
+       "FY26": 231
+      }
+     },
+     {
+      "label": "Other loans -Securitisation liabilities- INR",
+      "category": "Securitisation",
+      "values": {
+       "FY26": 38459.58
+      },
+      "pages": {
+       "FY26": 231
+      }
+     },
+     {
+      "label": "Unsecured i. Public deposits *",
+      "category": "Deposits",
+      "values": {
+       "FY26": 64052.77
+      },
+      "pages": {
+       "FY26": 233
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY21": 106196.40999999997,
+     "FY22": 114496.70999999999,
+     "FY23": 164202.24,
+     "FY24": 195496.08,
+     "FY25": 234197.25000000003,
+     "FY26": 250691.95999999996
+    },
+    "mix": {
+     "categories": [
+      "Secured NCDs",
+      "Unsecured NCDs",
+      "Commercial paper",
+      "Bank term loans",
+      "FI & NHB loans",
+      "Cash credit & WCDL",
+      "ECB loans",
+      "ECB bonds",
+      "Repo, TREPS & CBLO",
+      "Securitisation",
+      "Deposits",
+      "Subordinated debt"
+     ],
+     "amounts": {
+      "Secured NCDs": {
+       "FY21": 20929.53,
+       "FY22": 21268.68,
+       "FY23": 31349.559999999998,
+       "FY24": 32696.93,
+       "FY25": 38296.89,
+       "FY26": 39614.630000000005
+      },
+      "Unsecured NCDs": {
+       "FY21": 464.44,
+       "FY22": 85.18,
+       "FY23": 147.34,
+       "FY24": 125.13,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Commercial paper": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 19.12,
+       "FY24": 2680.31,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Bank term loans": {
+       "FY21": 13304.7,
+       "FY22": 16755.62,
+       "FY23": 36352.93,
+       "FY24": 42205.39,
+       "FY25": 38049.16,
+       "FY26": 42110.44
+      },
+      "FI & NHB loans": {
+       "FY21": 3783.2,
+       "FY22": 5685.24,
+       "FY23": 9427.8,
+       "FY24": 10539.23,
+       "FY25": 11289.34,
+       "FY26": 9092.46
+      },
+      "Cash credit & WCDL": {
+       "FY21": 667.38,
+       "FY22": 454.86,
+       "FY23": 459.1,
+       "FY24": 2905.91,
+       "FY25": 0.92,
+       "FY26": 0
+      },
+      "ECB loans": {
+       "FY21": 4122.49,
+       "FY22": 4243.13,
+       "FY23": 9828.01,
+       "FY24": 14467.05,
+       "FY25": 33653.95,
+       "FY26": 36255.3
+      },
+      "ECB bonds": {
+       "FY21": 18667.899999999998,
+       "FY22": 19902.690000000002,
+       "FY23": 13408.01,
+       "FY24": 10948.31,
+       "FY25": 15851.97,
+       "FY26": 13258.56
+      },
+      "Repo, TREPS & CBLO": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 402.97,
+       "FY26": 2.08
+      },
+      "Securitisation": {
+       "FY21": 23403.6,
+       "FY22": 19538.08,
+       "FY23": 22476.91,
+       "FY24": 30034.86,
+       "FY25": 38052.08,
+       "FY26": 38459.58
+      },
+      "Deposits": {
+       "FY21": 16232.41,
+       "FY22": 21948.98,
+       "FY23": 36139.829999999994,
+       "FY24": 44443.659999999996,
+       "FY25": 56085.99,
+       "FY26": 69480.34
+      },
+      "Subordinated debt": {
+       "FY21": 4620.76,
+       "FY22": 4614.25,
+       "FY23": 4593.63,
+       "FY24": 4449.3,
+       "FY25": 2513.98,
+       "FY26": 2418.57
+      }
+     },
+     "shares": {
+      "Secured NCDs": {
+       "FY21": 0.19708321590155453,
+       "FY22": 0.18575800125610598,
+       "FY23": 0.19092041618920666,
+       "FY24": 0.16725107736175582,
+       "FY25": 0.16352408066277463,
+       "FY26": 0.15802114276022258
+      },
+      "Unsecured NCDs": {
+       "FY21": 0.004373405843003545,
+       "FY22": 0.0007439515074275934,
+       "FY23": 0.0008973081000600236,
+       "FY24": 0.0006400639849146847,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Commercial paper": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0.00011644177326691769,
+       "FY24": 0.013710300482751368,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Bank term loans": {
+       "FY21": 0.12528389613170543,
+       "FY22": 0.1463414974980504,
+       "FY23": 0.2213911941761574,
+       "FY24": 0.21588867664251887,
+       "FY25": 0.16246629710639215,
+       "FY26": 0.1679768270191035
+      },
+      "FI & NHB loans": {
+       "FY21": 0.03562455642332919,
+       "FY22": 0.04965417783620158,
+       "FY23": 0.05741578190407146,
+       "FY24": 0.053910185820605715,
+       "FY25": 0.048204408890369116,
+       "FY26": 0.036269451960086796
+      },
+      "Cash credit & WCDL": {
+       "FY21": 0.006284393229488644,
+       "FY22": 0.003972690569012857,
+       "FY23": 0.0027959423696047024,
+       "FY24": 0.014864287815898918,
+       "FY25": 0.000003928312565583071,
+       "FY26": 0
+      },
+      "ECB loans": {
+       "FY21": 0.03881948551744829,
+       "FY22": 0.03705896876862226,
+       "FY23": 0.05985308117599371,
+       "FY24": 0.07400173957452241,
+       "FY25": 0.14369916811576564,
+       "FY26": 0.14462091245367426
+      },
+      "ECB bonds": {
+       "FY21": 0.17578654495006002,
+       "FY22": 0.17382761478473926,
+       "FY23": 0.08165546340902537,
+       "FY24": 0.056002708596509965,
+       "FY25": 0.06768640536983248,
+       "FY26": 0.05288785487974964
+      },
+      "Repo, TREPS & CBLO": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.0017206436027750111,
+       "FY26": 0.000008297035134273953
+      },
+      "Securitisation": {
+       "FY21": 0.22038033112418776,
+       "FY22": 0.17064315647148293,
+       "FY23": 0.13688552604398088,
+       "FY24": 0.15363407798253553,
+       "FY25": 0.1624787652288829,
+       "FY26": 0.15341369543722108
+      },
+      "Deposits": {
+       "FY21": 0.1528527188442623,
+       "FY22": 0.19169965669755926,
+       "FY23": 0.22009340432871072,
+       "FY24": 0.22733785761842384,
+       "FY25": 0.23948184703278963,
+       "FY26": 0.2771542414044711
+      },
+      "Subordinated debt": {
+       "FY21": 0.04351145203496052,
+       "FY22": 0.04030028461079799,
+       "FY23": 0.027975440529922128,
+       "FY24": 0.02275902411956291,
+       "FY25": 0.010734455677852748,
+       "FY26": 0.009647577050336998
+      }
+     }
+    },
+    "finance_cost": {
+     "FY21": 9054.26,
+     "FY22": 9734.31,
+     "FY23": 12931.27,
+     "FY24": 15521.76,
+     "FY25": 18454.58,
+     "FY26": 21521.02
+    },
+    "avg_borrowing": {
+     "FY22": 110346.55999999998,
+     "FY23": 139349.47499999998,
+     "FY24": 179849.15999999997,
+     "FY25": 214846.665,
+     "FY26": 242444.60499999998
+    },
+    "avg_cost": {
+     "FY22": 0.08821579938694964,
+     "FY23": 0.0927974073816927,
+     "FY24": 0.08630432302269303,
+     "FY25": 0.08589651601061622,
+     "FY26": 0.08876675148123012
+    }
+   },
+   "investments": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Investments in mutual funds",
+      "category": "Mutual funds",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 266
+      }
+     },
+     {
+      "label": "Investments in government",
+      "category": "Other investments",
+      "values": {
+       "FY22": 2058.34
+      },
+      "pages": {
+       "FY22": 266
+      }
+     },
+     {
+      "label": "Investments in equity",
+      "category": "Equity",
+      "values": {
+       "FY22": 6.74
+      },
+      "pages": {
+       "FY22": 266
+      }
+     },
+     {
+      "label": "Investments in associates (at",
+      "category": "Subsidiaries, associates & JVs",
+      "values": {
+       "FY22": 162.29
+      },
+      "pages": {
+       "FY22": 266
+      }
+     },
+     {
+      "label": "Investments in pass through",
+      "category": "PTCs",
+      "values": {
+       "FY22": 1155.87
+      },
+      "pages": {
+       "FY22": 266
+      }
+     },
+     {
+      "label": "Investments in certificate of",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 266
+      }
+     },
+     {
+      "label": "Investments in commercial",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 266
+      }
+     },
+     {
+      "label": "Others (venture capital fund)",
+      "category": "Other investments",
+      "values": {
+       "FY22": 1.54
+      },
+      "pages": {
+       "FY22": 266
+      }
+     },
+     {
+      "label": "Investments in",
+      "category": "Other investments",
+      "values": {
+       "FY23": 3452.19
+      },
+      "pages": {
+       "FY23": 355
+      }
+     },
+     {
+      "label": "mutual funds ii ) Investments",
+      "category": "Mutual funds",
+      "values": {
+       "FY23": 3154.39
+      },
+      "pages": {
+       "FY23": 355
+      }
+     },
+     {
+      "label": "Investments",
+      "category": "Other investments",
+      "values": {
+       "FY23": 399.12,
+       "FY24": 7415.56,
+       "FY26": 15889.02
+      },
+      "pages": {
+       "FY23": 355,
+       "FY24": 382,
+       "FY26": 225
+      }
+     },
+     {
+      "label": "Investment in",
+      "category": "Other investments",
+      "values": {
+       "FY23": 0,
+       "FY24": 47.32
+      },
+      "pages": {
+       "FY23": 355,
+       "FY24": 382
+      }
+     },
+     {
+      "label": "Others",
+      "category": "Other investments",
+      "values": {
+       "FY23": 1.53
+      },
+      "pages": {
+       "FY23": 355
+      }
+     },
+     {
+      "label": "Investment",
+      "category": "Other investments",
+      "values": {
+       "FY23": 0,
+       "FY24": 6.44
+      },
+      "pages": {
+       "FY23": 355,
+       "FY24": 382
+      }
+     },
+     {
+      "label": "Venture",
+      "category": "Other investments",
+      "values": {
+       "FY24": 1.53,
+       "FY26": 1.52
+      },
+      "pages": {
+       "FY24": 382,
+       "FY26": 225
+      }
+     }
+    ],
+    "total": {
+     "FY21": 3346.77,
+     "FY22": 6971.23,
+     "FY23": 7430.07,
+     "FY24": 9471.82,
+     "FY25": 15787.96,
+     "FY26": 14993.05
+    },
+    "mix": {
+     "categories": [
+      "Mutual funds",
+      "PTCs",
+      "Subsidiaries, associates & JVs",
+      "Equity",
+      "Other investments"
+     ],
+     "amounts": {
+      "Mutual funds": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 3154.39,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "PTCs": {
+       "FY21": 0,
+       "FY22": 1155.87,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Subsidiaries, associates & JVs": {
+       "FY21": 0,
+       "FY22": 162.29,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Equity": {
+       "FY21": 0,
+       "FY22": 6.74,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 2059.88,
+       "FY23": 3852.84,
+       "FY24": 7470.849999999999,
+       "FY25": 0,
+       "FY26": 15890.54
+      }
+     },
+     "shares": {
+      "Mutual funds": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0.4245437795337056,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "PTCs": {
+       "FY21": 0,
+       "FY22": 0.165805747335836,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Subsidiaries, associates & JVs": {
+       "FY21": 0,
+       "FY22": 0.02327996637609145,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Equity": {
+       "FY21": 0,
+       "FY22": 0.0009668308175171384,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0.2954830065856384,
+       "FY23": 0.5185469315901465,
+       "FY24": 0.7887449296967214,
+       "FY25": 0,
+       "FY26": 1.0598604019862536
+      }
+     }
+    }
+   },
+   "sources": {
+    "FY21": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_21840_SRTRANSFIN_2021_2022_12102022150846_10122022160001.zip",
+     "column": "previous-year comparative",
+     "unit": "crore",
+     "pages": {
+      "investments": 236,
+      "debt_securities": 236,
+      "borrowings": 236,
+      "deposits": 236,
+      "subordinated": 236,
+      "finance_cost": 237
+     }
+    },
+    "FY22": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_21840_SRTRANSFIN_2021_2022_12102022150846_10122022160001.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 236,
+      "debt_securities": 236,
+      "borrowings": 236,
+      "deposits": 236,
+      "subordinated": 236,
+      "finance_cost": 237
+     }
+    },
+    "FY23": {
+     "report": "FY23",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_21945_SHRIRAMFIN_2022_2023_31052023233852_06012023070001.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 320,
+      "debt_securities": 320,
+      "borrowings": 320,
+      "deposits": 320,
+      "subordinated": 320,
+      "finance_cost": 321
+     }
+    },
+    "FY24": {
+     "report": "FY24",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_24341_SHRIRAMFIN_2023_2024_06072024172245.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 342,
+      "debt_securities": 342,
+      "borrowings": 342,
+      "deposits": 342,
+      "subordinated": 342,
+      "finance_cost": 343
+     }
+    },
+    "FY25": {
+     "report": "FY25",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_26597_SHRIRAMFIN_2024_2025_A_24062025170941.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 392,
+      "debt_securities": 392,
+      "borrowings": 392,
+      "deposits": 392,
+      "subordinated": 392,
+      "finance_cost": 393
+     }
+    },
+    "FY26": {
+     "report": "FY26",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_29401_SHRIRAMFIN_2025_2026_A_18605156_17062026163904.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 204,
+      "debt_securities": 204,
+      "borrowings": 204,
+      "deposits": 204,
+      "subordinated": 204,
+      "finance_cost": 204
+     }
+    }
+   },
+   "warnings": [],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹2,50,692 cr in FY26, up 7.0% on FY25; 18.7% a year (CAGR) since FY21 (₹1,06,196 cr).",
+     "key": "readout:SHRIRAM:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY26: Deposits (27.7%), Bank term loans (16.8%), Secured NCDs (15.8%).",
+     "key": "readout:SHRIRAM:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY21: Deposits +12.4 pp, ECB bonds −12.3 pp.",
+     "key": "readout:SHRIRAM:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 8.88% in FY26 (+29 bps vs FY25).",
+     "key": "readout:SHRIRAM:Borrowing cost"
+    },
+    {
+     "area": "Investment book",
+     "text": "Investment book of ₹14,993 cr in FY26; largest holding Other investments (106.0%).",
+     "key": "readout:SHRIRAM:Investment book"
+    }
+   ]
+  },
+  {
+   "key": "CHOLA",
+   "name": "Cholamandalam Finance",
+   "short": "Chola",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Medium - Term - Secured",
+      "category": "Secured NCDs",
+      "values": {
+       "FY21": 9342.630000000001,
+       "FY22": 10529.95
+      },
+      "pages": {
+       "FY21": 234,
+       "FY22": 234
+      }
+     },
+     {
+      "label": "Medium - Term - Unsecured",
+      "category": "Unsecured NCDs",
+      "values": {
+       "FY21": 0,
+       "FY22": 25
+      },
+      "pages": {
+       "FY21": 234,
+       "FY22": 234
+      }
+     },
+     {
+      "label": "Commercial Papers - Unsecured",
+      "category": "Commercial paper",
+      "values": {
+       "FY21": 3015.04,
+       "FY22": 2766.15,
+       "FY23": 4316.78,
+       "FY24": 3305.69,
+       "FY25": 4060.45,
+       "FY26": 10848.41
+      },
+      "pages": {
+       "FY21": 234,
+       "FY22": 234,
+       "FY23": 276,
+       "FY24": 280,
+       "FY25": 279,
+       "FY26": 301
+      }
+     },
+     {
+      "label": "Rupee Loans",
+      "category": "Other borrowings",
+      "values": {
+       "FY21": 35682.18,
+       "FY22": 41873.73,
+       "FY23": 52660.23,
+       "FY24": 62118.31,
+       "FY25": 89030.58,
+       "FY26": 104654.54999999999
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 278,
+       "FY24": 284,
+       "FY25": 283,
+       "FY26": 304
+      }
+     },
+     {
+      "label": "Foreign currency Loans",
+      "category": "Other borrowings",
+      "values": {
+       "FY21": 0,
+       "FY22": 615.77,
+       "FY23": 827.99,
+       "FY24": 0
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 278,
+       "FY24": 284
+      }
+     },
+     {
+      "label": "External Commercial Borrowings",
+      "category": "ECB loans",
+      "values": {
+       "FY21": 3770.99,
+       "FY22": 3388.28,
+       "FY23": 2802.59,
+       "FY24": 5556.860000000001,
+       "FY25": 13226.36,
+       "FY26": 15515.890000000001
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 278,
+       "FY24": 284,
+       "FY25": 283,
+       "FY26": 304
+      }
+     },
+     {
+      "label": "Short term loans",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 200,
+       "FY22": 0,
+       "FY23": 200,
+       "FY24": 0
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 278,
+       "FY24": 284
+      }
+     },
+     {
+      "label": "Financial Institutions - Rupee Loans",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY21": 1727.8600000000001,
+       "FY22": 1538.94,
+       "FY23": 4307.15,
+       "FY24": 9324.77
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 278,
+       "FY24": 284
+      }
+     },
+     {
+      "label": "Securitisation - Rupee Loans",
+      "category": "Securitisation",
+      "values": {
+       "FY21": 4344.52,
+       "FY22": 3433.06,
+       "FY23": 9982.57,
+       "FY25": 26666.52,
+       "FY26": 31552.44
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 278,
+       "FY25": 283,
+       "FY26": 304
+      }
+     },
+     {
+      "label": "Loan repayable on demand - Secured from Banks - Rupee Loans (Refer Note 8 and 20.1(vi))",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 1456.71,
+       "FY22": 1154.74,
+       "FY23": 2405.66
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 278
+      }
+     },
+     {
+      "label": "Perpetual Debt - Unsecured",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 1489.2,
+       "FY22": 1328.99,
+       "FY23": 1529.4,
+       "FY24": 1614.19,
+       "FY25": 2594.38,
+       "FY26": 2698.57
+      },
+      "pages": {
+       "FY21": 240,
+       "FY22": 240,
+       "FY23": 282,
+       "FY24": 288,
+       "FY25": 287,
+       "FY26": 309
+      }
+     },
+     {
+      "label": "Rupee Denominated Bonds",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 406.84000000000003,
+       "FY22": 407.36,
+       "FY23": 407.94,
+       "FY24": 408.18,
+       "FY25": 408.32,
+       "FY26": 408.52
+      },
+      "pages": {
+       "FY21": 240,
+       "FY22": 240,
+       "FY23": 282,
+       "FY24": 288,
+       "FY25": 287,
+       "FY26": 309
+      }
+     },
+     {
+      "label": "Other Subordinated Debts",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 2294.02,
+       "FY22": 2111.53,
+       "FY23": 2551.56,
+       "FY24": 3128.62,
+       "FY25": 8018.62,
+       "FY26": 10595.62
+      },
+      "pages": {
+       "FY21": 240,
+       "FY22": 240,
+       "FY23": 282,
+       "FY24": 288,
+       "FY25": 287,
+       "FY26": 309
+      }
+     },
+     {
+      "label": "Medium-Term - Secured",
+      "category": "Secured NCDs",
+      "values": {
+       "FY23": 15340.63,
+       "FY24": 19435.62,
+       "FY25": 24088.19,
+       "FY26": 29322.12
+      },
+      "pages": {
+       "FY23": 276,
+       "FY24": 280,
+       "FY25": 279,
+       "FY26": 301
+      }
+     },
+     {
+      "label": "Medium-Term - Unsecured",
+      "category": "Unsecured NCDs",
+      "values": {
+       "FY23": 25,
+       "FY24": 0
+      },
+      "pages": {
+       "FY23": 276,
+       "FY24": 280
+      }
+     },
+     {
+      "label": "Compulsorily Convertible Debentures - Unsecured",
+      "category": "Unsecured NCDs",
+      "values": {
+       "FY24": 2071.45
+      },
+      "pages": {
+       "FY24": 280
+      }
+     },
+     {
+      "label": "Securitisation - Rupee Loans (Refer Note 8)",
+      "category": "Securitisation",
+      "values": {
+       "FY24": 23781.83
+      },
+      "pages": {
+       "FY24": 284
+      }
+     },
+     {
+      "label": "Loan repayable on demand - Secured from Banks - Rupee Loans",
+      "category": "Bank term loans",
+      "values": {
+       "FY24": 3729.36,
+       "FY25": 4868.52,
+       "FY26": 4819.92
+      },
+      "pages": {
+       "FY24": 284,
+       "FY25": 283,
+       "FY26": 304
+      }
+     },
+     {
+      "label": "Compulsorily Convertible Debentures-Unsecured",
+      "category": "Unsecured NCDs",
+      "values": {
+       "FY25": 2074.06,
+       "FY26": 653.57
+      },
+      "pages": {
+       "FY25": 279,
+       "FY26": 301
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY21": 63729.990000000005,
+     "FY22": 69173.5,
+     "FY23": 97357.5,
+     "FY24": 134474.88,
+     "FY25": 175036,
+     "FY26": 211069.61000000002
+    },
+    "mix": {
+     "categories": [
+      "Secured NCDs",
+      "Unsecured NCDs",
+      "Commercial paper",
+      "Bank term loans",
+      "FI & NHB loans",
+      "ECB loans",
+      "Securitisation",
+      "Subordinated debt",
+      "Other borrowings"
+     ],
+     "amounts": {
+      "Secured NCDs": {
+       "FY21": 9342.630000000001,
+       "FY22": 10529.95,
+       "FY23": 15340.63,
+       "FY24": 19435.62,
+       "FY25": 24088.19,
+       "FY26": 29322.12
+      },
+      "Unsecured NCDs": {
+       "FY21": 0,
+       "FY22": 25,
+       "FY23": 25,
+       "FY24": 2071.45,
+       "FY25": 2074.06,
+       "FY26": 653.57
+      },
+      "Commercial paper": {
+       "FY21": 3015.04,
+       "FY22": 2766.15,
+       "FY23": 4316.78,
+       "FY24": 3305.69,
+       "FY25": 4060.45,
+       "FY26": 10848.41
+      },
+      "Bank term loans": {
+       "FY21": 1656.71,
+       "FY22": 1154.74,
+       "FY23": 2605.66,
+       "FY24": 3729.36,
+       "FY25": 4868.52,
+       "FY26": 4819.92
+      },
+      "FI & NHB loans": {
+       "FY21": 1727.8600000000001,
+       "FY22": 1538.94,
+       "FY23": 4307.15,
+       "FY24": 9324.77,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "ECB loans": {
+       "FY21": 3770.99,
+       "FY22": 3388.28,
+       "FY23": 2802.59,
+       "FY24": 5556.860000000001,
+       "FY25": 13226.36,
+       "FY26": 15515.890000000001
+      },
+      "Securitisation": {
+       "FY21": 4344.52,
+       "FY22": 3433.06,
+       "FY23": 9982.57,
+       "FY24": 23781.83,
+       "FY25": 26666.52,
+       "FY26": 31552.44
+      },
+      "Subordinated debt": {
+       "FY21": 4190.0599999999995,
+       "FY22": 3847.88,
+       "FY23": 4488.9,
+       "FY24": 5150.99,
+       "FY25": 11021.32,
+       "FY26": 13702.710000000001
+      },
+      "Other borrowings": {
+       "FY21": 35682.18,
+       "FY22": 42489.5,
+       "FY23": 53488.22,
+       "FY24": 62118.31,
+       "FY25": 89030.58,
+       "FY26": 104654.54999999999
+      }
+     },
+     "shares": {
+      "Secured NCDs": {
+       "FY21": 0.14659707305775507,
+       "FY22": 0.15222520184752833,
+       "FY23": 0.15757008961815985,
+       "FY24": 0.14452974414254913,
+       "FY25": 0.13761848991064696,
+       "FY26": 0.13892156241725181
+      },
+      "Unsecured NCDs": {
+       "FY21": 0,
+       "FY22": 0.00036141007755860266,
+       "FY23": 0.0002567855583801967,
+       "FY24": 0.015403992180547027,
+       "FY25": 0.011849333851322013,
+       "FY26": 0.0030964666111810224
+      },
+      "Commercial paper": {
+       "FY21": 0.04730959474495445,
+       "FY22": 0.03998857944154915,
+       "FY23": 0.044339470508178616,
+       "FY24": 0.02458221193430327,
+       "FY25": 0.023197799309856257,
+       "FY26": 0.051397309162602794
+      },
+      "Bank term loans": {
+       "FY21": 0.02599576745579279,
+       "FY22": 0.016693386918400832,
+       "FY23": 0.02676383432195773,
+       "FY24": 0.02773276317480261,
+       "FY25": 0.02781439246783519,
+       "FY26": 0.022835689135920607
+      },
+      "FI & NHB loans": {
+       "FY21": 0.027112196314482397,
+       "FY22": 0.022247536990321438,
+       "FY23": 0.04424055671109056,
+       "FY24": 0.06934209571334066,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "ECB loans": {
+       "FY21": 0.05917135715853713,
+       "FY22": 0.04898234150361049,
+       "FY23": 0.02878658552243022,
+       "FY24": 0.041322661897894984,
+       "FY25": 0.07556365547658768,
+       "FY26": 0.07351077210973195
+      },
+      "Securitisation": {
+       "FY21": 0.06817073092275709,
+       "FY22": 0.049629699234533454,
+       "FY23": 0.102535192460776,
+       "FY24": 0.17684960938429542,
+       "FY25": 0.15234877396649832,
+       "FY26": 0.1494883133578538
+      },
+      "Subordinated debt": {
+       "FY21": 0.06574706821701995,
+       "FY22": 0.05562650436944784,
+       "FY23": 0.04610738772051459,
+       "FY24": 0.03830447738640852,
+       "FY25": 0.06296601841906807,
+       "FY26": 0.06492033599720964
+      },
+      "Other borrowings": {
+       "FY21": 0.5598962121287011,
+       "FY22": 0.6142453396170499,
+       "FY23": 0.5494000975785122,
+       "FY24": 0.4619324441858583,
+       "FY25": 0.5086415365981856,
+       "FY26": 0.49582955120824823
+      }
+     }
+    },
+    "finance_cost": {
+     "FY21": 4575.54,
+     "FY22": 4297.66,
+     "FY23": 5748.03,
+     "FY24": 9230.75,
+     "FY25": 12494.53,
+     "FY26": 14384.13
+    },
+    "avg_borrowing": {
+     "FY22": 66451.745,
+     "FY23": 83265.5,
+     "FY24": 115916.19,
+     "FY25": 154755.44,
+     "FY26": 193052.805
+    },
+    "avg_cost": {
+     "FY22": 0.06467339570992454,
+     "FY23": 0.06903255249773316,
+     "FY24": 0.07963296585231106,
+     "FY25": 0.08073725873546028,
+     "FY26": 0.07450878530358572
+    }
+   },
+   "investments": null,
+   "sources": {
+    "FY21": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_20279_CHOLAFIN_2021_2022_07072022231803_07082022070003.zip",
+     "column": "previous-year comparative",
+     "unit": "lakh",
+     "pages": {
+      "debt_securities": 204,
+      "borrowings": 204,
+      "subordinated": 204,
+      "finance_cost": 205
+     }
+    },
+    "FY22": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_20279_CHOLAFIN_2021_2022_07072022231803_07082022070003.zip",
+     "column": "current year",
+     "unit": "lakh",
+     "pages": {
+      "debt_securities": 204,
+      "borrowings": 204,
+      "subordinated": 204,
+      "finance_cost": 205
+     }
+    },
+    "FY23": {
+     "report": "FY23",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_22274_CHOLAFIN_2022_2023_10072023223519_07112023070000.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 246,
+      "borrowings": 246,
+      "subordinated": 246,
+      "finance_cost": 247
+     }
+    },
+    "FY24": {
+     "report": "FY24",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_24313_CHOLAFIN_2023_2024_0407202423375.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 255,
+      "borrowings": 255,
+      "subordinated": 255,
+      "finance_cost": 256
+     }
+    },
+    "FY25": {
+     "report": "FY25",
+     "via": "company website",
+     "url": "https://files.cholamandalam.com/Annual_Report_for_FY_2024_25_6829876a3e.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 254,
+      "borrowings": 254,
+      "subordinated": 254,
+      "finance_cost": 255
+     }
+    },
+    "FY26": {
+     "report": "FY26",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.com/annual_reports/AR_29596_CHOLAFIN_2025_2026_A_8171029_06072026201106.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 276,
+      "borrowings": 276,
+      "subordinated": 276,
+      "finance_cost": 277
+     }
+    }
+   },
+   "warnings": [],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹2,11,070 cr in FY26, up 20.6% on FY25; 27.1% a year (CAGR) since FY21 (₹63,730 cr).",
+     "key": "readout:CHOLA:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY26: Other borrowings (49.6%), Securitisation (14.9%), Secured NCDs (13.9%).",
+     "key": "readout:CHOLA:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY21: Securitisation +8.1 pp, Other borrowings −6.4 pp.",
+     "key": "readout:CHOLA:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 7.45% in FY26 (−62 bps vs FY25).",
+     "key": "readout:CHOLA:Borrowing cost"
+    }
+   ]
+  },
+  {
+   "key": "HDB",
+   "name": "HDB Financial Services",
+   "short": "HDB",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25"
+    ],
+    "rows": [
+     {
+      "label": "Privately placed redeemable Non Convertible Debenture",
+      "category": "Secured NCDs",
+      "values": {
+       "FY21": 23356.2,
+       "FY22": 25357.7,
+       "FY23": 27246.28,
+       "FY24": 33896.68,
+       "FY25": 36203.68
+      },
+      "pages": {
+       "FY21": 210,
+       "FY22": 210,
+       "FY23": 229,
+       "FY24": 261,
+       "FY25": 280
+      }
+     },
+     {
+      "label": "Commercial paper",
+      "category": "Commercial paper",
+      "values": {
+       "FY21": 400,
+       "FY22": 0,
+       "FY24": 1175,
+       "FY25": 3525
+      },
+      "pages": {
+       "FY21": 210,
+       "FY22": 210,
+       "FY24": 261,
+       "FY25": 280
+      }
+     },
+     {
+      "label": "External commercial borrowings (ECB)",
+      "category": "ECB loans",
+      "values": {
+       "FY21": 4849.83,
+       "FY22": 4017,
+       "FY23": 1889.91,
+       "FY24": 2085.13,
+       "FY25": 8974.88
+      },
+      "pages": {
+       "FY21": 211,
+       "FY22": 211,
+       "FY23": 230,
+       "FY24": 262,
+       "FY25": 281
+      }
+     },
+     {
+      "label": "Term loan against hypothecation of Receivables under",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 15614.53,
+       "FY22": 14291.45
+      },
+      "pages": {
+       "FY21": 211,
+       "FY22": 211
+      }
+     },
+     {
+      "label": "Borrowing under Securitisation",
+      "category": "Securitisation",
+      "values": {
+       "FY21": 2036.41,
+       "FY22": 1205.64,
+       "FY23": 370.86,
+       "FY24": 85.22,
+       "FY25": 0
+      },
+      "pages": {
+       "FY21": 211,
+       "FY22": 211,
+       "FY23": 230,
+       "FY24": 262,
+       "FY25": 281
+      }
+     },
+     {
+      "label": "Borrowing under ARC",
+      "category": "Other borrowings",
+      "values": {
+       "FY21": 97.2,
+       "FY22": 0
+      },
+      "pages": {
+       "FY21": 211,
+       "FY22": 211
+      }
+     },
+     {
+      "label": "Privately placed subordinated (Tier II) redeemable bonds",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 3500,
+       "FY22": 3500,
+       "FY23": 2900,
+       "FY24": 4670,
+       "FY25": 4527
+      },
+      "pages": {
+       "FY21": 213,
+       "FY22": 213,
+       "FY23": 232,
+       "FY24": 263,
+       "FY25": 282
+      }
+     },
+     {
+      "label": "Redeemable non convertible perpetual bonds",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 500,
+       "FY22": 650,
+       "FY23": 650,
+       "FY24": 1000,
+       "FY25": 1500
+      },
+      "pages": {
+       "FY21": 213,
+       "FY22": 213,
+       "FY23": 232,
+       "FY24": 263,
+       "FY25": 282
+      }
+     },
+     {
+      "label": "Term loan against hypothecation of Receivables under financing activity",
+      "category": "Bank term loans",
+      "values": {
+       "FY23": 21968,
+       "FY24": 31661.03
+      },
+      "pages": {
+       "FY23": 230,
+       "FY24": 262
+      }
+     },
+     {
+      "label": "Term loan against hypothecation of Receivables under 昀椀nancing activity",
+      "category": "Bank term loans",
+      "values": {
+       "FY25": 32990.21
+      },
+      "pages": {
+       "FY25": 281
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY21": 50354.17,
+     "FY22": 49021.79,
+     "FY23": 55025.05,
+     "FY24": 74573.06,
+     "FY25": 87720.76999999999
+    },
+    "mix": {
+     "categories": [
+      "Secured NCDs",
+      "Commercial paper",
+      "Bank term loans",
+      "ECB loans",
+      "Securitisation",
+      "Subordinated debt",
+      "Other borrowings"
+     ],
+     "amounts": {
+      "Secured NCDs": {
+       "FY21": 23356.2,
+       "FY22": 25357.7,
+       "FY23": 27246.28,
+       "FY24": 33896.68,
+       "FY25": 36203.68
+      },
+      "Commercial paper": {
+       "FY21": 400,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 1175,
+       "FY25": 3525
+      },
+      "Bank term loans": {
+       "FY21": 15614.53,
+       "FY22": 14291.45,
+       "FY23": 21968,
+       "FY24": 31661.03,
+       "FY25": 32990.21
+      },
+      "ECB loans": {
+       "FY21": 4849.83,
+       "FY22": 4017,
+       "FY23": 1889.91,
+       "FY24": 2085.13,
+       "FY25": 8974.88
+      },
+      "Securitisation": {
+       "FY21": 2036.41,
+       "FY22": 1205.64,
+       "FY23": 370.86,
+       "FY24": 85.22,
+       "FY25": 0
+      },
+      "Subordinated debt": {
+       "FY21": 4000,
+       "FY22": 4150,
+       "FY23": 3550,
+       "FY24": 5670,
+       "FY25": 6027
+      },
+      "Other borrowings": {
+       "FY21": 97.2,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0
+      }
+     },
+     "shares": {
+      "Secured NCDs": {
+       "FY21": 0.4638384467463172,
+       "FY22": 0.5172740530282554,
+       "FY23": 0.4951613855871098,
+       "FY24": 0.45454323585487844,
+       "FY25": 0.4127150274672692
+      },
+      "Commercial paper": {
+       "FY21": 0.007943731373191138,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0.0157563602727312,
+       "FY25": 0.040184325787381944
+      },
+      "Bank term loans": {
+       "FY21": 0.3100940795965856,
+       "FY22": 0.2915326021346834,
+       "FY23": 0.3992363478088616,
+       "FY24": 0.4245639108814899,
+       "FY25": 0.3760820840947931
+      },
+      "ECB loans": {
+       "FY21": 0.09631436681410895,
+       "FY22": 0.08194315221863584,
+       "FY23": 0.0343463567956776,
+       "FY24": 0.027960901698280857,
+       "FY25": 0.10231191541068324
+      },
+      "Securitisation": {
+       "FY21": 0.04044173501420042,
+       "FY22": 0.024593961175224326,
+       "FY23": 0.006739839400418537,
+       "FY24": 0.0011427719339933214,
+       "FY25": 0
+      },
+      "Subordinated debt": {
+       "FY21": 0.07943731373191139,
+       "FY22": 0.08465623144320107,
+       "FY23": 0.06451607040793238,
+       "FY24": 0.0760328193586263,
+       "FY25": 0.06870664723987262
+      },
+      "Other borrowings": {
+       "FY21": 0.0019303267236854466,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0
+      }
+     }
+    },
+    "finance_cost": {
+     "FY21": 3882.93,
+     "FY22": 3325.5,
+     "FY23": 3511.92,
+     "FY24": 4864.32,
+     "FY25": 6390.15
+    },
+    "avg_borrowing": {
+     "FY22": 49687.979999999996,
+     "FY23": 52023.42,
+     "FY24": 64799.055,
+     "FY25": 81146.915
+    },
+    "avg_cost": {
+     "FY22": 0.06692765534038615,
+     "FY23": 0.06750651917924658,
+     "FY24": 0.07506776140485381,
+     "FY25": 0.07874791050282072
+    }
+   },
+   "investments": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25"
+    ],
+    "rows": [
+     {
+      "label": "Mutual fund units",
+      "category": "Mutual funds",
+      "values": {
+       "FY22": 572.21,
+       "FY23": 946.45,
+       "FY24": 411.65,
+       "FY25": 1753.41
+      },
+      "pages": {
+       "FY22": 207,
+       "FY23": 225,
+       "FY24": 256,
+       "FY25": 275
+      }
+     },
+     {
+      "label": "Treasury bills / G-Sec",
+      "category": "Treasury bills",
+      "values": {
+       "FY22": 882.82,
+       "FY23": 1197.57,
+       "FY24": 773.66
+      },
+      "pages": {
+       "FY22": 207,
+       "FY23": 225,
+       "FY24": 256
+      }
+     },
+     {
+      "label": "Securities receipt of ARC",
+      "category": "Other investments",
+      "values": {
+       "FY22": 136.42,
+       "FY23": 88.04,
+       "FY24": 55.99,
+       "FY25": 37.33
+      },
+      "pages": {
+       "FY22": 207,
+       "FY23": 225,
+       "FY24": 256,
+       "FY25": 275
+      }
+     },
+     {
+      "label": "Unquoted equity shares",
+      "category": "Equity",
+      "values": {
+       "FY22": 1.45,
+       "FY23": 1.45,
+       "FY24": 1.95,
+       "FY25": 2.3
+      },
+      "pages": {
+       "FY22": 207,
+       "FY23": 225,
+       "FY24": 256,
+       "FY25": 275
+      }
+     },
+     {
+      "label": "Treasury bills/G-Sec",
+      "category": "Treasury bills",
+      "values": {
+       "FY25": 1587.29
+      },
+      "pages": {
+       "FY25": 275
+      }
+     }
+    ],
+    "total": {
+     "FY21": 1592.9,
+     "FY22": 2233.51,
+     "FY23": 1243.25,
+     "FY24": 3380.33,
+     "FY25": 2060.13
+    },
+    "mix": {
+     "categories": [
+      "Treasury bills",
+      "Mutual funds",
+      "Equity",
+      "Other investments"
+     ],
+     "amounts": {
+      "Treasury bills": {
+       "FY21": 0,
+       "FY22": 882.82,
+       "FY23": 1197.57,
+       "FY24": 773.66,
+       "FY25": 1587.29
+      },
+      "Mutual funds": {
+       "FY21": 0,
+       "FY22": 572.21,
+       "FY23": 946.45,
+       "FY24": 411.65,
+       "FY25": 1753.41
+      },
+      "Equity": {
+       "FY21": 0,
+       "FY22": 1.45,
+       "FY23": 1.45,
+       "FY24": 1.95,
+       "FY25": 2.3
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 136.42,
+       "FY23": 88.04,
+       "FY24": 55.99,
+       "FY25": 37.33
+      }
+     },
+     "shares": {
+      "Treasury bills": {
+       "FY21": 0,
+       "FY22": 0.3952612703771194,
+       "FY23": 0.9632575909913532,
+       "FY24": 0.22887114571654246,
+       "FY25": 0.7704805036575361
+      },
+      "Mutual funds": {
+       "FY21": 0,
+       "FY22": 0.2561931668091927,
+       "FY23": 0.7612708626583552,
+       "FY24": 0.12177805125535081,
+       "FY25": 0.8511161916966405
+      },
+      "Equity": {
+       "FY21": 0,
+       "FY22": 0.0006492023765284238,
+       "FY23": 0.0011662980092499496,
+       "FY24": 0.0005768667556126177,
+       "FY25": 0.0011164343997708882
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0.06107875048690177,
+       "FY23": 0.07081439774783833,
+       "FY24": 0.016563471613718187,
+       "FY25": 0.018120215714542285
+      }
+     }
+    }
+   },
+   "sources": {
+    "FY21": {
+     "report": "FY22",
+     "via": "company website",
+     "url": "https://www.hdbfs.com/sites/default/files/reports/HDB_Annual-Report-2021-22.pdf",
+     "column": "previous-year comparative",
+     "unit": "crore",
+     "pages": {
+      "investments": 182,
+      "debt_securities": 182,
+      "borrowings": 182,
+      "subordinated": 182,
+      "finance_cost": 183
+     }
+    },
+    "FY22": {
+     "report": "FY22",
+     "via": "company website",
+     "url": "https://www.hdbfs.com/sites/default/files/reports/HDB_Annual-Report-2021-22.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 182,
+      "debt_securities": 182,
+      "borrowings": 182,
+      "subordinated": 182,
+      "finance_cost": 183
+     }
+    },
+    "FY23": {
+     "report": "FY23",
+     "via": "company website",
+     "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2022-23.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 202,
+      "debt_securities": 202,
+      "borrowings": 202,
+      "subordinated": 202,
+      "finance_cost": 203
+     }
+    },
+    "FY24": {
+     "report": "FY24",
+     "via": "company website",
+     "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 232,
+      "debt_securities": 232,
+      "borrowings": 232,
+      "subordinated": 232,
+      "finance_cost": 233
+     }
+    },
+    "FY25": {
+     "report": "FY25",
+     "via": "company website",
+     "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 252,
+      "debt_securities": 252,
+      "borrowings": 252,
+      "subordinated": 252,
+      "finance_cost": 253
+     }
+    }
+   },
+   "warnings": [],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹87,721 cr in FY25, up 17.6% on FY24; 14.9% a year (CAGR) since FY21 (₹50,354 cr).",
+     "key": "readout:HDB:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY25: Secured NCDs (41.3%), Bank term loans (37.6%), ECB loans (10.2%).",
+     "key": "readout:HDB:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY21: Bank term loans +6.6 pp, Secured NCDs −5.1 pp.",
+     "key": "readout:HDB:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 7.87% in FY25 (+37 bps vs FY24).",
+     "key": "readout:HDB:Borrowing cost"
+    },
+    {
+     "area": "Investment book",
+     "text": "Investment book of ₹2,060 cr in FY25; largest holding Mutual funds (85.1%).",
+     "key": "readout:HDB:Investment book"
+    }
+   ]
+  },
+  {
+   "key": "TATACAP",
+   "name": "Tata Capital",
+   "short": "Tata Capital",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Privately Placed Non-Convertible Debentures (Refer note 15.1 below)",
+      "category": "Secured NCDs",
+      "values": {
+       "FY25": 58865.43,
+       "FY26": 73760.18
+      },
+      "pages": {
+       "FY25": 413,
+       "FY26": 413
+      }
+     },
+     {
+      "label": "Public issue of Non-Convertible Debentures (Refer note 15.2 below)",
+      "category": "Secured NCDs",
+      "values": {
+       "FY25": 867.06,
+       "FY26": 868.86
+      },
+      "pages": {
+       "FY25": 413,
+       "FY26": 413
+      }
+     },
+     {
+      "label": "Privately Placed Non-Convertible Debentures",
+      "category": "Unsecured NCDs",
+      "values": {
+       "FY25": 2474.95,
+       "FY26": 2026.43
+      },
+      "pages": {
+       "FY25": 413,
+       "FY26": 413
+      }
+     },
+     {
+      "label": "Commercial paper (Refer note 15.3 below)",
+      "category": "Commercial paper",
+      "values": {
+       "FY25": 14484.62,
+       "FY26": 10019.39
+      },
+      "pages": {
+       "FY25": 413,
+       "FY26": 413
+      }
+     },
+     {
+      "label": "Medium Term Notes (Refer note 15.4 below)",
+      "category": "Unsecured NCDs",
+      "values": {
+       "FY25": 3449.51,
+       "FY26": 3806.58
+      },
+      "pages": {
+       "FY25": 413,
+       "FY26": 413
+      }
+     },
+     {
+      "label": "Borrowings (other than debt securities) (balance sheet total)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY25": 118620.4,
+       "FY26": 136886.6
+      },
+      "pages": {
+       "FY25": 364,
+       "FY26": 364
+      }
+     },
+     {
+      "label": "Non-Convertible Subordinated Debentures (Refer note 17.4 below)",
+      "category": "Subordinated debt",
+      "values": {
+       "FY25": 8197.77,
+       "FY26": 7673.28
+      },
+      "pages": {
+       "FY25": 426,
+       "FY26": 426
+      }
+     },
+     {
+      "label": "Non-Convertible Perpetual Debentures (Refer note 17.5 below)",
+      "category": "Subordinated debt",
+      "values": {
+       "FY25": 1124.67,
+       "FY26": 714.73
+      },
+      "pages": {
+       "FY25": 426,
+       "FY26": 426
+      }
+     },
+     {
+      "label": "Cumulative Redeemable Preference Shares (Refer note 17.6 below)",
+      "category": "Subordinated debt",
+      "values": {
+       "FY25": 330.52,
+       "FY26": 220.81
+      },
+      "pages": {
+       "FY25": 426,
+       "FY26": 426
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY25": 208414.92999999996,
+     "FY26": 235976.86
+    },
+    "mix": {
+     "categories": [
+      "Secured NCDs",
+      "Unsecured NCDs",
+      "Commercial paper",
+      "Subordinated debt",
+      "Borrowings (not split)"
+     ],
+     "amounts": {
+      "Secured NCDs": {
+       "FY25": 59732.49,
+       "FY26": 74629.04
+      },
+      "Unsecured NCDs": {
+       "FY25": 5924.46,
+       "FY26": 5833.01
+      },
+      "Commercial paper": {
+       "FY25": 14484.62,
+       "FY26": 10019.39
+      },
+      "Subordinated debt": {
+       "FY25": 9652.960000000001,
+       "FY26": 8608.82
+      },
+      "Borrowings (not split)": {
+       "FY25": 118620.4,
+       "FY26": 136886.6
+      }
+     },
+     "shares": {
+      "Secured NCDs": {
+       "FY25": 0.2866036996485809,
+       "FY26": 0.3162557549074939
+      },
+      "Unsecured NCDs": {
+       "FY25": 0.028426274451643176,
+       "FY26": 0.02471856774431188
+      },
+      "Commercial paper": {
+       "FY25": 0.06949895576099084,
+       "FY26": 0.042459205533966336
+      },
+      "Subordinated debt": {
+       "FY25": 0.04631606766367459,
+       "FY26": 0.036481627901990055
+      },
+      "Borrowings (not split)": {
+       "FY25": 0.5691550024751106,
+       "FY26": 0.5800848439122379
+      }
+     }
+    },
+    "finance_cost": {
+     "FY25": 15029.64,
+     "FY26": 15985.31
+    },
+    "avg_borrowing": {
+     "FY26": 222195.89499999996
+    },
+    "avg_cost": {
+     "FY26": 0.07194241819813998
+    }
+   },
+   "investments": null,
+   "sources": {
+    "FY25": {
+     "report": "FY26",
+     "via": "company website",
+     "url": "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/25-26/tata-capital-limited-annual-report-fy-2025-26.pdf",
+     "column": "previous-year comparative",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 364,
+      "borrowings": 364,
+      "subordinated": 364,
+      "finance_cost": 365
+     }
+    },
+    "FY26": {
+     "report": "FY26",
+     "via": "company website",
+     "url": "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/25-26/tata-capital-limited-annual-report-fy-2025-26.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 364,
+      "borrowings": 364,
+      "subordinated": 364,
+      "finance_cost": 365
+     }
+    }
+   },
+   "warnings": [
+    "FY25: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+    "FY26: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)"
+   ],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹2,35,977 cr in FY26, up 13.2% on FY25.",
+     "key": "readout:TATACAP:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY26: Secured NCDs (31.6%), Commercial paper (4.2%), Subordinated debt (3.6%).",
+     "key": "readout:TATACAP:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY25: Secured NCDs +3.0 pp, Commercial paper −2.7 pp.",
+     "key": "readout:TATACAP:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 7.19% in FY26.",
+     "key": "readout:TATACAP:Borrowing cost"
+    },
+    {
+     "area": "Data notes",
+     "text": "FY25: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY26: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+     "key": "readout:TATACAP:Data notes"
+    }
+   ]
+  },
+  {
+   "key": "MUTHOOT",
+   "name": "Muthoot Finance",
+   "short": "Muthoot",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25"
+    ],
+    "rows": [
+     {
+      "label": "Debt securities (balance sheet total)",
+      "category": "Debt securities (not split)",
+      "values": {
+       "FY21": 14666.99,
+       "FY22": 13174.035000000002,
+       "FY23": 14604.579000000002,
+       "FY24": 17476.22,
+       "FY25": 23986.175000000003
+      },
+      "pages": {
+       "FY21": 256,
+       "FY22": 256,
+       "FY23": 308,
+       "FY24": 316,
+       "FY25": 304
+      }
+     },
+     {
+      "label": "Borrowings (other than debt securities) (balance sheet total)",
+      "category": "Borrowings (not split)",
+      "values": {
+       "FY21": 35100.978,
+       "FY22": 40855.324,
+       "FY23": 40597.458000000006,
+       "FY24": 50051.95300000001,
+       "FY25": 74504.254
+      },
+      "pages": {
+       "FY21": 256,
+       "FY22": 256,
+       "FY23": 308,
+       "FY24": 316,
+       "FY25": 304
+      }
+     },
+     {
+      "label": "Deposits (balance sheet total)",
+      "category": "Deposits",
+      "values": {
+       "FY21": 257.95300000000003,
+       "FY22": 223.52600000000004,
+       "FY23": 331.47600000000006,
+       "FY24": 401.826,
+       "FY25": 578.322
+      },
+      "pages": {
+       "FY21": 256,
+       "FY22": 256,
+       "FY23": 308,
+       "FY24": 316,
+       "FY25": 304
+      }
+     },
+     {
+      "label": "Subordinated liabilities (balance sheet total)",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 370.689,
+       "FY22": 299.733,
+       "FY23": 254.65500000000003,
+       "FY24": 330.973,
+       "FY25": 300.00300000000004
+      },
+      "pages": {
+       "FY21": 256,
+       "FY22": 256,
+       "FY23": 308,
+       "FY24": 316,
+       "FY25": 304
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY21": 50396.61,
+     "FY22": 54552.618,
+     "FY23": 55788.16800000001,
+     "FY24": 68260.97200000001,
+     "FY25": 99368.754
+    },
+    "mix": {
+     "categories": [
+      "Deposits",
+      "Subordinated debt",
+      "Debt securities (not split)",
+      "Borrowings (not split)"
+     ],
+     "amounts": {
+      "Deposits": {
+       "FY21": 257.95300000000003,
+       "FY22": 223.52600000000004,
+       "FY23": 331.47600000000006,
+       "FY24": 401.826,
+       "FY25": 578.322
+      },
+      "Subordinated debt": {
+       "FY21": 370.689,
+       "FY22": 299.733,
+       "FY23": 254.65500000000003,
+       "FY24": 330.973,
+       "FY25": 300.00300000000004
+      },
+      "Debt securities (not split)": {
+       "FY21": 14666.99,
+       "FY22": 13174.035000000002,
+       "FY23": 14604.579000000002,
+       "FY24": 17476.22,
+       "FY25": 23986.175000000003
+      },
+      "Borrowings (not split)": {
+       "FY21": 35100.978,
+       "FY22": 40855.324,
+       "FY23": 40597.458000000006,
+       "FY24": 50051.95300000001,
+       "FY25": 74504.254
+      }
+     },
+     "shares": {
+      "Deposits": {
+       "FY21": 0.005118459356690857,
+       "FY22": 0.004097438550061888,
+       "FY23": 0.00594169000136373,
+       "FY24": 0.0058866140962657255,
+       "FY25": 0.005819958253678013
+      },
+      "Subordinated debt": {
+       "FY21": 0.007355435216773509,
+       "FY22": 0.005494383422625106,
+       "FY23": 0.004564677585397677,
+       "FY24": 0.004848641768535027,
+       "FY25": 0.0030190878714248547
+      },
+      "Debt securities (not split)": {
+       "FY21": 0.2910312816675566,
+       "FY22": 0.24149225982151767,
+       "FY23": 0.26178631641031835,
+       "FY24": 0.25602067313076055,
+       "FY25": 0.24138548622638464
+      },
+      "Borrowings (not split)": {
+       "FY21": 0.6964948237589791,
+       "FY22": 0.7489159182057954,
+       "FY23": 0.7277073160029202,
+       "FY24": 0.7332440710044387,
+       "FY25": 0.7497754676485126
+      }
+     }
+    },
+    "finance_cost": {
+     "FY21": 4099.929,
+     "FY22": 4255.852,
+     "FY23": 4209.178,
+     "FY24": 5430.078,
+     "FY25": 7412.302000000001
+    },
+    "avg_borrowing": {
+     "FY22": 52474.614,
+     "FY23": 55170.39300000001,
+     "FY24": 62024.57000000001,
+     "FY25": 83814.86300000001
+    },
+    "avg_cost": {
+     "FY22": 0.08110306442654347,
+     "FY23": 0.07629414566613653,
+     "FY24": 0.0875472091140656,
+     "FY25": 0.0884366058082085
+    }
+   },
+   "investments": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25"
+    ],
+    "rows": [
+     {
+      "label": "Mutual funds",
+      "category": "Mutual funds",
+      "values": {
+       "FY22": 95.29,
+       "FY23": 4.569,
+       "FY24": 4.882000000000001,
+       "FY25": 1870.119
+      },
+      "pages": {
+       "FY22": 291,
+       "FY23": 343,
+       "FY24": 347,
+       "FY25": 339
+      }
+     },
+     {
+      "label": "Government securities",
+      "category": "Government securities",
+      "values": {
+       "FY22": 187.606,
+       "FY23": 187.462,
+       "FY24": 185.582,
+       "FY25": 185.756
+      },
+      "pages": {
+       "FY22": 291,
+       "FY23": 343,
+       "FY24": 347,
+       "FY25": 339
+      }
+     },
+     {
+      "label": "Debt securities",
+      "category": "Bonds & NCDs",
+      "values": {
+       "FY22": 1,
+       "FY23": 29.820999999999998,
+       "FY24": 33.718,
+       "FY25": 20.505000000000003
+      },
+      "pages": {
+       "FY22": 291,
+       "FY23": 343,
+       "FY24": 347,
+       "FY25": 339
+      }
+     },
+     {
+      "label": "Equity instruments",
+      "category": "Equity",
+      "values": {
+       "FY22": 196.048,
+       "FY23": 187.56900000000002,
+       "FY24": 248.397,
+       "FY25": 198.092
+      },
+      "pages": {
+       "FY22": 291,
+       "FY23": 343,
+       "FY24": 347,
+       "FY25": 339
+      }
+     },
+     {
+      "label": "Investment in reverse re-purchase",
+      "category": "Other investments",
+      "values": {
+       "FY22": 25.435000000000002
+      },
+      "pages": {
+       "FY22": 291
+      }
+     },
+     {
+      "label": "Investment in Security Receipts",
+      "category": "Other investments",
+      "values": {
+       "FY22": 18.627000000000002,
+       "FY23": 76.59500000000001,
+       "FY24": 139.52,
+       "FY25": 59.467999999999996
+      },
+      "pages": {
+       "FY22": 291,
+       "FY23": 343,
+       "FY24": 347,
+       "FY25": 339
+      }
+     },
+     {
+      "label": "Other approved securities",
+      "category": "Other investments",
+      "values": {
+       "FY23": 17.956,
+       "FY24": 54.015,
+       "FY25": 6.724
+      },
+      "pages": {
+       "FY23": 343,
+       "FY24": 347,
+       "FY25": 339
+      }
+     },
+     {
+      "label": "Investment in reverse re-purchase against treasury",
+      "category": "Other investments",
+      "values": {
+       "FY23": 61.047000000000004,
+       "FY24": 46.358000000000004
+      },
+      "pages": {
+       "FY23": 343,
+       "FY24": 347
+      }
+     },
+     {
+      "label": "Investment in reverse re-purchase against treasury bills",
+      "category": "Treasury bills",
+      "values": {
+       "FY25": 57.17100000000001
+      },
+      "pages": {
+       "FY25": 339
+      }
+     },
+     {
+      "label": "Investment in Alternative Investment Funds",
+      "category": "Other investments",
+      "values": {
+       "FY25": 2.8850000000000002
+      },
+      "pages": {
+       "FY25": 339
+      }
+     }
+    ],
+    "total": {
+     "FY21": 808.5050000000001,
+     "FY22": 523.306,
+     "FY23": 545.712,
+     "FY24": 712.4720000000001,
+     "FY25": 2400.7200000000003
+    },
+    "mix": {
+     "categories": [
+      "Government securities",
+      "Treasury bills",
+      "Mutual funds",
+      "Bonds & NCDs",
+      "Equity",
+      "Other investments"
+     ],
+     "amounts": {
+      "Government securities": {
+       "FY21": 0,
+       "FY22": 187.606,
+       "FY23": 187.462,
+       "FY24": 185.582,
+       "FY25": 185.756
+      },
+      "Treasury bills": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 57.17100000000001
+      },
+      "Mutual funds": {
+       "FY21": 0,
+       "FY22": 95.29,
+       "FY23": 4.569,
+       "FY24": 4.882000000000001,
+       "FY25": 1870.119
+      },
+      "Bonds & NCDs": {
+       "FY21": 0,
+       "FY22": 1,
+       "FY23": 29.820999999999998,
+       "FY24": 33.718,
+       "FY25": 20.505000000000003
+      },
+      "Equity": {
+       "FY21": 0,
+       "FY22": 196.048,
+       "FY23": 187.56900000000002,
+       "FY24": 248.397,
+       "FY25": 198.092
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 44.062000000000005,
+       "FY23": 155.598,
+       "FY24": 239.89300000000003,
+       "FY25": 69.077
+      }
+     },
+     "shares": {
+      "Government securities": {
+       "FY21": 0,
+       "FY22": 0.3585015268313376,
+       "FY23": 0.34351819274635703,
+       "FY24": 0.26047620117001086,
+       "FY25": 0.0773751207970942
+      },
+      "Treasury bills": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.02381410576826952
+      },
+      "Mutual funds": {
+       "FY21": 0,
+       "FY22": 0.1820923131017034,
+       "FY23": 0.008372548157269769,
+       "FY24": 0.006852199103964787,
+       "FY25": 0.7789825552334299
+      },
+      "Bonds & NCDs": {
+       "FY21": 0,
+       "FY22": 0.0019109278318995004,
+       "FY23": 0.054646040402263465,
+       "FY24": 0.04732536857588789,
+       "FY25": 0.008541187643706889
+      },
+      "Equity": {
+       "FY21": 0,
+       "FY22": 0.37463357958823323,
+       "FY23": 0.3437142668660393,
+       "FY24": 0.34864106940342915,
+       "FY25": 0.08251357925955546
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0.08419930212915579,
+       "FY23": 0.2851284193860498,
+       "FY24": 0.3367051617467072,
+       "FY25": 0.028773451297943946
+      }
+     }
+    }
+   },
+   "sources": {
+    "FY21": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20660_MUTHOOTFIN_2021_2022_08082022131537_08082022140005.zip",
+     "column": "previous-year comparative",
+     "unit": "million",
+     "pages": {
+      "investments": 256,
+      "debt_securities": 256,
+      "borrowings": 256,
+      "deposits": 256,
+      "subordinated": 256,
+      "finance_cost": 257
+     }
+    },
+    "FY22": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20660_MUTHOOTFIN_2021_2022_08082022131537_08082022140005.zip",
+     "column": "current year",
+     "unit": "million",
+     "pages": {
+      "investments": 256,
+      "debt_securities": 256,
+      "borrowings": 256,
+      "deposits": 256,
+      "subordinated": 256,
+      "finance_cost": 257
+     }
+    },
+    "FY23": {
+     "report": "FY23",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_23731_MUTHOOTFIN_2022_2023_07092023132020_09072023140003.zip",
+     "column": "current year",
+     "unit": "million",
+     "pages": {
+      "investments": 308,
+      "debt_securities": 308,
+      "borrowings": 308,
+      "deposits": 308,
+      "subordinated": 308,
+      "finance_cost": 309
+     }
+    },
+    "FY24": {
+     "report": "FY24",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26164_MUTHOOTFIN_2023_2024_0709202418949.pdf",
+     "column": "current year",
+     "unit": "million",
+     "pages": {
+      "investments": 316,
+      "debt_securities": 316,
+      "borrowings": 316,
+      "deposits": 316,
+      "subordinated": 316,
+      "finance_cost": 317
+     }
+    },
+    "FY25": {
+     "report": "FY25",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_27357_MUTHOOTFIN_2024_2025_A_08082025173533.pdf",
+     "column": "current year",
+     "unit": "million",
+     "pages": {
+      "investments": 304,
+      "debt_securities": 304,
+      "borrowings": 304,
+      "deposits": 304,
+      "subordinated": 304,
+      "finance_cost": 305
+     }
+    }
+   },
+   "warnings": [
+    "FY21: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY21: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+    "FY22: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY22: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+    "FY23: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY23: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+    "FY24: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY24: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+    "FY25: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY25: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)"
+   ],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹99,369 cr in FY25, up 45.6% on FY24; 18.5% a year (CAGR) since FY21 (₹50,397 cr).",
+     "key": "readout:MUTHOOT:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY25: Deposits (0.6%), Subordinated debt (0.3%).",
+     "key": "readout:MUTHOOT:Funding mix"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 8.84% in FY25 (+9 bps vs FY24).",
+     "key": "readout:MUTHOOT:Borrowing cost"
+    },
+    {
+     "area": "Investment book",
+     "text": "Investment book of ₹2,401 cr in FY25; largest holding Mutual funds (77.9%).",
+     "key": "readout:MUTHOOT:Investment book"
+    },
+    {
+     "area": "Data notes",
+     "text": "FY21: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY21: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY22: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY22: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY23: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY23: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY24: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY24: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read) FY25: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY25: Borrowings (other than debt securities) shown as a balance-sheet total (note breakdown could not be read)",
+     "key": "readout:MUTHOOT:Data notes"
+    }
+   ]
+  },
+  {
+   "key": "ABFL",
+   "name": "Aditya Birla Finance (ABCL)",
+   "short": "ABFL",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Redeemable Non-Convertible Debentures",
+      "category": "Secured NCDs",
+      "values": {
+       "FY25": 39075.869999999995,
+       "FY26": 54014.06
+      },
+      "pages": {
+       "FY25": 505,
+       "FY26": 505
+      }
+     },
+     {
+      "label": "Redeemable Non-Convertible Debentures",
+      "category": "Unsecured NCDs",
+      "values": {
+       "FY25": 263.77,
+       "FY26": 315.16
+      },
+      "pages": {
+       "FY25": 505,
+       "FY26": 505
+      }
+     },
+     {
+      "label": "Commercial Papers",
+      "category": "Commercial paper",
+      "values": {
+       "FY25": 10411.78,
+       "FY26": 15803.79
+      },
+      "pages": {
+       "FY25": 505,
+       "FY26": 505
+      }
+     },
+     {
+      "label": "Banks",
+      "category": "Other borrowings",
+      "values": {
+       "FY25": 75213.97000000002,
+       "FY26": 84011.88
+      },
+      "pages": {
+       "FY25": 506,
+       "FY26": 506
+      }
+     },
+     {
+      "label": "Others",
+      "category": "Other borrowings",
+      "values": {
+       "FY25": 30.56,
+       "FY26": 130.26
+      },
+      "pages": {
+       "FY25": 506,
+       "FY26": 506
+      }
+     },
+     {
+      "label": "Repo Borrowings",
+      "category": "Repo, TREPS & CBLO",
+      "values": {
+       "FY25": 200.13,
+       "FY26": 300.11
+      },
+      "pages": {
+       "FY25": 506,
+       "FY26": 506
+      }
+     },
+     {
+      "label": "External Commercial Borrowings from Foreign Banks",
+      "category": "ECB loans",
+      "values": {
+       "FY25": 6692.56,
+       "FY26": 13387.8
+      },
+      "pages": {
+       "FY25": 506,
+       "FY26": 506
+      }
+     },
+     {
+      "label": "Term Loans from Others",
+      "category": "Bank term loans",
+      "values": {
+       "FY25": 31.73,
+       "FY26": 29.52
+      },
+      "pages": {
+       "FY25": 506,
+       "FY26": 506
+      }
+     },
+     {
+      "label": "Others (Inter-Corporate Borrowings)",
+      "category": "Other borrowings",
+      "values": {
+       "FY25": 1562.27,
+       "FY26": 1390.57
+      },
+      "pages": {
+       "FY25": 506,
+       "FY26": 506
+      }
+     },
+     {
+      "label": "Subordinated Debt",
+      "category": "Subordinated debt",
+      "values": {
+       "FY25": 5287.32,
+       "FY26": 7969.43
+      },
+      "pages": {
+       "FY25": 506,
+       "FY26": 506
+      }
+     },
+     {
+      "label": "Perpetual Debt Instruments to the extent they do not qualify as Equity Instruments",
+      "category": "Subordinated debt",
+      "values": {
+       "FY25": 566.43,
+       "FY26": 1516.07
+      },
+      "pages": {
+       "FY25": 506,
+       "FY26": 506
+      }
+     },
+     {
+      "label": "Preference Shares",
+      "category": "Subordinated debt",
+      "values": {
+       "FY25": 11,
+       "FY26": 11
+      },
+      "pages": {
+       "FY25": 506,
+       "FY26": 506
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY25": 139347.39,
+     "FY26": 178879.65
+    },
+    "mix": {
+     "categories": [
+      "Secured NCDs",
+      "Unsecured NCDs",
+      "Commercial paper",
+      "Bank term loans",
+      "ECB loans",
+      "Repo, TREPS & CBLO",
+      "Subordinated debt",
+      "Other borrowings"
+     ],
+     "amounts": {
+      "Secured NCDs": {
+       "FY25": 39075.869999999995,
+       "FY26": 54014.06
+      },
+      "Unsecured NCDs": {
+       "FY25": 263.77,
+       "FY26": 315.16
+      },
+      "Commercial paper": {
+       "FY25": 10411.78,
+       "FY26": 15803.79
+      },
+      "Bank term loans": {
+       "FY25": 31.73,
+       "FY26": 29.52
+      },
+      "ECB loans": {
+       "FY25": 6692.56,
+       "FY26": 13387.8
+      },
+      "Repo, TREPS & CBLO": {
+       "FY25": 200.13,
+       "FY26": 300.11
+      },
+      "Subordinated debt": {
+       "FY25": 5864.75,
+       "FY26": 9496.5
+      },
+      "Other borrowings": {
+       "FY25": 76806.80000000002,
+       "FY26": 85532.71
+      }
+     },
+     "shares": {
+      "Secured NCDs": {
+       "FY25": 0.28042053747831225,
+       "FY26": 0.3019575451986853
+      },
+      "Unsecured NCDs": {
+       "FY25": 0.0018928951593567699,
+       "FY26": 0.0017618549678512902
+      },
+      "Commercial paper": {
+       "FY25": 0.07471815582624117,
+       "FY26": 0.08834873055710922
+      },
+      "Bank term loans": {
+       "FY25": 0.0002277043007407602,
+       "FY26": 0.00016502715652674858
+      },
+      "ECB loans": {
+       "FY25": 0.0480278819718116,
+       "FY26": 0.07484249885327929
+      },
+      "Repo, TREPS & CBLO": {
+       "FY25": 0.001436194822163515,
+       "FY26": 0.0016777201878469688
+      },
+      "Subordinated debt": {
+       "FY25": 0.04208726119663956,
+       "FY26": 0.05308876666518523
+      },
+      "Other borrowings": {
+       "FY25": 0.5511893692447344,
+       "FY26": 0.47815785641351605
+      }
+     }
+    },
+    "finance_cost": {
+     "FY25": 9694.18,
+     "FY26": 11622.19
+    },
+    "avg_borrowing": {
+     "FY26": 159113.52000000002
+    },
+    "avg_cost": {
+     "FY26": 0.07304338437110812
+    }
+   },
+   "investments": null,
+   "sources": {
+    "FY25": {
+     "report": "FY26",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf",
+     "column": "previous-year comparative",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 456,
+      "borrowings": 456,
+      "subordinated": 456,
+      "finance_cost": 457
+     }
+    },
+    "FY26": {
+     "report": "FY26",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "debt_securities": 456,
+      "borrowings": 456,
+      "subordinated": 456,
+      "finance_cost": 457
+     }
+    }
+   },
+   "warnings": [],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹1,78,880 cr in FY26, up 28.4% on FY25.",
+     "key": "readout:ABFL:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY26: Other borrowings (47.8%), Secured NCDs (30.2%), Commercial paper (8.8%).",
+     "key": "readout:ABFL:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY25: Other borrowings −7.3 pp, ECB loans +2.7 pp.",
+     "key": "readout:ABFL:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 7.30% in FY26.",
+     "key": "readout:ABFL:Borrowing cost"
+    }
+   ]
+  },
+  {
+   "key": "LTF",
+   "name": "L&T Finance",
+   "short": "L&T Finance",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Commercial paper (net)*",
+      "category": "Commercial paper",
+      "values": {
+       "FY21": 6298.43,
+       "FY22": 6338.01
+      },
+      "pages": {
+       "FY21": 235,
+       "FY22": 235
+      }
+     },
+     {
+      "label": "Non convertible debentures",
+      "category": "Secured NCDs",
+      "values": {
+       "FY21": 39729.03,
+       "FY22": 35856.09,
+       "FY23": 28678.93,
+       "FY24": 25887.73
+      },
+      "pages": {
+       "FY21": 235,
+       "FY22": 235,
+       "FY23": 490,
+       "FY24": 609
+      }
+     },
+     {
+      "label": "From banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 31801.99,
+       "FY22": 30053.98,
+       "FY23": 15520.56,
+       "FY24": 36919.44,
+       "FY25": 49100.65,
+       "FY26": 59516.95
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 491,
+       "FY24": 610,
+       "FY25": 631,
+       "FY26": 340
+      }
+     },
+     {
+      "label": "From banks - foreign currency nominated rupee loan",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 99.81,
+       "FY22": 0
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236
+      }
+     },
+     {
+      "label": "From financial institutions",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY21": 1691.78,
+       "FY22": 5148.83,
+       "FY24": 4048.52,
+       "FY25": 2723.37,
+       "FY26": 5824.58
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY24": 610,
+       "FY25": 631,
+       "FY26": 340
+      }
+     },
+     {
+      "label": "External commercial borrowings*",
+      "category": "ECB loans",
+      "values": {
+       "FY21": 3989,
+       "FY22": 4121
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236
+      }
+     },
+     {
+      "label": "Perpetual debt instruments to the extent that do not qualify as",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 609.71,
+       "FY22": 404.39,
+       "FY23": 404.8,
+       "FY24": 367.36,
+       "FY25": 367.72,
+       "FY26": 16.19
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 491,
+       "FY24": 610,
+       "FY25": 631,
+       "FY26": 340
+      }
+     },
+     {
+      "label": "Preference shares other than those that qualify as equity",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 1444.14,
+       "FY22": 385.73,
+       "FY23": 0
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 491
+      }
+     },
+     {
+      "label": "Subordinate debt instruments",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 2891.88,
+       "FY22": 2893.2,
+       "FY23": 2393.68,
+       "FY24": 2173.59,
+       "FY25": 1465.57,
+       "FY26": 685.95
+      },
+      "pages": {
+       "FY21": 236,
+       "FY22": 236,
+       "FY23": 491,
+       "FY24": 610,
+       "FY25": 631,
+       "FY26": 340
+      }
+     },
+     {
+      "label": "Commercial paper (net)",
+      "category": "Commercial paper",
+      "values": {
+       "FY23": 7426.45
+      },
+      "pages": {
+       "FY23": 490
+      }
+     },
+     {
+      "label": "From banks / financial institutions",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY23": 26317.04
+      },
+      "pages": {
+       "FY23": 491
+      }
+     },
+     {
+      "label": "External commercial borrowings",
+      "category": "ECB loans",
+      "values": {
+       "FY23": 1802.52,
+       "FY24": 2105.51,
+       "FY25": 7544.01,
+       "FY26": 8252.61
+      },
+      "pages": {
+       "FY23": 491,
+       "FY24": 610,
+       "FY25": 631,
+       "FY26": 340
+      }
+     },
+     {
+      "label": "Collateralized borrowing and lending obligation",
+      "category": "Other borrowings",
+      "values": {
+       "FY23": 499.47,
+       "FY24": 399.18,
+       "FY25": 399.93,
+       "FY26": 499.92
+      },
+      "pages": {
+       "FY23": 491,
+       "FY24": 610,
+       "FY25": 631,
+       "FY26": 340
+      }
+     },
+     {
+      "label": "Commercial papers (net)",
+      "category": "Commercial paper",
+      "values": {
+       "FY24": 3681.72
+      },
+      "pages": {
+       "FY24": 609
+      }
+     },
+     {
+      "label": "Associated liability related to securitisation transactions",
+      "category": "Securitisation",
+      "values": {
+       "FY24": 957.82,
+       "FY25": 1791.26,
+       "FY26": 3051.96
+      },
+      "pages": {
+       "FY24": 610,
+       "FY25": 631,
+       "FY26": 340
+      }
+     },
+     {
+      "label": "Commercial paper",
+      "category": "Commercial paper",
+      "values": {
+       "FY25": 6073.09
+      },
+      "pages": {
+       "FY25": 630
+      }
+     },
+     {
+      "label": "Non convertible debentures (Refer note 37)",
+      "category": "Secured NCDs",
+      "values": {
+       "FY25": 22781.3,
+       "FY26": 23976.17
+      },
+      "pages": {
+       "FY25": 630,
+       "FY26": 340
+      }
+     },
+     {
+      "label": "Commercial papers",
+      "category": "Commercial paper",
+      "values": {
+       "FY26": 8063.36
+      },
+      "pages": {
+       "FY26": 340
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY21": 88555.77000000002,
+     "FY22": 85201.23,
+     "FY23": 83043.45,
+     "FY24": 76540.87,
+     "FY25": 92246.9,
+     "FY26": 109887.69000000002
+    },
+    "mix": {
+     "categories": [
+      "Secured NCDs",
+      "Commercial paper",
+      "Bank term loans",
+      "FI & NHB loans",
+      "ECB loans",
+      "Securitisation",
+      "Subordinated debt",
+      "Other borrowings"
+     ],
+     "amounts": {
+      "Secured NCDs": {
+       "FY21": 39729.03,
+       "FY22": 35856.09,
+       "FY23": 28678.93,
+       "FY24": 25887.73,
+       "FY25": 22781.3,
+       "FY26": 23976.17
+      },
+      "Commercial paper": {
+       "FY21": 6298.43,
+       "FY22": 6338.01,
+       "FY23": 7426.45,
+       "FY24": 3681.72,
+       "FY25": 6073.09,
+       "FY26": 8063.36
+      },
+      "Bank term loans": {
+       "FY21": 31901.800000000003,
+       "FY22": 30053.98,
+       "FY23": 15520.56,
+       "FY24": 36919.44,
+       "FY25": 49100.65,
+       "FY26": 59516.95
+      },
+      "FI & NHB loans": {
+       "FY21": 1691.78,
+       "FY22": 5148.83,
+       "FY23": 26317.04,
+       "FY24": 4048.52,
+       "FY25": 2723.37,
+       "FY26": 5824.58
+      },
+      "ECB loans": {
+       "FY21": 3989,
+       "FY22": 4121,
+       "FY23": 1802.52,
+       "FY24": 2105.51,
+       "FY25": 7544.01,
+       "FY26": 8252.61
+      },
+      "Securitisation": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 957.82,
+       "FY25": 1791.26,
+       "FY26": 3051.96
+      },
+      "Subordinated debt": {
+       "FY21": 4945.7300000000005,
+       "FY22": 3683.3199999999997,
+       "FY23": 2798.48,
+       "FY24": 2540.9500000000003,
+       "FY25": 1833.29,
+       "FY26": 702.1400000000001
+      },
+      "Other borrowings": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 499.47,
+       "FY24": 399.18,
+       "FY25": 399.93,
+       "FY26": 499.92
+      }
+     },
+     "shares": {
+      "Secured NCDs": {
+       "FY21": 0.44863287846743344,
+       "FY22": 0.4208400512527812,
+       "FY23": 0.3453484892547215,
+       "FY24": 0.33822100532695804,
+       "FY25": 0.24696006044647573,
+       "FY26": 0.2181879517168847
+      },
+      "Commercial paper": {
+       "FY21": 0.07112388046538355,
+       "FY22": 0.07438871481080732,
+       "FY23": 0.08942848593116014,
+       "FY24": 0.04810136075014564,
+       "FY25": 0.06583516627659033,
+       "FY26": 0.07337819186116296
+      },
+      "Bank term loans": {
+       "FY21": 0.3602453007861599,
+       "FY22": 0.3527411517415887,
+       "FY23": 0.18689685941516157,
+       "FY24": 0.4823493644637173,
+       "FY25": 0.5322742552866275,
+       "FY26": 0.541616171929722
+      },
+      "FI & NHB loans": {
+       "FY21": 0.019104119358907948,
+       "FY22": 0.060431404570098345,
+       "FY23": 0.3169068722457942,
+       "FY24": 0.05289357176107353,
+       "FY25": 0.02952261810423982,
+       "FY26": 0.053004845219696575
+      },
+      "ECB loans": {
+       "FY21": 0.04504506030493551,
+       "FY22": 0.04836784633273487,
+       "FY23": 0.021705745606667354,
+       "FY24": 0.027508310266136253,
+       "FY25": 0.08178063436278077,
+       "FY26": 0.07510040478601379
+      },
+      "Securitisation": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0.0125138373786449,
+       "FY25": 0.01941810510705509,
+       "FY26": 0.027773447599089576
+      },
+      "Subordinated debt": {
+       "FY21": 0.05584876061717943,
+       "FY22": 0.04323083129198956,
+       "FY23": 0.0336989852902306,
+       "FY24": 0.033197297078018585,
+       "FY25": 0.019873730174130515,
+       "FY26": 0.006389614705705434
+      },
+      "Other borrowings": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0.0060145622562646425,
+       "FY24": 0.005215252975305873,
+       "FY25": 0.004335430242100277,
+       "FY26": 0.0045493721817248135
+      }
+     }
+    },
+    "finance_cost": {
+     "FY21": 7212.62,
+     "FY22": 5753.79,
+     "FY23": 5797.24,
+     "FY24": 5377.19,
+     "FY25": 5996.76,
+     "FY26": 6720.08
+    },
+    "avg_borrowing": {
+     "FY22": 86878.5,
+     "FY23": 84122.34,
+     "FY24": 79792.16,
+     "FY25": 84393.885,
+     "FY26": 101067.29500000001
+    },
+    "avg_cost": {
+     "FY22": 0.06622800808025,
+     "FY23": 0.06891439301379396,
+     "FY24": 0.06738995410075375,
+     "FY25": 0.07105680701866018,
+     "FY26": 0.06649114335156589
+    }
+   },
+   "investments": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Castex technologies limited",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Hindusthan National Glass and Industries limited - -",
+      "category": "Other investments",
+      "values": {
+       "FY22": 1.22
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "JSW Ispat special product 10 593,420 1.91",
+      "category": "Other investments",
+      "values": {
+       "FY22": 1.55
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "KSK energy ventures limited 10 10,688,253",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0.59
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "3i Infotech limited 10 242,638 1.24",
+      "category": "Other investments",
+      "values": {
+       "FY22": 1.81
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Unity Infraprojects limited 2 694,370",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0.06
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Gol offshore limited 10 11,344,315",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Diamond power infrastructure limited 10 1,356,057",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "SVOGL oil gas and exploration services limited 10 3,437,172",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "MIC Electronics Limited 2 1,346,154 2.25",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Usher agro limited 10 335,344",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Ballarpur Industries limited - -",
+      "category": "Other investments",
+      "values": {
+       "FY22": 13.24
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Integrated digital info services limited 10 383,334",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Elque polyesters limited 10 194,300",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Monind limited 10 4,638",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Monnet project developers limited 10 11,279",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Glodyne technoserve limited 6 319,262",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Zee media corporation limited 10 25,398,667 42.16",
+      "category": "Other investments",
+      "values": {
+       "FY22": 33.23
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Zee learn limited 10 22,162,667 27.48",
+      "category": "Other investments",
+      "values": {
+       "FY22": 22.94
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Dish TV India limited 10 35,927,667 58.74",
+      "category": "Other investments",
+      "values": {
+       "FY22": 16.25
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Siti networks limited 10 57,383,732 16.35",
+      "category": "Other investments",
+      "values": {
+       "FY22": 4.88
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "Future retail limited 10 2,647,883 8.26",
+      "category": "Other investments",
+      "values": {
+       "FY22": 2.14
+      },
+      "pages": {
+       "FY22": 225
+      }
+     },
+     {
+      "label": "In equity shares - quoted",
+      "category": "Equity",
+      "values": {
+       "FY25": 16.14,
+       "FY26": 10.23
+      },
+      "pages": {
+       "FY25": 626,
+       "FY26": 337
+      }
+     },
+     {
+      "label": "In equity shares - unquoted",
+      "category": "Equity",
+      "values": {
+       "FY25": 27.4,
+       "FY26": 62.79
+      },
+      "pages": {
+       "FY25": 626,
+       "FY26": 337
+      }
+     },
+     {
+      "label": "In debt securities - unquoted",
+      "category": "Bonds & NCDs",
+      "values": {
+       "FY25": 188.29,
+       "FY26": 128.73
+      },
+      "pages": {
+       "FY25": 626,
+       "FY26": 337
+      }
+     },
+     {
+      "label": "In mutual funds",
+      "category": "Mutual funds",
+      "values": {
+       "FY25": 2440.56,
+       "FY26": 145.36
+      },
+      "pages": {
+       "FY25": 626,
+       "FY26": 337
+      }
+     },
+     {
+      "label": "In preference shares - Unquoted",
+      "category": "Equity",
+      "values": {
+       "FY25": 63.48,
+       "FY26": 47.33
+      },
+      "pages": {
+       "FY25": 626,
+       "FY26": 337
+      }
+     },
+     {
+      "label": "In other securities - Other than subsidiaries",
+      "category": "Subsidiaries, associates & JVs",
+      "values": {
+       "FY25": 27.38,
+       "FY26": 22.22
+      },
+      "pages": {
+       "FY25": 626,
+       "FY26": 337
+      }
+     },
+     {
+      "label": "In security receipts",
+      "category": "Other investments",
+      "values": {
+       "FY25": 6769.49,
+       "FY26": 5862.44
+      },
+      "pages": {
+       "FY25": 626,
+       "FY26": 337
+      }
+     }
+    ],
+    "total": {
+     "FY21": 8872.13,
+     "FY22": 11916.94,
+     "FY23": 14366.2,
+     "FY24": 12384.89,
+     "FY25": 11875.97,
+     "FY26": 10563.81
+    },
+    "mix": {
+     "categories": [
+      "Mutual funds",
+      "Bonds & NCDs",
+      "Subsidiaries, associates & JVs",
+      "Equity",
+      "Other investments"
+     ],
+     "amounts": {
+      "Mutual funds": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 2440.56,
+       "FY26": 145.36
+      },
+      "Bonds & NCDs": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 188.29,
+       "FY26": 128.73
+      },
+      "Subsidiaries, associates & JVs": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 27.38,
+       "FY26": 22.22
+      },
+      "Equity": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 107.02,
+       "FY26": 120.35
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 97.91,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 6769.49,
+       "FY26": 5862.44
+      }
+     },
+     "shares": {
+      "Mutual funds": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.2055040556687159,
+       "FY26": 0.013760186902263485
+      },
+      "Bonds & NCDs": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.015854704920945404,
+       "FY26": 0.012185944275786861
+      },
+      "Subsidiaries, associates & JVs": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.00230549588791484,
+       "FY26": 0.002103407766705384
+      },
+      "Equity": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.009011474431141205,
+       "FY26": 0.011392669879522635
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0.008216035324504444,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.5700157545025796,
+       "FY26": 0.55495507776077
+      }
+     }
+    }
+   },
+   "sources": {
+    "FY21": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20060_L&TFH_2021_2022_16062022183221_06162022190002.zip",
+     "column": "previous-year comparative",
+     "unit": "crore",
+     "pages": {
+      "investments": 193,
+      "debt_securities": 194,
+      "borrowings": 194,
+      "subordinated": 194,
+      "finance_cost": 195
+     }
+    },
+    "FY22": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20060_L&TFH_2021_2022_16062022183221_06162022190002.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 193,
+      "debt_securities": 194,
+      "borrowings": 194,
+      "subordinated": 194,
+      "finance_cost": 195
+     }
+    },
+    "FY23": {
+     "report": "FY23",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_22159_L&TFH_2022_2023_04072023122603_07042023130001.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 449,
+      "debt_securities": 449,
+      "borrowings": 449,
+      "subordinated": 450,
+      "finance_cost": 451
+     }
+    },
+    "FY24": {
+     "report": "FY24",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_24054_LTF_2023_2024_30052024123700.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 568,
+      "debt_securities": 568,
+      "borrowings": 568,
+      "subordinated": 568,
+      "finance_cost": 570
+     }
+    },
+    "FY25": {
+     "report": "FY25",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_29098_LTF_2024_2025_A_15970910_16092025150020.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 593,
+      "debt_securities": 593,
+      "borrowings": 593,
+      "subordinated": 593,
+      "finance_cost": 595
+     }
+    },
+    "FY26": {
+     "report": "FY26",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_29252_LTF_2025_2026_A_21164162_04052026204521.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 320,
+      "debt_securities": 320,
+      "borrowings": 320,
+      "subordinated": 320,
+      "finance_cost": 321
+     }
+    }
+   },
+   "warnings": [],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹1,09,888 cr in FY26, up 19.1% on FY25; 4.4% a year (CAGR) since FY21 (₹88,556 cr).",
+     "key": "readout:LTF:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY26: Bank term loans (54.2%), Secured NCDs (21.8%), ECB loans (7.5%).",
+     "key": "readout:LTF:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY21: Secured NCDs −23.0 pp, Bank term loans +18.1 pp.",
+     "key": "readout:LTF:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 6.65% in FY26 (−46 bps vs FY25).",
+     "key": "readout:LTF:Borrowing cost"
+    },
+    {
+     "area": "Investment book",
+     "text": "Investment book of ₹10,564 cr in FY26; largest holding Other investments (55.5%).",
+     "key": "readout:LTF:Investment book"
+    }
+   ]
+  },
+  {
+   "key": "POONAWALLA",
+   "name": "Poonawalla Fincorp",
+   "short": "Poonawalla",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Debt securities (balance sheet total)",
+      "category": "Debt securities (not split)",
+      "values": {
+       "FY21": 126502.23,
+       "FY22": 93995.89
+      },
+      "pages": {
+       "FY21": 324,
+       "FY22": 324
+      }
+     },
+     {
+      "label": "a) Term loans - Secured from banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 283538.94,
+       "FY22": 526954.16,
+       "FY23": 5356.75,
+       "FY24": 5834.43,
+       "FY25": 8046.53,
+       "FY26": 19198.69
+      },
+      "pages": {
+       "FY21": 360,
+       "FY22": 360,
+       "FY23": 338,
+       "FY24": 168,
+       "FY25": 199,
+       "FY26": 207
+      }
+     },
+     {
+      "label": "from other parties",
+      "category": "Other borrowings",
+      "values": {
+       "FY21": 30427.25,
+       "FY22": 19831.49,
+       "FY23": 572.97,
+       "FY24": 1673.47,
+       "FY25": 4278.46
+      },
+      "pages": {
+       "FY21": 360,
+       "FY22": 360,
+       "FY23": 338,
+       "FY24": 168,
+       "FY25": 199
+      }
+     },
+     {
+      "label": "Secured from banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 299668.44,
+       "FY22": 221583.36
+      },
+      "pages": {
+       "FY21": 360,
+       "FY22": 360
+      }
+     },
+     {
+      "label": "Liability against securitisation - Secured",
+      "category": "Securitisation",
+      "values": {
+       "FY21": 219824.1,
+       "FY22": 69679.02,
+       "FY23": 109.96,
+       "FY24": 0
+      },
+      "pages": {
+       "FY21": 360,
+       "FY22": 360,
+       "FY23": 338,
+       "FY24": 168
+      }
+     },
+     {
+      "label": "Subordinated liabilities (balance sheet total)",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 83343.97,
+       "FY22": 58839.01
+      },
+      "pages": {
+       "FY21": 324,
+       "FY22": 324
+      }
+     },
+     {
+      "label": "Redeemable non-convertible debentures (refer note (a) and (b) below)",
+      "category": "Secured NCDs",
+      "values": {
+       "FY23": 950.24,
+       "FY24": 1227.09,
+       "FY25": 1663.99,
+       "FY26": 14790.18
+      },
+      "pages": {
+       "FY23": 336,
+       "FY24": 168,
+       "FY25": 198,
+       "FY26": 206
+      }
+     },
+     {
+      "label": "loans) - Secured from banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY23": 3469.68,
+       "FY24": 3560.57,
+       "FY25": 5607.67,
+       "FY26": 3379.56
+      },
+      "pages": {
+       "FY23": 338,
+       "FY24": 168,
+       "FY25": 199,
+       "FY26": 207
+      }
+     },
+     {
+      "label": "Commercial paper - Unsecured",
+      "category": "Commercial paper",
+      "values": {
+       "FY23": 294.71,
+       "FY26": 3116.05
+      },
+      "pages": {
+       "FY23": 338,
+       "FY26": 207
+      }
+     },
+     {
+      "label": "Perpetual debt instruments (Tier I capital) to the extent that do not qualify as equity",
+      "category": "Subordinated debt",
+      "values": {
+       "FY23": 78.74,
+       "FY24": 28.38
+      },
+      "pages": {
+       "FY23": 339,
+       "FY24": 169
+      }
+     },
+     {
+      "label": "From banks (subordinated debts)",
+      "category": "Subordinated debt",
+      "values": {
+       "FY23": 116.18,
+       "FY24": 99.71
+      },
+      "pages": {
+       "FY23": 339,
+       "FY24": 169
+      }
+     },
+     {
+      "label": "Redeemable subordinate debt instruments to the extent that do not qualify as",
+      "category": "Subordinated debt",
+      "values": {
+       "FY23": 170.35,
+       "FY24": 108.82
+      },
+      "pages": {
+       "FY23": 339,
+       "FY24": 169
+      }
+     },
+     {
+      "label": "Commercial paper - unsecured ^",
+      "category": "Commercial paper",
+      "values": {
+       "FY24": 2373.01
+      },
+      "pages": {
+       "FY24": 168
+      }
+     },
+     {
+      "label": "Loan from Poonawalla Finance Private Limited (taken by PFL EWT)",
+      "category": "Other borrowings",
+      "values": {
+       "FY24": 174.65,
+       "FY25": 174.74,
+       "FY26": 175
+      },
+      "pages": {
+       "FY24": 168,
+       "FY25": 199,
+       "FY26": 207
+      }
+     },
+     {
+      "label": "Commercial paper - unsecured#",
+      "category": "Commercial paper",
+      "values": {
+       "FY25": 4378.11
+      },
+      "pages": {
+       "FY25": 199
+      }
+     },
+     {
+      "label": "External Commercial Borrowings (ECBs) - Secured",
+      "category": "ECB loans",
+      "values": {
+       "FY25": 1493.46,
+       "FY26": 3076.52
+      },
+      "pages": {
+       "FY25": 199,
+       "FY26": 207
+      }
+     },
+     {
+      "label": "Perpetual debt instruments (Tier I capital) to the extent that do not qualify as",
+      "category": "Subordinated debt",
+      "values": {
+       "FY25": 28.48,
+       "FY26": 21.57
+      },
+      "pages": {
+       "FY25": 199,
+       "FY26": 207
+      }
+     },
+     {
+      "label": "From banks (subordinated term loan)",
+      "category": "Subordinated debt",
+      "values": {
+       "FY25": 99.86,
+       "FY26": 0
+      },
+      "pages": {
+       "FY25": 199,
+       "FY26": 207
+      }
+     },
+     {
+      "label": "Redeemable non-convertible subordinated debt instruments to the extent",
+      "category": "Subordinated debt",
+      "values": {
+       "FY25": 109.25
+      },
+      "pages": {
+       "FY25": 199
+      }
+     },
+     {
+      "label": "from financial institutions",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY26": 3987.31
+      },
+      "pages": {
+       "FY26": 207
+      }
+     },
+     {
+      "label": "Redeemable non convertible subordinated debt instruments to the extent that do",
+      "category": "Subordinated debt",
+      "values": {
+       "FY26": 353.42
+      },
+      "pages": {
+       "FY26": 207
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY21": 1043304.9299999999,
+     "FY22": 990882.93,
+     "FY23": 11119.579999999998,
+     "FY24": 15080.129999999997,
+     "FY25": 25880.550000000003,
+     "FY26": 48098.29999999999
+    },
+    "mix": {
+     "categories": [
+      "Secured NCDs",
+      "Commercial paper",
+      "Bank term loans",
+      "FI & NHB loans",
+      "ECB loans",
+      "Securitisation",
+      "Subordinated debt",
+      "Other borrowings",
+      "Debt securities (not split)"
+     ],
+     "amounts": {
+      "Secured NCDs": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 950.24,
+       "FY24": 1227.09,
+       "FY25": 1663.99,
+       "FY26": 14790.18
+      },
+      "Commercial paper": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 294.71,
+       "FY24": 2373.01,
+       "FY25": 4378.11,
+       "FY26": 3116.05
+      },
+      "Bank term loans": {
+       "FY21": 583207.38,
+       "FY22": 748537.52,
+       "FY23": 8826.43,
+       "FY24": 9395,
+       "FY25": 13654.2,
+       "FY26": 22578.25
+      },
+      "FI & NHB loans": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 3987.31
+      },
+      "ECB loans": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 1493.46,
+       "FY26": 3076.52
+      },
+      "Securitisation": {
+       "FY21": 219824.1,
+       "FY22": 69679.02,
+       "FY23": 109.96,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Subordinated debt": {
+       "FY21": 83343.97,
+       "FY22": 58839.01,
+       "FY23": 365.27,
+       "FY24": 236.91,
+       "FY25": 237.59,
+       "FY26": 374.99
+      },
+      "Other borrowings": {
+       "FY21": 30427.25,
+       "FY22": 19831.49,
+       "FY23": 572.97,
+       "FY24": 1848.1200000000001,
+       "FY25": 4453.2,
+       "FY26": 175
+      },
+      "Debt securities (not split)": {
+       "FY21": 126502.23,
+       "FY22": 93995.89,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      }
+     },
+     "shares": {
+      "Secured NCDs": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0.08545646508231428,
+       "FY24": 0.08137131443827077,
+       "FY25": 0.06429500145862432,
+       "FY26": 0.30749901763679804
+      },
+      "Commercial paper": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0.026503698880713123,
+       "FY24": 0.1573600492833948,
+       "FY25": 0.16916603395213778,
+       "FY26": 0.06478503398249004
+      },
+      "Bank term loans": {
+       "FY21": 0.5589999272791705,
+       "FY22": 0.7554247806045059,
+       "FY23": 0.7937736856967621,
+       "FY24": 0.6230052393447537,
+       "FY25": 0.5275853874821053,
+       "FY26": 0.4694188775902684
+      },
+      "FI & NHB loans": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0.08289918770517879
+      },
+      "ECB loans": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.05770588337573969,
+       "FY26": 0.06396317541368407
+      },
+      "Securitisation": {
+       "FY21": 0.21069976157402037,
+       "FY22": 0.07032013358026058,
+       "FY23": 0.00988886270884332,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      },
+      "Subordinated debt": {
+       "FY21": 0.07988457411008305,
+       "FY22": 0.05938038512783745,
+       "FY23": 0.03284926229228083,
+       "FY24": 0.015710076769895224,
+       "FY25": 0.0091802531244506,
+       "FY26": 0.0077963254418555354
+      },
+      "Other borrowings": {
+       "FY21": 0.029164292360815358,
+       "FY22": 0.020013958662099467,
+       "FY23": 0.05152802533908656,
+       "FY24": 0.12255332016368561,
+       "FY25": 0.17206744060694226,
+       "FY26": 0.0036383822297253758
+      },
+      "Debt securities (not split)": {
+       "FY21": 0.12125144467591081,
+       "FY22": 0.09486074202529657,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0,
+       "FY26": 0
+      }
+     }
+    },
+    "finance_cost": {
+     "FY21": 110045.4,
+     "FY22": 71616.97,
+     "FY23": 595.28,
+     "FY24": 950.3,
+     "FY25": 1515.09,
+     "FY26": 2766.67
+    },
+    "avg_borrowing": {
+     "FY22": 1017093.9299999999,
+     "FY23": 501001.255,
+     "FY24": 13099.854999999998,
+     "FY25": 20480.34,
+     "FY26": 36989.424999999996
+    },
+    "avg_cost": {
+     "FY22": 0.0704133294748893,
+     "FY23": 0.0011881806563538448,
+     "FY24": 0.07254278768734464,
+     "FY25": 0.07397777575958212,
+     "FY26": 0.07479624243956214
+    }
+   },
+   "investments": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Joint ventures **",
+      "category": "Subsidiaries, associates & JVs",
+      "values": {
+       "FY22": 0
+      },
+      "pages": {
+       "FY22": 349
+      }
+     },
+     {
+      "label": "Others",
+      "category": "Other investments",
+      "values": {
+       "FY22": 0.16,
+       "FY25": 0
+      },
+      "pages": {
+       "FY22": 349,
+       "FY25": 194
+      }
+     },
+     {
+      "label": "Government Securities #",
+      "category": "Government securities",
+      "values": {
+       "FY23": 268.37,
+       "FY25": 1153.94
+      },
+      "pages": {
+       "FY23": 327,
+       "FY25": 194
+      }
+     },
+     {
+      "label": "Others (PTC securities)",
+      "category": "PTCs",
+      "values": {
+       "FY23": 42.54,
+       "FY24": 16.3
+      },
+      "pages": {
+       "FY23": 327,
+       "FY24": 163
+      }
+     },
+     {
+      "label": "Government Securities#",
+      "category": "Government securities",
+      "values": {
+       "FY24": 654.05
+      },
+      "pages": {
+       "FY24": 163
+      }
+     },
+     {
+      "label": "Security receipts",
+      "category": "Other investments",
+      "values": {
+       "FY24": 207.98,
+       "FY25": 181.11,
+       "FY26": 270.1
+      },
+      "pages": {
+       "FY24": 163,
+       "FY25": 194,
+       "FY26": 202
+      }
+     },
+     {
+      "label": "Mutual funds (Invested by PFL EWT)",
+      "category": "Mutual funds",
+      "values": {
+       "FY25": 2.93,
+       "FY26": 1.31
+      },
+      "pages": {
+       "FY25": 194,
+       "FY26": 202
+      }
+     },
+     {
+      "label": "PTC securities",
+      "category": "PTCs",
+      "values": {
+       "FY25": 3.65
+      },
+      "pages": {
+       "FY25": 194
+      }
+     },
+     {
+      "label": "Government securities",
+      "category": "Government securities",
+      "values": {
+       "FY26": 2454.81
+      },
+      "pages": {
+       "FY26": 202
+      }
+     }
+    ],
+    "total": {
+     "FY21": 17736.59,
+     "FY22": 0.16,
+     "FY23": 310.91,
+     "FY24": 878.33,
+     "FY25": 1341.63,
+     "FY26": 2490.46
+    },
+    "mix": {
+     "categories": [
+      "Government securities",
+      "Mutual funds",
+      "PTCs",
+      "Other investments"
+     ],
+     "amounts": {
+      "Government securities": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 268.37,
+       "FY24": 654.05,
+       "FY25": 1153.94,
+       "FY26": 2454.81
+      },
+      "Mutual funds": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 2.93,
+       "FY26": 1.31
+      },
+      "PTCs": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 42.54,
+       "FY24": 16.3,
+       "FY25": 3.65,
+       "FY26": 0
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0.16,
+       "FY23": 0,
+       "FY24": 207.98,
+       "FY25": 181.11,
+       "FY26": 270.1
+      }
+     },
+     "shares": {
+      "Government securities": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0.8631758386671383,
+       "FY24": 0.7446517823597053,
+       "FY25": 0.8601030090263336,
+       "FY26": 0.9856853753924978
+      },
+      "Mutual funds": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.0021839106161907528,
+       "FY26": 0.0005260072436417369
+      },
+      "PTCs": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0.1368241613328616,
+       "FY24": 0.01855794519144285,
+       "FY25": 0.0027205712454253404,
+       "FY26": 0
+      },
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 1,
+       "FY23": 0,
+       "FY24": 0.23679027244885179,
+       "FY25": 0.13499250911205027,
+       "FY26": 0.10845385992949094
+      }
+     }
+    }
+   },
+   "sources": {
+    "FY21": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20258_POONAWALLA_2021_2022_06072022184423_07062022190009.zip",
+     "column": "previous-year comparative",
+     "unit": "crore (assumed)",
+     "pages": {
+      "investments": 324,
+      "debt_securities": 324,
+      "borrowings": 324,
+      "subordinated": 324,
+      "finance_cost": 325
+     }
+    },
+    "FY22": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20258_POONAWALLA_2021_2022_06072022184423_07062022190009.zip",
+     "column": "current year",
+     "unit": "crore (assumed)",
+     "pages": {
+      "investments": 324,
+      "debt_securities": 324,
+      "borrowings": 324,
+      "subordinated": 324,
+      "finance_cost": 325
+     }
+    },
+    "FY23": {
+     "report": "FY23",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_22132_POONAWALLA_2022_2023_01072023223520_07022023070000.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 304,
+      "debt_securities": 304,
+      "borrowings": 304,
+      "subordinated": 304,
+      "finance_cost": 305
+     }
+    },
+    "FY24": {
+     "report": "FY24",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_24170_POONAWALLA_2023_2024_22062024235748.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 152,
+      "debt_securities": 152,
+      "borrowings": 152,
+      "subordinated": 152,
+      "finance_cost": 152
+     }
+    },
+    "FY25": {
+     "report": "FY25",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26785_POONAWALLA_2024_2025_A_07072025232416.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 183,
+      "debt_securities": 183,
+      "borrowings": 183,
+      "subordinated": 183,
+      "finance_cost": 183
+     }
+    },
+    "FY26": {
+     "report": "FY26",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_32120_POONAWALLA_2025_2026_A_11722406_05102026190830.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 190,
+      "debt_securities": 190,
+      "borrowings": 190,
+      "subordinated": 190,
+      "finance_cost": 190
+     }
+    }
+   },
+   "warnings": [
+    "FY21: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+    "FY22: Debt securities shown as a balance-sheet total (note breakdown could not be read)"
+   ],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹48,098 cr in FY26, up 85.8% on FY25; -46.0% a year (CAGR) since FY21 (₹10,43,305 cr).",
+     "key": "readout:POONAWALLA:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY26: Bank term loans (46.9%), Secured NCDs (30.7%), FI & NHB loans (8.3%).",
+     "key": "readout:POONAWALLA:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY21: Secured NCDs +30.7 pp, Securitisation −21.1 pp.",
+     "key": "readout:POONAWALLA:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 7.48% in FY26 (+8 bps vs FY25).",
+     "key": "readout:POONAWALLA:Borrowing cost"
+    },
+    {
+     "area": "Investment book",
+     "text": "Investment book of ₹2,490 cr in FY26; largest holding Government securities (98.6%).",
+     "key": "readout:POONAWALLA:Investment book"
+    },
+    {
+     "area": "Data notes",
+     "text": "FY21: Debt securities shown as a balance-sheet total (note breakdown could not be read) FY22: Debt securities shown as a balance-sheet total (note breakdown could not be read)",
+     "key": "readout:POONAWALLA:Data notes"
+    }
+   ]
+  },
+  {
+   "key": "SUNDARAM",
+   "name": "Sundaram Finance",
+   "short": "Sundaram",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Non-Convertible debentures",
+      "category": "Secured NCDs",
+      "values": {
+       "FY21": 14841.57,
+       "FY22": 15194.01,
+       "FY23": 14441.77,
+       "FY24": 15226.8,
+       "FY25": 17275.73,
+       "FY26": 22840.69
+      },
+      "pages": {
+       "FY21": 208,
+       "FY22": 208,
+       "FY23": 268,
+       "FY24": 286,
+       "FY25": 297,
+       "FY26": 303
+      }
+     },
+     {
+      "label": "Commercial paper",
+      "category": "Commercial paper",
+      "values": {
+       "FY21": 2423.26,
+       "FY22": 1769.5,
+       "FY23": 2820.92,
+       "FY24": 2221.53,
+       "FY25": 5654.73,
+       "FY26": 4019.1
+      },
+      "pages": {
+       "FY21": 208,
+       "FY22": 208,
+       "FY23": 268,
+       "FY24": 286,
+       "FY25": 297,
+       "FY26": 303
+      }
+     },
+     {
+      "label": "Term Loan from banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY21": 7606.22,
+       "FY22": 7360.89,
+       "FY23": 11825.16,
+       "FY24": 20093.16,
+       "FY25": 22311.52,
+       "FY26": 26739.73
+      },
+      "pages": {
+       "FY21": 208,
+       "FY22": 208,
+       "FY23": 268,
+       "FY24": 286,
+       "FY25": 298,
+       "FY26": 304
+      }
+     },
+     {
+      "label": "Term Loan from National Housing Bank (Refinance Loan)",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY21": 2131.87,
+       "FY22": 1927.53,
+       "FY23": 2379.92,
+       "FY24": 1871.8,
+       "FY25": 1684.88,
+       "FY26": 918.67
+      },
+      "pages": {
+       "FY21": 208,
+       "FY22": 208,
+       "FY23": 268,
+       "FY24": 286,
+       "FY25": 298,
+       "FY26": 304
+      }
+     },
+     {
+      "label": "Working capital demand loans and Cash credit",
+      "category": "Cash credit & WCDL",
+      "values": {
+       "FY21": 788.58,
+       "FY22": 1239.12,
+       "FY23": 2106.18,
+       "FY24": 2422.53,
+       "FY25": 2890.96,
+       "FY26": 3600.17
+      },
+      "pages": {
+       "FY21": 208,
+       "FY22": 208,
+       "FY23": 268,
+       "FY24": 286,
+       "FY25": 298,
+       "FY26": 304
+      }
+     },
+     {
+      "label": "Public Deposits",
+      "category": "Deposits",
+      "values": {
+       "FY21": 5989.28,
+       "FY22": 6166.63,
+       "FY23": 6801.58,
+       "FY24": 7970.68,
+       "FY25": 8281.83,
+       "FY26": 8506.69
+      },
+      "pages": {
+       "FY21": 209,
+       "FY22": 209,
+       "FY23": 269,
+       "FY24": 287,
+       "FY25": 298,
+       "FY26": 304
+      }
+     },
+     {
+      "label": "From Companies",
+      "category": "Deposits",
+      "values": {
+       "FY21": 12.03,
+       "FY22": 53.97,
+       "FY23": 11.43,
+       "FY24": 11.47
+      },
+      "pages": {
+       "FY21": 209,
+       "FY22": 209,
+       "FY23": 269,
+       "FY24": 287
+      }
+     },
+     {
+      "label": "From Directors",
+      "category": "Deposits",
+      "values": {
+       "FY21": 0.07,
+       "FY22": 0.4,
+       "FY23": 0.32
+      },
+      "pages": {
+       "FY21": 209,
+       "FY22": 209,
+       "FY23": 269
+      }
+     },
+     {
+      "label": "India",
+      "category": "Subordinated debt",
+      "values": {
+       "FY21": 2638.52,
+       "FY22": 2634.11,
+       "FY23": 2306.61,
+       "FY24": 2513.4,
+       "FY25": 2584.45,
+       "FY26": 2642.24
+      },
+      "pages": {
+       "FY21": 209,
+       "FY22": 209,
+       "FY23": 269,
+       "FY24": 287,
+       "FY25": 299,
+       "FY26": 305
+      }
+     },
+     {
+      "label": "Secured",
+      "category": "Other borrowings",
+      "values": {
+       "FY23": 0
+      },
+      "pages": {
+       "FY23": 268
+      }
+     },
+     {
+      "label": "Unsecured",
+      "category": "Other borrowings",
+      "values": {
+       "FY23": 0
+      },
+      "pages": {
+       "FY23": 268
+      }
+     },
+     {
+      "label": "Credit facilities from banks",
+      "category": "Bank term loans",
+      "values": {
+       "FY23": 0
+      },
+      "pages": {
+       "FY23": 268
+      }
+     },
+     {
+      "label": "Subordinated Non Convertible Debentures",
+      "category": "Subordinated debt",
+      "values": {
+       "FY23": 0
+      },
+      "pages": {
+       "FY23": 269
+      }
+     },
+     {
+      "label": "Others",
+      "category": "Other borrowings",
+      "values": {
+       "FY24": 2.83,
+       "FY25": 4.21,
+       "FY26": 2.66
+      },
+      "pages": {
+       "FY24": 286,
+       "FY25": 298,
+       "FY26": 304
+      }
+     },
+     {
+      "label": "From Others",
+      "category": "Deposits",
+      "values": {
+       "FY25": 395.32,
+       "FY26": 366.35
+      },
+      "pages": {
+       "FY25": 298,
+       "FY26": 304
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY21": 36431.4,
+     "FY22": 36346.16,
+     "FY23": 42693.89000000001,
+     "FY24": 52334.200000000004,
+     "FY25": 61083.62999999999,
+     "FY26": 69636.3
+    },
+    "mix": {
+     "categories": [
+      "Secured NCDs",
+      "Commercial paper",
+      "Bank term loans",
+      "FI & NHB loans",
+      "Cash credit & WCDL",
+      "Deposits",
+      "Subordinated debt",
+      "Other borrowings"
+     ],
+     "amounts": {
+      "Secured NCDs": {
+       "FY21": 14841.57,
+       "FY22": 15194.01,
+       "FY23": 14441.77,
+       "FY24": 15226.8,
+       "FY25": 17275.73,
+       "FY26": 22840.69
+      },
+      "Commercial paper": {
+       "FY21": 2423.26,
+       "FY22": 1769.5,
+       "FY23": 2820.92,
+       "FY24": 2221.53,
+       "FY25": 5654.73,
+       "FY26": 4019.1
+      },
+      "Bank term loans": {
+       "FY21": 7606.22,
+       "FY22": 7360.89,
+       "FY23": 11825.16,
+       "FY24": 20093.16,
+       "FY25": 22311.52,
+       "FY26": 26739.73
+      },
+      "FI & NHB loans": {
+       "FY21": 2131.87,
+       "FY22": 1927.53,
+       "FY23": 2379.92,
+       "FY24": 1871.8,
+       "FY25": 1684.88,
+       "FY26": 918.67
+      },
+      "Cash credit & WCDL": {
+       "FY21": 788.58,
+       "FY22": 1239.12,
+       "FY23": 2106.18,
+       "FY24": 2422.53,
+       "FY25": 2890.96,
+       "FY26": 3600.17
+      },
+      "Deposits": {
+       "FY21": 6001.379999999999,
+       "FY22": 6221,
+       "FY23": 6813.33,
+       "FY24": 7982.150000000001,
+       "FY25": 8677.15,
+       "FY26": 8873.04
+      },
+      "Subordinated debt": {
+       "FY21": 2638.52,
+       "FY22": 2634.11,
+       "FY23": 2306.61,
+       "FY24": 2513.4,
+       "FY25": 2584.45,
+       "FY26": 2642.24
+      },
+      "Other borrowings": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 2.83,
+       "FY25": 4.21,
+       "FY26": 2.66
+      }
+     },
+     "shares": {
+      "Secured NCDs": {
+       "FY21": 0.4073840148882557,
+       "FY22": 0.4180361831896409,
+       "FY23": 0.33826315662498774,
+       "FY24": 0.29095314345112755,
+       "FY25": 0.2828209456445205,
+       "FY26": 0.3279997644906464
+      },
+      "Commercial paper": {
+       "FY21": 0.066515697996783,
+       "FY22": 0.04868464784175274,
+       "FY23": 0.06607315473010306,
+       "FY24": 0.042448914858734824,
+       "FY25": 0.09257357494962236,
+       "FY26": 0.0577155879907462
+      },
+      "Bank term loans": {
+       "FY21": 0.20878198477137855,
+       "FY22": 0.2025218069804348,
+       "FY23": 0.2769754641706342,
+       "FY24": 0.3839393742524009,
+       "FY25": 0.3652618549356023,
+       "FY26": 0.3839912516891334
+      },
+      "FI & NHB loans": {
+       "FY21": 0.05851737786634606,
+       "FY22": 0.05303256244951323,
+       "FY23": 0.05574380783760861,
+       "FY24": 0.03576628667295955,
+       "FY25": 0.027583167536048534,
+       "FY26": 0.01319240108966157
+      },
+      "Cash credit & WCDL": {
+       "FY21": 0.021645613399430164,
+       "FY22": 0.03409218470396872,
+       "FY23": 0.04933211754656227,
+       "FY24": 0.04628961558598393,
+       "FY25": 0.04732790110869312,
+       "FY26": 0.051699616435680815
+      },
+      "Deposits": {
+       "FY21": 0.16473097383026727,
+       "FY22": 0.17115975938035818,
+       "FY23": 0.15958559878240186,
+       "FY24": 0.15252263338314143,
+       "FY25": 0.14205360748861848,
+       "FY26": 0.1274197509057776
+      },
+      "Subordinated debt": {
+       "FY21": 0.0724243372475392,
+       "FY22": 0.07247285545433135,
+       "FY23": 0.054026700307702104,
+       "FY24": 0.04802595625804923,
+       "FY25": 0.042310026434250886,
+       "FY26": 0.03794342893002643
+      },
+      "Other borrowings": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0.000054075537602561995,
+       "FY25": 0.00006892190264396534,
+       "FY26": 0.000038198468327582026
+      }
+     }
+    },
+    "finance_cost": {
+     "FY21": 2659.39,
+     "FY22": 2236.2,
+     "FY23": 2406.38,
+     "FY24": 3417.86,
+     "FY25": 4225.98,
+     "FY26": 4745.31
+    },
+    "avg_borrowing": {
+     "FY22": 36388.78,
+     "FY23": 39520.02500000001,
+     "FY24": 47514.045000000006,
+     "FY25": 56708.91499999999,
+     "FY26": 65359.965
+    },
+    "avg_cost": {
+     "FY22": 0.06145300831739893,
+     "FY23": 0.060890143667672265,
+     "FY24": 0.07193367771571542,
+     "FY25": 0.0745205581873679,
+     "FY26": 0.07260270105713797
+    }
+   },
+   "investments": {
+    "years": [
+     "FY21",
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25",
+     "FY26"
+    ],
+    "rows": [
+     {
+      "label": "Royal Sundaram General Insurance Co. Limited",
+      "category": "Other investments",
+      "values": {
+       "FY24": 721.38,
+       "FY25": 820.81,
+       "FY26": 931.53
+      },
+      "pages": {
+       "FY24": 278,
+       "FY25": 286,
+       "FY26": 292
+      }
+     },
+     {
+      "label": "",
+      "category": "Other investments",
+      "values": {
+       "FY24": 2893.2000000000003
+      },
+      "pages": {
+       "FY24": 278
+      }
+     },
+     {
+      "label": "The Dunes Oman LLC (FZC) 1 ^",
+      "category": "Other investments",
+      "values": {
+       "FY24": 109.18
+      },
+      "pages": {
+       "FY24": 278
+      }
+     },
+     {
+      "label": "Axles India Limited",
+      "category": "Other investments",
+      "values": {
+       "FY24": 82.12
+      },
+      "pages": {
+       "FY24": 278
+      }
+     },
+     {
+      "label": "Turbo Energy Private Limited",
+      "category": "Other investments",
+      "values": {
+       "FY24": 569.82
+      },
+      "pages": {
+       "FY24": 278
+      }
+     },
+     {
+      "label": "Transenergy Limited",
+      "category": "Other investments",
+      "values": {
+       "FY24": 16.82
+      },
+      "pages": {
+       "FY24": 278
+      }
+     },
+     {
+      "label": "Sundaram Dynacast Private Limited",
+      "category": "Other investments",
+      "values": {
+       "FY24": 19.62
+      },
+      "pages": {
+       "FY24": 278
+      }
+     },
+     {
+      "label": "Wheels India Limited",
+      "category": "Other investments",
+      "values": {
+       "FY24": 282.05
+      },
+      "pages": {
+       "FY24": 278
+      }
+     },
+     {
+      "label": "Mind S.r.l 1 #",
+      "category": "Other investments",
+      "values": {
+       "FY24": 20.84
+      },
+      "pages": {
+       "FY24": 278
+      }
+     },
+     {
+      "label": "Sundaram Composite Structures Private Ltd",
+      "category": "Other investments",
+      "values": {
+       "FY24": 16.57
+      },
+      "pages": {
+       "FY24": 278
+      }
+     },
+     {
+      "label": "Brakes India Private Limited",
+      "category": "Other investments",
+      "values": {
+       "FY24": 840.29
+      },
+      "pages": {
+       "FY24": 278
+      }
+     },
+     {
+      "label": "India Motor Parts & Accessories Limited",
+      "category": "Other investments",
+      "values": {
+       "FY24": 214.51
+      },
+      "pages": {
+       "FY24": 278
+      }
+     }
+    ],
+    "total": {
+     "FY21": 6056.84,
+     "FY22": 8087.53,
+     "FY23": 8082.07,
+     "FY24": 5731.83,
+     "FY25": 6481.03,
+     "FY26": 9029.01
+    },
+    "mix": {
+     "categories": [
+      "Other investments"
+     ],
+     "amounts": {
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 5786.4,
+       "FY25": 820.81,
+       "FY26": 931.53
+      }
+     },
+     "shares": {
+      "Other investments": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 1.0095205196246224,
+       "FY25": 0.12664807908619463,
+       "FY26": 0.10317077952067834
+      }
+     }
+    }
+   },
+   "sources": {
+    "FY21": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
+     "column": "previous-year comparative",
+     "unit": "crore",
+     "pages": {
+      "investments": 176,
+      "debt_securities": 176,
+      "borrowings": 176,
+      "deposits": 176,
+      "subordinated": 176,
+      "finance_cost": 177
+     }
+    },
+    "FY22": {
+     "report": "FY22",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 176,
+      "debt_securities": 176,
+      "borrowings": 176,
+      "deposits": 176,
+      "subordinated": 176,
+      "finance_cost": 177
+     }
+    },
+    "FY23": {
+     "report": "FY23",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_22100_SUNDARMFIN_2022_2023_28062023180515.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 230,
+      "debt_securities": 230,
+      "borrowings": 230,
+      "deposits": 230,
+      "subordinated": 230,
+      "finance_cost": 231
+     }
+    },
+    "FY24": {
+     "report": "FY24",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_24614_SUNDARMFIN_2023_2024_22072024173436.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 248,
+      "debt_securities": 248,
+      "borrowings": 248,
+      "deposits": 248,
+      "subordinated": 248,
+      "finance_cost": 249
+     }
+    },
+    "FY25": {
+     "report": "FY25",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26630_SUNDARMFIN_2024_2025_A_27062025200019.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 256,
+      "debt_securities": 256,
+      "borrowings": 256,
+      "deposits": 256,
+      "subordinated": 256,
+      "finance_cost": 257
+     }
+    },
+    "FY26": {
+     "report": "FY26",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_29484_SUNDARMFIN_2025_2026_A_8222403_29062026184633.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 262,
+      "debt_securities": 262,
+      "borrowings": 262,
+      "deposits": 262,
+      "subordinated": 262,
+      "finance_cost": 263
+     }
+    }
+   },
+   "warnings": [],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹69,636 cr in FY26, up 14.0% on FY25; 13.8% a year (CAGR) since FY21 (₹36,431 cr).",
+     "key": "readout:SUNDARAM:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY26: Bank term loans (38.4%), Secured NCDs (32.8%), Deposits (12.7%).",
+     "key": "readout:SUNDARAM:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY21: Bank term loans +17.5 pp, Secured NCDs −7.9 pp.",
+     "key": "readout:SUNDARAM:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 7.26% in FY26 (−19 bps vs FY25).",
+     "key": "readout:SUNDARAM:Borrowing cost"
+    },
+    {
+     "area": "Investment book",
+     "text": "Investment book of ₹9,029 cr in FY26; largest holding Other investments (10.3%).",
+     "key": "readout:SUNDARAM:Investment book"
+    }
+   ]
+  },
+  {
+   "key": "IIFL",
+   "name": "IIFL Finance",
+   "short": "IIFL",
+   "sheet": "annual reports",
+   "base": false,
+   "borrowing": {
+    "years": [
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25"
+    ],
+    "rows": [
+     {
+      "label": "Non Convertible Debentures (Refer Note (a), (b), (c), 19.1 and 19.2) - Secured",
+      "category": "Secured NCDs",
+      "values": {
+       "FY22": 7463.66,
+       "FY23": 7659.78
+      },
+      "pages": {
+       "FY22": 437,
+       "FY23": 437
+      }
+     },
+     {
+      "label": "Commercial Papers - Unsecured",
+      "category": "Commercial paper",
+      "values": {
+       "FY22": 100.9,
+       "FY23": 0,
+       "FY25": 3124.7
+      },
+      "pages": {
+       "FY22": 437,
+       "FY23": 437,
+       "FY25": 505
+      }
+     },
+     {
+      "label": "Interest accrued but not due",
+      "category": "Secured NCDs",
+      "values": {
+       "FY22": 320.02,
+       "FY23": 291.32,
+       "FY24": 366.19,
+       "FY25": 296.64
+      },
+      "pages": {
+       "FY22": 437,
+       "FY23": 437,
+       "FY24": 440,
+       "FY25": 505
+      }
+     },
+     {
+      "label": "From Banks, NHB and Financial Institutions (refer note (a), (b), (d) and",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY22": 21864.9,
+       "FY23": 25946.45
+      },
+      "pages": {
+       "FY22": 441,
+       "FY23": 441
+      }
+     },
+     {
+      "label": "From others (refer note (c) and",
+      "category": "Other borrowings",
+      "values": {
+       "FY22": 757.93,
+       "FY23": 1232.55
+      },
+      "pages": {
+       "FY22": 441,
+       "FY23": 441
+      }
+     },
+     {
+      "label": "Cash credit/ overdraft (refer note (a) and",
+      "category": "Cash credit & WCDL",
+      "values": {
+       "FY22": 335.09,
+       "FY23": 620.9
+      },
+      "pages": {
+       "FY22": 441,
+       "FY23": 441
+      }
+     },
+     {
+      "label": "Securitization liability (refer note",
+      "category": "Securitisation",
+      "values": {
+       "FY22": 2406.51,
+       "FY23": 743.94,
+       "FY24": 280.45,
+       "FY25": 1657.6
+      },
+      "pages": {
+       "FY22": 441,
+       "FY23": 441,
+       "FY24": 445,
+       "FY25": 511
+      }
+     },
+     {
+      "label": "Interest accrued but not due",
+      "category": "Other borrowings",
+      "values": {
+       "FY22": 51.41,
+       "FY23": 53.97,
+       "FY24": 92.64,
+       "FY25": 72.98
+      },
+      "pages": {
+       "FY22": 441,
+       "FY23": 441,
+       "FY24": 445,
+       "FY25": 511
+      }
+     },
+     {
+      "label": "Subordinated liabilities (balance sheet total)",
+      "category": "Subordinated debt",
+      "values": {
+       "FY22": 2568.05,
+       "FY23": 3202.42,
+       "FY24": 3545.66,
+       "FY25": 3237.19
+      },
+      "pages": {
+       "FY22": 401,
+       "FY23": 401,
+       "FY24": 402,
+       "FY25": 466
+      }
+     },
+     {
+      "label": "Non Convertible Debentures (refer note (a), (b), 19.1 and 19.2) - Secured",
+      "category": "Secured NCDs",
+      "values": {
+       "FY24": 7420.65
+      },
+      "pages": {
+       "FY24": 440
+      }
+     },
+     {
+      "label": "Commercial Papers - Unsecured (refer note",
+      "category": "Commercial paper",
+      "values": {
+       "FY24": 1335
+      },
+      "pages": {
+       "FY24": 440
+      }
+     },
+     {
+      "label": "From Banks, NHB and Financial Institutions (refer notes (b) to (f), (h),",
+      "category": "FI & NHB loans",
+      "values": {
+       "FY24": 30450.2
+      },
+      "pages": {
+       "FY24": 445
+      }
+     },
+     {
+      "label": "From others (refer note (g) and",
+      "category": "Other borrowings",
+      "values": {
+       "FY24": 1250.94
+      },
+      "pages": {
+       "FY24": 445
+      }
+     },
+     {
+      "label": "Cash credit/ overdraft (refer note",
+      "category": "Cash credit & WCDL",
+      "values": {
+       "FY24": 2203.15,
+       "FY25": 1544.95
+      },
+      "pages": {
+       "FY24": 445,
+       "FY25": 511
+      }
+     },
+     {
+      "label": "Non Convertible Debentures (refer notes below) - Secured",
+      "category": "Secured NCDs",
+      "values": {
+       "FY25": 13458.08
+      },
+      "pages": {
+       "FY25": 505
+      }
+     },
+     {
+      "label": "Non Convertible Debentures - Unsecured",
+      "category": "Unsecured NCDs",
+      "values": {
+       "FY25": 65
+      },
+      "pages": {
+       "FY25": 505
+      }
+     },
+     {
+      "label": "Term loan (refer note",
+      "category": "Bank term loans",
+      "values": {
+       "FY25": 27490.11
+      },
+      "pages": {
+       "FY25": 511
+      }
+     },
+     {
+      "label": "From others",
+      "category": "Other borrowings",
+      "values": {
+       "FY25": 427.58
+      },
+      "pages": {
+       "FY25": 511
+      }
+     },
+     {
+      "label": "Payment pending adjustment",
+      "category": "Other borrowings",
+      "values": {
+       "FY25": -12.5
+      },
+      "pages": {
+       "FY25": 511
+      }
+     }
+    ],
+    "subtotals": [],
+    "total": {
+     "FY22": 35868.47000000001,
+     "FY23": 39751.33000000001,
+     "FY24": 46944.880000000005,
+     "FY25": 51362.33
+    },
+    "mix": {
+     "categories": [
+      "Secured NCDs",
+      "Unsecured NCDs",
+      "Commercial paper",
+      "Bank term loans",
+      "FI & NHB loans",
+      "Cash credit & WCDL",
+      "Securitisation",
+      "Subordinated debt",
+      "Other borrowings"
+     ],
+     "amounts": {
+      "Secured NCDs": {
+       "FY22": 7783.68,
+       "FY23": 7951.099999999999,
+       "FY24": 7786.839999999999,
+       "FY25": 13754.72
+      },
+      "Unsecured NCDs": {
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 65
+      },
+      "Commercial paper": {
+       "FY22": 100.9,
+       "FY23": 0,
+       "FY24": 1335,
+       "FY25": 3124.7
+      },
+      "Bank term loans": {
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 27490.11
+      },
+      "FI & NHB loans": {
+       "FY22": 21864.9,
+       "FY23": 25946.45,
+       "FY24": 30450.2,
+       "FY25": 0
+      },
+      "Cash credit & WCDL": {
+       "FY22": 335.09,
+       "FY23": 620.9,
+       "FY24": 2203.15,
+       "FY25": 1544.95
+      },
+      "Securitisation": {
+       "FY22": 2406.51,
+       "FY23": 743.94,
+       "FY24": 280.45,
+       "FY25": 1657.6
+      },
+      "Subordinated debt": {
+       "FY22": 2568.05,
+       "FY23": 3202.42,
+       "FY24": 3545.66,
+       "FY25": 3237.19
+      },
+      "Other borrowings": {
+       "FY22": 809.3399999999999,
+       "FY23": 1286.52,
+       "FY24": 1343.5800000000002,
+       "FY25": 488.06
+      }
+     },
+     "shares": {
+      "Secured NCDs": {
+       "FY22": 0.21700618955868478,
+       "FY23": 0.2000209804300887,
+       "FY24": 0.16587197581504093,
+       "FY25": 0.26779781991977386
+      },
+      "Unsecured NCDs": {
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.001265518912401365
+      },
+      "Commercial paper": {
+       "FY22": 0.0028130555889336784,
+       "FY23": 0,
+       "FY24": 0.02843760597534811,
+       "FY25": 0.060836414547393
+      },
+      "Bank term loans": {
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.5352192939845213
+      },
+      "FI & NHB loans": {
+       "FY22": 0.6095855217688403,
+       "FY23": 0.6527190410987506,
+       "FY24": 0.6486372954835543,
+       "FY25": 0
+      },
+      "Cash credit & WCDL": {
+       "FY22": 0.009342188278451796,
+       "FY23": 0.015619603167994626,
+       "FY24": 0.04693057049032823,
+       "FY25": 0.03007943759560752
+      },
+      "Securitisation": {
+       "FY22": 0.0670926303798294,
+       "FY23": 0.018714845515860723,
+       "FY24": 0.005974027412574065,
+       "FY25": 0.03227267921840773
+      },
+      "Subordinated debt": {
+       "FY22": 0.071596307286037,
+       "FY23": 0.08056132964607723,
+       "FY24": 0.07552815131277361,
+       "FY25": 0.06302654104671654
+      },
+      "Other borrowings": {
+       "FY22": 0.022564107139222824,
+       "FY23": 0.03236420014122797,
+       "FY24": 0.028620373510380687,
+       "FY25": 0.009502294775178617
+      }
+     }
+    },
+    "finance_cost": {
+     "FY22": 2991,
+     "FY23": 3221.83,
+     "FY24": 3882.91,
+     "FY25": 4169.52
+    },
+    "avg_borrowing": {
+     "FY23": 37809.90000000001,
+     "FY24": 43348.10500000001,
+     "FY25": 49153.605
+    },
+    "avg_cost": {
+     "FY23": 0.08521128064342934,
+     "FY24": 0.08957508061771094,
+     "FY25": 0.08482633165970228
+    }
+   },
+   "investments": {
+    "years": [
+     "FY22",
+     "FY23",
+     "FY24",
+     "FY25"
+    ],
+    "rows": [
+     {
+      "label": "Mutual funds",
+      "category": "Mutual funds",
+      "values": {
+       "FY23": 57.49,
+       "FY24": 61.7
+      },
+      "pages": {
+       "FY23": 427,
+       "FY24": 429
+      }
+     },
+     {
+      "label": "Alternate investment funds",
+      "category": "Other investments",
+      "values": {
+       "FY23": 1132.68,
+       "FY24": 20.77
+      },
+      "pages": {
+       "FY23": 427,
+       "FY24": 429
+      }
+     },
+     {
+      "label": "Security receipts",
+      "category": "Other investments",
+      "values": {
+       "FY23": 1209.6,
+       "FY24": 3191.08
+      },
+      "pages": {
+       "FY23": 427,
+       "FY24": 429
+      }
+     },
+     {
+      "label": "Government Securities",
+      "category": "Government securities",
+      "values": {
+       "FY23": 5.04,
+       "FY24": 255.4
+      },
+      "pages": {
+       "FY23": 427,
+       "FY24": 429
+      }
+     },
+     {
+      "label": "Bonds",
+      "category": "Bonds & NCDs",
+      "values": {
+       "FY23": 346.52
+      },
+      "pages": {
+       "FY23": 427
+      }
+     },
+     {
+      "label": "Preference Shares",
+      "category": "Equity",
+      "values": {
+       "FY23": 38.17,
+       "FY24": 40.16
+      },
+      "pages": {
+       "FY23": 427,
+       "FY24": 429
+      }
+     },
+     {
+      "label": "Certificate of Deposits",
+      "category": "Certificates of deposit",
+      "values": {
+       "FY23": 646.4
+      },
+      "pages": {
+       "FY23": 427
+      }
+     },
+     {
+      "label": "Commercial Papers",
+      "category": "Commercial paper",
+      "values": {
+       "FY23": 397.34,
+       "FY24": 98.27
+      },
+      "pages": {
+       "FY23": 427,
+       "FY24": 429
+      }
+     },
+     {
+      "label": "Debt securities",
+      "category": "Bonds & NCDs",
+      "values": {
+       "FY23": 7.61
+      },
+      "pages": {
+       "FY23": 427
+      }
+     },
+     {
+      "label": "Equity instruments in others",
+      "category": "Equity",
+      "values": {
+       "FY23": 0.05,
+       "FY24": 24.18
+      },
+      "pages": {
+       "FY23": 427,
+       "FY24": 429
+      }
+     },
+     {
+      "label": "Bonds / Debt securities",
+      "category": "Bonds & NCDs",
+      "values": {
+       "FY24": 369.31
+      },
+      "pages": {
+       "FY24": 429
+      }
+     },
+     {
+      "label": "Debt instruments",
+      "category": "Other investments",
+      "values": {
+       "FY24": 6.2
+      },
+      "pages": {
+       "FY24": 429
+      }
+     }
+    ],
+    "total": {
+     "FY22": 1192.16,
+     "FY23": 3511,
+     "FY24": 4058.98,
+     "FY25": 4437.99
+    },
+    "mix": {
+     "categories": [
+      "Government securities",
+      "Mutual funds",
+      "Certificates of deposit",
+      "Commercial paper",
+      "Bonds & NCDs",
+      "Equity",
+      "Other investments"
+     ],
+     "amounts": {
+      "Government securities": {
+       "FY22": 0,
+       "FY23": 5.04,
+       "FY24": 255.4,
+       "FY25": 0
+      },
+      "Mutual funds": {
+       "FY22": 0,
+       "FY23": 57.49,
+       "FY24": 61.7,
+       "FY25": 0
+      },
+      "Certificates of deposit": {
+       "FY22": 0,
+       "FY23": 646.4,
+       "FY24": 0,
+       "FY25": 0
+      },
+      "Commercial paper": {
+       "FY22": 0,
+       "FY23": 397.34,
+       "FY24": 98.27,
+       "FY25": 0
+      },
+      "Bonds & NCDs": {
+       "FY22": 0,
+       "FY23": 354.13,
+       "FY24": 369.31,
+       "FY25": 0
+      },
+      "Equity": {
+       "FY22": 0,
+       "FY23": 38.22,
+       "FY24": 64.34,
+       "FY25": 0
+      },
+      "Other investments": {
+       "FY22": 0,
+       "FY23": 2342.2799999999997,
+       "FY24": 3218.0499999999997,
+       "FY25": 0
+      }
+     },
+     "shares": {
+      "Government securities": {
+       "FY22": 0,
+       "FY23": 0.0014354884648248363,
+       "FY24": 0.06292221198429163,
+       "FY25": 0
+      },
+      "Mutual funds": {
+       "FY22": 0,
+       "FY23": 0.016374252349757906,
+       "FY24": 0.015200863271068102,
+       "FY25": 0
+      },
+      "Certificates of deposit": {
+       "FY22": 0,
+       "FY23": 0.18410709199658215,
+       "FY24": 0,
+       "FY25": 0
+      },
+      "Commercial paper": {
+       "FY22": 0,
+       "FY23": 0.11317003702648817,
+       "FY24": 0.024210515942428883,
+       "FY25": 0
+      },
+      "Bonds & NCDs": {
+       "FY22": 0,
+       "FY23": 0.10086300199373398,
+       "FY24": 0.09098591271698801,
+       "FY25": 0
+      },
+      "Equity": {
+       "FY22": 0,
+       "FY23": 0.010885787524921675,
+       "FY24": 0.01585127297991121,
+       "FY25": 0
+      },
+      "Other investments": {
+       "FY22": 0,
+       "FY23": 0.6671261748789518,
+       "FY24": 0.7928223346752139,
+       "FY25": 0
+      }
+     }
+    }
+   },
+   "sources": {
+    "FY22": {
+     "report": "FY23",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
+     "column": "previous-year comparative",
+     "unit": "crore",
+     "pages": {
+      "investments": 401,
+      "debt_securities": 401,
+      "borrowings": 401,
+      "subordinated": 401,
+      "finance_cost": 402
+     }
+    },
+    "FY23": {
+     "report": "FY23",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 401,
+      "debt_securities": 401,
+      "borrowings": 401,
+      "subordinated": 401,
+      "finance_cost": 402
+     }
+    },
+    "FY24": {
+     "report": "FY24",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26331_IIFL_2023_2024_18102024122016.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 402,
+      "debt_securities": 402,
+      "borrowings": 402,
+      "subordinated": 402,
+      "finance_cost": 403
+     }
+    },
+    "FY25": {
+     "report": "FY25",
+     "via": "NSE",
+     "url": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf",
+     "column": "current year",
+     "unit": "crore",
+     "pages": {
+      "investments": 466,
+      "debt_securities": 466,
+      "borrowings": 466,
+      "subordinated": 466,
+      "finance_cost": 467
+     }
+    }
+   },
+   "warnings": [],
+   "readouts": [
+    {
+     "area": "Borrowing book",
+     "text": "Total borrowings of ₹51,362 cr in FY25, up 9.4% on FY24; 12.7% a year (CAGR) since FY22 (₹35,868 cr).",
+     "key": "readout:IIFL:Borrowing book"
+    },
+    {
+     "area": "Funding mix",
+     "text": "Largest sources in FY25: Bank term loans (53.5%), Secured NCDs (26.8%), Subordinated debt (6.3%).",
+     "key": "readout:IIFL:Funding mix"
+    },
+    {
+     "area": "Mix shift",
+     "text": "Biggest changes since FY22: FI & NHB loans −61.0 pp, Bank term loans +53.5 pp.",
+     "key": "readout:IIFL:Mix shift"
+    },
+    {
+     "area": "Borrowing cost",
+     "text": "Average borrowing cost 8.48% in FY25 (−47 bps vs FY24).",
+     "key": "readout:IIFL:Borrowing cost"
+    },
+    {
+     "area": "Investment book",
+     "text": "Investment book of ₹4,438 cr in FY25.",
+     "key": "readout:IIFL:Investment book"
+    }
+   ]
+  }
+ ],
+ "summary": [
+  {
+   "title": "Borrowing instrument mix, FY26",
+   "kind": "borrowing",
+   "fy": "FY26",
+   "columns": [
+    "Metric",
+    "BFL",
+    "Peer Avg",
+    "Gap vs Peer Avg",
+    "Remarks"
+   ],
+   "rows": [
+    {
+     "metric": "Bank term loans",
+     "bfl": 0,
+     "peer": 0.2556266179375199,
+     "gap": -0.2556266179375199,
+     "remark": "BFL has a smaller share in Bank term loans than peers: 0.0% of borrowings vs 25.6% peer average (−25.6 pp); highest is L&T Finance at 54.2%.",
+     "key": "remark:borrowing:Bank term loans"
+    },
+    {
+     "metric": "Secured NCDs",
+     "bfl": 0,
+     "peer": 0.24287010770612805,
+     "gap": -0.24287010770612805,
+     "remark": "BFL has a smaller share in Secured NCDs than peers: 0.0% of borrowings vs 24.3% peer average (−24.3 pp); highest is Sundaram at 32.8%.",
+     "key": "remark:borrowing:Secured NCDs"
+    },
+    {
+     "metric": "Other borrowings",
+     "bfl": 0,
+     "peer": 0.12277667006269274,
+     "gap": -0.12277667006269274,
+     "remark": "BFL has a smaller share in Other borrowings than peers: 0.0% of borrowings vs 12.3% peer average (−12.3 pp); highest is Chola at 49.6%.",
+     "key": "remark:borrowing:Other borrowings"
+    },
+    {
+     "metric": "Deposits",
+     "bfl": 0.15750582108088876,
+     "peer": 0.06435312464207418,
+     "gap": 0.09315269643881458,
+     "remark": "BFL has a larger share in Deposits than peers: 15.8% of borrowings vs 6.4% peer average (+9.3 pp).",
+     "key": "remark:borrowing:Deposits"
+    },
+    {
+     "metric": "ECB loans",
+     "bfl": 0,
+     "peer": 0.05957675868764172,
+     "gap": -0.05957675868764172,
+     "remark": "BFL has a smaller share in ECB loans than peers: 0.0% of borrowings vs 6.0% peer average (−6.0 pp); highest is Shriram at 14.5%.",
+     "key": "remark:borrowing:ECB loans"
+    },
+    {
+     "metric": "Commercial paper",
+     "bfl": 0,
+     "peer": 0.05397621818360453,
+     "gap": -0.05397621818360453,
+     "remark": "BFL has a smaller share in Commercial paper than peers: 0.0% of borrowings vs 5.4% peer average (−5.4 pp); highest is ABFL at 8.8%.",
+     "key": "remark:borrowing:Commercial paper"
+    },
+    {
+     "metric": "Securitisation",
+     "bfl": 0,
+     "peer": 0.0539381027229864,
+     "gap": -0.0539381027229864,
+     "remark": "BFL has a smaller share in Securitisation than peers: 0.0% of borrowings vs 5.4% peer average (−5.4 pp); highest is Shriram at 15.3%.",
+     "key": "remark:borrowing:Securitisation"
+    },
+    {
+     "metric": "Subordinated debt",
+     "bfl": 0.006447321243295038,
+     "peer": 0.0327791164527144,
+     "gap": -0.02633179520941936,
+     "remark": "BFL has a smaller share in Subordinated debt than peers: 0.6% of borrowings vs 3.3% peer average (−2.6 pp); highest is Chola at 6.5%.",
+     "key": "remark:borrowing:Subordinated debt"
+    },
+    {
+     "metric": "FI & NHB loans",
+     "bfl": 0,
+     "peer": 0.023170735746827965,
+     "gap": -0.023170735746827965,
+     "remark": "BFL has a smaller share in FI & NHB loans than peers: 0.0% of borrowings vs 2.3% peer average (−2.3 pp); highest is Poonawalla at 8.3%.",
+     "key": "remark:borrowing:FI & NHB loans"
+    },
+    {
+     "metric": "ECB bonds",
+     "bfl": 0,
+     "peer": 0.006610981859968705,
+     "gap": -0.006610981859968705,
+     "remark": "BFL is broadly in line with peers on ECB bonds: 0.0% of borrowings vs 0.7% peer average.",
+     "key": "remark:borrowing:ECB bonds"
+    },
+    {
+     "metric": "Cash credit & WCDL",
+     "bfl": 0,
+     "peer": 0.006462452054460102,
+     "gap": -0.006462452054460102,
+     "remark": "BFL is broadly in line with peers on Cash credit & WCDL: 0.0% of borrowings vs 0.6% peer average.",
+     "key": "remark:borrowing:Cash credit & WCDL"
+    },
+    {
+     "metric": "Unsecured NCDs",
+     "bfl": 0,
+     "peer": 0.005137756301478943,
+     "gap": -0.005137756301478943,
+     "remark": "BFL is broadly in line with peers on Unsecured NCDs: 0.0% of borrowings vs 0.5% peer average.",
+     "key": "remark:borrowing:Unsecured NCDs"
+    },
+    {
+     "metric": "Repo, TREPS & CBLO",
+     "bfl": 0,
+     "peer": 0.00021075215287265535,
+     "gap": -0.00021075215287265535,
+     "remark": "BFL is broadly in line with peers on Repo, TREPS & CBLO: 0.0% of borrowings vs 0.0% peer average.",
+     "key": "remark:borrowing:Repo, TREPS & CBLO"
+    },
+    {
+     "metric": "Average borrowing cost",
+     "bfl": 0.07199233754675675,
+     "peer": 0.07429405066900979,
+     "gap": -0.002301713122253038,
+     "key": "remark:borrowing:cost",
+     "remark": "BFL's average borrowing cost of 7.20% is 23 bps below the peer average of 7.43%."
+    }
+   ]
+  },
+  {
+   "title": "Investment instrument mix, FY26",
+   "kind": "investment",
+   "fy": "FY26",
+   "columns": [
+    "Metric",
+    "BFL",
+    "Peer Avg",
+    "Gap vs Peer Avg",
+    "Remarks"
+   ],
+   "rows": [
+    {
+     "metric": "Other investments",
+     "bfl": 0,
+     "peer": 0.4566100297992982,
+     "gap": -0.4566100297992982,
+     "remark": "BFL has a smaller share in Other investments than peers: 0.0% of investments vs 45.7% peer average (−45.7 pp); highest is Shriram at 106.0%.",
+     "key": "remark:investments:Other investments"
+    },
+    {
+     "metric": "Government securities",
+     "bfl": 0,
+     "peer": 0.24642134384812445,
+     "gap": -0.24642134384812445,
+     "remark": "BFL has a smaller share in Government securities than peers: 0.0% of investments vs 24.6% peer average (−24.6 pp); highest is Poonawalla at 98.6%.",
+     "key": "remark:investments:Government securities"
+    },
+    {
+     "metric": "Mutual funds",
+     "bfl": 0,
+     "peer": 0.0035715485364763056,
+     "gap": -0.0035715485364763056,
+     "remark": "BFL is broadly in line with peers on Mutual funds: 0.0% of investments vs 0.4% peer average.",
+     "key": "remark:investments:Mutual funds"
+    },
+    {
+     "metric": "Bonds & NCDs",
+     "bfl": 0,
+     "peer": 0.0030464860689467152,
+     "gap": -0.0030464860689467152,
+     "remark": "BFL is broadly in line with peers on Bonds & NCDs: 0.0% of investments vs 0.3% peer average.",
+     "key": "remark:investments:Bonds & NCDs"
+    },
+    {
+     "metric": "Equity",
+     "bfl": 0,
+     "peer": 0.0028481674698806587,
+     "gap": -0.0028481674698806587,
+     "remark": "BFL is broadly in line with peers on Equity: 0.0% of investments vs 0.3% peer average.",
+     "key": "remark:investments:Equity"
+    },
+    {
+     "metric": "Subsidiaries, associates & JVs",
+     "bfl": 0,
+     "peer": 0.000525851941676346,
+     "gap": -0.000525851941676346,
+     "remark": "BFL is broadly in line with peers on Subsidiaries, associates & JVs: 0.0% of investments vs 0.1% peer average.",
+     "key": "remark:investments:Subsidiaries, associates & JVs"
+    }
+   ]
+  }
+ ],
+ "studies": [],
+ "years": [
+  "FY21",
+  "FY22",
+  "FY23",
+  "FY24",
+  "FY25",
+  "FY26"
+ ],
+ "default_year": "FY26",
+ "borrowing_categories": [
+  "Secured NCDs",
+  "Unsecured NCDs",
+  "Commercial paper",
+  "Bank term loans",
+  "FI & NHB loans",
+  "Cash credit & WCDL",
+  "ECB loans",
+  "ECB bonds",
+  "Repo, TREPS & CBLO",
+  "Securitisation",
+  "Deposits",
+  "Subordinated debt",
+  "Other borrowings",
+  "Debt securities (not split)",
+  "Borrowings (not split)"
+ ],
+ "investment_categories": [
+  "Government securities",
+  "Treasury bills",
+  "STRIPS",
+  "Mutual funds",
+  "Certificates of deposit",
+  "Commercial paper",
+  "PTCs",
+  "Bonds & NCDs",
+  "TREPS & repo",
+  "Fixed deposits",
+  "Subsidiaries, associates & JVs",
+  "Equity",
+  "Other investments"
+ ],
+ "missing": {
+  "TATACAP": [
+   "FY24"
+  ],
+  "MUTHOOT": [
+   "FY26"
+  ],
+  "ABFL": [
+   "FY24",
+   "FY23",
+   "FY22"
+  ]
+ },
+ "no_consolidated": []
+}

@@ -1,0 +1,370 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY26",
+ "prevFy": "FY25",
+ "unit": "crore",
+ "pages": 325,
+ "standalonePages": [
+  260,
+  325
+ ],
+ "statementPages": [
+  260,
+  325
+ ],
+ "statement": {
+  "debt_securities": {
+   "cy": 30727.9,
+   "py": 29861.9,
+   "note": "16",
+   "page": 260
+  },
+  "borrowings": {
+   "cy": 77612.35,
+   "py": 71753.53,
+   "note": "17",
+   "page": 260
+  },
+  "deposits": {
+   "cy": 14129.61,
+   "py": 11373.97,
+   "note": "18",
+   "page": 260
+  },
+  "subordinated": {
+   "cy": 5900.58,
+   "py": 6103.84,
+   "note": "19",
+   "page": 260
+  },
+  "finance_cost": {
+   "cy": 8933.56,
+   "py": 8415.43,
+   "note": "29",
+   "page": 260
+  }
+ },
+ "borrowing": {
+  "FY26": [
+   {
+    "label": "Non-convertible debentures (Secured)",
+    "category": "Secured NCDs",
+    "value": 22351.62,
+    "page": 277,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Non-convertible debentures (Unsecured)",
+    "category": "Unsecured NCDs",
+    "value": 1479.49,
+    "page": 277,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers (Unsecured)",
+    "category": "Commercial paper",
+    "value": 6896.79,
+    "page": 277,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Rupee Denominated Secured Bonds overseas (Masala Bonds)",
+    "category": "ECB bonds",
+    "value": 0,
+    "page": 277,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Secured from banks",
+    "category": "Bank term loans",
+    "value": 58552.98,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "from banks in foreign currency",
+    "category": "Bank term loans",
+    "value": 340.31,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings",
+    "category": "ECB loans",
+    "value": 5722.28,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Associated liabilities in respect of securitisation",
+    "category": "Securitisation",
+    "value": 12943.51,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Triparty repo dealing and settlement (TREPs) against",
+    "category": "Repo, TREPS & CBLO",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Government securities from other parties (National Housing Bank)",
+    "category": "FI & NHB loans",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Unsecured from banks",
+    "category": "Bank term loans",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "from other parties",
+    "category": "Other borrowings",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Inter-corporate deposits (ICDs)",
+    "category": "Deposits",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Secured from banks",
+    "category": "Bank term loans",
+    "value": 29.91,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cash credit facilities with banks",
+    "category": "Cash credit & WCDL",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Inter-corporate deposits (ICDs) other than related parties",
+    "category": "Deposits",
+    "value": 23.36,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loans (other than ICD)",
+    "category": "Other borrowings",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public deposits*",
+    "category": "Deposits",
+    "value": 6983.78,
+    "page": 280,
+    "section": "deposits"
+   },
+   {
+    "label": "Accepted from corporates",
+    "category": "Deposits",
+    "value": 7145.83,
+    "page": 280,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated redeemable non-convertible debentures",
+    "category": "Subordinated debt",
+    "value": 3299.47,
+    "page": 281,
+    "section": "subordinated"
+   },
+   {
+    "label": "Subordinated redeemable non-convertible debentures",
+    "category": "Subordinated debt",
+    "value": 2601.11,
+    "page": 281,
+    "section": "subordinated"
+   }
+  ],
+  "FY25": [
+   {
+    "label": "Non-convertible debentures (Secured)",
+    "category": "Secured NCDs",
+    "value": 25239.18,
+    "page": 277,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Non-convertible debentures (Unsecured)",
+    "category": "Unsecured NCDs",
+    "value": 2163.31,
+    "page": 277,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers (Unsecured)",
+    "category": "Commercial paper",
+    "value": 2459.41,
+    "page": 277,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Rupee Denominated Secured Bonds overseas (Masala Bonds)",
+    "category": "ECB bonds",
+    "value": 0,
+    "page": 277,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Secured from banks",
+    "category": "Bank term loans",
+    "value": 54837.66,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "from banks in foreign currency",
+    "category": "Bank term loans",
+    "value": 110.91,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings",
+    "category": "ECB loans",
+    "value": 7022.09,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Associated liabilities in respect of securitisation",
+    "category": "Securitisation",
+    "value": 8744.61,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Triparty repo dealing and settlement (TREPs) against",
+    "category": "Repo, TREPS & CBLO",
+    "value": 999.82,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Government securities from other parties (National Housing Bank)",
+    "category": "FI & NHB loans",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Unsecured from banks",
+    "category": "Bank term loans",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "from other parties",
+    "category": "Other borrowings",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Inter-corporate deposits (ICDs)",
+    "category": "Deposits",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Secured from banks",
+    "category": "Bank term loans",
+    "value": 29.6,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cash credit facilities with banks",
+    "category": "Cash credit & WCDL",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Inter-corporate deposits (ICDs) other than related parties",
+    "category": "Deposits",
+    "value": 8.84,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loans (other than ICD)",
+    "category": "Other borrowings",
+    "value": 0,
+    "page": 278,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public deposits*",
+    "category": "Deposits",
+    "value": 6839.02,
+    "page": 280,
+    "section": "deposits"
+   },
+   {
+    "label": "Accepted from corporates",
+    "category": "Deposits",
+    "value": 4534.95,
+    "page": 280,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated redeemable non-convertible debentures",
+    "category": "Subordinated debt",
+    "value": 3541.57,
+    "page": 281,
+    "section": "subordinated"
+   },
+   {
+    "label": "Subordinated redeemable non-convertible debentures",
+    "category": "Subordinated debt",
+    "value": 2562.27,
+    "page": 281,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY26": []
+ },
+ "totals": {
+  "FY26": 128370.44,
+  "FY25": 119093.24000000002
+ },
+ "finance_cost": {
+  "FY26": 8933.56,
+  "FY25": 8415.43
+ },
+ "log": [
+  "debt_securities: 4 lines from note p.277, reconciles to balance sheet",
+  "borrowings: 13 lines from note p.278, reconciles to balance sheet",
+  "deposits: 2 lines from note p.280, reconciles to balance sheet",
+  "subordinated: 2 lines from note p.281, reconciles to balance sheet"
+ ],
+ "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
+ "via": "NSE",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:55:06.688Z"
+}

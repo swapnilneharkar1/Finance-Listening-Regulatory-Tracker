@@ -1,0 +1,292 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY24",
+ "prevFy": "FY23",
+ "unit": "crore",
+ "pages": 331,
+ "standalonePages": [
+  248,
+  331
+ ],
+ "statementPages": [
+  248,
+  331
+ ],
+ "statement": {
+  "investments": {
+   "cy": 5731.83,
+   "py": 8082.06,
+   "note": "10",
+   "page": 248
+  },
+  "debt_securities": {
+   "cy": 17448.33,
+   "py": 17262.69,
+   "note": "19",
+   "page": 248
+  },
+  "borrowings": {
+   "cy": 24390.32,
+   "py": 16311.26,
+   "note": "20",
+   "page": 248
+  },
+  "deposits": {
+   "cy": 7982.15,
+   "py": 6813.34,
+   "note": "21",
+   "page": 248
+  },
+  "subordinated": {
+   "cy": 2513.4,
+   "py": 2306.61,
+   "note": "22",
+   "page": 248
+  },
+  "finance_cost": {
+   "cy": 3417.86,
+   "py": 2409.55,
+   "note": "31",
+   "page": 249
+  }
+ },
+ "borrowing": {
+  "FY24": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 15226.8,
+    "page": 286,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 2221.53,
+    "page": 286,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 20093.16,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term Loan from National Housing Bank (Refinance Loan)",
+    "category": "FI & NHB loans",
+    "value": 1871.8,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 2422.53,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Others",
+    "category": "Other borrowings",
+    "value": 2.83,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 7970.68,
+    "page": 287,
+    "section": "deposits"
+   },
+   {
+    "label": "From Companies",
+    "category": "Deposits",
+    "value": 11.47,
+    "page": 287,
+    "section": "deposits"
+   },
+   {
+    "label": "India",
+    "category": "Subordinated debt",
+    "value": 2513.4,
+    "page": 287,
+    "section": "subordinated"
+   }
+  ],
+  "FY23": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 14441.77,
+    "page": 286,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 2820.92,
+    "page": 286,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 11825.16,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term Loan from National Housing Bank (Refinance Loan)",
+    "category": "FI & NHB loans",
+    "value": 2379.92,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 2106.18,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Others",
+    "category": "Other borrowings",
+    "value": 0,
+    "page": 286,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 6801.91,
+    "page": 287,
+    "section": "deposits"
+   },
+   {
+    "label": "From Companies",
+    "category": "Deposits",
+    "value": 11.43,
+    "page": 287,
+    "section": "deposits"
+   },
+   {
+    "label": "India",
+    "category": "Subordinated debt",
+    "value": 2306.61,
+    "page": 287,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY24": [
+   {
+    "label": "Royal Sundaram General Insurance Co. Limited",
+    "category": "Other investments",
+    "value": 721.38,
+    "page": 278
+   },
+   {
+    "label": "",
+    "category": "Other investments",
+    "value": 721.38,
+    "page": 278
+   },
+   {
+    "label": "The Dunes Oman LLC (FZC) 1 ^",
+    "category": "Other investments",
+    "value": 109.18,
+    "page": 278
+   },
+   {
+    "label": "Axles India Limited",
+    "category": "Other investments",
+    "value": 82.12,
+    "page": 278
+   },
+   {
+    "label": "Turbo Energy Private Limited",
+    "category": "Other investments",
+    "value": 569.82,
+    "page": 278
+   },
+   {
+    "label": "Transenergy Limited",
+    "category": "Other investments",
+    "value": 16.82,
+    "page": 278
+   },
+   {
+    "label": "Sundaram Dynacast Private Limited",
+    "category": "Other investments",
+    "value": 19.62,
+    "page": 278
+   },
+   {
+    "label": "Wheels India Limited",
+    "category": "Other investments",
+    "value": 282.05,
+    "page": 278
+   },
+   {
+    "label": "Mind S.r.l 1 #",
+    "category": "Other investments",
+    "value": 20.84,
+    "page": 278
+   },
+   {
+    "label": "Sundaram Composite Structures Private Ltd",
+    "category": "Other investments",
+    "value": 16.57,
+    "page": 278
+   },
+   {
+    "label": "Brakes India Private Limited",
+    "category": "Other investments",
+    "value": 840.29,
+    "page": 278
+   },
+   {
+    "label": "India Motor Parts & Accessories Limited",
+    "category": "Other investments",
+    "value": 214.51,
+    "page": 278
+   },
+   {
+    "label": "",
+    "category": "Other investments",
+    "value": 2171.82,
+    "page": 278
+   }
+  ]
+ },
+ "totals": {
+  "FY24": 52334.200000000004,
+  "FY23": 42693.9
+ },
+ "finance_cost": {
+  "FY24": 3417.86,
+  "FY23": 2409.55
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.286, reconciles to balance sheet",
+  "borrowings: 4 lines from note p.286, reconciles to balance sheet",
+  "deposits: 2 lines from note p.287, reconciles to balance sheet",
+  "subordinated: 1 lines from note p.287, reconciles to balance sheet",
+  "investments: 13 lines from note p.278"
+ ],
+ "investment_total": {
+  "FY24": 5731.83,
+  "FY23": 8082.06
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24614_SUNDARMFIN_2023_2024_22072024173436.pdf",
+ "via": "NSE",
+ "reportFy": "FY24",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:02:32.554Z"
+}

@@ -1,0 +1,220 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY26",
+ "prevFy": "FY25",
+ "unit": "crore",
+ "pages": 339,
+ "standalonePages": [
+  262,
+  339
+ ],
+ "statementPages": [
+  262,
+  339
+ ],
+ "statement": {
+  "investments": {
+   "cy": 9029.01,
+   "py": 6481.03,
+   "note": "10",
+   "page": 262
+  },
+  "debt_securities": {
+   "cy": 26859.79,
+   "py": 22930.46,
+   "note": "19",
+   "page": 262
+  },
+  "borrowings": {
+   "cy": 31261.23,
+   "py": 26891.57,
+   "note": "20",
+   "page": 262
+  },
+  "deposits": {
+   "cy": 8873.04,
+   "py": 8677.15,
+   "note": "21",
+   "page": 262
+  },
+  "subordinated": {
+   "cy": 2642.24,
+   "py": 2584.45,
+   "note": "22",
+   "page": 262
+  },
+  "finance_cost": {
+   "cy": 4745.31,
+   "py": 4225.98,
+   "note": "31",
+   "page": 263
+  }
+ },
+ "borrowing": {
+  "FY26": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 22840.69,
+    "page": 303,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 4019.1,
+    "page": 303,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 26739.73,
+    "page": 304,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term Loan from National Housing Bank (Refinance Loan)",
+    "category": "FI & NHB loans",
+    "value": 918.67,
+    "page": 304,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 3600.17,
+    "page": 304,
+    "section": "borrowings"
+   },
+   {
+    "label": "Others",
+    "category": "Other borrowings",
+    "value": 2.66,
+    "page": 304,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 8506.69,
+    "page": 304,
+    "section": "deposits"
+   },
+   {
+    "label": "From Others",
+    "category": "Deposits",
+    "value": 366.35,
+    "page": 304,
+    "section": "deposits"
+   },
+   {
+    "label": "India",
+    "category": "Subordinated debt",
+    "value": 2642.24,
+    "page": 305,
+    "section": "subordinated"
+   }
+  ],
+  "FY25": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 17275.73,
+    "page": 303,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 5654.73,
+    "page": 303,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 22311.52,
+    "page": 304,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term Loan from National Housing Bank (Refinance Loan)",
+    "category": "FI & NHB loans",
+    "value": 1684.88,
+    "page": 304,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 2890.96,
+    "page": 304,
+    "section": "borrowings"
+   },
+   {
+    "label": "Others",
+    "category": "Other borrowings",
+    "value": 4.21,
+    "page": 304,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 8281.83,
+    "page": 304,
+    "section": "deposits"
+   },
+   {
+    "label": "From Others",
+    "category": "Deposits",
+    "value": 395.32,
+    "page": 304,
+    "section": "deposits"
+   },
+   {
+    "label": "India",
+    "category": "Subordinated debt",
+    "value": 2584.45,
+    "page": 305,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY26": [
+   {
+    "label": "Royal Sundaram General Insurance Co. Limited",
+    "category": "Other investments",
+    "value": 931.53,
+    "page": 292
+   }
+  ]
+ },
+ "totals": {
+  "FY26": 69636.3,
+  "FY25": 61083.62999999999
+ },
+ "finance_cost": {
+  "FY26": 4745.31,
+  "FY25": 4225.98
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.303, reconciles to balance sheet",
+  "borrowings: 4 lines from note p.304, reconciles to balance sheet",
+  "deposits: 2 lines from note p.304, reconciles to balance sheet",
+  "subordinated: 1 lines from note p.305, reconciles to balance sheet",
+  "investments: 1 lines from note p.292"
+ ],
+ "investment_total": {
+  "FY26": 9029.01,
+  "FY25": 6481.03
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29484_SUNDARMFIN_2025_2026_A_8222403_29062026184633.pdf",
+ "via": "NSE",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:02:24.517Z"
+}

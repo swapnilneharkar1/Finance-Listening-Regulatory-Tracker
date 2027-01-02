@@ -1,0 +1,1078 @@
+Company: Muthoot Finance
+Type: annual report (consolidated notes to accounts)
+Period: FY23
+Source: https://nsearchives.nseindia.in/annual_reports/AR_23731_MUTHOOTFIN_2022_2023_07092023132020_09072023140003.zip
+Pages in document: 430
+
+=== Page 313 ===
+Consolidated
+Financial
+Statements
+Cash Flow Statement
+for the year ended March 31, 2023
+(` in millions, except for share data and unless otherwise stated)
+Year ended Year ended
+Particulars
+March 31, 2023 March 31, 2022
+C. Cash flow from Financing activities
+Proceeds from issue of equity share capital 5.15 7.47
+Proceeds from issue of subsidiary shares to Non-controlling interest 1,050.00 2,276.29
+Increase / (Decrease) in Debt securities 14,225.96 (14,991.44)
+Increase / (Decrease) in Borrowings (other than Debt securities) (3,896.22) 55,565.48
+Increase / (Decrease) in Deposits 1,143.57 432.27
+Increase / (Decrease) in Subordinated liabilities (459.47) (732.83)
+Payment of lease liabilities and interest on lease liabilities (86.74) (75.05)
+Dividend paid (8,032.06) (8,027.30)
+Net cash from / (used in) financing activities 3,950.19 34,454.89
+D. Net increase/(decrease) in cash and cash equivalents (A+B+C) (22,280.81) 22,706.79
+Net foreign exchange difference (10.30) (111.38)
+Cash and cash equivalents at April 01, 2022/ April 01, 2021 100,602.47 78,007.06
+Cash and cash equivalents at March 31, 2023/ March 31, 2022 78,311.36 100,602.47
+Notes:
+a) The above Cash flow statement has been prepared under the “ Indirect Method” as set out in the Indian Accounting
+Standard (Ind AS-7)- Statement of Cash Flows.
+b) Components of Cash and cash equivalents as per Consolidated Cash flow statement:
+Year ended Year ended
+Particulars
+March 31 2023 March 31 2022
+Cash and cash equivalents as per Consolidated Balance sheet 77,701.83 100,358.14
+Add: Investment in reverse re-purchase against treasury bills and bonds (maturity less than 3 610.47 254.35
+months)
+78,312.30 100,612.49
+Less: Bank Overdraft 0.94 10.02
+Cash and cash equivalents as per Consolidated Cash flow Statement 78,311.36 100,602.47
+Notes on accounts forms part of consolidated financial statements
+As per our report of even date attached
+For Elias George & Co. For Babu A. Kallivayalil & Co. For and on behalf of the Board of Directors
+(FRN : 000801S) (FRN : 005374S)
+sd/- sd/- sd/- sd/-
+Ranjit Mathews P Babu Abraham Kallivayalil George Jacob Muthoot George Alexander Muthoot
+Partner Partner Chairman & Whole-time Director Managing Director
+Chartered Accountants Chartered Accountants DIN: 00018235 DIN: 00016787
+Membership No. 205377 Membership No. 026973
+sd/- sd/-
+Oommen K. Mammen Rajesh A
+Chief Financial Officer Company Secretary
+Place: Kochi Place: Kochi
+Date: May 19, 2023 Date: May 19, 2023
+Annual Report 2022-23 309
+
+=== Page 343 ===
+Consolidated
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+8.2 Belstar Microfinance Limited
+During the year, Belstar Microfinance Limited (BML) has sold financial assets being stressed loan receivables (>180
+days past due) having a gross carrying amount of ₹2,500.96 million to an Asset Reconstruction Company (“ARC”) for a
+consideration of ₹830.00 million. The net carrying amount of these loan receivables as on the effective date of transfer
+was ₹636.94 million (net of impairment allowance of ₹1,864.02 million). In accordance with Ind AS 109, BML has written
+off ₹1670.96 million (i.e ₹2,500.96 million less ₹830.00 million) against the corresponding impairment allowance, being
+the portion of gross carrying amount in respect of which any reasonable expectation of recovery stands extinguished
+with the above mentioned sale transaction. Further, the residual excess provision carried under impairment allowance
+Rs 193.06 million has been written back during the year with corresponding impact in Note No. 31.
+As per the agreed terms, BML has subscribed to the Security Receipts (“SRs”) issued by the ARC trust amounting to
+₹721.70 million, which is classified under Fair Value through Profit or Loss Account. Since the transaction had
+th
+consummated on 28 March, 2023, obtaining recovery ratings and declaration of the Net Asset Value (NAV) by the ARC
+Trust would commence from the half year ended September 30, 2023 only. As at March 31, 2023, BML has also applied
+the principles prescribed under the Master Direction – Reserve Bank of India (Transfer of Loan Exposures) Directions,
+2021 dated September 24, 2021 in determining the fair value of the SR’s and accordingly, a loss on fair value changes
+considering the notional provisioning rate applicable if these loans had continued in the books of BML amounting to
+₹193.06 million has been recognised against the face value of these SRs, as disclosed under Note No. 27.
+The gross and net carrying amounts stated above does not include unrealised interest on these NPA loans recognised by
+BML amounting to ₹162.36 million. Upon completion of the sale transaction, the same has also been de-recognised with
+corresponding impact in Note No. 26.
+Note 9: Investments
+As at March 31, 2023
+At Fair value
+Particulars Amortised
+Through Other Designated at fair
+Through Total
+Cost Comprehensive value through Sub-total
+profit or loss
+Income profit or loss
+i) Mutual funds - - 45.69 - 45.69 45.69
+ii) Government securities 1,874.62 - - - - 1,874.62
+iii) Other approved securities 179.56 - - - - 179.56
+iv) Debt securities 298.21 - - - - 298.21
+v) Equity instruments - 1,875.66 0.03 - 1,875.69 1,875.69
+vi) Others
+Investment in reverse re-purchase against treasury 610.47 - - - - 610.47
+bills and bonds
+Investment in Security Receipts - - 765.95 765.95 765.95
+Total Gross (A) 2,962.86 1,875.66 811.67 - 2,687.33 5,650.19
+i) Investments outside India 890.24 452.03 - - 452.03 1,342.27
+ii) Investments in India 2,072.62 1,423.63 811.67 - 2,235.30 4,307.92
+Total Gross (B) 2,962.86 1,875.66 811.67 - 2,687.33 5,650.19
+Less : Allowance for impairment loss ( C) - - (193.07) - (193.07) (193.07)
+Total - Net D = (A) - (C ) 2,962.86 1,875.66 618.60 - 2,494.26 5,457.12
+Annual Report 2022-23 339
+
+=== Page 344 ===
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+As at March 31, 2022
+At Fair value
+Particulars Amortised
+Through Other Designated at fair
+Through Total
+Cost Comprehensive value through Sub-total
+profit or loss
+Income profit or loss
+i) Mutual funds - - 952.90 - 952.90 952.90
+ii) Government securities 1,876.06 - - - - 1,876.06
+iii) Debt securities 10.00 - - - - 10.00
+iv) Equity instruments - 1,960.47 0.02 - 1,960.49 1,960.49
+v) Others
+Investment in reverse re-purchase against treasury 254.35 - - - - 254.35
+bills and bonds
+Investment in Security Receipts - - 186.27 - 186.27 186.27
+Total Gross (A) 2,140.41 1,960.47 1,139.19 - 3,099.66 5,240.06
+i) Investments outside India 254.35 630.50 - - 630.50 884.85
+ii) Investments in India 1,886.06 1,329.97 1,139.19 - 2,469.16 4,355.21
+Total Gross (B) 2,140.41 1,960.47 1,139.19 - 3,099.66 5,240.06
+Less : Allowance for impairment loss ( C) - - (7.00) - (7.00) (7.00)
+Total - Net D = (A) - (C ) 2,140.41 1,960.47 1,132.19 - 3,092.66 5,233.06
+9.1 Details of investments are as follows :
+Mutual funds
+As at March 31, 2023 As at March 31, 2022
+Particulars
+Units* Amount Units* Amount
+SBI Crisil IBX SDL index Fund 4,404,333.12 45.69
+Aditya Birla Sunlife Mutual fund - - 174,657.00 200.80
+SBI Mutual fund - - 58,105.00 201.14
+DSP Mutual fund - - 87,872.00 100.03
+ICICI Prudential Mutual fund - - 437,092.00 50.09
+L&T Mutual Fund - - 60,319.00 100.03
+Tata Mutual Fund - - 89,199.00 100.03
+Union Mutual Fund - - 179,389.00 200.78
+Total 45.69 952.90
+Government securities
+As at March 31, 2023 As at March 31, 2022
+Particulars
+Units* Amount Units* Amount
+Gujarat State Development Loan - - 50,000 5.12
+Kerala State Development Loan 100,000.00 10.09 100,000 10.08
+Karnataka State Development Loan 1,490,300.00 151.55 1,540,300 156.66
+Tamilnadu State Development Loan 100,000.00 10.27 100,000 10.27
+Punjab State Development Loan 2,000,000.00 203.92 2,000,000.00 203.89
+Maharashtra State Development Loan 4,000,000.00 393.76 4,000,000.00 392.18
+Central Government Securities 11,500,000.00 1,105.03 11,500,000.00 1,097.86
+Total 1,874.62 1,876.06
+340 Muthoot Finance Limited
+
+=== Page 345 ===
+Consolidated
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+Other approved securities
+As at March 31, 2023 As at March 31, 2022
+Particulars
+Units* Amount Units* Amount
+Investment in Unit Trust 23,910,916.21 179.56 - -
+Total 179.56 -
+Debt securities
+As at March 31, 2023 As at March 31, 2022
+Particulars
+Units* Amount Units* Amount
+MLD - Shriram City Union Finance Limited 19.00 138.00 - -
+NCD - Muthoot Fincorp Limited 10,000.00 60.00 10,000.00 10.00
+Investment in Commercial Paper 1.00 100.21 - -
+Total 298.21 10.00
+Equity instruments
+As at March 31, 2023 As at March 31, 2022
+Particulars
+Units* Amount Units* Amount
+Quoted
+Union Bank of India 454 0.03 454 0.02
+Nabil Bank Limited, Nepal (Refer Note 9.2) 1,198,531 452.03 1,011,418 630.50
+Subtotal 452.06 630.52
+Unquoted
+Muthoot Forex Limited 1,970,000 153.76 1,970,000 139.00
+Muthoot Securities Limited 2,700,000 238.79 2,700,000 192.92
+ESAF Small Finance Bank Limited 18,717,244 772.65 18,717,244 750.37
+CRIF Highmark Credit Information Service Private 1,926,531 258.43 1,926,531 247.68
+Limited
+Subtotal 1423.63 1,329.97
+Total 1875.69 1,960.49
+*The number of units are in whole numbers
+9.2 : The Company holds 1,198,531 equity shares of Nepalese Rupee 100/- each in Nabil Bank Limited, Nepal as at March 31,
+2023. The management does not have significant influence over the entity as specified in Ind AS-28 - Investments in
+Associates and Joint Ventures; and has elected to recognise and measure the investment at fair value through OCI as per
+the requirements of Ind AS 109 – Financial Instruments.
+Annual Report 2022-23 341
+
+=== Page 350 ===
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+16.1 Trade Payables Ageing Schedule
+As at March 31,2023
+Particulars Outstanding for following periods from due date of payment
+Less than 1 year 1-2 years 2-3 years More than 3 years Total
+(i) MSME 7.20 - - - 7.20
+(ii) Others 1,131.97 48.42 61.47 92.15 1,334.01
+(iii)Disputed dues – MSME - - - - -
+(iv) Disputed dues – Others - - - - -
+As at March 31,2022
+Particulars Outstanding for following periods from due date of payment
+Less than 1 year 1-2 years 2-3 years More than 3 years Total
+(i) MSME - - - - -
+(ii) Others 1,012.32 92.12 30.65 69.37 1,204.46
+(iii)Disputed dues – MSME - - - - -
+(iv) Disputed dues – Others - - - - -
+Note 17: Debt Securities
+As at March 31, 2023
+Designated
+At fair value
+Particulars At amortised at fair value
+through profit Total
+cost through profit
+or loss
+or loss
+Secured Non-Convertible Debentures* Refer note 17.1 & 17.2 1,390.73 - - 1,390.73
+(Secured by mortgage of immovable property and paripassu floating
+charge on current assets, book debts and Loans & advances and
+receivables including gold loan receivables)
+Secured Non-Convertible Debentures -Listed ** 128,879.06 - - 128,879.06
+Refer note 17.3 , 17.4, 17.5, 17.6 & 17.7
+(Secured by mortgage of immovable property and pari passu
+floating charge on current assets, book debts , loans & advances and
+receivables including gold loan receivables/Secured by pari passu
+floating charge on current assets, book debts , loans & advances and
+receivables including gold loan receivables)
+Principle Protected Market Linked Secured Non Convertable 8,201.00 - - 8,201.00
+Debentures- Listed** Refer note 17.8
+(Secured by mortgage of immovable property and paripassu floating
+charge on current assets, book debts and Loans & advances and
+receivables including gold loan receivables)
+Secured Redeemable Non-Convertible Debentures - Listed & 7,575.00 - - 7,575.00
+Separately Transferable Redeemable Principal Parts ** Refer
+note 17.9
+(Secured by pari passu floating charge on current assets, book
+debts, loans & advances and receivables including gold loan
+receivables)
+Total (A) 146,045.79 - - 146,045.79
+Debt securities in India 145,499.56 - - 145,499.56
+Debt securities outside India 546.23 - - 546.23
+Total (B) 146,045.79 - - 146,045.79
+346 Muthoot Finance Limited
+
+=== Page 351 ===
+Consolidated
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+* Exclude unpaid (unclaimed) matured debentures of ₹199.90 million shown as part of Other Financial Liabilities in Note 21.
+**Includes EIR impact of transaction cost, premium/discount on issue of non-convertible debentures; excludes unpaid (unclaimed) matured listed
+debentures of ₹69.84 millions (March 31,2022: ₹69.00 millions) shown as a part of Other financial liabilities in Note 21.
+**The amortised cost of Debt Securities as at March 31, 2023 in Note 17 above does not include interest accrued but not due aggregating to ₹7,874.88
+millions disclosed separately under Other financial liabilities in Note 21.
+As at March 31, 2022
+Designated
+At fair value
+Particulars At amortised at fair value
+through profit Total
+cost through profit
+or loss
+or loss
+Secured Non-Convertible Debentures* Refer note 17.1& 17.2 2,727.46 - - 2,727.46
+(Secured by mortgage of immovable property and paripassu floating
+charge on current assets, book debts and Loans & advances and
+receivables including gold loan receivables)
+Secured Non-Convertible Debentures -Listed ** Refer note 17.3 , 120,141.24 - - 120,141.24
+17.4, 17.5, 17.6 & 17.7
+(Secured by mortgage of immovable property and pari passu
+floating charge on current assets, book debts , loans & advances and
+receivables including gold loan receivables/Secured by pari passu
+floating charge on current assets, book debts , loans & advances and
+receivables including gold loan receivables)
+Principle Protected Market Linked Secured Non Convertable 8,871.65 - - 8,871.65
+Debentures-Listed** Refer note 17.8
+(Secured by mortgage of immovable property and paripassu floating
+charge on current assets, book debts and Loans & advances and
+receivables including gold loan receivables)
+Total (A) 131,740.35 - - 131,740.35
+Debt securities in India 131,207.45 - - 131,207.45
+Debt securities outside India 532.90 - - 532.90
+Total (B) 131,740.35 - - 131,740.35
+* Exclude unpaid (unclaimed) matured debentures of ₹48.82 million shown as part of Other Financial Liabilities in Note 21.
+**Includes EIR impact of transaction cost; excludes unpaid (unclaimed) matured listed debentures of ₹69.00 millions shown as a part of Other
+financial liabilities in Note 21.
+**The amortised cost of Debt Securities as at March 31, 2022 in Note 17 above does not include interest accrued but not due aggregating to ₹9,340.72
+millions disclosed separately under Other financial liabilities in Note 21.
+Annual Report 2022-23 347
+
+=== Page 357 ===
+Consolidated
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+17.9Secured Redeemable Non-Convertible Debentures - Private Placement & Listed & Separately
+Transferable Redeemable Principal Parts (STRPP)
+The principal amount of outstanding STRPP Secured Redeemable Non-Convertible Listed Debentures privately placed by
+the Company stood at ₹7,575.00 millions (March 31,2022: NIL)
+Paid-up First & Final Amount Amount Redemption
+Face value Date of Interest
+Series value per Call Amount per As at As at Period from the
+per STRPP allotment Rate %
+STRPP STRPP & Date March 31, 2023 March 31, 2022 date of allotment
+STRPP - 1A 100,000.00 100,000.00 NA 15.03.2023 5,000.00 - 2year+9months 8.65
+STRPP - 1B 100,000.00 1,000.00 99,000 on 15.03.2023 50.00 - 4years, Put 8.65
+December 15, option on
+2025 at the December 15,
+option of NCD 2025
+Holder
+STRPP - 2A 100,000.00 100,000.00 NA 23.03.2023 2,500.00 - 3years 8.65
+STRPP - 2B 100,000.00 1,000.00 99,000 on 23.03.2023 25.00 - 4year+184days, 8.65
+March 23, 2026 Put option on
+at the option of March 23, 2026
+NCD Holder
+Sub Total 7,575.00 -
+Less: EIR - -
+impact
+Total 7,575.00 -
+Note 18: Borrowings (other than debt securities)
+As at March 31, 2023
+Designated
+At At fair value
+Particulars at fair value
+amortised through Total
+through
+cost profit or loss
+profit or loss
+(a) Term loan
+(i) from banks*
+Term Loans (Secured by paripassu floating charge on current assets, book 159,381.46 - - 159,381.46
+debts, Loans & advances and receivables including gold loan receivables)
+(Terms of Repayment: ₹857.14 millions in 2 half yearly installments and
+₹70,763.33 millions in 1-2-3-4 quarterly installments during
+FY 2023-24, ₹857.14 millions in 2 half yearly installments, ₹52,849.53
+millions in 1-2-3-4 quarterly installments and ₹2,000.00 millions in bullet
+payment during FY 2024-25, ₹21,742.57 millions in 1-2-3-4 quarterly
+installments during FY 2025-26, ₹7,169.96 millions in 1-3-4 quarterly
+installments during FY 2026-27, ₹3,216.01 millions in 1-3-4 quarterly
+installments during FY 2027-28. Rate of Interest: 7.50-9.55 % p.a.)
+Term Loan (Secured by way of specific charge on receivables created out 40,085.32 - - 40,085.32
+of the proceeds of the loan)
+(Terms of Repayment: ₹18,978.85 millions in 12 monthly installment,
+₹21,106.47 millions in 1-2-3-4 quartely installment. Rate of Interest 8.00
+% - 12.00 % p.a)
+Term Loan (Secured by paripassu floating charge on housing loan 2,819.39 - - 2,819.39
+receivables, credit and current assets)
+Annual Report 2022-23 353
+
+=== Page 358 ===
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+As at March 31, 2023
+Designated
+At At fair value
+Particulars at fair value
+amortised through Total
+through
+cost profit or loss
+profit or loss
+(Terms of Repayment: ₹169.05 millions in 12 monthly installments,
+₹189.08 millions in 1-2-3-4 quarterly installments,₹417.07 millions in
+2 half yearly installments & ₹166.67 millions in yearly installments
+during FY 2023-24, ₹169.05 millions in 12 monthly installments, ₹189.02
+millions in 1-2-3-4 quarterly installments,₹313.00 millions in 2 half yearly
+installments & ₹166.67 millions in yearly installments during FY 2024-25,
+₹169.05 millions in 12 monthly installments, ₹35.71 millions in 1-2-3-4
+quarterly installments,₹249.23 millions in 2 half yearly installments
+& ₹166.20 millions in yearly installments during FY 2025-26, ₹169.05
+millions in 12 monthly installments,₹83.33 millions in 2 half yearly
+installments during FY 2026-27, and ₹84.52 millions in 12 monthly
+installments,₹82.70 millions in 2 half yearly installments during FY 2027-
+28. Rate of Interest : 8.00 % - 9.00% p.a)
+Term Loan (Secured by promissory notes, loans, lease and hire purchase 293.52 - - 293.52
+receivables, Mortgage bond over loan recoverable consist of business loan,
+corporate loan and mortgage loan)
+(Terms of Repayment: ₹133.13 millions in 12 monthly installments during
+FY 2023-24, ₹124.36 millions in 12 monthly installments during FY 2024-
+25 and ₹36.03 millions in 12 monthly installments during FY 2025-26 .
+Rate of interest 24.90%)
+(ii) from financial institutions
+Term Loan (Secured by specific charge on vehicles) 5.38 - - 5.38
+(Terms of Repayment: ₹3.90 millions during FY 2023-24 in 6-8-12
+monthly installments, ₹1.48 millions during FY 2024-25 in 7 monthly
+installments. Rate of Interest: 8.90-9.90% p.a.).
+Term loan (Secured by pari passu floating charge on current assets, book 1,749.57 - - 1,749.57
+debts, Loans & advances and receivables including gold loan receivables)
+(Terms of Repayment: ₹218.75 millions in 1 quarterly installment during
+FY 2023-24, ₹875 millions in 4 quarterly installments during FY 2024-25,
+₹656.25 millions in 3 quarterly installments during FY 2025-26. Rate of
+Interest: 8.25% p.a.)
+Term Loan (Secured by specific charge on receivables created out of the 309.47 - - 309.47
+proceeds of the loan)
+(Terms of Repayment: ₹193.25 millions in 12 monthly installment, ₹116.22
+millions in 1-2-3-4 quartely installment. Rate of Interest 8.00 % -12.00 % p.a)
+(iii)Pass through certificates payable - - - -
+(iv)From National Housing Bank 1,882.31 - - 1,882.31
+(Terms of Repayment : for FY 2023-24, ₹197.46 millions in quarterly
+installments, for FY 2024-25, ₹263.26 millions in quarterly installments
+for FY 2025-26, ₹263.26 millions in quarterly installments, for FY 2026-
+27, ₹263.26 millions in quarterly installments and ₹895.09 millions
+payable in 38 installments in 5 - 10 years. Rate of interest 7.00 % - 8.00 %)
+(b) Loans from related party
+Loan from Directors and Relatives (Unsecured) 6,150.14 - - 6,150.14
+(Terms of Repayment: Repayable on demand- Rate of Interest: 8% p.a,)
+354 Muthoot Finance Limited
+
+=== Page 359 ===
+Consolidated
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+As at March 31, 2023
+Designated
+At At fair value
+Particulars at fair value
+amortised through Total
+through
+cost profit or loss
+profit or loss
+(c) Securitised Loans 1,220.27 - - 1,220.27
+(Secured by lease and hire purchase assets and receivables)
+(Terms of Repayment: ₹782.02 millions in 12 monthly installments during
+FY 2023-24, ₹438.25 millions in 12 monthly installments during FY 2024-25 .
+Rate of interest 23.28%)
+(d) Loans repayable on demand
+(i) from banks *
+Overdraft against Deposit with Banks (Secured by a lien on Fixed Deposit 365.20 - - 365.20
+with Banks)
+Cash Credit/ Short term loan (Secured by paripassu floating charge on 133,006.60 - - 133,006.60
+current assets, book debts, Loans & advances and receivables including
+gold loan receivables)
+(ii) from financial institutions *
+Short term loan (Secured by paripassu floating charge on current assets, 1,999.51 - - 1,999.51
+book debts, Loans & advances and receivables including gold loan
+receivables)
+(e) External Commercial Borrowings -
+(i) Senior Secured Notes - US Dollar denominated * 45,170.78 - - 45,170.78
+(Secured by paripassu floating charge on current assets, book debts,
+Loans & advances and receivables including gold loan receivables)
+(Terms of Repayment: ₹45,193.50 millions (USD 550 million repayable on
+02 September 2023-Rate of Interest: 4.40% p.a))
+(f) Commercial paper - Listed 11,535.66 - - 11,535.66
+(Unsecured and repayable within 1 year)
+Total (A) 405,974.58 - - 405,974.58
+Borrowings in India 359,289.07 - - 359,289.07
+Borrowings outside India 46,685.51 - - 46,685.51
+Total (B) 405,974.58 - - 405,974.58
+*Includes EIR impact of transaction cost
+**The amortised cost of Borrowings (other than debt securities) in Note 18 above does not include interest accrued but not due
+aggregating to ₹1,030.80 millions disclosed separately under Other financial liabilities in Note 21.
+Annual Report 2022-23 355
+
+=== Page 360 ===
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+As at March 31, 2022
+Designated
+At At fair value
+Particulars at fair value
+amortised through Total
+through
+cost profit or loss
+profit or loss
+(a) Term loan
+(i) from banks*
+Term Loans (Secured by paripassu floating charge on current assets, book 141,308.04 - - 141,308.04
+debts, Loans & advances and receivables including gold loan receivables)
+(Terms of Repayment: ₹857.14 millions in 2 half yearly installments,
+₹56,889.86 millions in 1-2-3-4 quarterly installments and ₹167.50
+millions in 3 monthly installments during FY 2022-23, ₹857.14 millions
+in 2 half yearly installments and ₹48,026.14 millions in 1-2-3-4 quarterly
+installments during FY 2023-24, ₹857.14 millions in 2 half yearly
+installments and ₹26,555.29 millions in 1-2-3-4 quarterly installments
+during FY 2024-25, ₹5,199.35 millions in 1-2-3-4 quarterly installments
+during FY 2025-26, ₹2,000.00 millions in 4 quarterly installments during
+FY 2026-27. Rate of Interest: 5.79%-8.35 % p.a.)
+Term Loan (Secured by way of specific charge on receivables created 28,925.83 - - 28,925.83
+out of the proceeds of the loan)
+(Terms of Repayment: ₹12,335.31 millions in 12 monthly installments,
+₹5,323.12 millions in 1-2-3-4 quarterly installments, ₹250.40 millions
+in 2 half yearly installments, ₹450.29 millions in an yearly repayment,
+& ₹500.91 millions at the end of tenure during FY 2022-23, ₹5,104.28
+millions in 12 monthly installments,& ₹3,160.01 millions in 1-2-3-4
+quarterly installments during FY 2023-24, and ₹580.73 millions in
+12 monthly installments, & ₹1,220.77 millions in 1-2-3-4 quarterly
+installments during FY 2024-25. Rate of Interest 8.00 % -12.00 % p.a)
+Term Loan (Secured by paripassu floating charge on housing loan 3,755.26 - - 3,755.26
+receivables, credit and current assets)
+(Terms of Repayment: ₹169.05 millions in 12 monthly installments,
+₹204.70 millions in 1-2-3-4 quarterly installments,₹395.83 millions
+in 2 half yearly installments & ₹166.67 millions in yearly installments
+during FY 2022-23, ₹169.05 millions in 12 monthly installments, ₹189.08
+millions in 1-2-3-4 quarterly installments,₹417.07 millions in 2 half yearly
+installments & ₹166.67 millions in yearly installments during FY 2023-24,
+₹169.05 millions in 12 monthly installments, ₹189.05 millions in 1-2-3-4
+quarterly installments,₹313.00 millions in 2 half yearly installments
+& ₹166.67 millions in yearly installments during FY 2024-25, ₹169.05
+millions in 12 monthly installments, ₹35.71 millions in 1-2-3-4 quarterly
+installments,₹249.27 millions in 2 half yearly installments & ₹166.25
+millions in yearly installments during FY 2025-26, ₹169.05 millions in
+12 monthly installments,₹83.33 millions in 2 half yearly installments
+during FY 2026-27, and ₹84.52 millions in 12 monthly installments,
+₹83.33 millions in 2 half yearly installments during FY 2027-28.
+Rate of Interest : 7.00 % - 8.00% p.a)
+Term Loans(Secured by paripassu floating charge on current assets, 39.95 - - 39.95
+book debts, Loans & advances)
+th th
+(Term of repayment : 2 Equal installments at the end of 15 and 18
+month from the date of first disbursement and Rate of interest : 8.50%)
+Term Loan (Secured by promissory notes, loans, lease and hire purchase 409.88 - - 409.88
+receivables, Mortgage bond over loan recoverable consist of business loan,
+corporate loan and mortgage loan)
+356 Muthoot Finance Limited
+
+=== Page 361 ===
+Consolidated
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+As at March 31, 2022
+Designated
+At At fair value
+Particulars at fair value
+amortised through Total
+through
+cost profit or loss
+profit or loss
+(Terms of Repayment: ₹158.23 millions in 12 monthly installments
+during FY 2022-23, ₹120.77 millions in 12 monthly installments during FY
+2023-24, ₹109.82 millions in 12 monthly installments during FY 2024-25
+and ₹21.05 millions in 12 monthly installments during FY 2025-26 .
+Rate of interest 14.88%)
+Term Loan (Secured by specific charge on vehicles) 3.64 - - 3.64
+(Terms of Repayment: ₹3.64 millions during FY 2022-23 in 8 monthly -
+installments. Rate of interest: 8.70% p.a.)
+(ii) from financial institutions
+Term Loan (Secured by specific charge on vehicles) 9.78 - - 9.78
+(Terms of Repayment: ₹4.40 millions during FY 2022-23 in 12 monthly -
+installments, ₹3.90 millions during FY 2023-24 in 6-8-12 monthly
+installments, ₹1.48 millions during FY 2024-25 in 7 monthly installments.
+Rate of Interest: 8.90-9.90% p.a.).
+Term Loan (Secured by specific charge on receivables created out of 1,170.14 - - 1,170.14
+the proceeds of the loan)
+(Terms of Repayment: ₹744.54 millions in 12 monthly installments,&
+₹116.32 millions in 1-2-3-4 quarterly installments during FY 2022-23, and
+₹192.79 millions in 12 monthly installments, & ₹116.50 millions in 1-2-3-4
+quarterly installments during FY 2023-24. Rate of Interest 8.00 % -12.00
+% p.a)
+(iii)Pass through certificates payable - - - -
+(iv)From National Housing Bank 1,466.41 - - 1,466.41
+(Terms of Repayment : For FY 2022-23, ₹187.18 millions in quarterly
+installments, for FY 2023-24, ₹180.12 millions in quarterly installments,
+for FY 2024-25, ₹180.12 millions in quarterly installments for FY 2025-
+26, ₹180.12 millions in quarterly installments, for FY 2026-27, ₹180.12
+millions in quarterly installments and ₹558.75 millions payable in 38
+installments in 5 - 10 years. Rate of interest 6.00 % - 7.00 %)
+(b) Loans from related party -
+Loan from Directors and Relatives (Unsecured) 9,725.84 - - 9,725.84
+(Terms of Repayment: Repayable on demand- Rate of Interest: 8.50% p.a,)
+(c) Securitised Loans 993.31 - - 993.31
+(Secured by lease and hire purchase assets and receivables)
+(Terms of Repayment: ₹586.75 millions in 12 monthly installments during
+FY 2022-23, ₹116.22 millions in 12 monthly installments during FY 2023-24,
+₹131.23 millions in 12 monthly installments during FY 2024-25 , ₹142.99
+millions in 12 monthly installments during FY 2025-26 and ₹16.17 millions
+in 12 monthly installments during FY 2026-27 . Rate of interest 13.48%)
+Annual Report 2022-23 357
+
+=== Page 362 ===
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+As at March 31, 2022
+Designated
+At At fair value
+Particulars at fair value
+amortised through Total
+through
+cost profit or loss
+profit or loss
+(d) Loans repayable on demand
+(i) from banks *
+Overdraft against Deposit with Banks 76.43 - - 76.43
+(Secured by a lien on Fixed Deposit with Banks)
+Cash Credit/ Short term loan (Secured by paripassu floating charge on 132,363.78 - - 132,363.78
+current assets, book debts, Loans & advances and receivables including
+gold loan receivables)
+(ii) from financial institutions *
+Short term loan (Secured by paripassu floating charge on current assets, 2,749.67 - - 2,749.67
+book debts, Loans & advances and receivables including gold loan
+receivables)
+(e) External Commercial Borrowings -
+(i) Senior Secured Notes - US Dollar denominated * 75,663.21 - - 75,663.21
+(Secured by paripassu floating charge on current assets, book debts,
+Loans & advances and receivables including gold loan receivables)
+(Terms of Repayment: ₹34,106.63 millions (USD 450 million repayable on
+31 October 2022-Rate of Interest: 6.125% p.a), ₹41,685.87 millions (USD
+550 million repayable on 02 September 2023-Rate of Interest: 4.40 % p.a)
+(f) Commercial paper - Listed 9,892.07 - - 9,892.07
+(Unsecured and repayable within 1 year)
+Total (A) 408,553.24 - - 408,553.24
+Borrowings in India 331,476.82 - - 331,476.82
+Borrowings outside India 77,076.42 - - 77,076.42
+Total (B) 408,553.24 - - 408,553.24
+*Includes EIR impact of transaction cost
+**The amortised cost of Borrowings (other than debt securities) in Note 18 above does not include interest accrued but not due aggregating to
+₹1,678.01 millions disclosed separately under Other financial liabilities in Note 21.
+Note 19: Deposits
+As at March 31, 2023
+At fair value Designated at fair
+Particulars
+At amortised cost through profit value through Total
+or loss profit or loss
+Deposits
+(i) Public deposits 3,314.76 - - 3,314.76
+(ii) From Banks - - - -
+(iii)From Others - - - -
+Total (A) 3,314.76 - - 3,314.76
+Deposits in India - - - -
+Deposits outside India 3,314.76 - - 3,314.76
+Total (B) 3,314.76 - - 3,314.76
+358 Muthoot Finance Limited
+
+=== Page 363 ===
+Consolidated
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+As at March 31, 2022
+At fair value Designated at fair
+Particulars
+At amortised cost through profit value through Total
+or loss profit or loss
+Deposits
+(i) Public deposits 2,235.26 - - 2,235.26
+(ii) From Banks - - - -
+(iii)From Others - - - -
+Total (A) 2,235.26 - - 2,235.26
+Deposits in India - - - -
+Deposits outside India 2,235.26 - - 2,235.26
+Total (B) 2,235.26 - - 2,235.26
+19.1Due to customers ( Fixed Deposits)
+As at As at
+Particulars
+March 31, 2023 March 31, 2022
+Redeemable from the Balance Sheet date
+36-60 months 132.32 20.38
+12-36 months 334.40 108.37
+Upto 12 months 2,848.04 2,106.51
+Total 3,314.76 2,235.26
+Note 20: Subordinated Liabilities
+As at March 31, 2023
+At fair value Designated at fair
+Particulars
+At amortised cost through profit value through Total
+or loss profit or loss
+Subordinated Debt* Refer note 20.1 - - - -
+Subordinated Debt - Listed** Refer note 20.2 ,20.3 & 20.4 1,709.39 - - 1,709.39
+Subordinated Debt Others Refer note 20.5 587.94 - - 587.94
+Subordinated Loan Refer note 20.6 249.22 - - 249.22
+Total (A) 2,546.55 - - 2,546.55
+Subordinated Liabilities in India 2,546.55 - - 2,546.55
+Subordinated Liabilities outside India - - - -
+Total (B) 2,546.55 - - 2,546.55
+*Excludes unpaid (unclaimed) matured debentures of ₹11.98 millions shown as a part of Other financial liabilities in Note 21.
+**Includes EIR impact of transaction cost; excludes unpaid (unclaimed) matured listed debentures of ₹4.96 millions (March 31, 2022: ₹7.07 millions)
+shown as a part of Other financial liabilities in Note 21.
+Annual Report 2022-23 359
+
+=== Page 364 ===
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+The amortised cost of Subordinated Liabilities as at March 31, 2023 in Note 20 above does not include interest accrued but not due aggregating to
+₹789.17 millions disclosed separately under Other financial liabilities in Note 21.
+As at March 31, 2022
+At fair value Designated at fair
+Particulars
+At amortised cost through profit value through Total
+or loss profit or loss
+Subordinated Debt* Refer note 20.1 - - - -
+Subordinated Debt - Listed** Refer note 20.2, 20.3& 20.4 2,161.03 - - 2,161.03
+Subordinated Debt Others Refer note 20.5 587.33 - - 587.33
+Subordinated Loan Refer note 20.6 248.97 - - 248.97
+Total (A) 2,997.33 - - 2,997.33
+Subordinated Liabilities in India 2,997.33 - - 2,997.33
+Subordinated Liabilities outside India - - - -
+Total (B) 2,997.33 - - 2,997.33
+*Excludes unpaid (unclaimed) matured debentures of ₹18.62 millions shown as a part of Other financial liabilities in Note 21.
+**Includes EIR impact of transaction cost; excludes unpaid (unclaimed) matured listed debentures of ₹7.07 millions (March 31, 2021: ₹42.46
+millions) shown as a part of Other financial liabilities in Note 21.
+The amortised cost of Subordinated Liabilities as at March 31, 2022 in Note 20 above does not include interest accrued but not due aggregating to
+₹965.59 millions disclosed separately under Other financial liabilities in Note 21.
+20.1 Subordinated Debt
+Subordinated Debt is subordinated to the claims of other creditors and qualifies as Tier II capital under the Non-Banking
+Financial Company - Systemically Important Non-Deposit taking Company and Deposit taking Company (Reserve Bank)
+Directions, 2016. The principal amount of outstanding privately placed subordinated debt issued by the Company stood
+at ₹11.98 millions (March 31,2022: ₹18.62 millions)
+Amount Amount Redemption
+Series Date of allotment As at As at Period from the Interest Rate %
+March 31, 2023 March 31, 2022 date of allotment
+XII 01.04.2013 - 07.07.2013 2.82 3.77 66 months 12.67
+XI 01.10.2012 - 31.03.2013 4.14 5.47 66 months 12.67-13.39
+X 01.04.2012 - 30.09.2012 1.58 2.67 66 months 12.67-13.39
+IX 01.11.2011 - 31.03.2012 0.92 1.69 66 months 12.67-13.39
+VIII 01.07.2011 - 31.10.2011 1.00 1.22 66 months 12.67
+VII 01.04.2011 - 30.06.2011 0.48 0.66 66 months 12.67
+VII 08.02.2011 - 31.03.2011 0.08 0.08 66 months 12.67
+VII 01.01.2011 - 07.02.2011 0.43 0.48 72 months 11.61
+VI 01.07.2010 - 31.12.2010 0.37 0.48 72 months 11.61
+V 01.01.2010 - 30.06.2010 0.16 0.76 72 months 11.61
+360 Muthoot Finance Limited
+
+=== Page 366 ===
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+20.4Subordinated Liabilities - Debentures - Listed
+BML has principal outstanding Unsecured Redeemable Non Convertible Debentures issued as Subordinated Debt which
+qualifies as Tier II capital under the Non-Banking Financial Company - Systemically Important Non-Deposit taking
+Company and Deposit taking Company (Reserve Bank) Directions, 2016 stood at ₹750.00 millions (March 31, 2022:
+₹750.00 millions)
+Amount Amount
+Date of Nominal value Total number of
+Particulars As at As at # #
+Redemption per debenture debentures
+March 31, 2023 March 31, 2022
+14.50% Unsecured, Redeemable, Rated, 500.00 500.00 30.09.2027 1,000,000.00 500.00
+listed, Subordinated, Taxable,Non-
+Convertible Debentures
+11.5% Unsecured, Redeemable, Rated, listed, 250.00 250.00 31.05.2023 1,000.00 250,000.00
+Subordinated, Taxable, Non-Convertible
+Debentures
+Sub Total 750.00 750.00
+Less: EIR impact of transaction cost 7.64 12.71
+Total 742.36 737.29
+#Nominal value per debenture and total number of debentures are in full numbers.
+20.5Subordinated Liabilities - Debentures - Unlisted
+BML has principal outstanding Unsecured Redeemable Non Convertible Debentures issued as Subordinated
+Debt which qualifies as Tier II capital under the Non-Banking Financial Company - Systemically Important Non-
+Deposit taking Company and Deposit taking Company (Reserve Bank) Directions, 2016 stood at ₹590 millions
+(March 31, 2022: ₹590 millions)
+Amount Amount
+Date of Nominal value Total number of
+Particulars As at As at #
+Redemption per debenture # debentures
+March 31, 2023 March 31, 2022
+Subordinated Debt (Tier II Capital)
+14.50% Unsecured, Redeemable, Rated, 240.00 240.00 03.12.2025 100,000.00 2,400.00
+Unlisted, Subordinated, Taxable,Non-
+Convertible Debentures
+14.50% Unsecured, Redeemable, Rated, 150.00 150.00 15.05.2026 100,000.00 1,500.00
+Unlisted, Subordinated, Taxable,Non-
+Convertible Debentures
+14% Unsecured, Redeemable, Rated, 200.00 200.00 11.09.2025 1,000,000.00 200.00
+Unlisted, Subordinated, Taxable,Non-
+Convertible Debentures
+Sub Total 590.00 590.00
+Less: EIR impact of transaction cost 2.06 2.67
+Total 587.94 587.33
+#Nominal value per debenture and total number of debentures are in full numbers.
+362 Muthoot Finance Limited
+
+=== Page 367 ===
+Consolidated
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+20.6Subordinated Liabilities - Loan
+Belstar Microfinance Limited
+Amount Amount
+Particulars As at As at Date of Redemption Interest rate %
+March 31, 2023 March 31, 2022”
+14.50% Unsecured, Subordinated loan 250.00 250.00 23.12.2025 14.50
+Sub Total 250.00 250.00
+Less: EIR impact of transaction cost 0.78 1.03
+Total 249.22 248.97
+Note 21: Other Financial liabilities
+As at As at
+Particulars
+March 31, 2023 March 31, 2022
+Interest accrued but not due on borrowings 9,694.85 11,984.32
+Unpaid (Unclaimed) dividends 9.23 8.68
+Unpaid (Unclaimed) matured Non Convertible Debentures and interest accrued thereon 264.02 94.42
+Payable towards assignment transactions 2,003.20 866.81
+Unpaid (Unclaimed) matured Listed Non convertible Debentures and interest accrued thereon 74.81 76.07
+Direct assignment portfolio collection payable 103.87 96.56
+Security deposits received 15.63 15.75
+Auction surplus refundable 39.91 42.76
+Others 370.87 138.11
+Total 12,576.39 13,323.48
+Note 22: Provisions
+As at As at
+Particulars
+March 31, 2023 March 31, 2022
+Provision in excess of ECL ( Refer Note 22.1) 2,953.76 2,953.76
+Provision for undrawn commitments 6.88 19.59
+Provision for employee benefits
+- Gratuity 93.87 147.41
+- Compensated absences 386.51 356.19
+- Others 63.99 49.65
+Provision for unspent expenditure on Corporate Social Responsibility (Refer Note 22.2) 22.83 66.83
+Provisions for other losses (Refer Note 22.2) 91.08 86.40
+Total 3,618.92 3,679.83
+22.1 Provision in excess of ECL represents the provision created on loan assets (including in prior years), which is in excess
+of the amounts determined and adjusted against such assets as impairment loss on application of expected credit loss
+method as per lnd AS 109 (‘Financial Instruments’), and retained in the books of account as a matter of prudence.
+Annual Report 2022-23 363
+
+=== Page 374 ===
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+Note 28: Sale of services
+Year ended Year ended
+Particulars
+March 31, 2023 March 31, 2022
+Income from Money Transfer business 110.02 121.44
+Income from Power Generation Windmill 3.24 18.25
+Total 113.26 139.69
+Note 29: Other Income
+Year ended Year ended
+Particulars
+March 31, 2023 March 31, 2022
+Profit on settled contracts - 13.60
+Bad debt recovered 430.05 169.70
+Rental income 3.10 2.54
+Others 340.27 339.69
+Total 773.42 525.54
+Note 30: Finance Costs
+Year ended March 31, 2023 Year ended March 31, 2022
+On financial On financial
+On financial On financial
+liabilities liabilities
+Particulars liabilities liabilities
+measured at fair measured at fair
+measured at measured at
+value through value through
+amortised cost amortised cost
+profit or loss profit or loss
+(a) Interest on deposits - 494.89 - 244.42
+(b) Interest on borrowing (other than debt securities) - 30,559.24 - 29,380.14
+(c ) Interest on debt securities - 10,573.87 - 12,382.17
+(d) Interest on subordinate liabilities - 434.95 - 520.91
+(e) Interest on lease liabilities - 18.46 - 13.48
+(f) Other interest expense - 10.37 - 17.40
+Total - 42,091.78 - 42,558.52
+Note 31: Impairment on financial instruments
+Year ended March 31, 2023 Year ended March 31, 2022
+On financial On financial On financial On financial
+Particulars instruments instruments instruments instruments
+measured at fair measured at measured at fair measured at
+value through OCI amortised cost value through OCI amortised cost
+Loans - 2,117.10 - 2,599.23
+Bad Debts Written Off - 169.16 - 1,225.07
+Investments Written Off - 115.94 - 7.00
+Other Assets - 10.11 - 1.62
+Provison for Interest only Strip - 7.76 - 9.19
+Total - 2,420.07 - 3,842.21
+370 Muthoot Finance Limited
+
+=== Page 391 ===
+Consolidated
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+Valuation methodologies of financial instruments measured at fair value
+Fair values of financial assets, other than those which are subsequently measured at amortised cost, have been arrived at
+as under :
+Investment at fair value through profit and loss
+For investment at fair value through profit and loss, valuation is done using quoted prices from active markets at the
+measurement date. The equity instruments which are actively traded on public stock exchanges with readily available
+active prices on a regular basis are classified as Level 1. Units held in mutual funds are measured based on their published
+net asset value (NAV), taking into account redemption and/or other restrictions are generally Level 1.
+The fair valuation technique for investments in Security receipts (SRs) by Belstar Microfinance Limited is classified under
+Level 3. Since the investment was made in the month of March 2023 and the investment value approximates the net asset
+value as at March 31, 2023 as confirmed by the Asset Reconstruction Company (ARC), disclosure of sensitivity of fair
+value measurement in unobservable inputs is not considered relevant.
+Derivative Financial Instruments (assets/liabilities) at fair value through other comprehensive income
+The financial assets/liabilities on derivative contracts has been valued at fair value through other comprehensive income
+using closing rate and is classified as Level 2.
+Investments at fair value through other comprehensive income
+Equity instruments in non-listed entities are initially recognised at transaction price and re-measured as per fair
+valuation report on a case-by-case and classified as Level 2 . The equity instruments which are actively traded on public
+stock exchanges with readily available active prices on a regular basis are classified as Level 1.
+II. The following tables show the reconciliation of the opening and closing amounts of Level 3 financial assets and
+liabilities measured at fair value:
+Issuances and Transfers Transfers Net Other
+As at As at
+March 31,2023 Settlements into from interest Comprehensive
+April 01, 2022 March 31, 2023
+(Net) Level 3 Level 3 income Income
+Financial assets at FVOCI
+Loans - - - - - - -
+Financial assets at FVTPL
+Investment - 528.64 - - - - 528.64
+Issuances and Transfers Transfers Net Other
+As at As at
+March 31,2022 Settlements into from interest Comprehensive
+April 01, 2021 March 31, 2022
+(Net) Level 3 Level 3 income Income
+Financial assets at FVOCI
+Loans 1,034.45 (1,016.56) - - - (17.89) -
+Financial assets at FVTPL
+Investment - - - - - - -
+Annual Report 2022-23 387
+
+=== Page 392 ===
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+Fair value of financial instruments not measured at fair value
+Set out below is a comparison, by class, of the carrying amounts and fair values of the Group’s financial instruments that
+are initially measured at fair value and subsequently carried at amortised cost in the financial statements.
+Carrying Value Fair Value
+Particulars Level As at As at As at As at
+March 31, 2023 March 31, 2022 March 31, 2023 March 31, 2022
+Financial Assets
+Cash and cash equivalents 1 77,701.83 100,358.14 77,701.83 100,358.14
+Bank Balance other than above 1 2,654.76 2,791.47 2,654.76 2,791.47
+Trade receivables 3 98.95 70.09 98.95 70.09
+Loans 3 705,543.84 645,276.41 705,543.84 645,276.41
+Investments 3 1,088.24 264.36 1,088.24 264.36
+Investments 1 1,874.62 1,876.06 1,808.12 1,843.08
+Other Financial assets 3 3,453.00 2,807.28 3,453.00 2,807.28
+Total Financial Assets 792,415.24 753,443.81 792,348.74 753,410.83
+Financial Liabilities
+Trade Payable 3 2,158.50 1,572.38 2,158.50 1,572.38
+Debt Securities 2 146,045.79 131,740.35 146,909.34 136,387.70
+Borrowings (other than debt securities) 2 405,974.58 408,553.24 405,974.58 408,553.24
+Deposits 2 3,314.76 2,235.26 3,314.76 2,235.26
+Subordinated Liabilities 2 2,546.55 2,997.33 2,546.55 2,997.33
+Other Financial liabilities 3 12,576.39 13,323.48 12,576.39 13,323.48
+Total Financial Liabilities 572,616.57 560,422.04 573,480.12 565,069.39
+Valuation methodologies of financial instruments Fair values of portfolios are calculated using a portfolio-
+not measured at fair value based approach, grouping loans as far as possible into
+homogenous groups based on similar characteristics i.e.,
+Short-term financial assets and liabilities
+type of loan. The respective company then calculates and
+For financial assets and financial liabilities that have extrapolates the fair value to the entire portfolio using
+a short-term maturity (less than twelve months), effective interest rate model that incorporate interest
+the carrying amounts, which are net of impairment, rate estimates considering all significant characteristics
+are a reasonable approximation of their fair value. of the loans. The credit risk is applied as a top-side
+Such instruments include: cash and cash equivalents, adjustment based on the collective impairment model
+trade receivables, balances other than cash and incorporating probability of defaults and loss given
+cash equivalents and trade payables without a defaults. Hence, the carrying amount of such financial
+specific maturity. assets at amortised cost net of impairment loss allowance
+is of reasonable approximation of their fair value.
+Loans and advances to customers
+Investments- at amortised cost
+The fair values of loans and receivables are estimated
+by discounted cash flow models that incorporate For Government Securities,the market value of the
+assumptions for credit risks, probability of default and respective Government stock as on the date of reporting
+loss given default estimates. Since comparable data is has been considered for fair value computations.
+not available, Credit risk is derived using, historical
+experience, management view and other information
+used in its collective impairment models.
+388 Muthoot Finance Limited
+
+=== Page 393 ===
+Consolidated
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+Debt Securities customers and investments in debt securities that are an
+asset position. The Group considers all elements of credit
+The fair value of debt securities is estimated by a
+risk exposure such as counterparty default risk, risk of
+discounted cash flow model incorporating interest
+not taking collateral against loans, geographical risk and
+rate estimates from market observable data such as
+sector risk for risk management purposes. The Group
+secondary prices for its traded debt itself.
+also follow a systematic methodology in the opening
+of new branches, which takes into account factors such
+Financial liabilities at amortised cost
+as demand for credit in the area; income and market
+The fair values of financial liabilities held-to-maturity potential; and socio-economic and law and order risks in
+(financial liabilities other than trade payables and debt the proposed area.
+securities) are estimated using effective interest rate
+model based on contractual cash flows using actual
+I. Policies and procedures for credit risk for different
+yields. Since the cost of borrowing on the reporting
+products
+date is not expected to be significantly different from
+The Group addresses credit risk by following different
+the actual yield considered under effective interest
+processes for different products:
+rate model, the carrying value of financial liabilities at
+amortised cost is considered a reasonable approximation
+of their fair value.
+a) Gold Loan
+a) Credit risk on Gold loan is considerably reduced as
+Note 44: Risk Management collateral is Gold ornaments which can be easily
+liquidated and there is only a distant possibility
+Risk is an integral part of the Group’s business and sound
+of losses due to adequate margin of 25% or more
+risk management is critical to the success. Further, the Group
+retained while disbursing the loan. Credit risk
+is exposed to risks that are particular to its lending and the
+is further reduced through a quick but careful
+environment within which it operates and primarily includes
+collateral appraisal and loan approval process.
+credit, liquidity and market risks. The companies in the Group
+Hence overall, the credit risk is normally low.
+has a risk management policy which covers risk associated
+with the financial assets like loans, investments, cash and cash
+b) Sanctioning powers for Gold Loans is delegated to
+equivalents, other receivables, etc. and financial liabilities
+various authorities at branches/controlling offices.
+like borrowings, debt securities, subordinate liabilities, trade
+Sanctioning power is used only for granting loans
+and other payables. The risk management policy is approved
+for legally permitted purposes. The maximum Loan
+by the Board of Directors.
+to Value does not exceed the limit stipulated by the
+Reserve Bank of India under any circumstances.
+The Group has an elaborate process for risk management.
+Major risks identified by the businesses and functions are
+c) Gold ornaments brought for pledge is the primary
+systematically addressed through mitigating actions on a
+responsibility of Branch Manager. Branch
+continuing basis. The Group is generally exposed to credit
+executives should enquire with the customers
+risk, liquidity risk, market risk and operational risk.
+about the ownership of the ornaments being
+pledged for loan and the loan should be granted
+A. Credit Risk
+only after they are convinced about the genuineness
+Credit risk is the risk that a customer or counterparty of the customer and his capacity to own that much
+will default on its contractual obligations resulting in quantity of gold. In addition to the above, customers
+financial loss to the Group. The Group’s major income are also required to sign a declaration of ownership
+generating activity is gold loan, housing loan, receivables of ornaments offered as security for the loan. Extra
+through financing activity, vehicle loan, personal loans care is taken if the gold jewellery brought for pledge
+and others. Therefore credit risk is a principal risk. by any customer at any one time or cumulatively
+Credit risk mainly arises from loans and advances to is more than 20 gm. The declaration should also
+Annual Report 2022-23 389

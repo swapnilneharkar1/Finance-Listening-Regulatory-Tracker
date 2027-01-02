@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY23",
+ "prevFy": "FY22",
+ "unit": "crore",
+ "pages": 311,
+ "standalonePages": [
+  259,
+  311
+ ],
+ "statementPages": [
+  259,
+  311
+ ],
+ "statement": {
+  "debt_securities": {
+   "cy": 27912.79,
+   "py": 21597.15,
+   "note": "16",
+   "page": 259
+  },
+  "borrowings": {
+   "cy": 44154.4,
+   "py": 28652.09,
+   "note": "17",
+   "page": 259
+  },
+  "deposits": {
+   "cy": 5458.74,
+   "py": 8286.26,
+   "note": "18",
+   "page": 259
+  },
+  "subordinated": {
+   "cy": 3902.63,
+   "py": 3590.13,
+   "note": "19",
+   "page": 259
+  },
+  "finance_cost": {
+   "cy": 5094.3,
+   "py": 4417.37,
+   "note": "29",
+   "page": 259
+  }
+ },
+ "borrowing": {
+  "FY23": [
+   {
+    "label": "Non-convertible debentures (Secured)",
+    "category": "Secured NCDs",
+    "value": 20985.63,
+    "page": 276,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Non-convertible debentures (Unsecured)",
+    "category": "Unsecured NCDs",
+    "value": 2641.36,
+    "page": 276,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers (Unsecured)",
+    "category": "Commercial paper",
+    "value": 3936,
+    "page": 276,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Rupee Denominated Secured Bonds overseas (Masala Bonds)",
+    "category": "ECB bonds",
+    "value": 349.8,
+    "page": 276,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 44154.4,
+    "page": 259,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Public deposits",
+    "category": "Deposits",
+    "value": 5458.74,
+    "page": 279,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated redeemable non-convertible debentures - private placement",
+    "category": "Subordinated debt",
+    "value": 1489.23,
+    "page": 279,
+    "section": "subordinated"
+   },
+   {
+    "label": "Subordinated redeemable non-convertible debentures - retail public issue",
+    "category": "Subordinated debt",
+    "value": 2413.4,
+    "page": 279,
+    "section": "subordinated"
+   }
+  ],
+  "FY22": [
+   {
+    "label": "Non-convertible debentures (Secured)",
+    "category": "Secured NCDs",
+    "value": 17928.09,
+    "page": 276,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Non-convertible debentures (Unsecured)",
+    "category": "Unsecured NCDs",
+    "value": 2822.72,
+    "page": 276,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers (Unsecured)",
+    "category": "Commercial paper",
+    "value": 496.56,
+    "page": 276,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Rupee Denominated Secured Bonds overseas (Masala Bonds)",
+    "category": "ECB bonds",
+    "value": 349.78,
+    "page": 276,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 28652.09,
+    "page": 259,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Public deposits",
+    "category": "Deposits",
+    "value": 8286.26,
+    "page": 279,
+    "section": "deposits"
+   },
+   {
+    "label": "Subordinated redeemable non-convertible debentures - private placement",
+    "category": "Subordinated debt",
+    "value": 1179.36,
+    "page": 279,
+    "section": "subordinated"
+   },
+   {
+    "label": "Subordinated redeemable non-convertible debentures - retail public issue",
+    "category": "Subordinated debt",
+    "value": 2410.77,
+    "page": 279,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY23": []
+ },
+ "totals": {
+  "FY23": 81428.56,
+  "FY22": 62125.630000000005
+ },
+ "finance_cost": {
+  "FY23": 5094.3,
+  "FY22": 4417.37
+ },
+ "log": [
+  "debt_securities: 4 lines from note p.276, reconciles to balance sheet",
+  "borrowings: note p.277; breakdown sums to 46177.40 vs balance sheet 44154.4 -> using balance-sheet total",
+  "deposits: 1 lines from note p.279, reconciles to balance sheet",
+  "subordinated: 2 lines from note p.279, reconciles to balance sheet"
+ ],
+ "url": "https://nsearchives.nseindia.com/annual_reports/AR_22127_M&MFIN_2022_2023_01072023204544_07012023210002.zip",
+ "via": "NSE",
+ "reportFy": "FY23",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:55:28.761Z"
+}

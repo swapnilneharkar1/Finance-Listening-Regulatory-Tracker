@@ -1,0 +1,252 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY25",
+ "prevFy": "FY24",
+ "unit": "crore",
+ "pages": 232,
+ "standalonePages": [
+  183,
+  232
+ ],
+ "statementPages": [
+  183,
+  232
+ ],
+ "statement": {
+  "investments": {
+   "cy": 1341.63,
+   "py": 878.33,
+   "note": "8",
+   "page": 183
+  },
+  "debt_securities": {
+   "cy": 1663.99,
+   "py": 1227.09,
+   "note": "20",
+   "page": 183
+  },
+  "borrowings": {
+   "cy": 23978.97,
+   "py": 13616.13,
+   "note": "21",
+   "page": 183
+  },
+  "subordinated": {
+   "cy": 237.59,
+   "py": 236.91,
+   "note": "22",
+   "page": 183
+  },
+  "finance_cost": {
+   "cy": 1515.09,
+   "py": 950.3,
+   "note": "36",
+   "page": 183
+  }
+ },
+ "borrowing": {
+  "FY25": [
+   {
+    "label": "Redeemable non-convertible debentures (refer note (a) and (b) below)",
+    "category": "Secured NCDs",
+    "value": 1663.99,
+    "page": 198,
+    "section": "debt_securities"
+   },
+   {
+    "label": "a) Term loans - secured from banks",
+    "category": "Bank term loans",
+    "value": 8046.53,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "from other parties",
+    "category": "Other borrowings",
+    "value": 4278.46,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "loans) - secured from banks",
+    "category": "Bank term loans",
+    "value": 5607.67,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "Commercial paper - unsecured#",
+    "category": "Commercial paper",
+    "value": 4378.11,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loan from Poonawalla Finance Private Limited (taken by PFL EWT)",
+    "category": "Other borrowings",
+    "value": 174.74,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings (ECBs) - Secured",
+    "category": "ECB loans",
+    "value": 1493.46,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual debt instruments (Tier I capital) to the extent that do not qualify as",
+    "category": "Subordinated debt",
+    "value": 28.48,
+    "page": 199,
+    "section": "subordinated"
+   },
+   {
+    "label": "From banks (subordinated term loan)",
+    "category": "Subordinated debt",
+    "value": 99.86,
+    "page": 199,
+    "section": "subordinated"
+   },
+   {
+    "label": "Redeemable non-convertible subordinated debt instruments to the extent",
+    "category": "Subordinated debt",
+    "value": 109.25,
+    "page": 199,
+    "section": "subordinated"
+   }
+  ],
+  "FY24": [
+   {
+    "label": "Redeemable non-convertible debentures (refer note (a) and (b) below)",
+    "category": "Secured NCDs",
+    "value": 1227.09,
+    "page": 198,
+    "section": "debt_securities"
+   },
+   {
+    "label": "a) Term loans - secured from banks",
+    "category": "Bank term loans",
+    "value": 5834.43,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "from other parties",
+    "category": "Other borrowings",
+    "value": 1673.47,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "loans) - secured from banks",
+    "category": "Bank term loans",
+    "value": 3560.57,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "Commercial paper - unsecured#",
+    "category": "Commercial paper",
+    "value": 2373.01,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loan from Poonawalla Finance Private Limited (taken by PFL EWT)",
+    "category": "Other borrowings",
+    "value": 174.65,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings (ECBs) - Secured",
+    "category": "ECB loans",
+    "value": 0,
+    "page": 199,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual debt instruments (Tier I capital) to the extent that do not qualify as",
+    "category": "Subordinated debt",
+    "value": 28.38,
+    "page": 199,
+    "section": "subordinated"
+   },
+   {
+    "label": "From banks (subordinated term loan)",
+    "category": "Subordinated debt",
+    "value": 99.71,
+    "page": 199,
+    "section": "subordinated"
+   },
+   {
+    "label": "Redeemable non-convertible subordinated debt instruments to the extent",
+    "category": "Subordinated debt",
+    "value": 108.82,
+    "page": 199,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY25": [
+   {
+    "label": "Government Securities #",
+    "category": "Government securities",
+    "value": 1153.94,
+    "page": 194
+   },
+   {
+    "label": "Mutual funds (Invested by PFL EWT)",
+    "category": "Mutual funds",
+    "value": 2.93,
+    "page": 194
+   },
+   {
+    "label": "Others",
+    "category": "Other investments",
+    "value": 0,
+    "page": 194
+   },
+   {
+    "label": "PTC securities",
+    "category": "PTCs",
+    "value": 3.65,
+    "page": 194
+   },
+   {
+    "label": "Security receipts",
+    "category": "Other investments",
+    "value": 181.11,
+    "page": 194
+   }
+  ]
+ },
+ "totals": {
+  "FY25": 25880.550000000003,
+  "FY24": 15080.129999999997
+ },
+ "finance_cost": {
+  "FY25": 1515.09,
+  "FY24": 950.3
+ },
+ "log": [
+  "debt_securities: 1 lines from note p.198, reconciles to balance sheet",
+  "borrowings: 6 lines from note p.199, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 3 lines from note p.199, reconciles to balance sheet",
+  "investments: 5 lines from note p.194"
+ ],
+ "investment_total": {
+  "FY25": 1341.63,
+  "FY24": 878.33
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26785_POONAWALLA_2024_2025_A_07072025232416.pdf",
+ "via": "NSE",
+ "reportFy": "FY25",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:02:01.487Z"
+}

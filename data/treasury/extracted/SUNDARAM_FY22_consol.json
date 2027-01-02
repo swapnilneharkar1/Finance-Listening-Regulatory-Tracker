@@ -1,0 +1,213 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY22",
+ "prevFy": "FY21",
+ "unit": "crore",
+ "pages": 247,
+ "standalonePages": [
+  176,
+  247
+ ],
+ "statementPages": [
+  176,
+  247
+ ],
+ "statement": {
+  "investments": {
+   "cy": 8087.53,
+   "py": 6056.84,
+   "note": "9",
+   "page": 176
+  },
+  "debt_securities": {
+   "cy": 16963.51,
+   "py": 17264.83,
+   "note": "18",
+   "page": 176
+  },
+  "borrowings": {
+   "cy": 10542.96,
+   "py": 10556.34,
+   "note": "19",
+   "page": 176
+  },
+  "deposits": {
+   "cy": 6221,
+   "py": 6001.38,
+   "note": "20",
+   "page": 176
+  },
+  "subordinated": {
+   "cy": 2634.11,
+   "py": 2638.52,
+   "note": "21",
+   "page": 176
+  },
+  "finance_cost": {
+   "cy": 2236.2,
+   "py": 2659.39,
+   "note": "30",
+   "page": 177
+  }
+ },
+ "borrowing": {
+  "FY22": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 15194.01,
+    "page": 208,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 1769.5,
+    "page": 208,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 7360.89,
+    "page": 208,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term Loan from National Housing Bank (Refinance Loan)",
+    "category": "FI & NHB loans",
+    "value": 1927.53,
+    "page": 208,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 1239.12,
+    "page": 208,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 6166.63,
+    "page": 209,
+    "section": "deposits"
+   },
+   {
+    "label": "From Companies",
+    "category": "Deposits",
+    "value": 53.97,
+    "page": 209,
+    "section": "deposits"
+   },
+   {
+    "label": "From Directors",
+    "category": "Deposits",
+    "value": 0.4,
+    "page": 209,
+    "section": "deposits"
+   },
+   {
+    "label": "India",
+    "category": "Subordinated debt",
+    "value": 2634.11,
+    "page": 209,
+    "section": "subordinated"
+   }
+  ],
+  "FY21": [
+   {
+    "label": "Non-Convertible debentures",
+    "category": "Secured NCDs",
+    "value": 14841.57,
+    "page": 208,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial paper",
+    "category": "Commercial paper",
+    "value": 2423.26,
+    "page": 208,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Term Loan from banks",
+    "category": "Bank term loans",
+    "value": 7606.22,
+    "page": 208,
+    "section": "borrowings"
+   },
+   {
+    "label": "Term Loan from National Housing Bank (Refinance Loan)",
+    "category": "FI & NHB loans",
+    "value": 2131.87,
+    "page": 208,
+    "section": "borrowings"
+   },
+   {
+    "label": "Working capital demand loans and Cash credit",
+    "category": "Cash credit & WCDL",
+    "value": 788.58,
+    "page": 208,
+    "section": "borrowings"
+   },
+   {
+    "label": "Public Deposits",
+    "category": "Deposits",
+    "value": 5989.28,
+    "page": 209,
+    "section": "deposits"
+   },
+   {
+    "label": "From Companies",
+    "category": "Deposits",
+    "value": 12.03,
+    "page": 209,
+    "section": "deposits"
+   },
+   {
+    "label": "From Directors",
+    "category": "Deposits",
+    "value": 0.07,
+    "page": 209,
+    "section": "deposits"
+   },
+   {
+    "label": "India",
+    "category": "Subordinated debt",
+    "value": 2638.52,
+    "page": 209,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY22": []
+ },
+ "totals": {
+  "FY22": 36346.16,
+  "FY21": 36431.4
+ },
+ "finance_cost": {
+  "FY22": 2236.2,
+  "FY21": 2659.39
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.208, reconciles to balance sheet",
+  "borrowings: 3 lines from note p.208, reconciles to balance sheet",
+  "deposits: 3 lines from note p.209, reconciles to balance sheet",
+  "subordinated: 1 lines from note p.209, reconciles to balance sheet",
+  "investments: note p.199; breakdown not readable (sum 3447.95 vs balance sheet 8087.53) -> book size only"
+ ],
+ "investment_total": {
+  "FY22": 8087.53,
+  "FY21": 6056.84
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
+ "via": "NSE",
+ "reportFy": "FY22",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:02:39.482Z"
+}

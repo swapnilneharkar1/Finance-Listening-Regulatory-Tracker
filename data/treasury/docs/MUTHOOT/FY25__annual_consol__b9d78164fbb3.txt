@@ -1,0 +1,1414 @@
+Company: Muthoot Finance
+Type: annual report (consolidated notes to accounts)
+Period: FY25
+Source: https://nsearchives.nseindia.in/annual_reports/AR_27357_MUTHOOTFIN_2024_2025_A_08082025173533.pdf
+Pages in document: 444
+
+=== Page 308 ===
+Consolidated Cash Flow Statement
+for the year ended March 31, 2025
+(H in millions, except for share data and unless otherwise stated)
+Year ended Year ended
+Particulars
+March 31, 2025 March 31, 2024
+A. Cash flow from Operating activities
+Profit before tax 72,660.06 59,965.04
+Adjustments to reconcile profit before tax to net cash flows:
+Depreciation, amortisation and impairment 1,159.87 921.06
+Impairment on financial instruments 16,349.51 5,538.21
+Finance cost 74,123.02 54,300.78
+(Profit)/Loss on sale of Property, plant and equipment (4.68) (6.39)
+Provision for Gratuity 324.98 161.02
+Provision for Compensated absences 136.48 (13.55)
+Interest income on investments (4,143.93) (3,369.08)
+Dividend income (20.21) (48.10)
+(Profit)/Loss on sale of mutual funds (765.53) (1,022.58)
+Unrealised (Gain)/Loss on investment (516.33) 388.78
+Operating Profit Before Working Capital Changes 159,303.24 116,815.19
+Adjustments for:
+(Increase)/Decrease in Trade receivables 59.79 (79.41)
+(Increase)/Decrease in Bank balances other than cash and cash equivalents 556.45 307.81
+(Increase)/Decrease in Loans (333,893.44) (179,256.51)
+(Increase)/Decrease in Other financial assets (490.30) (681.02)
+(Increase)/Decrease in Other non-financial assets (379.57) (136.05)
+Increase/(Decrease) in Other financial liabilities (819.30) 1,864.27
+Increase/(Decrease) in Other non-financial liabilities 526.80 355.76
+Increase/(Decrease) in Trade payables (8.96) 510.48
+Increase/(Decrease) in Other payables 336.14 161.06
+Increase/(Decrease) in Provisions (6,138.21) (1,995.56)
+Cash generated from/ (used in) operations (180,947.36) (62,133.98)
+Finance cost paid (67,050.28) (57,593.09)
+Income tax paid (17,251.26) (16,327.78)
+Net cash from / (used in) operating activities (265,248.90) (136,054.85)
+B. Cash flow from Investing activities
+Purchase of Property, plant and equipment and intangible assets (2,170.00) (2,224.24)
+Proceeds from sale of Property, plant and equipment 14.28 19.08
+(Increase)/Decrease in Investment Property (29.58) (0.38)
+(Increase)/Decrease in Investment in mutual funds (Net) (17,384.41) 1,022.58
+Investments in quoted equity shares - (338.35)
+(Increase)/Decrease in Investments at amortised cost 645.93 (374.06)
+(Increase)/Decrease in Investments in Security Reciepts (Net) - (1,144.77)
+Proceeds from Security Receipts 903.73 -
+Investments in AIF (34.84) -
+Interest received on investments 4,271.96 3,445.63
+Dividend income 20.21 48.10
+Net cash from / (used in) investing activities (13,762.72) 453.59
+Muthoot Finance Limited
+342
+Annual Report 2024-25
+
+=== Page 309 ===
+Consolidated / Financial Statements
+Consolidated Cash Flow Statement
+for the year ended March 31, 2025
+(H in millions, except for share data and unless otherwise stated)
+Year ended Year ended
+Particulars
+March 31, 2025 March 31, 2024
+C. Cash flow from Financing activities
+Proceeds from issue of equity share capital 0.11 0.64
+Payments for acquisition of non controlling interest (621.10) (530.00)
+Increase / (Decrease) in Debt securities 64,984.65 28,746.08
+Increase / (Decrease) in Borrowings (other than Debt securities) 244,489.15 97,688.20
+Increase / (Decrease) in Deposits 1,595.56 335.71
+Increase / (Decrease) in Subordinated liabilities (317.76) 783.60
+Payment of lease liabilities and interest on lease liabilities (67.83) (89.23)
+Dividend paid (9,648.05) (8,844.39)
+Net cash from / (used in) financing activities 300,414.73 118,090.61
+D. Net increase/(decrease) in cash and cash equivalents (A+B+C) 21,403.11 (17,510.65)
+Net foreign exchange difference 16.18 23.13
+Cash and cash equivalents at April 01, 2024/ April 01, 2023 60,823.84 78,311.36
+Cash and cash equivalents at March 31, 2025 / March 31, 2024 82,243.13 60,823.84
+Notes:
+a) The above Cash flow statement has been prepared under the “Indirect Method” as set out in the Indian Accounting Standard (Ind AS-7)-
+Statement of Cash Flows.
+b) Components of Cash and cash equivalents as per Consolidated Cash flow statement:
+Year ended Year ended
+Particulars
+March 31, 2025 March 31, 2024
+Cash and cash equivalents as per Consolidated Balance sheet 81,671.03 60,373.45
+Add: Investment in reverse re-purchase against treasury bills and bonds (maturity less than 3 months) 586.68 463.60
+82,257.71 60,837.05
+Less: Bank Overdraft (14.58) (13.21)
+Cash and cash equivalents as per Consolidated Cash flow Statement 82,243.13 60,823.84
+Notes on accounts form part of consolidated financial statements
+As per our report of even date attached
+For Krishnamoorthy & Krishnamoorthy For P S D Y & Associates For and on behalf of the Board of Directors
+(FRN: 001488S) (FRN: 010625S)
+sd/- sd/- sd/- sd/-
+R. Venugopal Sreenivasan P. R. George Jacob Muthoot George Alexander Muthoot
+Partner Partner Chairman & Whole-time Managing Director
+Chartered Accountants Chartered Accountants Director DIN: 00016787
+Membership No. 202632 Membership No. 213413 DIN: 00018235
+sd/- sd/-
+Oommen K. Mammen Rajesh A.
+Chief Financial Officer Company Secretary
+Place: Kochi Place: Kochi
+Date: May 14, 2025 Date: May 14, 2025
+Muthoot Finance Limited
+343
+Annual Report 2024-25
+
+=== Page 339 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 8: Loans (Contd.)
+Reconciliation of ECL balance is given below:
+2024-25 2023-24
+Particulars Stage 1 Stage 2 Stage 1 Stage 2
+Stage 3 Total Stage 3 Total
+Collective Collective Collective Collective
+ECL allowance - opening balance 62.39 4.69 225.12 292.20 35.66 32.79 289.36 357.81
+ECL Remeasurements due to changes in 33.29 (0.13) (39.68) (6.52) 26.07 (4.21) (40.38) (18.52)
+EAD / assumptions
+Transfers to Stage 1 0.52 (0.73) (36.98) (37.19) 1.68 (28.07) (26.87) (53.26)
+Transfers to Stage 2 (1.96) 4.65 (9.87) (7.18) (0.64) 12.34 (2.72) 8.98
+Transfers to Stage 3 (0.59) (0.35) 120.46 119.52 (0.38) (8.16) 112.97 104.43
+Amounts written off (0.01) (0.02) (73.83) (73.86) - - (107.24) (107.24)
+ECL allowance - closing balance 93.64 8.11 185.22 286.97 62.39 4.69 225.12 292.20
+8.2 Belstar Microfinance Limited
+During the year, Belstar Microfinance Limited (BML) had sold stressed loan receivables with a gross carrying amount of ₹2,592.03
+million to an Asset Reconstruction Company (“ARC”) for a total consideration of ₹750.00 million. As of the effective date of
+transfer, the net carrying amount of these loans stood at ₹730.84 million, after accounting for an impairment allowance of
+₹1,861.19 million. In accordance with Ind AS 109, a write-off of ₹1,842.03 million (i.e. ₹2,592.03 million less ₹750.00 million) has
+been recognized against the impairment allowance, representing the portion of the asset where recovery is no longer reasonably
+expected. The residual excess provision of ₹19.15 million under the impairment allowance has been adjusted against the carrying
+value of the Security Receipts (“SRs”).As per the agreed terms, BML subscribed to SRs issued by the ARC trust amounting to
+₹651.90 million, classified under Fair Value Through Profit or Loss (FVTPL). Since the transaction was completed on December
+30, 2024, the recovery rating process by the ARC Trust will commence from the half-year ending June 30, 2025. As of March 31,
+2025, the face value of the SRs stands at ₹977.39 million, while the net asset value (NAV) declared by the ARC Trust is ₹760.88
+million. The net carrying value of these SRs as at that date is ₹588.72 million.
+Note 9: Investments
+As at March 31, 2025
+At Fair value
+Particulars Amortised Designated Sub-total Total
+Through Other Through
+Cost Comprehensive profit or at fair value
+through profit
+Income loss
+or loss
+i) Mutual funds - - 18,701.19 - 18,701.19 18,701.19
+ii) Government securities 1,857.56 - - - - 1,857.56
+iii) Other approved securities 67.24 - - - - 67.24
+iv) Debt securities 205.05 - - - - 205.05
+v) Equity instruments - 1,837.85 143.07 - 1,980.92 1,980.92
+vi) Others
+Investment in reverse re-purchase against treasury bills 571.71 - - - - 571.71
+and bonds
+Investment in Alternative Investment Funds - 28.85 - - 28.85 28.85
+Investment in Security Receipts - - 594.68 - 594.68 594.68
+Total Gross (A) 2,701.56 1,866.70 19,438.94 - 21,305.64 24,007.20
+Muthoot Finance Limited
+373
+Annual Report 2024-25
+
+=== Page 340 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 9: Investments (Contd.)
+As at March 31, 2025
+At Fair value
+Particulars Amortised Designated Sub-total Total
+Through Other Through
+Cost Comprehensive profit or at fair value
+through profit
+Income loss
+or loss
+i) Investments outside India 784.00 365.01 - - 365.01 1,149.01
+ii) Investments in India 1,917.56 1,501.69 19,438.94 - 20,940.63 22,858.19
+Total Gross (B) 2,701.56 1,866.70 19,438.94 - 21,305.64 24,007.20
+Less: Allowance for impairment loss (C) - - - - - -
+Total - Net D = (A) - (C) 2,701.56 1,866.70 19,438.94 - 21,305.64 24,007.20
+As at March 31, 2024
+At Fair value
+Particulars Amortised Designated Sub-total Total
+Through Other Through
+Cost Comprehensive profit or at fair value
+through profit
+Income loss
+or loss
+i) Mutual funds - - 48.82 - 48.82 48.82
+ii) Government securities 1,855.82 - - - - 1,855.82
+iii) Other approved securities 540.15 - - - - 540.15
+iv) Debt securities 337.18 - - - - 337.18
+v) Equity instruments - 2,251.73 232.38 - 2,484.11 2,484.11
+vi) Others
+Investment in reverse re-purchase against treasury bills 463.58 - - - - 463.58
+and bonds
+Investment in Alternative Investment Funds - - - - - -
+Investment in Security Receipts - - 1,395.20 - 1,395.20 1,395.20
+Total Gross (A) 3,196.73 2,251.73 1,676.40 - 3,928.13 7,124.86
+i) Investments outside India 1,142.91 329.59 - - 329.59 1,472.50
+ii) Investments in India 2,053.82 1,922.14 1,676.40 - 3,598.54 5,652.36
+Total Gross (B) 3,196.73 2,251.73 1,676.40 - 3,928.13 7,124.86
+Less: Allowance for impairment loss ( C) - - - - - -
+Total - Net D = (A) - (C ) 3,196.73 2,251.73 1,676.40 - 3,928.13 7,124.86
+Muthoot Finance Limited
+374
+Annual Report 2024-25
+
+=== Page 349 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 17: Debt Securities
+As at March 31, 2025
+Designated
+Particulars At amortised At fair value at fair value
+through profit Total
+cost through profit
+or loss
+or loss
+Secured Non-Convertible Debentures* Refer note 17.1 & 17.2 1,725.17 - - 1,725.17
+(Secured by mortgage of immovable property and pari passu
+floating charge on current assets, book debts and Loans & advances
+and receivables including gold loan receivables / Secured by pari
+passu charge on current assets, book debts, loans & advances and
+receivables including gold loan receivables)
+Secured Non-Convertible Debentures -Listed* Refer note 17.3, 219,818.91 - - 219,818.91
+17.4 & 17.6
+(Secured by mortgage of immovable property and pari passu
+floating charge on current assets, book debts, loans & advances and
+receivables including gold loan receivables / Secured by pari passu
+floating charge on current assets, book debts, loans & advances and
+receivables including gold loan receivables)
+Secured Non-Convertible Debentures -Listed* Refer note 17.5 & 2,000.00 - - 2,000.00
+17.7
+(Secured by exclusive charge on identified Loan receivables)
+Principal Protected Market Linked Secured Non Convertable 8,201.00 - - 8,201.00
+Debentures- Listed** Refer note 17.8
+(Secured by pari passu floating charge on current assets, book debts
+and Loans & advances and receivables including gold loan receivables)
+Secured Redeemable Non-Convertible Debentures - Listed & 7,575.00 - - 7,575.00
+Separately Transferable Redeemable Principal Parts* Refer note
+17.9
+(Secured by pari passu floating charge on current assets, book debts,
+loans & advances and receivables including gold loan receivables)
+Unsecured Reedemable Non-Convertible Debentures - Listed* 541.67 - - 541.67
+Refer note 17.11
+Total (A) 239,861.75 - - 239,861.75
+Debt securities in India 239,087.58 - - 239,087.58
+Debt securities outside India 774.17 - - 774.17
+Total (B) 239,861.75 - - 239,861.75
+*Includes EIR impact of transaction cost, premium/discount on issue of non-convertible debentures; excludes unpaid (unclaimed) matured listed
+debentures of ₹47.42 millions shown as a part of Other financial liabilities in Note 21.
+*The amortised cost of Debt Securities as at March 31, 2024 in Note 17 above does not include interest accrued but not due aggregating to
+₹13,047.41 millions disclosed separately under Other financial liabilities in Note 21.
+Muthoot Finance Limited
+383
+Annual Report 2024-25
+
+=== Page 350 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 17: Debt Securities (Contd.)
+As at March 31, 2024
+Designated
+Particulars At amortised At fair value at fair value
+through profit Total
+cost through profit
+or loss
+or loss
+Secured Non-Convertible Debentures* Refer note 17.1& 17.2 483.69 - - 483.69
+(Secured by mortgage of immovable property and pari passu
+floating charge on current assets, book debts, loans & advances and
+receivables including gold loan receivables/Secured by pari passu
+floating charge on current assets, book debts, loans & advances and
+receivables including gold loan receivables)
+Secured Non-Convertible Debentures -Listed* Refer note 17.3, 149,088.92 - - 149,088.92
+17.4 & 17.6
+(Secured by mortgage of immovable property and pari passu
+floating charge on current assets, book debts, loans & advances and
+receivables including gold loan receivables/Secured by pari passu
+floating charge on current assets, book debts, loans & advances and
+receivables including gold loan receivables)
+Secured Non-Convertible Debentures -Listed* Refer note 17.5 & 4,989.65 - - 4,989.65
+17.7
+(Secured by exclusive charge on Loan receivables)
+Principal Protected Market Linked Secured Non Convertable 8,201.00 - - 8,201.00
+Debentures-Listed* Refer note 17.8
+(Secured by paripassu floating charge on current assets, book debts
+and Loans & advances and receivables including gold loan receivables)
+Secured Redeemable Non-Convertible Debentures - Listed & 7,575.00 - - 7,575.00
+Separately Transferable Redeemable Principal Parts* Refer note
+17.9
+(Secured by pari passu floating charge on current assets, book debts,
+loans & advances and receivables including gold loan receivables)
+Unsecured Reedemable Non-Convertible Debentures - Listed* 4,423.94 - - 4423.94
+Refer note 17.10
+Total (A) 174,762.20 - - 174,762.20
+Debt securities in India 174,468.51 - - 174,468.51
+Debt securities outside India 293.69 - - 293.69
+Total (B) 174,762.20 - - 174,762.20
+*Includes EIR impact of transaction cost, premium/discount on issue of non-convertible debentures; excludes unpaid (unclaimed) matured listed
+debentures of ₹55.76 millions shown as a part of Other financial liabilities in Note 21.
+*The amortised cost of Debt Securities as at March 31, 2024 in Note 17 above does not include interest accrued but not due aggregating to ₹8,480.80
+millions disclosed separately under Other financial liabilities in Note 21.
+Muthoot Finance Limited
+384
+Annual Report 2024-25
+
+=== Page 351 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 17: Debt Securities (Contd.)
+17.1 Secured Reedemable Non-Convertible Debentures
+The principal amount outstanding of Secured Redeemable Non-Convertible Debentures privately placed by Muthoot Money
+Limited stood at ₹951.00 millions (March 31,2024: ₹190 millions)
+Amount Amount Redemption
+Series Date of allotment As at As at Period from the Interest rate %
+March 31, 2025 March 31, 2024 date of allotment
+1 15.2.2024 100.00 100.00 3 Years 8.50
+2 5.3.2024 170.00 170.00 2 Years 8.50
+3 23.3.2024 170.00 170.00 2 Years 8.50
+4 30.4.2024 125.00 - 2 Years 8.50
+5 17.5.2024 165.00 - 2 Years 8.50
+6 31.5.2024 125.00 - 2 Years 8.50
+7 14.6.2024 265.00 - 2 Years 8.50
+8 28.6.2024 180.00 - 2 Years 8.50
+9 24.7.2024 235.00 - 2 Years 8.50
+10 14.8.2024 200.00 - 2 Years 8.50
+11 12.9.2024 150.00 - 2 Years 8.50
+12 11.10.2024 100.00 - 2 Years 8.50
+13 7.11.2024 120.00 - 2 Years 8.50
+14 27.11.2024 170.00 - 1 Year 8.50
+15 29.1.2025 140.00 - 2 Year 8.50
+16 24.3.2025 216.00 - 2 Years 8.50
+Sub Total 2,631.00 440.00
+Less: Intra Group 1,680.00 250.00
+exposures
+Total 951.00 190.00
+17.2 Secured Reedemable Non-Convertible Debentures
+Asia Asset Finance PLC,Sri Lanka
+Amount Amount Redemption
+Series Date of allotment As at As at Period from the Interest rate %
+March 31, 2025 March 31, 2024 date of allotment
+Debenture - Type A2 20.8.2021 - 29.46 3 Years 8.76
+Debenture - Type B2 20.8.2021 93.10 3 Years 11.71
+Debenture - Type C 20.8.2021 0.49 0.46 5 Years 9.26
+Debenture - Type D 20.8.2021 175.29 170.67 5 Years 17.34
+Debenture December 2024 LKR 2Bn A 18.12.2024 39.07 - 3 Years 12.2
+Debenture December 2024 LKR 2Bn B 18.12.2024 1.97 - 3 Years 11.85
+Debenture December 2024 LKR 2Bn C 18.12.2024 552.74 - 5 Years 13
+Debenture December 2024 LKR 2Bn D 18.12.2024 4.61 - 5 Years 12.6
+Total 774.17 293.69
+Muthoot Finance Limited
+385
+Annual Report 2024-25
+
+=== Page 352 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 17: Debt Securities (Contd.)
+17.3 Secured Redeemable Non-Convertible Debentures - Public Issue & Listed
+The principal amount of outstanding Secured Redeemable Non-Convertible Listed Debentures raised through Public Issue by the
+Company stood at ₹37,220.48 millions (March 31,2024: ₹50,158.95 millions).
+Amount Amount Redemption
+Series Date of allotment As at As at Period from the Interest rate %
+March 31, 2025 March 31, 2024 date of allotment
+PL 25 20.04.2021 - 6,223.12 38 Months 6.85-7.35
+PL 20 14.06.2019 - 3,061.02 60 Months 9.75-10.00
+PL 21 01.11.2019 - 1,574.40 60 Months 9.75-10.00
+PL 28 03.11.2022 - 409.42 24 Months 7.00-7.50
+PL 29 23.12.2022 - 181.85 24 Months 7.25-7.75
+PL 22 27.12.2019 - 1,488.68 60 Months 9.75-10.00
+PL 30 10.03.2023 340.06 340.06 25 Months 7.75-8.25
+PL 26 05.05.2022 2,269.51 2,269.51 36 Months 6.50-7.25
+PL 31 03.05.2023 210.41 210.41 25 Months 7.75-8.25
+PL 27 23.06.2022 1,629.13 1,629.13 36 Months 6.75-7.50
+PL 32 04.10.2023 528.04 528.04 24 Months 7.75-8.75
+PL 28 03.11.2022 1,270.23 1,270.23 36 Months 7.00-7.75
+PL 23 05.11.2020 1,425.54 1,425.54 60 Months 7.50-8.00
+PL 29 23.12.2022 725.42 725.42 36 Months 7.35-8.10
+PL 24 11.01.2021 1,433.72 1,433.72 60 Months 7.10-7.75
+PL 33 25.01.2024 483.44 483.44 24 Months 8.25-8.75
+PL 30 10.03.2023 1,495.72 1,495.72 37 Months 7.75-8.50
+PL 25 20.04.2021 4,637.49 4,637.49 60 Months 7.35-7.85
+PL 31 03.05.2023 854.98 854.98 37 Months 7.75-8.50
+PL 32 04.10.2023 4,366.36 4,366.36 36 Months 7.75-9.00
+PL 20 14.06.2019 322.43 322.43 90 Months 9.67
+PL 33 25.01.2024 2,810.63 2,810.63 36 Months 8.25-9.00
+PL 21 01.11.2019 432.00 432.00 90 Months 10
+PL 26 05.05.2022 1,184.15 1,184.15 60 Months 6.75-7.50
+PL 27 23.06.2022 666.66 666.66 60 Months 7.00-7.75
+PL 22 27.12.2019 445.96 445.96 90 Months 10
+PL 28 03.11.2022 997.52 997.51 60 Months 7.25-8.00
+PL 29 23.12.2022 643.74 643.74 60 Months 7.50-8.25
+PL 30 10.03.2023 740.73 740.73 61 Months 7.85-8.60
+PL 31 03.05.2023 720.65 720.65 61 Months 7.85-8.60
+PL 32 04.10.2023 2,105.60 2,105.60 60 Months 7.75-9.00
+PL 33 25.01.2024 1,510.42 1,510.42 60 Months 8.25-9.00
+PL 26 05.05.2022 86.18 86.18 84 Months 7.25-7.75
+PL 27 23.06.2022 356.04 356.04 84 Months 7.50-8.00
+PL 25 20.04.2021 2,290.47 2,290.47 120 Months 8.00-8.25
+PL 26 05.05.2022 237.24 237.24 120 Months 7.50-8.00
+Sub Total 37,220.48 50,158.95
+Less: EIR impact 135.71 210.78
+Total 37,084.77 49,948.17
+Muthoot Finance Limited
+386
+Annual Report 2024-25
+
+=== Page 353 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 17: Debt Securities (Contd.)
+17.4 Secured Redeemable Non-Convertible Debentures - Private Placement & Listed
+The principal amount outstanding of Secured Redeemable Non-Convertible Listed Debentures privately placed by the company
+stood at ₹ 1,82,520.00 millions (March 31,2024: ₹97,955.00 millions)
+Amount Amount Redemption
+Series Date of allotment As at As at Period from the Interest Rate %
+March 31, 2025 March 31, 2024 date of allotment
+19 26.08.2021 - 4,000.00 3 year 5.35
+20 17.02.2022 - 5,000.00 3 year & 10 days 6.87
+9 18.06.2020 1,250.00 1,250.00 5 years 9.50
+25 24.02.2023 4,400.00 4,400.00 2 year & 182days 8.60
+22 16.09.2022 2,400.00 2,400.00 3year & 14 days 7.75
+23 22.12.2022 1,950.00 1,950.00 3year & 15 days 8.30
+24 19.01.2023 10,000.00 10,000.00 3 year & 10 days 8.50
+25 24.02.2023 1,600.00 1,600.00 3year & 90 days 8.65
+27 03.05.2023 3,025.00 3,025.00 3 year & 89 days 8.43
+29 07.12.2023 10,000.00 10,000.00 3 year 8.85
+36 18.07.2024 4,510.00 - 2 year & 184 days 8.97
+32 26.03.2024 1,900.00 1,900.00 2 year & 362 days 8.75
+33 03.05.2024 1,900.00 - 3 year 8.95
+30 20.12.2023 10,000.00 10,000.00 3 years & 151 days 8.78
+32 26.03.2024 6,600.00 6,600.00 3 year & 83 days 8.90
+34 14.05.2024 8,600.00 - 3 year & 61 days 9.02
+37 07.08.2024 12,350.00 - 3 year & 61 days 8.90
+40 31.01.2025 20,750.00 - 3 year 8.65
+41 18.03.2025 9,500.00 - 2 year & 350 days 8.60
+26 24.04.2023 7,000.00 7,000.00 5 years 8.50
+28 27.07.2023 7,680.00 7,680.00 5 years 8.40
+28 27.07.2023 1,100.00 1,100.00 5 years & 32 days 8.40
+30 20.12.2023 10,000.00 10,000.00 5 years 8.85
+31 30.01.2024 7,900.00 7,900.00 5 years 8.85
+33 03.05.2024 4,200.00 - 5 years 9.03
+35 03.06.2024 15,000.00 - 4 years & 363 days 9.09
+38 04.10.2024 11,000.00 - 5 years 8.78
+39 16.01.2025 5,755.00 - 5 years 8.67
+18 31.05.2021 2,150.00 2,150.00 9 year & 364 days 7.90
+Sub Total 182,520.00 97,955.00
+(Add)/Less: EIR impact (32.27) (35.53)
+Total 182,552.27 97,990.53
+Muthoot Finance Limited
+387
+Annual Report 2024-25
+
+=== Page 354 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 17: Debt Securities (Contd.)
+17.5 Secured Reedemable Non-Convertible Debentures - Listed
+The principal amount of outstanding Rated Secured Reedemable Non-Convertible Debentures privately placed by Belstar
+Microfinance Limited stood at Nil (March 31,2024: ₹3000 millions)
+Amount Amount
+Date of
+Particulars Date of allotment As at As at Interest rate %
+redemption
+March 31, 2025 March 31, 2024
+9.35% Senior, Secured, Redeemable, Rated, 31.10.2022 - 3,000.00 31.10.2024 10.22
+Listed, Taxable, Non-Convertible Debentures
+Sub Total - 3,000.00
+Less: EIR impact 10.35
+Total - 2,989.65
+17.6 Secured Redeemable Non-Convertible Debentures - Public Issue & Listed
+The principal amount of outstanding Secured Redeemable Non-Convertible Listed Debentures raised through Public Issue by
+Muthoot Homefin (India) Limited (MHIL) stood at ₹181.87 millions (March 31,2024: ₹1,150.22 million)
+Amount Amount Redemption
+Series Date of allotment As at As at Period from the Interest Rate %
+March 31, 2025 March 31, 2024 date of allotment
+III 13.05.2019 - 457.97 60 Months 9%-10%
+VI 13.05.2019 - 420.60 60 Months 9%-10%
+IX 13.05.2019 - 89.78 60 Months NA
+X 13.05.2019 181.87 181.87 90 Months NA
+Total 181.87 1,150.22
+17.7 Secured Redeemable Non-Convertible Debentures - Private Placement & Listed
+The principal amount of outstanding Secured Redeemable Non-Convertible Listed Debentures privately placed by Muthoot
+Homefin (India) Limited (MHIL) stood at ₹2,000 millions (March 31, 2024: ₹2,000 millions)
+Amount Amount Redemption
+Series Date of allotment As at As at period from the Interest Rate %
+March 31, 2025 March 31, 2024 date of allotment
+XII 20.09.2022 500.00 500.00 120 Months 8%-9%
+XIII 30.05.2023 1,500.00 1,500.00 120 Months 8%-9%
+Total 2,000.00 2,000.00
+Muthoot Finance Limited
+388
+Annual Report 2024-25
+
+=== Page 355 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 17: Debt Securities (Contd.)
+17.8 Principal Protected Market Linked Secured Redeemable Non-Convertible Debentures - Private
+Placement & Listed
+The principal amount of outstanding Principal Protected Market Linked Secured Redeemable Non-Convertible Listed Debentures
+privately placed by the Company stood at ₹8,201.00 millions (March 31,2024: ₹8,201.00 millions)
+Amount Amount Redemption
+Series Date of allotment As at As at Period from the Interest Rate %
+March 31, 2025 March 31, 2024 date of allotment
+5 24.03.2022 2,168.00 2,168.00 3 Year & 60 Days 7.00
+6 20.09.2022 5,000.00 5,000.00 1157 Days 7.60
+7 11.01.2023 1,033.00 1,033.00 1155 Days 8.14
+Sub Total 8,201.00 8,201.00
+Less: EIR impact of - -
+transaction cost
+Total 8,201.00 8,201.00
+17.9 Secured Redeemable Non-Convertible Debentures - Private Placement & Listed & Separately
+Transferable Redeemable Principal Parts (STRPP)
+The principal amount of outstanding STRPP Secured Redeemable Non-Convertible Listed Debentures privately placed by the
+Company stood at ₹7,575.00 millions (March 31,2024: ₹7,575.00 millions)
+First & Final Call Amount Amount Redemption Period
+Face value Paid-up value Date of Interest
+Series Amount per STRPP As at March As at March from the date of
+per STRPP per STRPP allotment Rate %
+& Date 31, 2025 31, 2024 allotment
+STRPP - 1A 1,00,000.00 1,00,000.00 NA 15.03.2023 5,000.00 5,000.00 2year+9months 8.65
+STRPP - 2A 1,00,000.00 1,00,000.00 NA 23.03.2023 2,500.00 2,500.00 3 years 8.65
+STRPP - 1B 1,00,000.00 1,000.00 99,000 on 15.03.2023 50.00 50.00 4years, Put option 8.65
+December 15, 2025 on December 15,
+at the option of 2025
+NCD Holder
+STRPP - 2B 1,00,000.00 1,000.00 99,000 on March 23.03.2023 25.00 25.00 4year+184days, Put 8.65
+23, 2026 at the option on March
+option of NCD 23, 2026
+Holder
+Sub-Total 7,575.00 7,575.00
+Less: EIR - -
+impact
+Total 7,575.00 7,575.00
+Muthoot Finance Limited
+389
+Annual Report 2024-25
+
+=== Page 356 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 17: Debt Securities (Contd.)
+17.10 Unsecured Reedemable Non-Convertible Debentures - Listed
+The principal amount of outstanding Rated Unsecured Reedemable Non-Convertible Debentures privately placed by Belstar
+Microfinance Limited stood at ₹542.5 millions (March 31,2024: ₹4,457.5 millions)
+Amount Amount
+Date of
+Particulars Date of allotment As at As at Interest rate %
+redemption
+March 31, 2025 March 31, 2024
+10% Senior, unsecured, 1.8.2023 542.5 1627.5 01.08.2025 10.00
+Redeemable, Rated, Listed, Taxable,
+Non-Convertible Debentures
+10% Senior, unsecured, 6.10.2023 - 2830 31.03.2026* 10.00
+Redeemable, Rated, Listed, Taxable,
+Non-Convertible Debentures
+Sub Total 542.50 4,457.50
+Less: EIR impact 0.83 33.56
+Total 541.67 4,423.94
+* It was redeemed prematurely by using a put option as on 31-12-2024.
+Note 18: Borrowings (other than debt securities)
+As at March 31, 2025
+Designated
+At fair value
+Particulars At amortised at fair value
+through profit Total
+cost through
+or loss
+profit or loss
+(a) Term loan
+(i) from banks*
+Term Loans (Secured by paripassu floating charge on current assets, 314,561.34 - - 314,561.34
+book debts, Loans & advances and receivables including gold loan
+receivables)
+(Terms of Repayment: ₹ 200.40 millions in 12 monthly installments
+and ₹1,21,852.66 millions in 1-2-3-4 quarterly installments
+during FY 2025-26, ₹ 49.30 millions in 3 monthly installments,
+₹93,743.29 millions in 1-2-3-4 quarterly installments and ₹6,000
+millions in bullet payment during FY 2026-27, ₹57,461.08 millions
+in 1-2-3-4 quarterly installments during FY 2027-28, ₹ 24,600.83
+millions in 1-2-3-4 quarterly installments during FY 2028-29,
+₹10,905.67 millions in 1-2-3-4 quarterly installments during FY
+2029-30. Rate of Interest: 7.38% - 9.50% p.a.)
+Term Loan (Secured by way of specific charge on receivables created 50,501.29 - - 50,501.29
+out of the proceeds of the loan)
+(Terms of Repayment: ₹ 19,818.08 millions in 12 monthly
+installments, ₹ 16,403.20 millions in 1-2-3-4 quartely installments
+and ₹ 250 millions in half yearly installments during FY2025-26,
+₹ 8,795.72 millions in 12 monthly installments, ₹ 3,965.24 millions
+in 1-2-3-4 quartely installments and ₹ 250 millions in half yearly
+installments during FY2026-27 and ₹ 1,019.05 millions in 12
+monthly installments during FY2027-28. Rate of Interest 8.00 %
+-12.00 % p.a)
+Term Loan (Secured by way of pari passu charge on Book Debts of 17,425.93 - - 17,425.93
+the company)
+Muthoot Finance Limited
+390
+Annual Report 2024-25
+
+=== Page 357 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 18: Borrowings (other than debt securities) (Contd.)
+As at March 31, 2025
+Designated
+At fair value
+Particulars At amortised at fair value
+through profit Total
+cost through
+or loss
+profit or loss
+(Terms of Repayment: ₹237.59 millions in 12 monthly installments,
+₹2,109.39 millions in 1-2-3-4 quarterly installments, ₹382.57
+millions in 2 half yearly installments and ₹450.64 millions in
+yearly installments during FY 2025-26, ₹218.98 millions in 12
+monthly installments, ₹2,333.21 millions in 1-2-3-4 quarterly
+installments,₹ 382.70 millions in 2 half yearly installments and
+₹284.66 millions in yearly installments during FY 2026-27,
+₹134.47 millions in 12 monthly installments, ₹2,334.43 millions
+in 1-2-3-4 quarterly installments, ₹382.85 millions in 2 half yearly
+installments and ₹284.82 millions in yearly installments during FY
+2027-28, ₹49.97 millions in 12 monthly installments,₹1,999.52
+millions in 1-2-3-4 quarterly installments, ₹299.68 millions in 2
+half yearly installments and ₹284.99 millions in yearly installments
+during FY 2028-29, ₹33.33 millions in 12 monthly installments,
+₹1,517.44 millions in 1-2-3-4 quarterly installments, ₹299.37
+millions in 2 half yearly installments and ₹285.18 millions in yearly
+installments during FY 2029-30 and ₹2,549.27 millions payable in
+1-2-3-4 quarterly installments (78 installments) and ₹570.86 millions
+in yearly installments (2 installments) during 5 - 10 years. Rate of
+Interest: 8.00 % - 10.00% p.a)
+Term Loan (Secured by promissory notes, loans, lease and hire 1,520.24 - - 1,520.24
+purchase receivables, Mortgage bond over loan recoverable consist
+of business loan, corporate loan and mortgage loan)
+(Terms of Repayment: ₹ 469.42 millions in 12 monthly
+installmentsand ₹ 216.83 millions in 1-2-3-4 quarterly installments
+during FY2025-26, ₹ 393.71 millions in 12 monthly installments
+during FY2026-27,₹ 311.40 millions in 12 monthly installments
+during FY2027-28, ₹110.67 millions in 12 monthly installments
+during FY2028-29 and ₹ 18.21 millions in 12 monthly installments
+during FY2029-30. Rate of Interest 10.42 % -12.17 % p.a)
+(ii) from financial institutions*
+Term Loan (Secured by specific charge on vehicles) 2.43 - - 2.43
+(Terms of Repayment: ₹0.61 millions during FY 2025-26 in 12
+monthly installments,₹0.61 millions during FY 2026-27 in 12
+monthly installments,₹0.61 millions during FY 2027-28 in 12
+monthly installments, ₹0.61 millions during FY 2028-29 in 12
+monthly installments and ₹0.56 millions during FY 2029-30 in 11
+monthly installments. Rate of Interest: 9.00% p.a.).
+Term loan (Secured by pari passu floating charge on current assets, 656.15 - - 656.15
+book debts, Loans & advances and receivables including gold loan
+receivables)
+(Terms of Repayment: ₹656.25 millions in 1-2-3-4 quarterly
+installments during FY 2025-26. Rate of Interest: 9.10% p.a.)
+Term Loan (Secured by specific charge on receivables created out of 1,339.03 - - 1,339.03
+the proceeds of the loan)
+(Terms of Repayment: ₹ 623.56 millions in 12 monthly installments
+and ₹ 232.72 millions in 1-2-3-4 quartely installments during
+FY2025-26 and ₹ 249.80 millions in 12 monthly installments and
+₹ 232.95 millions in 1-2-3-4 quartely installments during FY2026-27.
+Rate of Interest 8.00 % -10.00 % p.a)
+Muthoot Finance Limited
+391
+Annual Report 2024-25
+
+=== Page 358 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 18: Borrowings (other than debt securities) (Contd.)
+As at March 31, 2025
+Designated
+At fair value
+Particulars At amortised at fair value
+through profit Total
+cost through
+or loss
+profit or loss
+(iii) From National Housing Bank* 1,420.47 - - 1,420.47
+(Terms of Repayment: ₹211.40 millions in quarterly installments
+during FY 2025-26, ₹281.87 millions in quarterly installments
+during FY 2026-27, ₹281.87 millions in quarterly installments during
+FY 2027-28, ₹267.11 millions in quarterly installments during
+FY 2028-29, ₹220.78 millions in quarterly installments during
+FY 2029-30 and ₹157.44 millions payable in 61 quarterly
+installments in 5 - 10 years. Rate of interest 7.00% - 9.00%)
+(b) Loans from related party
+Loan from Directors and Relatives (Unsecured) 9,754.24 - - 9,754.24
+(Terms of Repayment: Repayable on demand- Rate of Interest: 8.50%
+p.a,)
+(c) Securitised Loans* 1,166.04 - - 1,166.04
+(Secured by lease and hire purchase assets and receivables)
+(Terms of Repayment: ₹754.67 millions in 12 monthly installments
+during FY 2025-26, ₹226.35 millions in 12 monthly installments during
+FY 2026-27 and ₹185.02 millions in 12 monthly installments during
+FY 2027-28. Rate of interest 10.45%-12.40%)
+(d) Loans repayable on demand
+(i) from banks*
+Overdraft against Deposit with Banks (Secured by a lien on Fixed 14.58 - - 14.58
+Deposit with Banks)
+Cash Credit/ Short term loan (Secured by paripassu floating charge 163,118.75 - - 163,118.75
+on current assets, book debts, Loans & advances and receivables
+including gold loan receivables)
+(ii) from financial institutions*
+Short term loan (Secured by paripassu floating charge on current 1,999.58 - - 1,999.58
+assets, book debts, Loans & advances and receivables including
+gold loan receivables)
+(e) External Commercial Borrowings -
+(i) Senior Secured Notes - US Dollar denominated* 119,219.74 - - 119,219.74
+(Secured by paripassu floating charge on current assets, book debts,
+Loans & advances and receivables including gold loan receivables)
+(Terms of Repayment: ₹12,529.56 millions during FY 2026-27,
+₹50,118.24 millions during FY 2027-28, ₹44,090.70 millions during
+FY 2028-29 and ₹11,022.68 millions during FY 2029-30. Rate of
+Interest: 6.375 - 7.125% p.a)
+(f) Commercial paper - Listed 62,342.72 - - 62,342.72
+(Unsecured and repayable within 1 year)
+Total (A) 745,042.54 - - 745,042.54
+Borrowings in India 623,121.94 - - 623,121.94
+Borrowings outside India 121,920.60 - - 121,920.60
+Total (B) 745,042.54 - - 745,042.54
+*Includes EIR impact of transaction cost
+*The amortised cost of Borrowings (other than debt securities) in Note 18 above does not include interest accrued but not due aggregating to
+₹4,952.94 millions disclosed separately under Other financial liabilities in Note 21.
+Muthoot Finance Limited
+392
+Annual Report 2024-25
+
+=== Page 359 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 18: Borrowings (other than debt securities) (Contd.)
+Where the company has borrowed funds from banks and financial institutions on the basis of security of current assets, it has
+filed quarterly returns or statements of current assets with banks and financial institutions and the said returns or statements are
+in agreement with books of accounts.
+As at March 31, 2024
+Designated
+Particulars At amortised At fair value at fair value
+through profit Total
+cost through
+or loss
+profit or loss
+(a) Term loan
+(i) from banks*
+Term Loans (Secured by paripassu floating charge on current assets, 216,336.17 - - 216,336.17
+book debts, Loans & advances and receivables including gold loan
+receivables)
+(Terms of Repayment: ₹857.14 millions in 2 half yearly installments,
+₹90,997.71 millions in 1-2-3-4 quarterly installments and ₹2,000.00
+millions in bullet payment during FY 2024-25, ₹63,614.74 millions
+in 1-2-3-4 quarterly installments during FY 2025-26, ₹33,496.46
+millions in 1-2-3-4 quarterly installments during FY 2026-27,
+₹18,426.12 millions in 1-2-3-4 quarterly installments during FY
+2027-28, ₹7,059.79 millions in 1-2-3 quarterly installments during
+FY 2028-29. Rate of Interest: 8.25-9.35% p.a.)
+Term Loan (Secured by way of specific charge on receivables created 59,546.83 - - 59,546.83
+out of the proceeds of the loan)
+(Terms of Repayment: ₹ 20,613.46 millions in 12 monthly
+installment, ₹ 38,933.37 millions in 1-2-3-4 quartely installment.
+Rate of Interest 8.00 % -12.00 % p.a)
+Term Loan (Secured by paripassu floating charge on housing loan 8,294.89 - - 8,294.89
+receivables, credit and current assets)
+(Terms of Repayment: ₹169.65 millions in 12 monthly installments,
+₹1180.53 millions in 1-2-3-4 quarterly installments, ₹292.17
+millions in 2 half yearly installments & ₹166.67 millions in yearly
+installments during FY 2024-25, ₹169.05 millions in 12 monthly
+installments, ₹1271.23 millions in 1-2-3-4 quarterly installments,
+₹ 249.41 millions in 2 half yearly installments & ₹166.17 millions
+in yearly installments during FY 2025-26, ₹169.05 millions in 12
+monthly installments, ₹ 1235.52 millions in 1-2-3-4 quarterly
+installments & ₹83.33 millions in 2 half yearly installments during
+FY 2026-27, ₹84.52 millions in 12 monthly installments,₹1235.52
+millions in 1-2-3-4 quarterly installments & ₹83.33 millions in 2 half
+yearly installments during FY 2027-28, ₹899.70 millions in 1-2-3-
+4 quarterly installments during FY 2028-29 and ₹850.96 millions
+payable in 1-2-3-4 quarterly installments in 35 installments in 5 - 10
+years. Rate of Interest: 7.00 % - 9.00% p.a)
+Term Loan (Secured by promissory notes, loans, lease and hire 494.61 - - 494.61
+purchase receivables, Mortgage bond over loan recoverable consist
+of business loan, corporate loan and mortgage loan)
+(Terms of Repayment: 320.96 millions in 12 monthly installments
+during FY 2024-25, 173.38 millions in 12 monthly installments
+during FY 2025-26. Rate of interest 18.42%)
+Muthoot Finance Limited
+393
+Annual Report 2024-25
+
+=== Page 360 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 18: Borrowings (other than debt securities) (Contd.)
+As at March 31, 2024
+Designated
+Particulars At amortised At fair value at fair value
+through profit Total
+cost through
+or loss
+profit or loss
+(ii) from financial institutions*
+Term Loan (Secured by specific charge on vehicles) 1.48 - - 1.48
+(Terms of Repayment: ₹1.48 millions during FY 2024-25 in 7
+monthly installments Rate of Interest: 8.90% p.a.).
+Term loan (Secured by pari passu floating charge on current assets, 1,530.99 - - 1,530.99
+book debts, Loans & advances and receivables including gold loan
+receivables)
+(Terms of Repayment: ₹875 millions in 1-2-3-4 quarterly
+installments during FY 2024-25 and ₹656.25 millions in 1-2-3
+quarterly installments during FY 2025-26. Rate of Interest: 9.10%
+p.a.)
+Term Loan (Secured by specific charge on receivables created out of 1,969.45 - - 1,969.45
+the proceeds of the loan)
+(Terms of Repayment: ₹ 1,188.09 millions in 12 monthly installment,
+₹ 781.36 millions in 1-2-3-4 quartely installment. Rate of Interest
+8.00 % -12.00 % p.a)
+(iii) From National Housing Bank* 1,702.34 - - 1,702.34
+(Terms of Repayment: for FY 2024-25, ₹211.40 millions in
+quarterly installments, for FY 2025-26, ₹281.87 millions in
+quarterly installments for FY 2026-27, ₹281.87 millions in quarterly
+installments, for FY 2027-28, ₹281.87 millions in quarterly
+installments, for FY 2028-29, ₹267.11 millions in quarterly
+installments and ₹378.22 millions payable in 61 installments in 5 -
+10 years. Rate of interest 7.00 % - 8.00 %)
+(b) Loans from related party
+Loan from Directors and Relatives (Unsecured) 8,204.78 - - 8,204.78
+(Terms of Repayment: Repayable on demand- Rate of Interest: 8%-
+8.50% p.a,)
+(c) Securitised Loans* 1,183.83 - - 1,183.83
+(Secured by lease and hire purchase assets and receivables)
+(Terms of Repayment: 1,041.38 millions in 12 monthly installments
+during FY 2024-25, 142.59 millions in 12 monthly installments during
+FY 2024-25. Rate of interest 13.62 %)
+(d) Loans repayable on demand
+(i) from banks (OD & CC)
+(i) from banks*
+Overdraft against Deposit with Banks (Secured by a lien on Fixed 13.20 - - 13.20
+Deposit with Banks)
+Cash Credit/ Short term loan (Secured by paripassu floating charge 151,583.25 - - 151,583.25
+on current assets, book debts, Loans & advances and receivables
+including gold loan receivables)
+(ii) from financial institutions*
+Short term loan (Secured by paripassu floating charge on current 1,999.58 - - 1,999.58
+assets, book debts, Loans & advances and receivables including gold
+loan receivables)
+Muthoot Finance Limited
+394
+Annual Report 2024-25
+
+=== Page 361 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 18: Borrowings (other than debt securities) (Contd.)
+As at March 31, 2024
+Designated
+Particulars At amortised At fair value at fair value
+through profit Total
+cost through
+or loss
+profit or loss
+(e) External Commercial Borrowings -
+(i) Senior Secured Notes - US Dollar denominated* - - - -
+(Secured by paripassu floating charge on current assets, book debts,
+Loans & advances and receivables including gold loan receivables)
+(f) Commercial paper - Listed 46,172.80 - - 46,172.80
+(Unsecured and repayable within 1 year)
+Total (A) 499,034.20 - - 499,034.20
+Borrowings in India 497,342.56 - - 497,342.56
+Borrowings outside India 1,691.64 - - 1,691.64
+Total (B) 499,034.20 - - 499,034.20
+*Includes EIR impact of transaction cost
+*The amortised cost of Borrowings (other than debt securities) in Note 18 above does not include interest accrued but not due aggregating to
+₹3,781.39 millions disclosed separately under Other financial liabilities in Note 21.
+Where the company has borrowed funds from banks and financial institutions on the basis of security of current assets, it has
+filed quarterly returns or statements of current assets with banks and financial institutions and the said returns or statements are
+in agreement with books of accounts.
+Note 19: Deposits
+As at March 31, 2025
+Particulars At fair value Designated at
+At amortised cost through profit fair value through Total
+or loss profit or loss
+Deposits
+(i) Public deposits 5,780.33 - - 5,780.33
+(ii) From Banks - - - -
+(iii) From Others 2.89 - - 2.89
+Total (A) 5,783.22 - - 5,783.22
+Deposits in India - - - -
+Deposits outside India 5,783.22 - - 5,783.22
+Total (B) 5,783.22 - - 5,783.22
+Muthoot Finance Limited
+395
+Annual Report 2024-25
+
+=== Page 362 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 19: Deposits (Contd.)
+As at March 31, 2024
+Particulars At fair value Designated at
+At amortised cost through profit fair value through Total
+or loss profit or loss
+Deposits
+(i) Public deposits 2,957.98 - - 2,957.98
+(ii) From Banks - - - -
+(iii) From Others 1,060.28 - - 1,060.28
+Total (A) 4,018.26 - - 4,018.26
+Deposits in India - - - -
+Deposits outside India 4,018.26 - - 4,018.26
+Total (B) 4,018.26 - - 4,018.26
+19.1 Due to customers (Fixed Deposits)
+As at As at
+Particulars
+March 31, 2025 March 31, 2024
+Redeemable from the Balance Sheet date
+36-60 months 166.20 178.88
+12-36 months 1,231.54 686.93
+Upto 12 months 4,385.48 3,152.45
+Total 5,783.22 4,018.26
+Note 20: Subordinated Liabilities
+As at March 31, 2025
+Particulars At fair value Designated at
+At amortised cost through profit fair value through Total
+or loss profit or loss
+Subordinated Debt - Listed* Refer note 20.1 & 20.2 683.50 - - 683.50
+Subordinated Debt Others* Refer note 20.3 2,066.71 - - 2,066.71
+Subordinated Loan* Refer note 20.4 249.82 - - 249.82
+Total (A) 3,000.03 - - 3,000.03
+Subordinated Liabilities in India 3,000.03 - - 3,000.03
+Subordinated Liabilities outside India - - - -
+Total (B) 3,000.03 - - 3,000.03
+*Includes EIR impact of transaction cost; excludes unpaid (unclaimed) matured listed debentures of ₹2.56 millions shown as a part of Other financial
+liabilities in Note 21.
+The amortised cost of Subordinated Liabilities as at March 31, 2025 in Note 20 above does not include interest accrued but not
+due aggregating to ₹186.61 millions disclosed separately under Other financial liabilities in Note 21.
+Muthoot Finance Limited
+396
+Annual Report 2024-25
+
+=== Page 363 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 20: Subordinated Liabilities (Contd.)
+As at March 31, 2024
+At fair value Designated at
+Particulars
+At amortised cost through profit fair value through Total
+or loss profit or loss
+Subordinated Debt - Listed* Refer note 20.1 & 20.2 998.21 - - 998.21
+Subordinated Debt Others* Refer note 20.3 2,062.02 - - 2,062.02
+Subordinated Loan* Refer note 20.4 249.50 - - 249.50
+Total (A) 3,309.73 - - 3,309.73
+Subordinated Liabilities in India 3,309.73 - - 3,309.73
+Subordinated Liabilities outside India - - - -
+Total (B) 3,309.73 - - 3,309.73
+*Includes EIR impact of transaction cost; excludes unpaid (unclaimed) matured listed debentures of ₹4.62 millions shown as a part of Other financial
+liabilities in Note 21.
+The amortised cost of Subordinated Liabilities as at March 31, 2024 in Note 20 above does not include interest accrued but not
+due aggregating to ₹429.84 millions disclosed separately under Other financial liabilities in Note 21.
+20.1 Subordinated Debt - Public & Listed
+The principal amount of outstanding Unsecured Redeemable Non- Convertible Listed Debentures issued by the Company as
+Subordinated Debt which qualifies as Tier II capital under the Master Direction – Reserve Bank of India (Non-Banking Financial
+Company – Scale Based Regulation) Directions, 2023 issued through Public Issue stood at ₹187.17 millions (March 31, 2024:
+₹504.92 millions).
+Amount Amount Redemption
+Series Date of allotment As at As at Period from the Interest Rate %
+March 31, 2025 March 31, 2024 date of allotment
+PL 16 30.01.2017 - 317.76 96 Months 9.06
+PL 17 24.04.2017 187.17 187.16 96 Months 9.06
+Sub Total 187.17 504.92
+Less: EIR impact of transaction cost 0.05 1.97
+Total 187.12 502.95
+20.2 Subordinated Liabilities - Debentures - Listed
+The principal amount of outstanding Unsecured Redeemable Non Convertible Debentures issued by Belstar Microfinance Limited
+(BML) as Subordinated Debt which qualifies as Tier II capital under the Master Direction – Reserve Bank of India (Non-Banking
+Financial Company – Scale Based Regulation) Directions, 2023 stood at ₹500.00 millions (March 31, 2024: ₹500.00 millions)
+Nominal Total
+Date of As at March As at March Date of
+Particulars value per number of
+allotment 31, 2025 31, 2024 Redemption # #
+debenture debentures
+14.50% Unsecured, Redeemable, Rated, 29.09.2020 500.00 500.00 30.09.2027 10,00,000.00 500.00
+listed, Subordinated, Taxable,Non-Convertible
+Debentures
+Sub Total 500.00 500.00
+Less: EIR impact of transaction cost 3.62 4.74
+Total 496.38 495.26
+# Nominal value per debenture and total number of debentures are in full numbers.
+Muthoot Finance Limited
+397
+Annual Report 2024-25
+
+=== Page 364 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 20: Subordinated Liabilities (Contd.)
+20.3 Subordinated Liabilities - Debentures - Unlisted
+The principal amount of outstanding Unsecured Redeemable Non Convertible Debentures issued by Belstar Microfinance Limited
+(BML) as Subordinated Debt which qualifies as Tier II capital under the Master Direction – Reserve Bank of India (Non-Banking
+Financial Company – Scale Based Regulation) Directions, 2023 stood at ₹2090 millions (March 31, 2024: ₹2090 millions)
+As at As at Nominal Total
+Date of Date of
+Particulars March 31, March 31, value per number of
+allotment Redemption # #
+2025 2024 debenture debentures
+Subordinated Debt (Tier II Capital)
+14% Unsecured, Redeemable, Rated, Unlisted, 11.09.2020 200.00 200.00 11.9+.2025 1,00,000.00 2,000.00
+Subordinated, Taxable,Non-Convertible Debentures
+14.50% Unsecured, Redeemable, Rated, Unlisted, 03.12.2019 240.00 240.00 3.12.2025 1,00,000.00 2,400.00
+Subordinated, Taxable,Non-Convertible Debentures
+14.50% Unsecured, Redeemable, Rated, Unlisted, 30.03.2020 150.00 150.00 15.5.2026 1,00,000.00 1,500.00
+Subordinated, Taxable,Non-Convertible Debentures
+11.00% Unsecured, Redeemable, Rated, Unlisted, 19.06.2023 1,500.00 1,500.00 19.7.2029 1,00,000.00 15,000.00
+Subordinated, Taxable,Non-Convertible Debentures
+Sub Total 2,090.00 2,090.00
+Less: EIR impact of transaction cost 23.29 27.98
+Total 2,066.71 2,062.02
+# Nominal value per debenture and total number of debentures are in full numbers.
+20.4 Subordinated Liabilities - Loan
+Belstar Microfinance Limited
+Date of As at March As at March Date of Interest rate
+Particulars
+allotment 31, 2025 31, 2024 Redemption %
+14.50% Unsecured, Subordinated loan 23.12.2019 250.00 250.00 23.12.2025 14.50
+Sub Total 250.00 250.00
+Less: EIR impact of transaction cost 0.18 0.50
+Total 249.82 249.50
+Note 21: Other Financial liabilities
+As at As at
+Particulars
+March 31, 2025 March 31, 2024
+Interest accrued but not due on borrowings 18,186.96 12,692.03
+Unpaid (Unclaimed) dividends 10.64 9.54
+Unpaid (Unclaimed) matured Non Convertible Debentures and interest accrued thereon 57.24 125.96
+Payable towards assignment transactions 1,241.65 -
+Unpaid (Unclaimed) matured Listed Non convertible Debentures and interest accrued thereon 49.99 60.38
+Direct assignment portfolio collection payable 90.26 2,348.23
+Security deposits received 33.23 15.67
+Auction surplus refundable 48.79 38.91
+Collections payable to ARC 61.62 170.20
+Margin Money on Business Transactions - 77.57
+Others 2,371.68 1,922.12
+Total 22,152.06 17,460.61
+Muthoot Finance Limited
+398
+Annual Report 2024-25
+
+=== Page 372 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 27: Net gain/(loss) on fair value changes
+Year ended Year ended
+Particulars
+March 31, 2025 March 31, 2024
+(A) Net gain on financial instruments at fair value through profit or loss
+(i) On trading portfolio
+- Investments 1,263.88 1,022.58
+- Others 103.20 -
+Net gain/ (loss) on fair value changes
+(ii) On financial instruments designated at fair value through profit or loss 4.09 (276.52)
+(B) Gain on fair valuation of equity shares (89.31) (106.00)
+Total Net gain/(loss) on fair value changes (C) 1,281.86 640.06
+Fair Value changes:
+- Realised 868.73 1,022.58
+- Unrealised 413.13 (382.52)
+Total Net gain/(loss) on fair value changes 1,281.86 640.06
+Note 28: Sale of services
+Year ended Year ended
+Particulars
+March 31, 2025 March 31, 2024
+Income from Money Transfer business 65.00 82.60
+Income from Power Generation Windmill 7.17 6.27
+Total 72.17 88.87
+Note 29: Other Income
+Year ended Year ended
+Particulars
+March 31, 2025 March 31, 2024
+Gains from disposal of property, plant and equipment, investment property and real estate, inventories - 7.50
+Bad debt recovered 594.00 712.30
+Rental income 5.15 3.57
+Others 504.06 287.48
+Total 1,103.21 1,010.85
+Note 30: Finance Costs
+Year ended March 31, 2025 Year ended March 31, 2024
+On financial On financial
+Particulars liabilities measured On financial liabilities measured On financial
+liabilities measured liabilities measured
+at fair value through at fair value through
+at amortised cost at amortised cost
+profit or loss profit or loss
+(a) Interest on deposits - 629.31 - 691.15
+(b) Interest on borrowing (other than debt securities) - 54,936.92 - 39,961.98
+(c ) Interest on debt securities - 18,083.37 - 12,885.13
+(d) Interest on subordinate liabilities - 446.93 - 479.00
+(e) Interest on lease liabilities - 3.90 - 19.62
+(f) Other interest expense - 22.59 - 263.90
+Total - 74,123.02 - 54,300.78
+Muthoot Finance Limited
+406
+Annual Report 2024-25
+
+=== Page 373 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 31: Impairment on financial instruments
+Year ended March 31, 2025 Year ended March 31, 2024
+On financial On financial On financial On financial
+Particulars instruments instruments instruments instruments
+measured at fair measured at measured at fair measured at
+value through OCI amortised cost value through OCI amortised cost
+Loans - 9,167.71 - 3,162.76
+Bad Debts Written Off - 7,142.89 - 2,267.94
+Investments Written Off - - - 42.80
+Other Assets
+- Undrawn commitments - 1.06 - 7.86
+- Other Assets - 44.20 - 41.50
+Provison for Interest only Strip - (6.35) - 15.35
+Total - 16,349.51 - 5,538.21
+Note 32: Employee Benefits Expenses
+Year ended Year ended
+Particulars
+March 31, 2025 March 31, 2024
+Salaries and Wages 21,611.00 16,999.40
+Contributions to Provident and Other Funds 1,329.81 998.11
+Staff Welfare Expenses 309.06 284.55
+Total 23,249.87 18,282.06
+Note 33: Depreciation, amortization and impairment
+Year ended Year ended
+Particulars
+March 31, 2025 March 31, 2024
+Depreciation of Tangible Assets 1,067.11 818.85
+Depreciation of Invesment Property 0.45 0.32
+Amortization of Intangible Assets 28.36 31.19
+Depreciation on Right to Use Assets 63.95 70.70
+Total 1,159.87 921.06
+Note 34: Other Expenses
+Year ended Year ended
+Particulars
+March 31, 2025 March 31, 2024
+Rent 3,597.04 2,949.41
+Rates & Taxes 819.57 548.07
+Energy Costs 604.65 523.78
+Repairs and Maintenance 966.69 678.54
+Communication Costs 574.27 540.72
+Printing and Stationery 304.46 284.79
+Advertisement & Publicity 1,733.26 1,454.61
+Directors' Sitting Fee 25.98 17.98
+Commission to Non-Executive Directors 11.19 10.50
+Auditors' fees and expenses (Refer note 34.1) 21.03 17.09
+Muthoot Finance Limited
+407
+Annual Report 2024-25
+
+=== Page 383 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 40: Change in liabilities arising from financing activities disclosed as per Ind AS 7, Cash flow
+statements
+As at
+As at Exchange Change in fair
+Particulars Cash Flows Others March 31,
+April 01, 2024 difference value
+2025
+Debt Securities 174,762.20 64,984.65 - - 114.90 239,861.75
+Borrowings other than debt securities 499,034.20 244,489.15 83.69 1,901.26 (465.77) 745,042.54
+Deposits 4,018.26 1,595.57 169.39 - - 5,783.22
+Subordinated Liabilities 3,309.73 (317.76) - - 8.06 3,000.03
+Total liabilities from financing 681,124.39 310,751.61 253.08 1,901.26 (342.81) 993,687.54
+activities
+As at
+As at Exchange Change in fair
+Particulars Cash Flows Others March 31,
+April 01, 2023 difference value
+2024
+Debt Securities 146,045.79 28,746.08 - - (29.67) 174,762.20
+Borrowings other than debt securities 405,974.58 97,688.20 228.68 (4,798.91) (58.35) 499,034.20
+Deposits 3,314.76 335.71 367.79 - - 4,018.26
+Subordinated Liabilities 2,546.55 783.60 - - (20.42) 3,309.73
+Total liabilities from financing 557,881.68 127,553.59 596.47 (4,798.91) (108.44) 681,124.39
+activities
+Note 41: Contingent liabilities and commitments
+(A) Contingent Liabilities
+As at As at
+Particulars
+March 31, 2025 March 31, 2024
+(a) Claims against the Group not acknowledged as debt
+(i) Income Tax Demands 809.34 681.33
+(ii) Service Tax Demands 4,997.64 4,995.05
+(iii) Others 24.47 26.97
+(iv) Disputed claims against the Group under litigation not acknowledged as debts 337.67 266.07
+(b) Guarantees - Counter Guarantees Provided to Banks 273.64 283.31
+(c) Corporate Guarantee issued in favour of National Housing Bank for loan availed by wholly 1,490.94 1,772.81
+owned subsidiary M/s Muthoot Homefin (India) Limited [Amount of Guarantee ₹2,750.00
+millions (₹2,750.00 millions as at March 31, 2024)]
+(d) Others - -
+(B) Commitments
+As at As at
+Particulars
+March 31, 2025 March 31, 2024
+(i) Estimated amount of contracts remaining to be executed on capital account, net of 22.91 108.07
+advances, and not provided for
+(ii) Promissory notes 86.73 83.22
+(iii) Commitments related to loans sanctioned but undrawn 15,443.16 13,388.63
+(iv) Capital commitments 37.29 2.11
+Muthoot Finance Limited
+417
+Annual Report 2024-25
+
+=== Page 396 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 43: Fair Value Measurement
+Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction in the principal
+(or most advantageous) market at the measurement date under current market conditions (i.e., an exit price), regardless of
+whether that price is directly observable or estimated using a valuation technique. In order to show how fair values have been
+derived, financial instruments are classified based on a hierarchy of valuation techniques.
+Fair Value Hierarchy of financial instruments measured at fair value
+I. The following table shows an analysis of financial instruments recorded at fair value
+The fair value measurement hierarchy for financial instruments measured at fair value as at March 31, 2025 is as
+follows:
+At Fair Value Through Profit or Loss
+Particulars
+Level-1 Level-2 Level-3 Total
+Investments 18,844.26 - 594.68 19,438.94
+At Fair Value Through Other Comprehensive Income
+Particulars
+Level-1 Level-2 Level-3 Total
+Investments 824.11 458.64 583.95 1,866.70
+Derivative Financial Instruments (assets) - - - -
+Derivative Financial Instruments (liabilities) - 938.53 - 938.53
+The fair value measurement hierarchy for financial instruments measured at fair value as at March 31, 2024 is as
+follows:
+At Fair Value Through Profit or Loss
+Particulars
+Level-1 Level-2 Level-3 Total
+Investments 281.20 - 1,395.20 1,676.40
+At Fair Value Through Other Comprehensive Income
+Particulars
+Level-1 Level-2 Level-3 Total
+Investments 1,343.92 419.03 488.64 2,251.59
+Derivative Financial Instruments (assets) - - - -
+Derivative Financial Instruments (liabilities) - 138.86 - 138.86
+Valuation methodologies of financial instruments measured at fair value
+Fair values of financial assets, other than those which are subsequently measured at amortised cost, have been arrived at as under:
+Muthoot Finance Limited
+430
+Annual Report 2024-25
+
+=== Page 397 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 43: Fair Value Measurement (Contd.)
+Investment at fair value through profit and loss
+For investment at fair value through profit and loss, valuation is done using quoted prices from active markets at the measurement
+date. The equity instruments which are actively traded on public stock exchanges with readily available active prices on a regular
+basis are classified as Level 1. Units held in mutual funds are measured based on their published net asset value (NAV), taking into
+account redemption and/or other restrictions are generally Level 1.
+The fair valuation technique for investments in Security receipts (SRs) by Belstar Microfinance Limited is classified under Level 3.
+The methodology for arriving at the Net Asset Value (NAV) of SR is based on evaluating the recovery prospects of the assets in the
+trust. The relevant inputs used in this regard are the historical recovery data and the associated expected timelines for recovery.
+Since, as a matter of prudence the Belstar Microfinance Limited continues to consider the impact of NAV in determining the
+fair value of SR’s as at March 31, 2025, the disclosure of the sensitivity of the fair value measurement to changes in unobservable
+inputs is not considered relevant.”
+Derivative Financial Instruments (assets/liabilities) at fair value through other comprehensive income
+The financial assets/liabilities on derivative contracts has been valued at fair value through other comprehensive income using
+closing rate and is classified as Level 2.
+Investments at fair value through other comprehensive income
+Equity instruments in non-listed entities are initially recognised at transaction price and re-measured as per fair valuation report on
+a case-by-case and classified as Level 2. The equity instruments which are actively traded on public stock exchanges with readily
+available active prices on a regular basis are classified as Level 1.
+The following tables show the reconciliation of the opening and closing amounts of Level 3 financial assets and
+liabilities measured at fair value:
+As at Transfers Transfers Fair Value As at
+As at March 31,2025 April 01, Purchase Sales Issuances Settlements into from Gain/ March 31,
+2024 Level 3 Level 3 Losses 2025
+Financial assets at FVOCI
+Investment 488.64 - - - - - - 95.31 583.95
+Financial assets at FVTPL
+Investment 1,395.20 651.90 (166.38) - (1,389.24) - - 103.20 594.68
+As at Transfers Transfers Fair Value As at
+As at March 31,2024 April 01, Purchase Sales Issuances Settlements into from Gain/ March 31,
+2023 Level 3 Level 3 Losses 2024
+Financial assets at FVOCI
+Investment 392.55 - - - - - - 96.09 488.64
+Financial assets at FVTPL
+Investment 528.64 1,146.21 - - - - - (279.65) 1,395.20
+Muthoot Finance Limited
+431
+Annual Report 2024-25
+
+=== Page 398 ===
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 43: Fair Value Measurement (Contd.)
+Fair value of financial instruments not measured at fair value
+Set out below is a comparison, by class, of the carrying amounts and fair values of the Group’s financial instruments that are
+initially measured at fair value and subsequently carried at amortised cost in the financial statements.
+Carrying Value Fair Value
+Particulars Level As at As at As at As at
+March 31, 2025 March 31, 2024 March 31, 2025 March 31, 2024
+Financial Assets
+Cash and cash equivalents 1 81,671.03 60,373.45 81,671.03 60,373.45
+Bank Balance other than above 1 1,789.15 2,346.57 1,789.15 2,346.57
+Trade receivables 3 118.57 178.36 118.57 178.36
+Loans 3 1,205,778.78 881,871.71 1,205,778.78 881,871.71
+Investments 3 844.00 1,340.92 844.00 1,340.92
+Investments 1 1,857.56 1,855.82 1,888.39 1,830.69
+Other Financial assets 3 4,525.79 4,269.94 4,525.79 4,269.94
+Total Financial Assets 1,296,584.88 952,236.77 1,296,615.71 952,211.64
+Financial Liabilities
+Trade Payable 3 2,988.18 2,851.51 2,988.18 2,851.51
+Debt Securities 2 239,861.75 174,762.20 244,170.43 176,273.52
+Borrowings (other than debt securities) 2 745,042.54 499,034.20 745,042.54 499,034.20
+Deposits 2 5,783.22 4,018.26 5,783.22 4,018.26
+Subordinated Liabilities 2 3,000.03 3,309.73 2,999.12 3,274.28
+Other Financial liabilities 3 22,152.06 17,460.61 22,152.06 17,460.61
+Total Financial Liabilities 1,018,827.77 701,436.52 1,023,135.54 702,912.39
+Valuation methodologies of financial instruments not measured at fair value
+Short-term financial assets and liabilities
+For financial assets and financial liabilities that have a short-term maturity (less than twelve months), the carrying amounts, which
+are net of impairment, are a reasonable approximation of their fair value. Such instruments include: cash and cash equivalents,
+trade receivables, balances other than cash and cash equivalents and trade payables without a specific maturity.
+Loans and advances to customers
+The fair values of loans and receivables are estimated by discounted cash flow models that incorporate assumptions for credit
+risks, probability of default and loss given default estimates. Since comparable data is not available, Credit risk is derived using,
+historical experience, management view and other information used in its collective impairment models.
+Fair values of portfolios are calculated using a portfolio-based approach, grouping loans as far as possible into homogenous groups
+based on similar characteristics i.e., type of loan. The respective company then calculates and extrapolates the fair value to the
+entire portfolio using effective interest rate model that incorporate interest rate estimates considering all significant characteristics
+of the loans. The credit risk is applied as a top-side adjustment based on the collective impairment model incorporating probability
+of defaults and loss given defaults. Hence, the carrying amount of such financial assets at amortised cost net of impairment loss
+allowance is of reasonable approximation of their fair value.
+Muthoot Finance Limited
+432
+Annual Report 2024-25
+
+=== Page 399 ===
+Consolidated / Financial Statements
+Notes
+forming part of consolidated financial statements
+(H in millions, except for share data and unless otherwise stated)
+Note 43: Fair Value Measurement (Contd.)
+Investments- at amortised cost
+For Government Securities,the market value of the respective Government stock as on the date of reporting has been considered
+for fair value computations.
+Debt Securities
+The fair value of debt securities is estimated by a discounted cash flow model incorporating interest rate estimates from market
+observable data such as secondary prices for its traded debt itself.
+Financial liabilities at amortised cost
+The fair values of financial liabilities held-to-maturity (financial liabilities other than trade payables and debt securities) are
+estimated using effective interest rate model based on contractual cash flows using actual yields. Since the cost of borrowing on
+the reporting date is not expected to be significantly different from the actual yield considered under effective interest rate model,
+the carrying value of financial liabilities at amortised cost is considered a reasonable approximation of their fair value.
+Note 44: Risk Management
+Risk is an integral part of the Group’s business and sound risk management is critical to the success. Further, the Group is exposed
+to risks that are particular to its lending and the environment within which it operates and primarily includes credit, liquidity and
+market risks. The companies in the Group have a risk management policy which covers risk associated with the financial assets
+like loans, investments, cash and cash equivalents, other receivables, etc. and financial liabilities like borrowings, debt securities,
+subordinate liabilities, trade and other payables. The risk management policy is approved by the Board of Directors.
+The Group has identified and implemented comprehensive policies and procedures to assess, monitor and manage risk throughout
+the Group. The risk management process is continuously reviewed, improved and adapted in the changing risk scenario and the
+agility of the risk management process is monitored and reviewed for its appropriateness in the changing risk landscape. The
+process of continuous evaluation of risks includes taking stock of the risk landscape on an event-driven basis.
+The Group has an elaborate process for risk management. Major risks identified by the businesses and functions are systematically
+addressed through mitigating actions on a continuing basis. The Group is generally exposed to credit risk, liquidity risk, market
+risk and operational risk.
+A. Credit Risk
+Credit risk is the risk that a customer or counterparty will default on its contractual obligations resulting in financial loss to
+the Group. The Group’s major income generating activity is gold loan, housing loan, receivables through financing activity,
+vehicle loan, personal loans and others. Therefore credit risk is a principal risk. Credit risk mainly arises from loans and
+advances to customers and investments in debt securities that are an asset position. The Group considers all elements of
+credit risk exposure such as counterparty default risk, risk of not taking collateral against loans, geographical risk and sector
+risk for risk management purposes. The Group also follow a systematic methodology in the opening of new branches, which
+takes into account factors such as demand for credit in the area; income and market potential; and socio-economic and law
+and order risks in the proposed area.
+Muthoot Finance Limited
+433
+Annual Report 2024-25

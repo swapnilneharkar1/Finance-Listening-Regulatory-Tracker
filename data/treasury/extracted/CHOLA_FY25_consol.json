@@ -1,0 +1,238 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY25",
+ "prevFy": "FY24",
+ "unit": "crore",
+ "pages": 332,
+ "standalonePages": [
+  254,
+  332
+ ],
+ "statementPages": [
+  254,
+  332
+ ],
+ "statement": {
+  "debt_securities": {
+   "cy": 30222.7,
+   "py": 24812.76,
+   "note": "19",
+   "page": 254
+  },
+  "borrowings": {
+   "cy": 133791.98,
+   "py": 104511.13,
+   "note": "20",
+   "page": 254
+  },
+  "subordinated": {
+   "cy": 11021.32,
+   "py": 5150.99,
+   "note": "21",
+   "page": 254
+  },
+  "finance_cost": {
+   "cy": 12494.53,
+   "py": 9230.75,
+   "note": "29",
+   "page": 255
+  }
+ },
+ "borrowing": {
+  "FY25": [
+   {
+    "label": "Medium-Term - Secured",
+    "category": "Secured NCDs",
+    "value": 24088.19,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Compulsorily Convertible Debentures-Unsecured",
+    "category": "Unsecured NCDs",
+    "value": 2074.06,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers - Unsecured",
+    "category": "Commercial paper",
+    "value": 4060.45,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Rupee Loans",
+    "category": "Other borrowings",
+    "value": 76466.27,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings",
+    "category": "ECB loans",
+    "value": 12349.08,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "Rupee Loans",
+    "category": "Other borrowings",
+    "value": 12564.31,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings",
+    "category": "ECB loans",
+    "value": 877.28,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "Securitisation - Rupee Loans",
+    "category": "Securitisation",
+    "value": 26666.52,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loan repayable on demand - Secured From Banks - Rupee Loans",
+    "category": "Bank term loans",
+    "value": 4868.52,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual Debt - Unsecured",
+    "category": "Subordinated debt",
+    "value": 2594.38,
+    "page": 287,
+    "section": "subordinated"
+   },
+   {
+    "label": "Rupee Denominated Bonds",
+    "category": "Subordinated debt",
+    "value": 408.32,
+    "page": 287,
+    "section": "subordinated"
+   },
+   {
+    "label": "Other Subordinated Debts",
+    "category": "Subordinated debt",
+    "value": 8018.62,
+    "page": 287,
+    "section": "subordinated"
+   }
+  ],
+  "FY24": [
+   {
+    "label": "Medium-Term - Secured",
+    "category": "Secured NCDs",
+    "value": 19435.62,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Compulsorily Convertible Debentures-Unsecured",
+    "category": "Unsecured NCDs",
+    "value": 2071.45,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers - Unsecured",
+    "category": "Commercial paper",
+    "value": 3305.69,
+    "page": 279,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Rupee Loans",
+    "category": "Other borrowings",
+    "value": 62118.31,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings",
+    "category": "ECB loans",
+    "value": 4467.39,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "Rupee Loans",
+    "category": "Other borrowings",
+    "value": 9324.77,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings",
+    "category": "ECB loans",
+    "value": 1089.47,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "Securitisation - Rupee Loans",
+    "category": "Securitisation",
+    "value": 23781.83,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loan repayable on demand - Secured From Banks - Rupee Loans",
+    "category": "Bank term loans",
+    "value": 3729.36,
+    "page": 283,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual Debt - Unsecured",
+    "category": "Subordinated debt",
+    "value": 1614.19,
+    "page": 287,
+    "section": "subordinated"
+   },
+   {
+    "label": "Rupee Denominated Bonds",
+    "category": "Subordinated debt",
+    "value": 408.18,
+    "page": 287,
+    "section": "subordinated"
+   },
+   {
+    "label": "Other Subordinated Debts",
+    "category": "Subordinated debt",
+    "value": 3128.62,
+    "page": 287,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY25": []
+ },
+ "totals": {
+  "FY25": 175036,
+  "FY24": 134474.88
+ },
+ "finance_cost": {
+  "FY25": 12494.53,
+  "FY24": 9230.75
+ },
+ "log": [
+  "debt_securities: 3 lines from note p.279, reconciles to balance sheet",
+  "borrowings: 6 lines from note p.283, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 3 lines from note p.287, reconciles to balance sheet"
+ ],
+ "url": "https://files.cholamandalam.com/Annual_Report_for_FY_2024_25_6829876a3e.pdf",
+ "via": "company website",
+ "reportFy": "FY25",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:57:03.484Z"
+}

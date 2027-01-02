@@ -1,0 +1,220 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY23",
+ "prevFy": "FY22",
+ "unit": "crore",
+ "pages": 398,
+ "standalonePages": [
+  304,
+  398
+ ],
+ "statementPages": [
+  304,
+  398
+ ],
+ "statement": {
+  "investments": {
+   "cy": 310.91,
+   "py": 0,
+   "note": "8",
+   "page": 304
+  },
+  "debt_securities": {
+   "cy": 950.24,
+   "py": 939.96,
+   "note": "21",
+   "page": 304
+  },
+  "borrowings": {
+   "cy": 9804.07,
+   "py": 8380.48,
+   "note": "22",
+   "page": 304
+  },
+  "subordinated": {
+   "cy": 365.27,
+   "py": 588.39,
+   "note": "23",
+   "page": 304
+  },
+  "finance_cost": {
+   "cy": 595.28,
+   "py": 508.64,
+   "note": "37",
+   "page": 305
+  }
+ },
+ "borrowing": {
+  "FY23": [
+   {
+    "label": "Redeemable non-convertible debentures (refer note (a) and (b) below)",
+    "category": "Secured NCDs",
+    "value": 950.24,
+    "page": 336,
+    "section": "debt_securities"
+   },
+   {
+    "label": "a) Term loans - Secured from banks",
+    "category": "Bank term loans",
+    "value": 5356.75,
+    "page": 338,
+    "section": "borrowings"
+   },
+   {
+    "label": "from other parties",
+    "category": "Other borrowings",
+    "value": 572.97,
+    "page": 338,
+    "section": "borrowings"
+   },
+   {
+    "label": "loans) - Secured from banks",
+    "category": "Bank term loans",
+    "value": 3469.68,
+    "page": 338,
+    "section": "borrowings"
+   },
+   {
+    "label": "Liability against securitisation - Secured",
+    "category": "Securitisation",
+    "value": 109.96,
+    "page": 338,
+    "section": "borrowings"
+   },
+   {
+    "label": "Commercial paper - Unsecured",
+    "category": "Commercial paper",
+    "value": 294.71,
+    "page": 338,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual debt instruments (Tier I capital) to the extent that do not qualify as equity",
+    "category": "Subordinated debt",
+    "value": 78.74,
+    "page": 339,
+    "section": "subordinated"
+   },
+   {
+    "label": "From banks (subordinated debts)",
+    "category": "Subordinated debt",
+    "value": 116.18,
+    "page": 339,
+    "section": "subordinated"
+   },
+   {
+    "label": "Redeemable subordinate debt instruments to the extent that do not qualify as",
+    "category": "Subordinated debt",
+    "value": 170.35,
+    "page": 339,
+    "section": "subordinated"
+   }
+  ],
+  "FY22": [
+   {
+    "label": "Redeemable non-convertible debentures (refer note (a) and (b) below)",
+    "category": "Secured NCDs",
+    "value": 939.96,
+    "page": 336,
+    "section": "debt_securities"
+   },
+   {
+    "label": "a) Term loans - Secured from banks",
+    "category": "Bank term loans",
+    "value": 5269.54,
+    "page": 338,
+    "section": "borrowings"
+   },
+   {
+    "label": "from other parties",
+    "category": "Other borrowings",
+    "value": 198.32,
+    "page": 338,
+    "section": "borrowings"
+   },
+   {
+    "label": "loans) - Secured from banks",
+    "category": "Bank term loans",
+    "value": 2215.83,
+    "page": 338,
+    "section": "borrowings"
+   },
+   {
+    "label": "Liability against securitisation - Secured",
+    "category": "Securitisation",
+    "value": 696.79,
+    "page": 338,
+    "section": "borrowings"
+   },
+   {
+    "label": "Commercial paper - Unsecured",
+    "category": "Commercial paper",
+    "value": 0,
+    "page": 338,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual debt instruments (Tier I capital) to the extent that do not qualify as equity",
+    "category": "Subordinated debt",
+    "value": 78.51,
+    "page": 339,
+    "section": "subordinated"
+   },
+   {
+    "label": "From banks (subordinated debts)",
+    "category": "Subordinated debt",
+    "value": 282.26,
+    "page": 339,
+    "section": "subordinated"
+   },
+   {
+    "label": "Redeemable subordinate debt instruments to the extent that do not qualify as",
+    "category": "Subordinated debt",
+    "value": 227.62,
+    "page": 339,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY23": [
+   {
+    "label": "Government Securities #",
+    "category": "Government securities",
+    "value": 268.37,
+    "page": 327
+   },
+   {
+    "label": "Others (PTC securities)",
+    "category": "PTCs",
+    "value": 42.54,
+    "page": 327
+   }
+  ]
+ },
+ "totals": {
+  "FY23": 11119.579999999998,
+  "FY22": 9908.83
+ },
+ "finance_cost": {
+  "FY23": 595.28,
+  "FY22": 508.64
+ },
+ "log": [
+  "debt_securities: 1 lines from note p.336, reconciles to balance sheet",
+  "borrowings: 5 lines from note p.338, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 3 lines from note p.339, reconciles to balance sheet",
+  "investments: 2 lines from note p.327"
+ ],
+ "investment_total": {
+  "FY23": 310.91,
+  "FY22": 0
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_22132_POONAWALLA_2022_2023_01072023223520_07022023070000.zip",
+ "via": "NSE",
+ "reportFy": "FY23",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:02:11.551Z"
+}

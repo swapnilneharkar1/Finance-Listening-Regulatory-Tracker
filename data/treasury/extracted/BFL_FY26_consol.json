@@ -1,0 +1,151 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY26",
+ "prevFy": "FY25",
+ "unit": "crore",
+ "pages": 515,
+ "standalonePages": [
+  411,
+  515
+ ],
+ "statementPages": [
+  411,
+  515
+ ],
+ "statement": {
+  "investments": {
+   "cy": 30577.8,
+   "py": 34440.84,
+   "note": "10",
+   "page": 411
+  },
+  "debt_securities": {
+   "cy": 193131.9,
+   "py": 154639.73,
+   "note": "16",
+   "page": 411
+  },
+  "borrowings": {
+   "cy": 170642.53,
+   "py": 132102.25,
+   "note": "17",
+   "page": 411
+  },
+  "deposits": {
+   "cy": 68532.75,
+   "py": 71403.13,
+   "note": "18",
+   "page": 411
+  },
+  "subordinated": {
+   "cy": 2805.31,
+   "py": 3103.54,
+   "note": "19",
+   "page": 411
+  },
+  "finance_cost": {
+   "cy": 28665.95,
+   "py": 24769.75,
+   "note": "32",
+   "page": 413
+  }
+ },
+ "borrowing": {
+  "FY26": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 193131.9,
+    "page": 411,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 170642.53,
+    "page": 411,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Deposits (balance sheet total)",
+    "category": "Deposits",
+    "value": 68532.75,
+    "page": 411,
+    "section": "deposits",
+    "unsplit": false
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 2805.31,
+    "page": 411,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ],
+  "FY25": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 154639.73,
+    "page": 411,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 132102.25,
+    "page": 411,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Deposits (balance sheet total)",
+    "category": "Deposits",
+    "value": 71403.13,
+    "page": 411,
+    "section": "deposits",
+    "unsplit": false
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 3103.54,
+    "page": 411,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ]
+ },
+ "investments": {
+  "FY26": []
+ },
+ "totals": {
+  "FY26": 435112.49,
+  "FY25": 361248.64999999997
+ },
+ "finance_cost": {
+  "FY26": 28665.95,
+  "FY25": 24769.75
+ },
+ "log": [
+  "debt_securities: note p.446; breakdown sums to 739301.50 vs balance sheet 193131.9 -> using balance-sheet total",
+  "borrowings: note p.450; breakdown sums to 688979.79 vs balance sheet 170642.53 -> using balance-sheet total",
+  "deposits: note p.454; breakdown sums to 174872.65 vs balance sheet 68532.75 -> using balance-sheet total",
+  "subordinated: note p.454; breakdown sums to 30555.83 vs balance sheet 2805.31 -> using balance-sheet total",
+  "investments: note p.437; breakdown not readable (sum 389.26 vs balance sheet 30577.8) -> book size only"
+ ],
+ "investment_total": {
+  "FY26": 30577.8,
+  "FY25": 34440.84
+ },
+ "url": "https://nsearchives.nseindia.com/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
+ "via": "NSE",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:52:03.730Z"
+}

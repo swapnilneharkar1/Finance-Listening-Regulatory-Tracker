@@ -1,0 +1,188 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY22",
+ "prevFy": "FY21",
+ "unit": "million",
+ "pages": 383,
+ "standalonePages": [
+  256,
+  383
+ ],
+ "statementPages": [
+  256,
+  383
+ ],
+ "statement": {
+  "investments": {
+   "cy": 523.306,
+   "py": 808.5050000000001,
+   "note": "9",
+   "page": 256
+  },
+  "debt_securities": {
+   "cy": 13174.035000000002,
+   "py": 14666.99,
+   "note": "17",
+   "page": 256
+  },
+  "borrowings": {
+   "cy": 40855.324,
+   "py": 35100.978,
+   "note": "18",
+   "page": 256
+  },
+  "deposits": {
+   "cy": 223.52600000000004,
+   "py": 257.95300000000003,
+   "note": "19",
+   "page": 256
+  },
+  "subordinated": {
+   "cy": 299.733,
+   "py": 370.689,
+   "note": "20",
+   "page": 256
+  },
+  "finance_cost": {
+   "cy": 4255.852,
+   "py": 4099.929,
+   "note": "30",
+   "page": 257
+  }
+ },
+ "borrowing": {
+  "FY22": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 13174.035000000002,
+    "page": 256,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 40855.324,
+    "page": 256,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Deposits (balance sheet total)",
+    "category": "Deposits",
+    "value": 223.52600000000004,
+    "page": 256,
+    "section": "deposits",
+    "unsplit": false
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 299.733,
+    "page": 256,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ],
+  "FY21": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 14666.99,
+    "page": 256,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 35100.978,
+    "page": 256,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Deposits (balance sheet total)",
+    "category": "Deposits",
+    "value": 257.95300000000003,
+    "page": 256,
+    "section": "deposits",
+    "unsplit": false
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 370.689,
+    "page": 256,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ]
+ },
+ "investments": {
+  "FY22": [
+   {
+    "label": "Mutual funds",
+    "category": "Mutual funds",
+    "value": 95.29,
+    "page": 291
+   },
+   {
+    "label": "Government securities",
+    "category": "Government securities",
+    "value": 187.606,
+    "page": 291
+   },
+   {
+    "label": "Debt securities",
+    "category": "Bonds & NCDs",
+    "value": 1,
+    "page": 291
+   },
+   {
+    "label": "Equity instruments",
+    "category": "Equity",
+    "value": 196.048,
+    "page": 291
+   },
+   {
+    "label": "Investment in reverse re-purchase",
+    "category": "Other investments",
+    "value": 25.435000000000002,
+    "page": 291
+   },
+   {
+    "label": "Investment in Security Receipts",
+    "category": "Other investments",
+    "value": 18.627000000000002,
+    "page": 291
+   }
+  ]
+ },
+ "totals": {
+  "FY22": 54552.618,
+  "FY21": 50396.61
+ },
+ "finance_cost": {
+  "FY22": 4255.852,
+  "FY21": 4099.929
+ },
+ "log": [
+  "debt_securities: note p.304; breakdown sums to 0.00 vs balance sheet 131740.35 -> using balance-sheet total",
+  "borrowings: note p.310; breakdown sums to 1466.41 vs balance sheet 408553.24 -> using balance-sheet total",
+  "deposits: note p.316; breakdown sums to 0.00 vs balance sheet 2235.26 -> using balance-sheet total",
+  "subordinated: note p.316; breakdown sums to 0.00 vs balance sheet 2997.33 -> using balance-sheet total",
+  "investments: 6 lines from note p.291"
+ ],
+ "investment_total": {
+  "FY22": 523.306,
+  "FY21": 808.5050000000001
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_20660_MUTHOOTFIN_2021_2022_08082022131537_08082022140005.zip",
+ "via": "NSE",
+ "reportFy": "FY22",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:00:31.945Z"
+}

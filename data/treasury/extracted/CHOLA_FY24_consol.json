@@ -1,0 +1,280 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY24",
+ "prevFy": "FY23",
+ "unit": "crore",
+ "pages": 334,
+ "standalonePages": [
+  255,
+  334
+ ],
+ "statementPages": [
+  255,
+  334
+ ],
+ "statement": {
+  "debt_securities": {
+   "cy": 24812.76,
+   "py": 19682.41,
+   "note": "19",
+   "page": 255
+  },
+  "borrowings": {
+   "cy": 104511.13,
+   "py": 73186.19,
+   "note": "20",
+   "page": 255
+  },
+  "subordinated": {
+   "cy": 5150.99,
+   "py": 4488.9,
+   "note": "21",
+   "page": 255
+  },
+  "finance_cost": {
+   "cy": 9230.75,
+   "py": 5748.03,
+   "note": "29",
+   "page": 256
+  }
+ },
+ "borrowing": {
+  "FY24": [
+   {
+    "label": "Medium-Term - Secured",
+    "category": "Secured NCDs",
+    "value": 19435.62,
+    "page": 280,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Medium-Term - Unsecured",
+    "category": "Unsecured NCDs",
+    "value": 0,
+    "page": 280,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Compulsorily Convertible Debentures - Unsecured",
+    "category": "Unsecured NCDs",
+    "value": 2071.45,
+    "page": 280,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers - Unsecured",
+    "category": "Commercial paper",
+    "value": 3305.69,
+    "page": 280,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Rupee Loans",
+    "category": "Other borrowings",
+    "value": 62118.31,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Foreign currency Loans",
+    "category": "Other borrowings",
+    "value": 0,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings",
+    "category": "ECB loans",
+    "value": 4467.39,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Short term loans",
+    "category": "Bank term loans",
+    "value": 0,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Financial Institutions - Rupee Loans",
+    "category": "FI & NHB loans",
+    "value": 9324.77,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings",
+    "category": "ECB loans",
+    "value": 1089.47,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Securitisation - Rupee Loans (Refer Note 8)",
+    "category": "Securitisation",
+    "value": 23781.83,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loan repayable on demand - Secured from Banks - Rupee Loans",
+    "category": "Bank term loans",
+    "value": 3729.36,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual Debt - Unsecured",
+    "category": "Subordinated debt",
+    "value": 1614.19,
+    "page": 288,
+    "section": "subordinated"
+   },
+   {
+    "label": "Rupee Denominated Bonds",
+    "category": "Subordinated debt",
+    "value": 408.18,
+    "page": 288,
+    "section": "subordinated"
+   },
+   {
+    "label": "Other Subordinated Debts",
+    "category": "Subordinated debt",
+    "value": 3128.62,
+    "page": 288,
+    "section": "subordinated"
+   }
+  ],
+  "FY23": [
+   {
+    "label": "Medium-Term - Secured",
+    "category": "Secured NCDs",
+    "value": 15340.63,
+    "page": 280,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Medium-Term - Unsecured",
+    "category": "Unsecured NCDs",
+    "value": 25,
+    "page": 280,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Compulsorily Convertible Debentures - Unsecured",
+    "category": "Unsecured NCDs",
+    "value": 0,
+    "page": 280,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers - Unsecured",
+    "category": "Commercial paper",
+    "value": 4316.78,
+    "page": 280,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Rupee Loans",
+    "category": "Other borrowings",
+    "value": 52659.33,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Foreign currency Loans",
+    "category": "Other borrowings",
+    "value": 828.89,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings",
+    "category": "ECB loans",
+    "value": 1525.88,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Short term loans",
+    "category": "Bank term loans",
+    "value": 200,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Financial Institutions - Rupee Loans",
+    "category": "FI & NHB loans",
+    "value": 4307.15,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "External Commercial Borrowings",
+    "category": "ECB loans",
+    "value": 1276.71,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Securitisation - Rupee Loans (Refer Note 8)",
+    "category": "Securitisation",
+    "value": 9982.57,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Loan repayable on demand - Secured from Banks - Rupee Loans",
+    "category": "Bank term loans",
+    "value": 2405.66,
+    "page": 284,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual Debt - Unsecured",
+    "category": "Subordinated debt",
+    "value": 1529.4,
+    "page": 288,
+    "section": "subordinated"
+   },
+   {
+    "label": "Rupee Denominated Bonds",
+    "category": "Subordinated debt",
+    "value": 407.94,
+    "page": 288,
+    "section": "subordinated"
+   },
+   {
+    "label": "Other Subordinated Debts",
+    "category": "Subordinated debt",
+    "value": 2551.56,
+    "page": 288,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY24": []
+ },
+ "totals": {
+  "FY24": 134474.88,
+  "FY23": 97357.5
+ },
+ "finance_cost": {
+  "FY24": 9230.75,
+  "FY23": 5748.03
+ },
+ "log": [
+  "debt_securities: 4 lines from note p.280, reconciles to balance sheet",
+  "borrowings: 8 lines from note p.284, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 3 lines from note p.288, reconciles to balance sheet"
+ ],
+ "url": "https://nsearchives.nseindia.com/annual_reports/AR_24313_CHOLAFIN_2023_2024_0407202423375.pdf",
+ "via": "NSE",
+ "reportFy": "FY24",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:57:11.041Z"
+}

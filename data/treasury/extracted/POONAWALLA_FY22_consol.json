@@ -1,0 +1,182 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY22",
+ "prevFy": "FY21",
+ "unit": "crore (assumed)",
+ "pages": 418,
+ "standalonePages": [
+  324,
+  418
+ ],
+ "statementPages": [
+  324,
+  418
+ ],
+ "statement": {
+  "investments": {
+   "cy": 0.16,
+   "py": 17736.59,
+   "note": "8",
+   "page": 324
+  },
+  "debt_securities": {
+   "cy": 93995.89,
+   "py": 126502.23,
+   "note": "21",
+   "page": 324
+  },
+  "borrowings": {
+   "cy": 838048.03,
+   "py": 833458.73,
+   "note": "22",
+   "page": 324
+  },
+  "subordinated": {
+   "cy": 58839.01,
+   "py": 83343.97,
+   "note": "23",
+   "page": 324
+  },
+  "finance_cost": {
+   "cy": 71616.97,
+   "py": 110045.4,
+   "note": "37",
+   "page": 325
+  }
+ },
+ "borrowing": {
+  "FY22": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 93995.89,
+    "page": 324,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "a) Term loans - Secured from banks",
+    "category": "Bank term loans",
+    "value": 526954.16,
+    "page": 360,
+    "section": "borrowings"
+   },
+   {
+    "label": "from other parties",
+    "category": "Other borrowings",
+    "value": 19831.49,
+    "page": 360,
+    "section": "borrowings"
+   },
+   {
+    "label": "Secured from banks",
+    "category": "Bank term loans",
+    "value": 221583.36,
+    "page": 360,
+    "section": "borrowings"
+   },
+   {
+    "label": "Liability against securitisation - Secured",
+    "category": "Securitisation",
+    "value": 69679.02,
+    "page": 360,
+    "section": "borrowings"
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 58839.01,
+    "page": 324,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ],
+  "FY21": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 126502.23,
+    "page": 324,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "a) Term loans - Secured from banks",
+    "category": "Bank term loans",
+    "value": 283538.94,
+    "page": 360,
+    "section": "borrowings"
+   },
+   {
+    "label": "from other parties",
+    "category": "Other borrowings",
+    "value": 30427.25,
+    "page": 360,
+    "section": "borrowings"
+   },
+   {
+    "label": "Secured from banks",
+    "category": "Bank term loans",
+    "value": 299668.44,
+    "page": 360,
+    "section": "borrowings"
+   },
+   {
+    "label": "Liability against securitisation - Secured",
+    "category": "Securitisation",
+    "value": 219824.1,
+    "page": 360,
+    "section": "borrowings"
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 83343.97,
+    "page": 324,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ]
+ },
+ "investments": {
+  "FY22": [
+   {
+    "label": "Joint ventures **",
+    "category": "Subsidiaries, associates & JVs",
+    "value": 0,
+    "page": 349
+   },
+   {
+    "label": "Others",
+    "category": "Other investments",
+    "value": 0.16,
+    "page": 349
+   }
+  ]
+ },
+ "totals": {
+  "FY22": 990882.93,
+  "FY21": 1043304.9299999999
+ },
+ "finance_cost": {
+  "FY22": 71616.97,
+  "FY21": 110045.4
+ },
+ "log": [
+  "debt_securities: note p.359; breakdown sums to 187991.78 vs balance sheet 93995.89 -> using balance-sheet total",
+  "borrowings: 4 lines from note p.360, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: note p.361; breakdown sums to 117678.02 vs balance sheet 58839.01 -> using balance-sheet total",
+  "investments: 2 lines from note p.349"
+ ],
+ "investment_total": {
+  "FY22": 0.16,
+  "FY21": 17736.59
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_20258_POONAWALLA_2021_2022_06072022184423_07062022190009.zip",
+ "via": "NSE",
+ "reportFy": "FY22",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:02:17.994Z"
+}

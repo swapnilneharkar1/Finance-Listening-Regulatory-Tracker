@@ -1,0 +1,11 @@
+{
+ "ok": false,
+ "basis": "consolidated",
+ "error": "Consolidated balance sheet not found",
+ "pages": 357,
+ "url": "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/21-22/TATA%20Capital%20-%20Annual%20Report%20FY%202021-22.pdf",
+ "via": "company website",
+ "reportFy": "FY22",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:00:04.149Z"
+}

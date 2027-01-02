@@ -1,0 +1,164 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY22",
+ "prevFy": "FY21",
+ "unit": "crore",
+ "pages": 505,
+ "standalonePages": [
+  305,
+  505
+ ],
+ "statementPages": [
+  305,
+  505
+ ],
+ "statement": {
+  "investments": {
+   "cy": 12245.54,
+   "py": 18396.91,
+   "note": "10",
+   "page": 305
+  },
+  "debt_securities": {
+   "cy": 76223.07,
+   "py": 54502.14,
+   "note": "16",
+   "page": 305
+  },
+  "borrowings": {
+   "cy": 54363.56,
+   "py": 47429.36,
+   "note": "17",
+   "page": 305
+  },
+  "deposits": {
+   "cy": 30799.52,
+   "py": 25803.43,
+   "note": "18",
+   "page": 305
+  },
+  "subordinated": {
+   "cy": 3845.77,
+   "py": 3898.61,
+   "note": "19",
+   "page": 305
+  },
+  "finance_cost": {
+   "cy": 9748.24,
+   "py": 9414,
+   "note": "32",
+   "page": 307
+  }
+ },
+ "borrowing": {
+  "FY22": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 76223.07,
+    "page": 305,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 54363.56,
+    "page": 305,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Deposits (balance sheet total)",
+    "category": "Deposits",
+    "value": 30799.52,
+    "page": 305,
+    "section": "deposits",
+    "unsplit": false
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 3845.77,
+    "page": 305,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ],
+  "FY21": [
+   {
+    "label": "Debt securities (balance sheet total)",
+    "category": "Debt securities (not split)",
+    "value": 54502.14,
+    "page": 305,
+    "section": "debt_securities",
+    "unsplit": true
+   },
+   {
+    "label": "Borrowings (other than debt securities) (balance sheet total)",
+    "category": "Borrowings (not split)",
+    "value": 47429.36,
+    "page": 305,
+    "section": "borrowings",
+    "unsplit": true
+   },
+   {
+    "label": "Deposits (balance sheet total)",
+    "category": "Deposits",
+    "value": 25803.43,
+    "page": 305,
+    "section": "deposits",
+    "unsplit": false
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 3898.61,
+    "page": 305,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ]
+ },
+ "investments": {
+  "FY22": [
+   {
+    "label": "In fixed deposits",
+    "category": "Fixed deposits",
+    "value": 1017.6,
+    "page": 337
+   },
+   {
+    "label": "In Government securities",
+    "category": "Government securities",
+    "value": 0,
+    "page": 337
+   }
+  ]
+ },
+ "totals": {
+  "FY22": 165231.91999999998,
+  "FY21": 131633.53999999998
+ },
+ "finance_cost": {
+  "FY22": 9748.24,
+  "FY21": 9414
+ },
+ "log": [
+  "debt_securities: note p.343; breakdown sums to 152446.14 vs balance sheet 76223.07 -> using balance-sheet total",
+  "borrowings: note p.346; breakdown sums to 235899.78 vs balance sheet 54363.56 -> using balance-sheet total",
+  "deposits: note p.349; breakdown sums to 61599.04 vs balance sheet 30799.52 -> using balance-sheet total",
+  "subordinated: note p.351; breakdown sums to 14044.04 vs balance sheet 3845.77 -> using balance-sheet total",
+  "investments: 2 lines from note p.337"
+ ],
+ "investment_total": {
+  "FY22": 12245.54,
+  "FY21": 18396.91
+ },
+ "url": "https://nsearchives.nseindia.com/annual_reports/AR_20205_BAJFINANCE_2021_2022_04072022220250_07042022230013.zip",
+ "via": "NSE",
+ "reportFy": "FY22",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T05:54:41.691Z"
+}

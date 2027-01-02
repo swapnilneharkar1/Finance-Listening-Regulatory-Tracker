@@ -1,0 +1,354 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY22",
+ "prevFy": "FY21",
+ "unit": "crore",
+ "pages": 302,
+ "standalonePages": [
+  193,
+  302
+ ],
+ "statementPages": [
+  193,
+  302
+ ],
+ "statement": {
+  "investments": {
+   "cy": 11916.94,
+   "py": 8872.13,
+   "note": "7",
+   "page": 193
+  },
+  "debt_securities": {
+   "cy": 42194.1,
+   "py": 46027.46,
+   "note": "14",
+   "page": 194
+  },
+  "borrowings": {
+   "cy": 39323.81,
+   "py": 37582.58,
+   "note": "15",
+   "page": 194
+  },
+  "subordinated": {
+   "cy": 3683.32,
+   "py": 4945.73,
+   "note": "16",
+   "page": 194
+  },
+  "finance_cost": {
+   "cy": 5753.79,
+   "py": 7212.62,
+   "note": "29",
+   "page": 195
+  }
+ },
+ "borrowing": {
+  "FY22": [
+   {
+    "label": "Commercial paper (net)*",
+    "category": "Commercial paper",
+    "value": 6338.01,
+    "page": 235,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Non convertible debentures",
+    "category": "Secured NCDs",
+    "value": 35856.09,
+    "page": 235,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From banks",
+    "category": "Bank term loans",
+    "value": 13597.77,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "From banks - foreign currency nominated rupee loan",
+    "category": "Bank term loans",
+    "value": 0,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "From financial institutions",
+    "category": "FI & NHB loans",
+    "value": 5148.83,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "From banks",
+    "category": "Bank term loans",
+    "value": 16456.21,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowings*",
+    "category": "ECB loans",
+    "value": 4121,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual debt instruments to the extent that do not qualify as",
+    "category": "Subordinated debt",
+    "value": 404.39,
+    "page": 236,
+    "section": "subordinated"
+   },
+   {
+    "label": "Preference shares other than those that qualify as equity",
+    "category": "Subordinated debt",
+    "value": 385.73,
+    "page": 236,
+    "section": "subordinated"
+   },
+   {
+    "label": "Subordinate debt instruments",
+    "category": "Subordinated debt",
+    "value": 2893.2,
+    "page": 236,
+    "section": "subordinated"
+   }
+  ],
+  "FY21": [
+   {
+    "label": "Commercial paper (net)*",
+    "category": "Commercial paper",
+    "value": 6298.43,
+    "page": 235,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Non convertible debentures",
+    "category": "Secured NCDs",
+    "value": 39729.03,
+    "page": 235,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From banks",
+    "category": "Bank term loans",
+    "value": 17126.81,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "From banks - foreign currency nominated rupee loan",
+    "category": "Bank term loans",
+    "value": 99.81,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "From financial institutions",
+    "category": "FI & NHB loans",
+    "value": 1691.78,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "From banks",
+    "category": "Bank term loans",
+    "value": 14675.18,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowings*",
+    "category": "ECB loans",
+    "value": 3989,
+    "page": 236,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual debt instruments to the extent that do not qualify as",
+    "category": "Subordinated debt",
+    "value": 609.71,
+    "page": 236,
+    "section": "subordinated"
+   },
+   {
+    "label": "Preference shares other than those that qualify as equity",
+    "category": "Subordinated debt",
+    "value": 1444.14,
+    "page": 236,
+    "section": "subordinated"
+   },
+   {
+    "label": "Subordinate debt instruments",
+    "category": "Subordinated debt",
+    "value": 2891.88,
+    "page": 236,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY22": [
+   {
+    "label": "Castex technologies limited",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "Hindusthan National Glass and Industries limited - -",
+    "category": "Other investments",
+    "value": 1.22,
+    "page": 225
+   },
+   {
+    "label": "JSW Ispat special product 10 593,420 1.91",
+    "category": "Other investments",
+    "value": 1.55,
+    "page": 225
+   },
+   {
+    "label": "KSK energy ventures limited 10 10,688,253",
+    "category": "Other investments",
+    "value": 0.59,
+    "page": 225
+   },
+   {
+    "label": "3i Infotech limited 10 242,638 1.24",
+    "category": "Other investments",
+    "value": 1.81,
+    "page": 225
+   },
+   {
+    "label": "Unity Infraprojects limited 2 694,370",
+    "category": "Other investments",
+    "value": 0.06,
+    "page": 225
+   },
+   {
+    "label": "Gol offshore limited 10 11,344,315",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "Diamond power infrastructure limited 10 1,356,057",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "SVOGL oil gas and exploration services limited 10 3,437,172",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "MIC Electronics Limited 2 1,346,154 2.25",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "Usher agro limited 10 335,344",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "Ballarpur Industries limited - -",
+    "category": "Other investments",
+    "value": 13.24,
+    "page": 225
+   },
+   {
+    "label": "Integrated digital info services limited 10 383,334",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "Elque polyesters limited 10 194,300",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "Monind limited 10 4,638",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "Monnet project developers limited 10 11,279",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "Glodyne technoserve limited 6 319,262",
+    "category": "Other investments",
+    "value": 0,
+    "page": 225
+   },
+   {
+    "label": "Zee media corporation limited 10 25,398,667 42.16",
+    "category": "Other investments",
+    "value": 33.23,
+    "page": 225
+   },
+   {
+    "label": "Zee learn limited 10 22,162,667 27.48",
+    "category": "Other investments",
+    "value": 22.94,
+    "page": 225
+   },
+   {
+    "label": "Dish TV India limited 10 35,927,667 58.74",
+    "category": "Other investments",
+    "value": 16.25,
+    "page": 225
+   },
+   {
+    "label": "Siti networks limited 10 57,383,732 16.35",
+    "category": "Other investments",
+    "value": 4.88,
+    "page": 225
+   },
+   {
+    "label": "Future retail limited 10 2,647,883 8.26",
+    "category": "Other investments",
+    "value": 2.14,
+    "page": 225
+   }
+  ]
+ },
+ "totals": {
+  "FY22": 85201.23,
+  "FY21": 88555.77000000002
+ },
+ "finance_cost": {
+  "FY22": 5753.79,
+  "FY21": 7212.62
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.235, reconciles to balance sheet",
+  "borrowings: 5 lines from note p.236, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 3 lines from note p.236, reconciles to balance sheet",
+  "investments: 22 lines from note p.225"
+ ],
+ "investment_total": {
+  "FY22": 11916.94,
+  "FY21": 8872.13
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_20060_L&TFH_2021_2022_16062022183221_06162022190002.zip",
+ "via": "NSE",
+ "reportFy": "FY22",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:01:44.527Z"
+}

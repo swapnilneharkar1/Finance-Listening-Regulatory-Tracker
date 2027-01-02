@@ -1,0 +1,270 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY23",
+ "prevFy": "FY22",
+ "unit": "crore",
+ "pages": 491,
+ "standalonePages": [
+  401,
+  491
+ ],
+ "statementPages": [
+  401,
+  491
+ ],
+ "statement": {
+  "investments": {
+   "cy": 3511,
+   "py": 1192.16,
+   "note": "9",
+   "page": 401
+  },
+  "debt_securities": {
+   "cy": 7925.3,
+   "py": 7838.08,
+   "note": "19",
+   "page": 401
+  },
+  "borrowings": {
+   "cy": 28476.27,
+   "py": 25319.37,
+   "note": "20",
+   "page": 401
+  },
+  "subordinated": {
+   "cy": 3202.42,
+   "py": 2568.05,
+   "note": "21",
+   "page": 401
+  },
+  "finance_cost": {
+   "cy": 3221.83,
+   "py": 2991,
+   "note": "30",
+   "page": 402
+  }
+ },
+ "borrowing": {
+  "FY23": [
+   {
+    "label": "Non Convertible Debentures (Refer Note (a), (b), (c), 19.1 and 19.2) - Secured",
+    "category": "Secured NCDs",
+    "value": 7659.78,
+    "page": 437,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers - Unsecured",
+    "category": "Commercial paper",
+    "value": 0,
+    "page": 437,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Secured NCDs",
+    "value": 291.32,
+    "page": 437,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From Banks, NHB and Financial Institutions (refer note (a), (b), (d) and",
+    "category": "FI & NHB loans",
+    "value": 25946.45,
+    "page": 441,
+    "section": "borrowings"
+   },
+   {
+    "label": "From others (refer note (c) and",
+    "category": "Other borrowings",
+    "value": 1232.55,
+    "page": 441,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cash credit/ overdraft (refer note (a) and",
+    "category": "Cash credit & WCDL",
+    "value": 620.9,
+    "page": 441,
+    "section": "borrowings"
+   },
+   {
+    "label": "Securitization liability (refer note",
+    "category": "Securitisation",
+    "value": 743.94,
+    "page": 441,
+    "section": "borrowings"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Other borrowings",
+    "value": 53.97,
+    "page": 441,
+    "section": "borrowings"
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 3202.42,
+    "page": 401,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ],
+  "FY22": [
+   {
+    "label": "Non Convertible Debentures (Refer Note (a), (b), (c), 19.1 and 19.2) - Secured",
+    "category": "Secured NCDs",
+    "value": 7463.66,
+    "page": 437,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Commercial Papers - Unsecured",
+    "category": "Commercial paper",
+    "value": 100.9,
+    "page": 437,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Secured NCDs",
+    "value": 320.02,
+    "page": 437,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From Banks, NHB and Financial Institutions (refer note (a), (b), (d) and",
+    "category": "FI & NHB loans",
+    "value": 21864.9,
+    "page": 441,
+    "section": "borrowings"
+   },
+   {
+    "label": "From others (refer note (c) and",
+    "category": "Other borrowings",
+    "value": 757.93,
+    "page": 441,
+    "section": "borrowings"
+   },
+   {
+    "label": "Cash credit/ overdraft (refer note (a) and",
+    "category": "Cash credit & WCDL",
+    "value": 335.09,
+    "page": 441,
+    "section": "borrowings"
+   },
+   {
+    "label": "Securitization liability (refer note",
+    "category": "Securitisation",
+    "value": 2406.51,
+    "page": 441,
+    "section": "borrowings"
+   },
+   {
+    "label": "Interest accrued but not due",
+    "category": "Other borrowings",
+    "value": 51.41,
+    "page": 441,
+    "section": "borrowings"
+   },
+   {
+    "label": "Subordinated liabilities (balance sheet total)",
+    "category": "Subordinated debt",
+    "value": 2568.05,
+    "page": 401,
+    "section": "subordinated",
+    "unsplit": false
+   }
+  ]
+ },
+ "investments": {
+  "FY23": [
+   {
+    "label": "Mutual funds",
+    "category": "Mutual funds",
+    "value": 57.49,
+    "page": 427
+   },
+   {
+    "label": "Alternate investment funds",
+    "category": "Other investments",
+    "value": 1132.68,
+    "page": 427
+   },
+   {
+    "label": "Security receipts",
+    "category": "Other investments",
+    "value": 1209.6,
+    "page": 427
+   },
+   {
+    "label": "Government Securities",
+    "category": "Government securities",
+    "value": 5.04,
+    "page": 427
+   },
+   {
+    "label": "Bonds",
+    "category": "Bonds & NCDs",
+    "value": 346.52,
+    "page": 427
+   },
+   {
+    "label": "Preference Shares",
+    "category": "Equity",
+    "value": 38.17,
+    "page": 427
+   },
+   {
+    "label": "Certificate of Deposits",
+    "category": "Certificates of deposit",
+    "value": 646.4,
+    "page": 427
+   },
+   {
+    "label": "Commercial Papers",
+    "category": "Commercial paper",
+    "value": 397.34,
+    "page": 427
+   },
+   {
+    "label": "Debt securities",
+    "category": "Bonds & NCDs",
+    "value": 7.61,
+    "page": 427
+   },
+   {
+    "label": "Equity instruments in others",
+    "category": "Equity",
+    "value": 0.05,
+    "page": 427
+   }
+  ]
+ },
+ "totals": {
+  "FY23": 39751.33000000001,
+  "FY22": 35868.47000000001
+ },
+ "finance_cost": {
+  "FY23": 3221.83,
+  "FY22": 2991
+ },
+ "log": [
+  "debt_securities: 3 lines from note p.437, reconciles to balance sheet",
+  "borrowings: 5 lines from note p.441, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: note p.443; breakdown sums to 140.81 vs balance sheet 3202.42 -> using balance-sheet total",
+  "investments: 10 lines from note p.427"
+ ],
+ "investment_total": {
+  "FY23": 3511,
+  "FY22": 1192.16
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
+ "via": "NSE",
+ "reportFy": "FY23",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:03:11.449Z"
+}

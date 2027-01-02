@@ -1,0 +1,221 @@
+{
+ "ok": true,
+ "basis": "consolidated",
+ "fy": "FY24",
+ "prevFy": "FY23",
+ "unit": "crore",
+ "pages": 678,
+ "standalonePages": [
+  568,
+  678
+ ],
+ "statementPages": [
+  568,
+  678
+ ],
+ "statement": {
+  "investments": {
+   "cy": 12384.89,
+   "py": 14366.2,
+   "note": "7",
+   "page": 568
+  },
+  "debt_securities": {
+   "cy": 29569.45,
+   "py": 36105.38,
+   "note": "14",
+   "page": 568
+  },
+  "borrowings": {
+   "cy": 44430.47,
+   "py": 44139.59,
+   "note": "15",
+   "page": 568
+  },
+  "subordinated": {
+   "cy": 2540.95,
+   "py": 2798.48,
+   "note": "16",
+   "page": 568
+  },
+  "finance_cost": {
+   "cy": 5377.19,
+   "py": 5797.24,
+   "note": "28",
+   "page": 570
+  }
+ },
+ "borrowing": {
+  "FY24": [
+   {
+    "label": "Commercial papers (net)",
+    "category": "Commercial paper",
+    "value": 3681.72,
+    "page": 609,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Non convertible debentures",
+    "category": "Secured NCDs",
+    "value": 25887.73,
+    "page": 609,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From banks",
+    "category": "Bank term loans",
+    "value": 20303.86,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "From financial institutions",
+    "category": "FI & NHB loans",
+    "value": 4048.52,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "From banks",
+    "category": "Bank term loans",
+    "value": 16615.58,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowings",
+    "category": "ECB loans",
+    "value": 2105.51,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "Associated liability related to securitisation transactions",
+    "category": "Securitisation",
+    "value": 957.82,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "Collateralized borrowing and lending obligation",
+    "category": "Other borrowings",
+    "value": 399.18,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual debt instruments to the extent that do not qualify as",
+    "category": "Subordinated debt",
+    "value": 367.36,
+    "page": 610,
+    "section": "subordinated"
+   },
+   {
+    "label": "Subordinate debt instruments",
+    "category": "Subordinated debt",
+    "value": 2173.59,
+    "page": 610,
+    "section": "subordinated"
+   }
+  ],
+  "FY23": [
+   {
+    "label": "Commercial papers (net)",
+    "category": "Commercial paper",
+    "value": 7426.45,
+    "page": 609,
+    "section": "debt_securities"
+   },
+   {
+    "label": "Non convertible debentures",
+    "category": "Secured NCDs",
+    "value": 28678.93,
+    "page": 609,
+    "section": "debt_securities"
+   },
+   {
+    "label": "From banks",
+    "category": "Bank term loans",
+    "value": 20260.14,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "From financial institutions",
+    "category": "FI & NHB loans",
+    "value": 6056.9,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "From banks",
+    "category": "Bank term loans",
+    "value": 15520.56,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "External commercial borrowings",
+    "category": "ECB loans",
+    "value": 1802.52,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "Associated liability related to securitisation transactions",
+    "category": "Securitisation",
+    "value": 0,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "Collateralized borrowing and lending obligation",
+    "category": "Other borrowings",
+    "value": 499.47,
+    "page": 610,
+    "section": "borrowings"
+   },
+   {
+    "label": "Perpetual debt instruments to the extent that do not qualify as",
+    "category": "Subordinated debt",
+    "value": 404.8,
+    "page": 610,
+    "section": "subordinated"
+   },
+   {
+    "label": "Subordinate debt instruments",
+    "category": "Subordinated debt",
+    "value": 2393.68,
+    "page": 610,
+    "section": "subordinated"
+   }
+  ]
+ },
+ "investments": {
+  "FY24": []
+ },
+ "totals": {
+  "FY24": 76540.87,
+  "FY23": 83043.45
+ },
+ "finance_cost": {
+  "FY24": 5377.19,
+  "FY23": 5797.24
+ },
+ "log": [
+  "debt_securities: 2 lines from note p.609, reconciles to balance sheet",
+  "borrowings: 6 lines from note p.610, reconciles to balance sheet",
+  "deposits: not on the balance sheet (treated as nil)",
+  "subordinated: 2 lines from note p.610, reconciles to balance sheet",
+  "investments: note p.600; breakdown not readable (sum 4628.64 vs balance sheet 12384.89) -> book size only"
+ ],
+ "investment_total": {
+  "FY24": 12384.89,
+  "FY23": 14366.2
+ },
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24054_LTF_2023_2024_30052024123700.pdf",
+ "via": "NSE",
+ "reportFy": "FY24",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:01:31.882Z"
+}

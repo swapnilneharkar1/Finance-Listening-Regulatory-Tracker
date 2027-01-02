@@ -1,0 +1,11 @@
+{
+ "ok": false,
+ "basis": "consolidated",
+ "error": "Consolidated balance sheet not found",
+ "pages": 534,
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29509_IIFL_2025_2026_A_22322551_30062026231858.pdf",
+ "via": "NSE",
+ "reportFy": "FY26",
+ "extractor": 3,
+ "extractedAt": "2027-01-02T06:02:47.920Z"
+}
