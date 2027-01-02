@@ -53,6 +53,7 @@ def reg_label(r: str) -> str:
 # Treasury Peer Benchmarking: built weekly by the "Treasury Peer Benchmarking" GitHub Action
 # (scraper/treasury.js) from the NBFCs' annual reports, in the same repo as the regulator data.
 TREASURY_FILE = "data/treasury/benchmark.json"
+TREASURY_CONSOL_FILE = "data/treasury/benchmark_consolidated.json"  # consolidated statements only
 # AI-written commentary, produced on the VM by ai-treasury-commentary.js (Azure OpenAI).
 TREASURY_AI_FILE = "data/treasury/ai_commentary.json"
 # Repo where the "Treasury Peer Benchmarking" workflow runs and commits these files.
@@ -1450,6 +1451,18 @@ def basis_hash(text: str) -> str:  # same as ai-treasury-commentary.js
 
 
 def fetch_treasury() -> dict:
+    """Standalone benchmark (with AI drafts) plus the consolidated one under "_consolidated"."""
+    data = _fetch_standalone_treasury()
+    try:
+        consol = fetch_repo_json(TREASURY_CONSOL_FILE) or {}
+    except Exception:  # not built yet
+        consol = {}
+    if consol.get("companies"):
+        data = {**data, "_consolidated": consol}
+    return data
+
+
+def _fetch_standalone_treasury() -> dict:
     """benchmark.json with the AI drafts applied where they still match the figures."""
     data = fetch_repo_json(TREASURY_FILE)
     if not data.get("companies"):
@@ -1936,7 +1949,8 @@ def build_page(page: str, data: dict, regs: list[str], name: str,
         script = load_asset("treasury_dashboard.js").replace("</", "<\\/")
         style = load_asset("treasury_dashboard.css")
         page = page.replace("/* ── Bootstrap ── */",
-                            f"window.__TREASURY__ = {js(mask_pan(treasury or {}))};\n"
+                            f"window.__TREASURY__ = {js(mask_pan({k: v for k, v in (treasury or {}).items() if k != '_consolidated'}))};\n"
+                            f"window.__TREASURY_CONSOL__ = {js(mask_pan((treasury or {}).get('_consolidated')))};\n"
                             f"window.__TPB_CAN_EDIT__ = {js(bool(can_edit))};\n{script}\n"
                             "/* ── Bootstrap ── */", 1)
         page = page.replace("</head>", f"<style>{style}</style></head>", 1)
