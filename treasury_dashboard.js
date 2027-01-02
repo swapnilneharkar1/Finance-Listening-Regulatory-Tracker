@@ -2,38 +2,60 @@
    Data: window.__TREASURY__ (data/treasury/benchmark.json, built weekly by scraper/treasury.js).
    Adds a "Treasury Peer Benchmarking" card with dashboard sub-tabs. Charts are plain SVG. */
 (function () {
-  const T = window.__TREASURY__;
-  if (!T || typeof REGULATORS === 'undefined') return;
-  T.companies = T.companies || [];
-  T.years = T.years || [];
-  const AUTO = T.method === 'auto';
+  // Standalone (window.__TREASURY__) and consolidated (window.__TREASURY_CONSOL__) figures: one switch
+  // at the top of every Treasury tab. Consolidated figures come only from consolidated statements.
+  const DATA = { standalone: window.__TREASURY__, consolidated: window.__TREASURY_CONSOL__ || null };
+  if (!DATA.standalone || typeof REGULATORS === 'undefined') return;
   const CAN_EDIT = !!window.__TPB_CAN_EDIT__;
-
-  // 12 peers: distinct hues first, then darker variants
+  // 12 peers: distinct hues first, then darker variants; a company keeps its colour in both views
   const COLORS = ['#2a78d6', '#eb6834', '#1baf7a', '#eda100', '#e87ba4', '#008300', '#6250d6', '#0e7490', '#b45309', '#be123c', '#4d7c0f', '#7c3aed'];
-  const companies = T.companies.map((c, i) => Object.assign(c, { color: COLORS[i % COLORS.length] }));
-  const base = companies.find(c => c.base) || companies.find(c => /bajaj/i.test(c.name));
-  const NO_BASE = companies.length > 0 && !base;   // peers collected, Bajaj Finance not read yet
-  const peers = companies.filter(c => c !== base);
-  const studies = T.studies || [];
-  // Quarterly figures (results, investor presentations, KIDs) — see scraper/treasury-quarterly.js
-  const QUARTERS = (T.quarters || []).slice();
-  const HAS_Q = companies.some(c => c.quarterly && c.quarterly.borrowing && c.quarterly.borrowing.periods.length);
-  const HAS_LENDERS = companies.some(c => c.quarterly && c.quarterly.lenders);
-  const HAS_DETAIL = companies.some(c => c.quarterly && Object.keys(c.quarterly.detail || {}).length);
-
-  const TABS = (!companies.length || NO_BASE) ? [{ label: 'Overview', kind: 'empty' }] : [
-    { label: 'Overview', kind: 'overview' },
-    { label: 'Borrowing Mix', kind: 'mix', part: 'borrowing' },
-    { label: 'Investment Mix', kind: 'mix', part: 'investments' },
-    { label: 'Cost & KPIs', kind: 'kpi' },
-    { label: 'Quarterly View', kind: 'quarterly' },   // always shown: says what it is waiting for until figures arrive
-    ...(HAS_LENDERS ? [{ label: 'Lender Mix', kind: 'lenders' }] : []),
-    ...(HAS_DETAIL ? [{ label: 'Borrowing Detail (KID)', kind: 'detail' }] : []),
-    ...(peers.length ? [{ label: `${base.short} vs Peers`, kind: 'compare' }] : []),
-    ...companies.map(c => ({ label: c.name, kind: 'company', company: c })),
-    ...(studies.length ? [{ label: 'Insights', kind: 'insights' }] : []),
-  ];
+  const COLOR_OF = {};
+  [...(DATA.standalone.companies || []), ...((DATA.consolidated || {}).companies || [])].forEach(c => { if (!COLOR_OF[c.key]) COLOR_OF[c.key] = COLORS[Object.keys(COLOR_OF).length % COLORS.length]; });
+  let BASIS = 'standalone', BASIS_WORD = 'standalone';
+  let T, AUTO, companies, base, NO_BASE, peers, studies, QUARTERS, HAS_Q, HAS_LENDERS, HAS_DETAIL, TABS;
+  function setBasis(b) {
+    BASIS = b; BASIS_WORD = b;
+    T = DATA[b] || { companies: [], years: [], method: 'auto', source: 'Consolidated financial statements', pending: true };
+    T.companies = T.companies || [];
+    T.years = T.years || [];
+    AUTO = T.method === 'auto';
+    companies = T.companies.map(c => Object.assign(c, { color: COLOR_OF[c.key] || COLORS[0] }));
+    base = companies.find(c => c.base) || companies.find(c => /bajaj/i.test(c.name));
+    NO_BASE = companies.length > 0 && !base;   // peers collected, Bajaj Finance not read yet
+    peers = companies.filter(c => c !== base);
+    studies = T.studies || [];
+    // Quarterly figures (results, investor presentations, KIDs) — see scraper/treasury-quarterly.js
+    QUARTERS = (T.quarters || []).slice();
+    HAS_Q = companies.some(c => c.quarterly && c.quarterly.borrowing && c.quarterly.borrowing.periods.length);
+    HAS_LENDERS = companies.some(c => c.quarterly && c.quarterly.lenders);
+    HAS_DETAIL = companies.some(c => c.quarterly && Object.keys(c.quarterly.detail || {}).length);
+    TABS = (!companies.length || NO_BASE) ? [{ label: 'Overview', kind: 'empty' }] : [
+      { label: 'Overview', kind: 'overview' },
+      { label: 'Borrowing Mix', kind: 'mix', part: 'borrowing' },
+      { label: 'Investment Mix', kind: 'mix', part: 'investments' },
+      { label: 'Cost & KPIs', kind: 'kpi' },
+      { label: 'Quarterly View', kind: 'quarterly' },   // always shown: says what it is waiting for until figures arrive
+      ...(HAS_LENDERS ? [{ label: 'Lender Mix', kind: 'lenders' }] : []),
+      ...(HAS_DETAIL ? [{ label: 'Borrowing Detail (KID)', kind: 'detail' }] : []),
+      ...(peers.length ? [{ label: `${base.short} vs Peers`, kind: 'compare' }] : []),
+      ...companies.map(c => ({ label: c.name, kind: 'company', company: c })),
+      ...(studies.length ? [{ label: 'Insights', kind: 'insights' }] : []),
+    ];
+    if (typeof REGULATORS !== 'undefined' && REGULATORS.TREASURY) REGULATORS.TREASURY.tabs = TABS.map(t => ({ label: t.label, cat: 'Benchmarking', src: '' }));
+    SECTIONS = T.ai_sections || {};
+    if (typeof state !== 'undefined' && state) { state.year = T.default_year; state.companyYear = {}; state.ovYear = null; state.qPeriod = null; }
+  }
+  setBasis('standalone');
+  // switch the view; stays on the same tab where the other view has it
+  function switchBasis(b) {
+    if (b === BASIS) return;
+    const label = (TABS[currentTabIdx] || TABS[0]).label;
+    setBasis(b);
+    const i = TABS.findIndex(t => t.label === label);
+    currentTabIdx = i >= 0 ? i : 0;
+    renderSubtabs();
+    loadTab();
+  }
 
   REGULATORS.TREASURY = {
     name: 'Treasury Peer Benchmarking',
@@ -63,7 +85,7 @@
   tip.className = 'tpb-tip'; tip.hidden = true;
   document.body.appendChild(tip);
 
-  const state = { year: T.default_year, unit: 'share', companyYear: {} };
+  var state = { year: T.default_year, unit: 'share', companyYear: {} };
 
   // ── Hook into the portal's tab loading ──
   const origLoadTab = loadTab;
@@ -321,7 +343,7 @@
   function render() {
     hideTip();
     const tab = TABS[currentTabIdx] || TABS[0];
-    view.replaceChildren();
+    view.replaceChildren(basisBar());
     try {
       ({ overview: renderOverview, mix: renderMix, kpi: renderKpi, compare: renderCompare, company: renderCompany, insights: renderInsights, empty: renderEmpty,
          quarterly: renderQuarterly, lenders: renderLenders, detail: renderDetail })[tab.kind](tab);
@@ -331,6 +353,17 @@
     }
   }
 
+
+  function basisBar() {
+    const missing = BASIS === 'consolidated' && DATA.consolidated ? (DATA.consolidated.no_consolidated || []) : [];
+    const nameOf = k => ((DATA.standalone.companies || []).find(c => c.key === k) || { short: k }).short;
+    return h('div', { class: 'tpb-basis' },
+      h('span', { class: 'tpb-basis-lab', text: 'Financial statements' }),
+      seg([{ value: 'standalone', label: 'Standalone' }, { value: 'consolidated', label: 'Consolidated' }], BASIS, switchBasis),
+      h('span', { class: 'tpb-basis-note', text: BASIS === 'consolidated'
+        ? 'Group figures from consolidated statements only; nothing is taken from standalone reports.' + (missing.length ? ` No consolidated figures found for: ${missing.map(nameOf).join(', ')}.` : '')
+        : 'Company\u2019s own (standalone) figures.' }));
+  }
 
   // ── Design pieces: hero band, sparkline, funding-mix stack, league table ──
   const MIX_COLORS = ['#2a78d6', '#eb6834', '#1baf7a', '#eda100', '#e87ba4', '#008300', '#6250d6'];
@@ -769,7 +802,7 @@
         const tbl = excelTable(c, p).querySelector('table');
         if (!tbl) continue;
         if (aoa.length) aoa.push([], []);
-        aoa.push([`${c.name} – ${label} (₹ crore, standalone)`], ...tableToAoa(tbl));
+        aoa.push([`${c.name} – ${label} (₹ crore, ${BASIS_WORD})`], ...tableToAoa(tbl));
       }
       sheets.push({ name: c.short, title: `${c.name} – detailed tables`, table: aoa });
     }
@@ -778,10 +811,10 @@
   function excelCard(c, part) {
     const name = part === 'borrowing' ? 'borrowing' : 'investment';
     const tbl = excelTable(c, part);
-    return card(`${c.name}: detailed ${name} table (₹ crore, standalone)`,
+    return card(`${c.name}: detailed ${name} table (₹ crore, ${BASIS_WORD})`,
       `Every line as reported in the company's filings, grouped like the balance sheet, with the document each year comes from (click to open it at the source) so each figure can be ticked against the report.${part === 'borrowing' ? ' Click an instrument to see its lenders from the latest KID.' : ''}`,
       h('div', { class: 'tpb-dl-row' },
-        dlButton('⬇ Download this table (Excel)', () => download(`${c.short}_${name}_table_${stamp()}`, [{ name: `${c.short} ${name}`, title: `${c.name} – ${name} (₹ crore, standalone)`, table: tbl.querySelector('table') || [] }])),
+        dlButton('⬇ Download this table (Excel)', () => download(`${c.short}_${name}_table_${stamp()}`, [{ name: `${c.short} ${name}`, title: `${c.name} – ${name} (₹ crore, ${BASIS_WORD})`, table: tbl.querySelector('table') || [] }])),
         dlButton('⬇ Download all NBFCs (Excel)', downloadAll)),
       tbl);
   }
@@ -854,7 +887,7 @@
   const heroControls = (...kids) => h('div', { class: 'tpb-hero-pick' }, ...kids);
 
   // ── AI summaries ("how it was generated") and methodology panels ──
-  const SECTIONS = T.ai_sections || {};
+  var SECTIONS = T.ai_sections || {};
   const fmtDate = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' }); };
   function aiCard(key, title, ruleText, scope) {
     const x = SECTIONS[key];
@@ -877,8 +910,8 @@
   }
   const HOW = {
     common: [
-      'Source: each NBFC\'s published annual report (standalone financial statements), downloaded automatically from NSE, the company website or BSE every Monday.',
-      'Figures are read from the standalone balance sheet and the notes to it; each breakdown must add up to its balance-sheet line (±1.5%), otherwise only the balance-sheet total is used and marked "(not split)".',
+      `Source: each NBFC\'s published annual report (${BASIS_WORD} financial statements), downloaded automatically from NSE, the company website or BSE.`,
+      `Figures are read from the ${BASIS_WORD} balance sheet and the notes to it; each breakdown must add up to its balance-sheet line (±1.5%), otherwise only the balance-sheet total is used and marked "(not split)".`,
       'All amounts are converted to ₹ crore. Each year uses that year\'s own report; if it is missing, the previous-year column of the next report is used.',
       'Where a March-quarter investor presentation or financial results give the borrowing / investment split, that split is used for the financial year instead of the annual report (it is closer to how each company reports its funding mix). Figures marked "Treasury-corrected" were entered by the Treasury team and override everything else.',
       `Peer average = simple (unweighted) average of the peers, excluding ${base ? base.short : 'the base company'}.`,
@@ -956,7 +989,7 @@
     if (!state.peer || !peers.includes(state.peer)) state.peer = peers[0];
     const c = state.peer, f = compareFacts(c, yr);
 
-    view.append(hero(`${base.name} vs ${c.name} · ${yr}`, 'Head-to-head comparison from the standalone annual reports. Pick a peer:', [
+    view.append(hero(`${base.name} vs ${c.name} · ${yr}`, `Head-to-head comparison from the ${BASIS_WORD} annual reports. Pick a peer:`, [
       f.ratio ? heroKpi('Size of borrowing book', `${f.ratio.toFixed(1)}x`, `${base.short} ${cr(base.borrowing.total[yr])} · ${c.short} ${cr(c.borrowing.total[yr])}`, null, null) : null,
       f.gap != null ? heroKpi('Borrowing cost gap', bps(f.gap), `${base.short} ${pct(f.c1, 2)} · ${c.short} ${pct(f.c2, 2)}`, f.gap <= 0 ? `${base.short} cheaper` : `${c.short} cheaper`, null) : null,
       f.g1 != null && f.g2 != null ? heroKpi('Borrowing growth', pp(f.g1 - f.g2), `${base.short} ${pct(f.g1)} · ${c.short} ${pct(f.g2)}`, f.g1 >= f.g2 ? `${base.short} faster` : `${c.short} faster`, null) : null,
@@ -1029,7 +1062,7 @@
     const gRank = rankOf(base, c => { const p = c.borrowing.total['FY' + String(+yr.slice(2) - 1).padStart(2, '0')]; return p ? c.borrowing.total[yr] / p - 1 : null; });
     const g = py && b.total[py] ? b.total[yr] / b.total[py] - 1 : null;
     view.append(hero(`${base.name} vs ${peers.length} peers · ${yr}`,
-      AUTO ? `Standalone annual reports · ${peers.map(p => p.short).join(', ')} · updated ${String(T.generated_at || '').slice(0, 10)}` : `Source: ${T.source}`,
+      AUTO ? `${BASIS === 'consolidated' ? 'Consolidated' : 'Standalone'} annual reports · ${peers.map(p => p.short).join(', ')} · updated ${String(T.generated_at || '').slice(0, 10)}` : `Source: ${T.source}`,
       [costRow ? heroKpi('Average borrowing cost', pct(costRow.bfl, 2), [`Peer avg ${pct(costRow.peer, 2)} · `, h('b', { text: bps(costRow.gap) })],
           costRank ? (costRank.n === 1 ? 'Lowest' : `${ord(costRank.n)} lowest`) + ` of ${costRank.of}` : null, sparkline(series(b.avg_cost), { fmt: v => pct(v, 2) })) : null,
        heroKpi('Total borrowings', cr(b.total[yr]), g != null ? [h('b', { text: growth(b.total[yr], b.total[py]) }), ` vs ${py}`] : '',
@@ -1137,7 +1170,7 @@
       h('div', { class: 'foot', text: (part === 'borrowing'
         ? `Instruments grouped from the ${AUTO ? 'borrowing notes of each annual report' : 'company sheets'}: Secured NCDs = public issue + private placement; Bank term loans exclude cash credit/WCDL (shown separately); Deposits = public, corporate and inter-corporate deposits. "(not split)" = a note whose breakdown could not be read, shown at its balance-sheet total. `
         : `Instruments grouped from the ${AUTO ? 'investments note of each annual report' : 'company sheets'}: Subsidiaries, associates & JVs = strategic holdings; Other = InvITs, security receipts, VCF and similar. `)
-        + `Shares are of each company's own total. Source: ${AUTO ? 'annual reports (standalone)' : T.source}.` })));
+        + `Shares are of each company's own total. Source: ${AUTO ? `annual reports (${BASIS_WORD})` : T.source}.` })));
     requestAnimationFrame(() => groupedBars(chart, { categories: cats, series, fmt, axisFmt, avg: peers.length ? avg : null, labelSeries: bs }));
     view.append(howCard('mix'));
     view.append(h('h4', { class: 'tpb-section', text: 'Detailed table (as reported)' }));
@@ -1212,7 +1245,7 @@
     const costRank = rankOf(c, x => x.borrowing.avg_cost && x.borrowing.avg_cost[year], true);
     const sizeRank = rankOf(c, x => x.borrowing.total[year]);
     const yearPick = h('div', { class: 'tpb-hero-pick' }, ...yearSelect(years, year, v => { state.companyYear[c.name] = v; render(); }));
-    view.append(hero(c.name + (c === base ? ' (base)' : ''), `Standalone annual reports · ${years[0]}–${years[years.length - 1]}`, [
+    view.append(hero(c.name + (c === base ? ' (base)' : ''), `${BASIS === 'consolidated' ? 'Consolidated' : 'Standalone'} annual reports · ${years[0]}–${years[years.length - 1]}`, [
       heroKpi(`Total borrowings, ${year}`, cr(b.total[year]), b.total[pv] ? [h('b', { text: growth(b.total[year], b.total[pv]) }), ` vs ${pv}`] : '',
         sizeRank ? (sizeRank.n === 1 ? 'Largest' : `${ord(sizeRank.n)} largest`) + ` of ${sizeRank.of}` : null, sparkline(series(b.total, years), { fmt: cr })),
       heroKpi(`Average borrowing cost, ${year}`, pct(cost, 2), pcost != null && cost != null ? [h('b', { text: bps(cost - pcost) }), ` vs ${pv}`] : '',
@@ -1292,14 +1325,14 @@
       const ys = Object.keys(c.sources).sort((a, b) => +a.slice(2) - +b.slice(2));
       const rows = ys.map(y => Object.assign({ fy: y }, c.sources[y]));
       const tbl = h('div', { class: 'tpb-table-wrap' }, h('table', {},
-        h('thead', {}, h('tr', {}, ['Year', 'Annual report', 'Column used', 'Pages (standalone statements)', 'Unit'].map(t => h('th', { text: t })))),
+        h('thead', {}, h('tr', {}, ['Year', 'Annual report', 'Column used', `Pages (${BASIS_WORD} statements)`, 'Unit'].map(t => h('th', { text: t })))),
         h('tbody', {}, rows.map(r => h('tr', {},
           h('td', { text: r.fy }),
           h('td', {}, r.url && /^https?:/.test(r.url) ? h('a', { href: r.url, target: '_blank', rel: 'noopener', text: `${r.report} report (${r.via})` }) : `${r.report} report (${r.via})`),
           h('td', { text: r.column }),
           h('td', { text: Object.entries(r.pages || {}).map(([k, p]) => `${PG[k] || k} p.${p}`).join(' · ') }),
           h('td', { text: r.unit || '' }))))));
-      view.append(card('Sources', 'Every figure on this page comes from the standalone financial statements in these annual reports.', tbl,
+      view.append(card('Sources', `Every figure on this page comes from the ${BASIS_WORD} financial statements in these annual reports.`, tbl,
         (c.warnings || []).length ? h('ul', { class: 'tpb-obs' }, c.warnings.map(w => h('li', { text: w }))) : null));
     }
     const detail = (p, title) => {
@@ -1316,6 +1349,16 @@
   }
 
   function renderEmpty() {
+    if (BASIS === 'consolidated' && (T.pending || !companies.length)) {
+      view.append(card('Consolidated figures are on their way', '',
+        h('div', { class: 'tpb-empty', text: 'The consolidated balance sheets and notes are read from the same annual reports by the next "Treasury Peer Benchmarking" run, and the consolidated quarterly figures by the VM reader (run-ai-treasury.bat). Nothing is shown here until a company\u2019s own consolidated statements have been read; standalone figures are never used in their place.' })));
+      return;
+    }
+    if (BASIS === 'consolidated' && NO_BASE) {
+      view.append(card('Bajaj Finance consolidated figures not available yet', '',
+        h('div', { class: 'tpb-empty', text: `Consolidated statements have been read for ${companies.map(c => c.short).join(', ')}, but not yet for Bajaj Finance.` })));
+      return;
+    }
     if (NO_BASE) {
       view.append(card('Bajaj Finance figures not available yet', '',
         h('div', { class: 'tpb-empty', text: `Annual reports have been read for ${companies.map(c => c.short).join(', ')}, but not yet for Bajaj Finance, so there is nothing to compare against. The dashboards appear once the next run reads Bajaj Finance's report.` })));
@@ -1334,7 +1377,7 @@
   }
   // Correct figures (Treasury users): opens the portal's corrections screen
   function fixButton() {
-    if (!CAN_EDIT) return null;
+    if (!CAN_EDIT || BASIS === 'consolidated') return null;   // corrections apply to the standalone figures
     return h('button', { type: 'button', class: 'tpb-edit', onclick: () => {
       try { const b = window.parent.document.querySelector('.st-key-tpbfix button'); if (b) b.click(); } catch (e) {}
     }, text: '✎ Correct figures' });
