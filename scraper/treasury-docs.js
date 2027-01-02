@@ -334,6 +334,45 @@ async function toText(pdfs, type) {
   return { pages: total, kept: keep, files: files.map(f => f.name) };
 }
 
+/* Investor presentations often draw the borrowing mix as a chart, so its numbers are not in the
+   text. The slides that may hold it (pages about borrowings, and picture-only slides) are saved
+   as small images for the VM reader, which reads them with the AI model. Needs pdftoppm
+   (poppler-utils, installed by the workflow); skipped quietly without it. */
+const { execFileSync } = require('child_process');
+const SLIDE_RE = /borrow|funding|liabilit|\bNCDs?\b|debenture|commercial\s*paper|\bECBs?\b|bank\s*loans?|term\s*loans?|securiti[sz]ation|cost\s*of\s*funds|diversif/i;
+const MAX_SLIDES = 6, MAX_SLIDE_BACKFILL = +(process.env.TREASURY_SLIDE_BACKFILL || 40);
+let HAVE_PDFTOPPM = null;
+function pdftoppmOk() {
+  if (HAVE_PDFTOPPM == null) { try { execFileSync('pdftoppm', ['-v'], { stdio: 'ignore' }); HAVE_PDFTOPPM = true; } catch (e) { HAVE_PDFTOPPM = false; } }
+  return HAVE_PDFTOPPM;
+}
+async function slideImages(pdfs, key, id) {
+  if (!pdftoppmOk()) return [];
+  const out = [];
+  for (const f of pdfs) {
+    let pages; try { pages = await pdfToPages(f.pdf); } catch (e) { continue; }
+    const txt = pages.map(l => (Array.isArray(l) ? l.join(' ') : String(l || '')).replace(/\s+/g, ' ').trim());
+    const words = txt.map(t => t.length);
+    // pages about borrowings first, then picture-only slides (little text); the cover and last pages skipped
+    const cand = [...txt.map((t, i) => ({ i, score: SLIDE_RE.test(t) ? 2 + (/borrow|funding|liabilit/i.test(t) ? 1 : 0) : words[i] < 120 && i > 0 && i < txt.length - 1 ? 1 : 0 }))]
+      .filter(x => x.score).sort((a, b) => b.score - a.score || a.i - b.i).slice(0, MAX_SLIDES);
+    if (!cand.length) continue;
+    const tmp = path.join(require('os').tmpdir(), `tpb_${id}.pdf`);
+    fs.writeFileSync(tmp, f.pdf);
+    fs.mkdirSync(path.join(OUT, key, 'img'), { recursive: true });
+    for (const { i } of cand.sort((a, b) => a.i - b.i)) {
+      const base = path.join(OUT, key, 'img', `${id}_p${i + 1}`);
+      try {
+        execFileSync('pdftoppm', ['-f', String(i + 1), '-l', String(i + 1), '-r', '96', '-jpeg', '-jpegopt', 'quality=60', '-singlefile', tmp, base], { stdio: 'ignore', timeout: 60000 });
+        if (fs.existsSync(base + '.jpg')) out.push({ page: i + 1, file: path.relative(OUT, base + '.jpg').split(path.sep).join('/') });
+      } catch (e) { /* skip this slide */ }
+    }
+    fs.rmSync(tmp, { force: true });
+    break;   // a deck is one PDF
+  }
+  return out;
+}
+
 /* ── Main ── */
 async function main() {
   fs.mkdirSync(OUT, { recursive: true });
@@ -396,12 +435,28 @@ async function main() {
       fs.mkdirSync(path.join(OUT, co.key), { recursive: true });
       const header = `Company: ${co.name}\nType: ${d.type}\nPeriod: ${period}\nFiled: ${d.date ? d.date.toISOString().slice(0, 10) : ''}\nSource: ${d.url}\nTitle: ${d.text.slice(0, 300)}\nFiles: ${(txt.files || []).join(' | ')}\nPages in document: ${txt.pages}\n`;
       fs.writeFileSync(path.join(OUT, rel), header + txt.kept.map(p => `\n=== Page ${p.page} ===\n${p.text}`).join('\n'));
-      index.docs.push({ key: co.key, type: d.type, period, filed: d.date ? d.date.toISOString().slice(0, 10) : null, url: d.url, via: d.via, title: d.text.slice(0, 200), file: rel, id, pages: txt.pages, kept: txt.kept.length, added: new Date().toISOString() });
+      const images = d.type === 'presentation' ? await slideImages(pdfs, co.key, id) : [];
+      index.docs.push({ key: co.key, type: d.type, period, filed: d.date ? d.date.toISOString().slice(0, 10) : null, url: d.url, via: d.via, title: d.text.slice(0, 200), file: rel, id, pages: txt.pages, kept: txt.kept.length, added: new Date().toISOString(),
+        ...(d.type === 'presentation' ? { images, images_v: 1 } : {}) });
       have.add(d.url); L.new++;
       console.log(`   + ${d.type} ${period} (${txt.kept.length}/${txt.pages} pages)`);
       await sleep(800);
     }
   }
+
+  // slide images for presentations collected before slides were saved
+  if (pdftoppmOk()) {
+    let n = 0;
+    for (const d of index.docs.filter(x => x.type === 'presentation' && !x.images_v && periodKey(x.period) >= oldestKey)) {
+      if (n >= MAX_SLIDE_BACKFILL) { console.log('   slide images: rest next run'); break; }
+      const pdfs = await download(d.url); n++;
+      if (!pdfs) continue;
+      d.images = await slideImages(pdfs, d.key, d.id); d.images_v = 1;
+      if (d.images.length) d.added = new Date().toISOString();   // the VM reader reads the deck again, with its slides
+      console.log(`   slides ${d.key} ${d.period}: ${d.images.length}`);
+      await sleep(500);
+    }
+  } else console.log('   (pdftoppm not installed: presentation slides not saved)');
 
   // keep the quarter window only; KIDs: the 2 latest per company
   const keepDocs = [];
@@ -414,7 +469,7 @@ async function main() {
       if (inWindow && samePeriod[0] === d) keepDocs.push(d); else fs.rmSync(path.join(OUT, d.file), { force: true });
     } else if (d.type === 'annual' || d.type === 'annual_consol') keepDocs.push(d);          // annual-report notes: kept with their year (treasury.js manages them)
     else if (periodKey(d.period) >= oldestKey) keepDocs.push(d);
-    else fs.rmSync(path.join(OUT, d.file), { force: true });
+    else { fs.rmSync(path.join(OUT, d.file), { force: true }); for (const im of d.images || []) fs.rmSync(path.join(OUT, im.file), { force: true }); }
   }
   for (const d of index.docs) if (d.type === 'kid' && !isDebt(d)) fs.rmSync(path.join(OUT, d.file), { force: true });
   index.docs = keepDocs.sort((a, b) => a.key.localeCompare(b.key) || periodKey(b.period) - periodKey(a.period));
