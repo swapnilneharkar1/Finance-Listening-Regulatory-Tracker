@@ -194,6 +194,38 @@ function findStandaloneRange(pages) {
   return { start, end };
 }
 
+/** The consolidated balance sheet: after the standalone statements, a page headed "Consolidated
+ *  ..." with the borrowing lines. Null when the report has no consolidated statements: the
+ *  standalone figures are never used in its place. */
+function findConsolidatedRange(pages) {
+  const skip = boilerplate(pages);
+  const head = p => pages[p].filter(l => !skip.has(norm(l))).slice(0, 18);
+  const raw = p => pages[p].slice(0, 14);
+  const BS_TITLE = /balance\s*sheet|statement\s*of\s*(assets\s*and\s*liabilities|financial\s*position)/i;
+  const consolHead = p => head(p).some(l => /consolidated/i.test(l) && !/standalone/i.test(l) && l.length < 90) ||
+    raw(p).some(l => /consolidated\s*balance\s*sheet/i.test(l));
+  const notesPage = p => raw(p).slice(0, 6).some(l => /^notes?\s*(forming|to\s*(the\s*)?(consolidated|financial))/i.test(l.trim()));
+  const std = findStandaloneRange(pages);
+  const from = std ? std.end : 0;
+  let best = null;
+  for (let p = from; p < pages.length; p++) {
+    if (!consolHead(p) && !(std && p >= std.end && std.end < pages.length)) continue;
+    const keys = bsKeysOn(pages[p]);
+    if (!keys.size) continue;
+    const next = p + 1 < pages.length ? bsKeysOn(pages[p + 1]) : new Set();
+    const all = new Set([...keys, ...next]);
+    if (!all.has('debt_securities') && !all.has('borrowings')) continue;
+    let score = all.size;
+    if (raw(p).some(l => /consolidated\s*balance\s*sheet/i.test(l))) score += 4;
+    else if (consolHead(p) && head(p).some(l => BS_TITLE.test(l))) score += 3;
+    if (notesPage(p)) score -= 4;
+    if (!best || score > best.score) best = { p, score };
+  }
+  if (!best || best.score < 5) return null;
+  if (!consolHead(best.p) && !consolHead(Math.max(0, best.p - 1))) return null;   // must say it is consolidated
+  return { start: best.p, end: pages.length };
+}
+
 /** Year-end of the current-year column, e.g. "As at 31 March 2025" -> 2025. */
 function detectYear(lines) {
   const top = lines.slice(0, 25);
@@ -372,12 +404,14 @@ function diagnose(pages, range, why) {
 }
 
 /* ── 8. Whole report ── */
-async function extractReport(buffer, { fyHint } = {}) {
+async function extractReport(buffer, { fyHint, basis = 'standalone' } = {}) {
   let pages = [];
   for (const b of Array.isArray(buffer) ? buffer : [buffer]) pages = pages.concat(await pdfToPages(b));
   const log = [];
-  const range = findStandaloneRange(pages);
-  if (!range) return { ok: false, error: 'Standalone balance sheet not found', pages: pages.length, debug: diagnose(pages, null, 'Standalone balance sheet not found') };
+  const consol = basis === 'consolidated';
+  const range = consol ? findConsolidatedRange(pages) : findStandaloneRange(pages);
+  const what = consol ? 'Consolidated' : 'Standalone';
+  if (!range) return { ok: false, basis, error: `${what} balance sheet not found`, pages: pages.length, debug: diagnose(pages, null, `${what} balance sheet not found`) };
   const bsLines = pages[range.start];
   const unit = detectUnit(pages.slice(range.start, range.start + 2).flat());
   const year = detectYear(bsLines) || (fyHint ? 2000 + +String(fyHint).slice(2) : null);
@@ -385,8 +419,8 @@ async function extractReport(buffer, { fyHint } = {}) {
   const fy = 'FY' + String(year).slice(2), pfy = 'FY' + String(year - 1).slice(2);
   const k = unit.toCrore;
   const stmt = readStatementItems(pages, range);
-  const result = { ok: true, fy, prevFy: pfy, unit: unit.unit, pages: pages.length,
-    standalonePages: [range.start + 1, range.end], statement: {}, borrowing: { [fy]: [], [pfy]: [] },
+  const result = { ok: true, basis, fy, prevFy: pfy, unit: unit.unit, pages: pages.length,
+    standalonePages: [range.start + 1, range.end], statementPages: [range.start + 1, range.end], statement: {}, borrowing: { [fy]: [], [pfy]: [] },
     investments: { [fy]: [] }, totals: {}, finance_cost: {}, log };
 
   for (const [key, v] of Object.entries(stmt)) result.statement[key] = { ...v, cy: v.cy * k, py: v.py * k };
@@ -443,5 +477,5 @@ async function extractReport(buffer, { fyHint } = {}) {
 }
 const labelOf = k => ({ debt_securities: 'Debt securities', borrowings: 'Borrowings (other than debt securities)', deposits: 'Deposits', subordinated: 'Subordinated liabilities' }[k]);
 
-module.exports = { pdfToPages, splitLine, parseAmount, detectUnit, findStandaloneRange, detectYear,
+module.exports = { pdfToPages, splitLine, parseAmount, detectUnit, findStandaloneRange, findConsolidatedRange, detectYear,
   readStatementItems, findNote, readNoteRows, borrowingCategory, investmentCategory, extractReport };
