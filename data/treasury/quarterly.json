@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2027-01-02T06:29:50.551Z",
+  "generated_at": "2027-01-02T06:57:50.582Z",
   "prompt": 5,
   "quarters": [
     "Q3 FY27",
@@ -11015,7 +11015,7 @@
               "type": "presentation",
               "url": "https://nsearchives.nseindia.in/corporate/Mathew_24042026155423_NSEBSEOUTCOMEOFBMAPRIL2026.pdf",
               "filed": "2026-04-24",
-              "notes": "Standalone figures used where both standalone and consolidated are shown."
+              "notes": ""
             },
             {
               "type": "results",
@@ -39625,7 +39625,7 @@
       "url": "https://nsearchives.nseindia.in/corporate/Mathew_24042026155423_NSEBSEOUTCOMEOFBMAPRIL2026.pdf",
       "prompt": 5,
       "model": "gpt-5.4-mini",
-      "at": "2026-12-30T05:02:27.198Z",
+      "at": "2027-01-02T06:57:47.576Z",
       "unit": "crore",
       "result": {
         "as_of": "2026-03-31",
@@ -39666,7 +39666,43 @@
           "v": 14782.76,
           "page": 13
         },
-        "notes": "Standalone figures used where both standalone and consolidated are shown.",
+        "notes": "",
+        "consolidated": {
+          "borrowing_total": null,
+          "balance_sheet": {
+            "debt_securities": {
+              "v": 52873.19,
+              "page": 31
+            },
+            "borrowings_other": {
+              "v": 125919.86,
+              "page": 31
+            },
+            "deposits": {
+              "v": 69480.34,
+              "page": 31
+            },
+            "subordinated": {
+              "v": 2418.57,
+              "page": 31
+            },
+            "investments": {
+              "v": 14993.05,
+              "page": 31
+            }
+          },
+          "instruments": {},
+          "cost_of_funds": null,
+          "finance_cost": {
+            "v": 21521.02,
+            "page": 29
+          },
+          "investments": {},
+          "investments_total": {
+            "v": 14993.05,
+            "page": 31
+          }
+        },
         "lists": {
           "secured_facilities": [],
           "unsecured_facilities": [],
@@ -39677,11 +39713,9 @@
         }
       },
       "rejected": [
-        "1,52,189.88"
-      ],
-      "error": "Expected double-quoted property name in JSON at position 1517 (line 78 column 1)",
-      "tries": 1,
-      "final": false
+        "250,689.88",
+        "250,691.96"
+      ]
     },
     "7f9633472105": {
       "key": "SHRIRAM",
