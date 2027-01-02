@@ -57,6 +57,89 @@ Dividend income 23.77 7.88
 Net cash from / (used in) investing activities 1,875.52 4,076.32
 176 Muthoot Finance Limited
 
+=== Page 202 ===
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+8.3 Reconciliation of ECL balance is given below:
+2022-23 2021-22
+Particulars Stage 1 Stage 2 Stage 1 Stage 2
+Stage 3 Total Stage 3 Total
+Collective Collective Collective Collective
+ECL allowance - opening balance 5,169.69 209.80 1,839.42 7,218.91 5,591.56 60.42 605.51 6,257.49
+New assets originated or purchased 5,859.16 - - 5,859.16 6,037.17 - - 6,037.17
+Assets derecognised or repaid (5,751.47) (183.72) (1,605.91) (7,541.10) (6,155.80) (52.35) (459.78) (6,667.93)
+(excluding write offs)
+Transfers to Stage 1 7.61 (5.56) (2.05) - 2.29 (1.12) (1.17) -
+Transfers to Stage 2 (77.31) 78.34 (1.04) (0.01) (218.67) 218.70 (0.03) -
+Transfers to Stage 3 (194.91) (8.71) 203.62 - (170.15) (4.39) 174.54 -
+Impact on year end ECL of exposures 80.16 9.82 2,199.84 2,289.82 83.29 (11.46) 1,809.78 1,881.61
+transferred between stages during the
+year
+Amounts written off - - (169.16) (169.16) - - (289.43) (289.43)
+ECL allowance - closing balance 5,092.93 99.97 2,464.72 7,657.62 5,169.69 209.80 1,839.42 7,218.91
+Note 9: Investments
+As at March 31, 2023
+At Fair value
+Particulars Amortised
+Through Other Designated at fair
+Through At cost Total
+Cost Comprehensive value through Sub-total
+profit or loss
+Income profit or loss
+i) Government securities 1,874.62 - - - - - 1,874.62
+ii) Equity instruments
+Subsidiaries - - - - - 9,272.32 9,272.32
+Others - 1,875.66 0.03 - 1,875.69 - 1,875.69
+iii) Preference shares
+Subsidiaries - - - - - 145.96 145.96
+Total Gross (A) 1,874.62 1,875.66 0.03 - 1,875.69 9,418.28 13,168.59
+i) Investments outside India - 452.03 - - 452.03 700.10 1,152.13
+ii) Investments in India 1,874.62 1,423.63 0.03 - 1,423.66 8,718.18 12,016.46
+Total Gross (B) 1,874.62 1,875.66 0.03 - 1,875.69 9,418.28 13,168.59
+Less: Allowance for impairment loss ( C) - - - - - - -
+Total - Net D = (A) - (C ) 1,874.62 1,875.66 0.03 - 1,875.69 9,418.28 13,168.59
+198 Muthoot Finance Limited
+
+=== Page 203 ===
+Standalone
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+As at March 31, 2022
+At Fair value
+Particulars Amortised
+Through Other Designated at fair
+Through At cost Total
+Cost Comprehensive value through Sub-total
+profit or loss
+Income profit or loss
+i) Government securities 1,876.06 - - - - - 1,876.06
+ii) Equity instruments
+Subsidiaries - - - - - 9,222.32 9,222.32
+Others - 1,960.47 0.02 - 1,960.49 - 1,960.49
+iii) Preference shares
+Subsidiaries - - - - - 145.96 145.96
+Total Gross (A) 1,876.06 1,960.47 0.02 - 1,960.49 9,368.28 13,204.83
+i) Investments outside India - 630.50 - - 630.50 700.10 1,330.60
+ii) Investments in India 1,876.06 1,329.97 0.02 - 1,329.99 8,668.18 11,874.23
+Total Gross (B) 1,876.06 1,960.47 0.02 - 1,960.49 9,368.28 13,204.83
+Less: Allowance for impairment loss ( C) - - - - - - -
+Total - Net D = (A) - (C ) 1,876.06 1,960.47 0.02 - 1,960.49 9,368.28 13,204.83
+9.1 Details of investments are as follows :-
+Government securities
+As at March 31, 2023 As at March 31, 2022
+Particulars
+Units Amount Units Amount
+State Development Loans 7,690,300 769.59 7,790,300 778.20
+Central Government Securities* 11,500,000 1,105.03 11,500,000 1,097.86
+Total 1,874.62 1,876.06
+*Lien has been marked on Central Government Securities of face value I190 Mn as additional margin given to the Clearing Corporation of India
+Limited.
+Annual Report 2022-23 199
+
 === Page 213 ===
 Standalone
 Financial
@@ -400,6 +483,57 @@ debentures shown as a part of Other
 financial liabilities
 Total - -
 218 Muthoot Finance Limited
+
+=== Page 223 ===
+Standalone
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+17.2 Subordinated Debt -Public & Listed
+The principal amount of outstanding Unsecured Redeemable Non- Convertible Listed Debentures issued as Subordinated
+Debt which qualifies as Tier II capital under the Non-Banking Financial Company - Systemically Important Non-Deposit
+taking Company and Deposit taking Company (Reserve Bank) Directions,2016 issued through Public Issue stood at
+₹971.32 millions (March 31, 2022: ₹1,330.79 millions).
+Amount Amount Redemption
+Interest
+Series Date of allotment As at As at Period from the
+Rate %
+March 31, 2023 March 31, 2022 date of allotment
+PL 17 24.04.2017 187.17 187.17 96 Months 9.06
+PL 16 30.01.2017 317.76 317.76 96 Months 9.06
+PL 15 12.05.2016 236.00 236.00 90 Months 9.67
+PL 14 20.01.2016 230.39 230.39 87 Months 10.02
+PL 13 14.10.2015 - 359.47 84 Months 10.41
+Sub Total 971.32 1,330.79
+Less: EIR impact of transaction cost 4.29 7.05
+Total 967.03 1,323.74
+17.3 Subordinated Debt - Private Placement & Listed
+The principal amount of outstanding privately placed Unsecured Redeemable Non-Convertible Listed Debentures
+issued as Subordinated Debt which qualifies as Tier II capital under the Non-Banking Financial Company - Systemically
+Important Non-Deposit taking Company and Deposit taking Company (Reserve Bank) Directions,2016 stood at NIL
+(March 31, 2022:₹100.00 millions)
+Amount Amount Redemption
+Interest
+Series Date of allotment As at As at Period from the
+Rate %
+March 31, 2023 March 31, 2022 date of allotment
+IA 26.03.2013 - 100.00 120 Months 12.35
+Total - 100.00
+Note 18: Other financial liabilities
+As at As at
+Particulars
+March 31, 2023 March 31, 2022
+Interest accrued but not due on borrowings 9,054.51 11,478.57
+Unpaid (Unclaimed) dividend 9.16 8.60
+Unpaid (Unclaimed) matured Non Convertible Debentures and interest accrued thereon 264.02 94.42
+Unpaid (Unclaimed) matured Listed Non convertible Debentures and interest accrued thereon 74.81 76.07
+Security deposits received 15.63 15.74
+Auction surplus refundable 39.91 42.75
+Other financial liabilities 106.08 65.86
+Total 9,564.12 11,782.01
+Annual Report 2022-23 219
 
 === Page 229 ===
 Standalone
@@ -880,6 +1014,64 @@ Overdraft against Deposit with Banks Nil Nil Nil Nil
 External Commercial Borrowings 45,359.21 Nil 76,815.78 Nil
 *Principal amounts of loans and advances availed
 268 Muthoot Finance Limited
+
+=== Page 285 ===
+Standalone
+Financial
+Statements
+Notes
+forming part of Financial Statements
+(` in millions, except for share data and unless otherwise stated)
+11 Breach of Covenant
+During the financial yearended March 31, 2023, no bank or financial institution or debenture trustee has issued anynotice
+of breach of covenant in respect of loans availed or debt securities issued by the Company.
+12 Divergence in Asset Classification and Provisioning as assessed/ identified by RBI
+Sl. As at As at
+Particulars
+No March 31, 2022 March 31, 2021
+(a) The additional provisioning requirements assesssed by RBI (or National Housing Bank Nil Nil
+(NHB) in the case of Housing Finance Companies) exceeds 5 percent of the reported profits
+before tax and impairment loss on financial instruments for the reference period or
+(b) the additional Gross NPAs identified by RBI/NHB exceeds 5 per cents of the reported Nil Nil
+Gross NPA for the reference period.
+Note 53: Disclosure required as per Reserve Bank of India Notification No. DOR (NBFC). CC . PD.
+No.109/ 22.10.106 /2019-20 dated March 13, 2020
+In accordance with the regulatory guidance on implementation of Ind AS issued by RBI on March 13, 2020, the company has
+computed provisions as per Income Recognition Asset Classification and Provisioning (IRACP) norms issued by RBI solely
+for comparative purposes as specified therein. A comparison between provisions required under IRACP and impairment
+allowances made under Ind AS 109 is given below:
+As at March 31, 2023
+Asset
+Loss Allowances Difference
+Asset Classification as per RBI classification Gross Carrying Provisions
+(Provisions) as Net Carrying between Ind AS
+Norms as per Ind AS Amount as per required as per
+required under Amount 109 provisions
+109 Ind AS IRACP norms
+Ind AS 109 and IRACP norms
+(1) (2) (3) (4) (5)=(3)-(4) (6) (7)=(4)-(6)
+Performing Assets
+Standard Stage 1 616,703.14 5,092.92 611,610.22 2,350.55 2,742.37
+Stage 2 9,941.24 99.98 9,841.26 27.05 72.93
+Subtotal 626,644.38 5,192.90 621,451.48 2,377.60 2,815.30
+Non-Performing Assets
+(NPA)
+Substandard Stage 3 22,463.47 2,289.12 20,174.35 3,589.80 (1,300.68)
+Doubtful - up to 1 year Stage 3 1,153.22 122.63 1,030.59 286.27 (163.64)
+1 to 3 years Stage 3 162.79 17.84 144.95 51.62 (33.78)
+More than 3 years Stage 3 206.47 35.12 171.35 125.40 (90.28)
+Subtotal for doubtful 1,522.48 175.59 1,346.89 463.29 (287.70)
+Loss Stage 3 - - - - -
+Subtotal for NPA 23,985.95 2,464.71 21,521.24 4,053.09 (1,588.38)
+Other items such Stage 1 9,549.28 6.88 9,542.40 - 6.88
+as guarantees, loan
+commitments, etc. which
+are in the scope of Ind AS
+109 but not covered under
+current Income Recognition,
+Asset Classification and
+Provisioning (IRACP) norms
+Annual Report 2022-23 281
 
 === Page 287 ===
 Standalone

@@ -72,20 +72,6 @@
     },
     {
       "key": "ABFL",
-      "type": "annual",
-      "period": "FY26",
-      "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf",
-      "via": "annual report",
-      "title": "FY26 annual report – notes to accounts",
-      "file": "ABFL/FY26__annual__0b5f95440234.txt",
-      "id": "0b5f95440234",
-      "pages": 615,
-      "kept": 21,
-      "added": "2026-12-30T05:22:48.339Z"
-    },
-    {
-      "key": "ABFL",
       "type": "annual_consol",
       "period": "FY26",
       "filed": null,
@@ -97,6 +83,20 @@
       "pages": 615,
       "kept": 26,
       "added": "2027-01-02T06:00:45.177Z"
+    },
+    {
+      "key": "ABFL",
+      "type": "annual",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – standalone notes to accounts",
+      "file": "ABFL/FY26__annual__0b5f95440234.txt",
+      "id": "0b5f95440234",
+      "pages": 615,
+      "kept": 26,
+      "added": "2027-01-02T09:44:23.210Z"
     },
     {
       "key": "ABFL",
@@ -291,8 +291,8 @@
       "file": "BFL/FY26__annual_consol__f972746a38c2.txt",
       "id": "f972746a38c2",
       "pages": 515,
-      "kept": 11,
-      "added": "2027-01-02T05:52:07.145Z"
+      "kept": 19,
+      "added": "2027-01-02T09:40:05.483Z"
     },
     {
       "key": "BFL",
@@ -912,20 +912,6 @@
     },
     {
       "key": "CHOLA",
-      "type": "annual",
-      "period": "FY23",
-      "filed": null,
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_22274_CHOLAFIN_2022_2023_10072023223519_07112023070000.zip",
-      "via": "annual report",
-      "title": "FY23 annual report – notes to accounts",
-      "file": "CHOLA/FY23__annual__67fcdd22d39b.txt",
-      "id": "67fcdd22d39b",
-      "pages": 330,
-      "kept": 17,
-      "added": "2026-12-30T05:18:57.339Z"
-    },
-    {
-      "key": "CHOLA",
       "type": "annual_consol",
       "period": "FY23",
       "filed": null,
@@ -941,16 +927,16 @@
     {
       "key": "CHOLA",
       "type": "annual",
-      "period": "FY22",
+      "period": "FY23",
       "filed": null,
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20279_CHOLAFIN_2021_2022_07072022231803_07082022070003.zip",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_22274_CHOLAFIN_2022_2023_10072023223519_07112023070000.zip",
       "via": "annual report",
-      "title": "FY22 annual report – notes to accounts",
-      "file": "CHOLA/FY22__annual__97c49d1e4116.txt",
-      "id": "97c49d1e4116",
-      "pages": 284,
-      "kept": 14,
-      "added": "2026-12-30T05:19:01.020Z"
+      "title": "FY23 annual report – standalone notes to accounts",
+      "file": "CHOLA/FY23__annual__67fcdd22d39b.txt",
+      "id": "67fcdd22d39b",
+      "pages": 330,
+      "kept": 20,
+      "added": "2027-01-02T09:40:39.985Z"
     },
     {
       "key": "CHOLA",
@@ -965,6 +951,20 @@
       "pages": 284,
       "kept": 14,
       "added": "2027-01-02T05:57:22.566Z"
+    },
+    {
+      "key": "CHOLA",
+      "type": "annual",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20279_CHOLAFIN_2021_2022_07072022231803_07082022070003.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – standalone notes to accounts",
+      "file": "CHOLA/FY22__annual__97c49d1e4116.txt",
+      "id": "97c49d1e4116",
+      "pages": 284,
+      "kept": 17,
+      "added": "2027-01-02T09:40:43.616Z"
     },
     {
       "key": "HDB",
@@ -1309,12 +1309,12 @@
       "filed": null,
       "url": "https://nsearchives.nseindia.in/annual_reports/AR_29509_IIFL_2025_2026_A_22322551_30062026231858.pdf",
       "via": "annual report",
-      "title": "FY26 annual report – notes to accounts",
+      "title": "FY26 annual report – standalone notes to accounts",
       "file": "IIFL/FY26__annual__77a00bc1587e.txt",
       "id": "77a00bc1587e",
       "pages": 534,
-      "kept": 24,
-      "added": "2026-12-30T05:24:34.892Z"
+      "kept": 26,
+      "added": "2027-01-02T09:45:05.875Z"
     },
     {
       "key": "IIFL",
@@ -1402,20 +1402,6 @@
     },
     {
       "key": "IIFL",
-      "type": "annual",
-      "period": "FY25",
-      "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf",
-      "via": "annual report",
-      "title": "FY25 annual report – notes to accounts",
-      "file": "IIFL/FY25__annual__e21a3078afb3.txt",
-      "id": "e21a3078afb3",
-      "pages": 568,
-      "kept": 20,
-      "added": "2026-12-30T05:24:42.535Z"
-    },
-    {
-      "key": "IIFL",
       "type": "annual_consol",
       "period": "FY25",
       "filed": null,
@@ -1427,6 +1413,20 @@
       "pages": 568,
       "kept": 14,
       "added": "2027-01-02T06:02:58.964Z"
+    },
+    {
+      "key": "IIFL",
+      "type": "annual",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – standalone notes to accounts",
+      "file": "IIFL/FY25__annual__e21a3078afb3.txt",
+      "id": "e21a3078afb3",
+      "pages": 568,
+      "kept": 24,
+      "added": "2027-01-02T09:45:12.970Z"
     },
     {
       "key": "IIFL",
@@ -1458,20 +1458,6 @@
     },
     {
       "key": "IIFL",
-      "type": "annual",
-      "period": "FY24",
-      "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26331_IIFL_2023_2024_18102024122016.pdf",
-      "via": "annual report",
-      "title": "FY24 annual report – notes to accounts",
-      "file": "IIFL/FY24__annual__f5537eb51e2e.txt",
-      "id": "f5537eb51e2e",
-      "pages": 504,
-      "kept": 19,
-      "added": "2026-12-30T05:24:49.269Z"
-    },
-    {
-      "key": "IIFL",
       "type": "annual_consol",
       "period": "FY24",
       "filed": null,
@@ -1487,16 +1473,16 @@
     {
       "key": "IIFL",
       "type": "annual",
-      "period": "FY23",
+      "period": "FY24",
       "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26331_IIFL_2023_2024_18102024122016.pdf",
       "via": "annual report",
-      "title": "FY23 annual report – notes to accounts",
-      "file": "IIFL/FY23__annual__5fe74ac7480d.txt",
-      "id": "5fe74ac7480d",
-      "pages": 491,
-      "kept": 14,
-      "added": "2026-12-30T05:24:54.372Z"
+      "title": "FY24 annual report – standalone notes to accounts",
+      "file": "IIFL/FY24__annual__f5537eb51e2e.txt",
+      "id": "f5537eb51e2e",
+      "pages": 504,
+      "kept": 22,
+      "added": "2027-01-02T09:45:18.481Z"
     },
     {
       "key": "IIFL",
@@ -1511,6 +1497,20 @@
       "pages": 491,
       "kept": 14,
       "added": "2027-01-02T06:03:14.006Z"
+    },
+    {
+      "key": "IIFL",
+      "type": "annual",
+      "period": "FY23",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
+      "via": "annual report",
+      "title": "FY23 annual report – standalone notes to accounts",
+      "file": "IIFL/FY23__annual__5fe74ac7480d.txt",
+      "id": "5fe74ac7480d",
+      "pages": 491,
+      "kept": 18,
+      "added": "2027-01-02T09:45:27.115Z"
     },
     {
       "key": "LTF",
@@ -1831,8 +1831,8 @@
       "file": "LTF/FY22__annual_consol__cc3711aded91.txt",
       "id": "cc3711aded91",
       "pages": 302,
-      "kept": 10,
-      "added": "2027-01-02T06:01:45.642Z"
+      "kept": 12,
+      "added": "2027-01-02T09:44:41.289Z"
     },
     {
       "key": "MAHINDRA",
@@ -2368,20 +2368,6 @@
     },
     {
       "key": "MUTHOOT",
-      "type": "annual",
-      "period": "FY25",
-      "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_27357_MUTHOOTFIN_2024_2025_A_08082025173533.pdf",
-      "via": "annual report",
-      "title": "FY25 annual report – notes to accounts",
-      "file": "MUTHOOT/FY25__annual__dcbdda34197d.txt",
-      "id": "dcbdda34197d",
-      "pages": 444,
-      "kept": 23,
-      "added": "2026-12-30T05:22:21.042Z"
-    },
-    {
-      "key": "MUTHOOT",
       "type": "annual_consol",
       "period": "FY25",
       "filed": null,
@@ -2393,6 +2379,20 @@
       "pages": 444,
       "kept": 27,
       "added": "2027-01-02T06:00:16.110Z"
+    },
+    {
+      "key": "MUTHOOT",
+      "type": "annual",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_27357_MUTHOOTFIN_2024_2025_A_08082025173533.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – standalone notes to accounts",
+      "file": "MUTHOOT/FY25__annual__dcbdda34197d.txt",
+      "id": "dcbdda34197d",
+      "pages": 444,
+      "kept": 28,
+      "added": "2027-01-02T09:43:58.869Z"
     },
     {
       "key": "MUTHOOT",
@@ -2424,20 +2424,6 @@
     },
     {
       "key": "MUTHOOT",
-      "type": "annual",
-      "period": "FY24",
-      "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26164_MUTHOOTFIN_2023_2024_0709202418949.pdf",
-      "via": "annual report",
-      "title": "FY24 annual report – notes to accounts",
-      "file": "MUTHOOT/FY24__annual__2693a6d64d87.txt",
-      "id": "2693a6d64d87",
-      "pages": 428,
-      "kept": 27,
-      "added": "2026-12-30T05:22:26.478Z"
-    },
-    {
-      "key": "MUTHOOT",
       "type": "annual_consol",
       "period": "FY24",
       "filed": null,
@@ -2453,16 +2439,16 @@
     {
       "key": "MUTHOOT",
       "type": "annual",
-      "period": "FY23",
+      "period": "FY24",
       "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_23731_MUTHOOTFIN_2022_2023_07092023132020_09072023140003.zip",
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26164_MUTHOOTFIN_2023_2024_0709202418949.pdf",
       "via": "annual report",
-      "title": "FY23 annual report – notes to accounts",
-      "file": "MUTHOOT/FY23__annual__6d0a8c9fb72a.txt",
-      "id": "6d0a8c9fb72a",
-      "pages": 430,
-      "kept": 20,
-      "added": "2026-12-30T05:22:32.018Z"
+      "title": "FY24 annual report – standalone notes to accounts",
+      "file": "MUTHOOT/FY24__annual__2693a6d64d87.txt",
+      "id": "2693a6d64d87",
+      "pages": 428,
+      "kept": 30,
+      "added": "2027-01-02T09:44:06.323Z"
     },
     {
       "key": "MUTHOOT",
@@ -2481,16 +2467,16 @@
     {
       "key": "MUTHOOT",
       "type": "annual",
-      "period": "FY22",
+      "period": "FY23",
       "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20660_MUTHOOTFIN_2021_2022_08082022131537_08082022140005.zip",
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_23731_MUTHOOTFIN_2022_2023_07092023132020_09072023140003.zip",
       "via": "annual report",
-      "title": "FY22 annual report – notes to accounts",
-      "file": "MUTHOOT/FY22__annual__69329e0c2b26.txt",
-      "id": "69329e0c2b26",
-      "pages": 383,
-      "kept": 20,
-      "added": "2026-12-30T05:22:36.728Z"
+      "title": "FY23 annual report – standalone notes to accounts",
+      "file": "MUTHOOT/FY23__annual__6d0a8c9fb72a.txt",
+      "id": "6d0a8c9fb72a",
+      "pages": 430,
+      "kept": 24,
+      "added": "2027-01-02T09:44:10.008Z"
     },
     {
       "key": "MUTHOOT",
@@ -2505,6 +2491,20 @@
       "pages": 383,
       "kept": 19,
       "added": "2027-01-02T06:00:34.018Z"
+    },
+    {
+      "key": "MUTHOOT",
+      "type": "annual",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20660_MUTHOOTFIN_2021_2022_08082022131537_08082022140005.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – standalone notes to accounts",
+      "file": "MUTHOOT/FY22__annual__69329e0c2b26.txt",
+      "id": "69329e0c2b26",
+      "pages": 383,
+      "kept": 23,
+      "added": "2027-01-02T09:44:13.832Z"
     },
     {
       "key": "POONAWALLA",
@@ -2825,8 +2825,8 @@
       "file": "POONAWALLA/FY22__annual_consol__534fc2669df8.txt",
       "id": "534fc2669df8",
       "pages": 418,
-      "kept": 14,
-      "added": "2027-01-02T06:02:19.699Z"
+      "kept": 16,
+      "added": "2027-01-02T09:44:45.730Z"
     },
     {
       "key": "SHRIRAM",
@@ -3250,20 +3250,6 @@
     },
     {
       "key": "SUNDARAM",
-      "type": "annual",
-      "period": "FY26",
-      "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_29484_SUNDARMFIN_2025_2026_A_8222403_29062026184633.pdf",
-      "via": "annual report",
-      "title": "FY26 annual report – notes to accounts",
-      "file": "SUNDARAM/FY26__annual__e6e6e9cabc99.txt",
-      "id": "e6e6e9cabc99",
-      "pages": 339,
-      "kept": 11,
-      "added": "2026-12-30T05:24:15.875Z"
-    },
-    {
-      "key": "SUNDARAM",
       "type": "annual_consol",
       "period": "FY26",
       "filed": null,
@@ -3275,6 +3261,20 @@
       "pages": 339,
       "kept": 15,
       "added": "2027-01-02T06:02:25.709Z"
+    },
+    {
+      "key": "SUNDARAM",
+      "type": "annual",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_29484_SUNDARMFIN_2025_2026_A_8222403_29062026184633.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – standalone notes to accounts",
+      "file": "SUNDARAM/FY26__annual__e6e6e9cabc99.txt",
+      "id": "e6e6e9cabc99",
+      "pages": 339,
+      "kept": 14,
+      "added": "2027-01-02T09:44:49.151Z"
     },
     {
       "key": "SUNDARAM",
@@ -3390,20 +3390,6 @@
     },
     {
       "key": "SUNDARAM",
-      "type": "annual",
-      "period": "FY25",
-      "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26630_SUNDARMFIN_2024_2025_A_27062025200019.pdf",
-      "via": "annual report",
-      "title": "FY25 annual report – notes to accounts",
-      "file": "SUNDARAM/FY25__annual__6c68e1404ad4.txt",
-      "id": "6c68e1404ad4",
-      "pages": 339,
-      "kept": 13,
-      "added": "2026-12-30T05:24:18.447Z"
-    },
-    {
-      "key": "SUNDARAM",
       "type": "annual_consol",
       "period": "FY25",
       "filed": null,
@@ -3415,6 +3401,20 @@
       "pages": 339,
       "kept": 18,
       "added": "2027-01-02T06:02:30.685Z"
+    },
+    {
+      "key": "SUNDARAM",
+      "type": "annual",
+      "period": "FY25",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26630_SUNDARMFIN_2024_2025_A_27062025200019.pdf",
+      "via": "annual report",
+      "title": "FY25 annual report – standalone notes to accounts",
+      "file": "SUNDARAM/FY25__annual__6c68e1404ad4.txt",
+      "id": "6c68e1404ad4",
+      "pages": 339,
+      "kept": 16,
+      "added": "2027-01-02T09:44:51.289Z"
     },
     {
       "key": "SUNDARAM",
@@ -3446,20 +3446,6 @@
     },
     {
       "key": "SUNDARAM",
-      "type": "annual",
-      "period": "FY24",
-      "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_24614_SUNDARMFIN_2023_2024_22072024173436.pdf",
-      "via": "annual report",
-      "title": "FY24 annual report – notes to accounts",
-      "file": "SUNDARAM/FY24__annual__a6811a14cc49.txt",
-      "id": "a6811a14cc49",
-      "pages": 331,
-      "kept": 19,
-      "added": "2026-12-30T05:24:20.832Z"
-    },
-    {
-      "key": "SUNDARAM",
       "type": "annual_consol",
       "period": "FY24",
       "filed": null,
@@ -3475,16 +3461,16 @@
     {
       "key": "SUNDARAM",
       "type": "annual",
-      "period": "FY23",
+      "period": "FY24",
       "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22100_SUNDARMFIN_2022_2023_28062023180515.zip",
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_24614_SUNDARMFIN_2023_2024_22072024173436.pdf",
       "via": "annual report",
-      "title": "FY23 annual report – notes to accounts",
-      "file": "SUNDARAM/FY23__annual__a19be2396111.txt",
-      "id": "a19be2396111",
-      "pages": 311,
-      "kept": 19,
-      "added": "2026-12-30T05:24:23.284Z"
+      "title": "FY24 annual report – standalone notes to accounts",
+      "file": "SUNDARAM/FY24__annual__a6811a14cc49.txt",
+      "id": "a6811a14cc49",
+      "pages": 331,
+      "kept": 21,
+      "added": "2027-01-02T09:44:53.157Z"
     },
     {
       "key": "SUNDARAM",
@@ -3503,16 +3489,16 @@
     {
       "key": "SUNDARAM",
       "type": "annual",
-      "period": "FY22",
+      "period": "FY23",
       "filed": null,
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22100_SUNDARMFIN_2022_2023_28062023180515.zip",
       "via": "annual report",
-      "title": "FY22 annual report – notes to accounts",
-      "file": "SUNDARAM/FY22__annual__b30e8a669d18.txt",
-      "id": "b30e8a669d18",
-      "pages": 247,
-      "kept": 18,
-      "added": "2026-12-30T05:24:25.949Z"
+      "title": "FY23 annual report – standalone notes to accounts",
+      "file": "SUNDARAM/FY23__annual__a19be2396111.txt",
+      "id": "a19be2396111",
+      "pages": 311,
+      "kept": 22,
+      "added": "2027-01-02T09:44:55.153Z"
     },
     {
       "key": "SUNDARAM",
@@ -3529,6 +3515,20 @@
       "added": "2027-01-02T06:02:40.281Z"
     },
     {
+      "key": "SUNDARAM",
+      "type": "annual",
+      "period": "FY22",
+      "filed": null,
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
+      "via": "annual report",
+      "title": "FY22 annual report – standalone notes to accounts",
+      "file": "SUNDARAM/FY22__annual__b30e8a669d18.txt",
+      "id": "b30e8a669d18",
+      "pages": 247,
+      "kept": 21,
+      "added": "2027-01-02T09:44:57.406Z"
+    },
+    {
       "key": "TATACAP",
       "type": "kid",
       "period": "Q2 FY27",
@@ -3541,20 +3541,6 @@
       "pages": 734,
       "kept": 40,
       "added": "2026-12-29T05:02:54.361Z"
-    },
-    {
-      "key": "TATACAP",
-      "type": "annual",
-      "period": "FY26",
-      "filed": null,
-      "url": "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/25-26/tata-capital-limited-annual-report-fy-2025-26.pdf",
-      "via": "annual report",
-      "title": "FY26 annual report – notes to accounts",
-      "file": "TATACAP/FY26__annual__3faf3c16875f.txt",
-      "id": "3faf3c16875f",
-      "pages": 584,
-      "kept": 16,
-      "added": "2026-12-30T05:21:53.873Z"
     },
     {
       "key": "TATACAP",
@@ -3573,16 +3559,30 @@
     {
       "key": "TATACAP",
       "type": "annual",
+      "period": "FY26",
+      "filed": null,
+      "url": "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/25-26/tata-capital-limited-annual-report-fy-2025-26.pdf",
+      "via": "annual report",
+      "title": "FY26 annual report – standalone notes to accounts",
+      "file": "TATACAP/FY26__annual__3faf3c16875f.txt",
+      "id": "3faf3c16875f",
+      "pages": 584,
+      "kept": 20,
+      "added": "2027-01-02T09:43:42.173Z"
+    },
+    {
+      "key": "TATACAP",
+      "type": "annual",
       "period": "FY23",
       "filed": null,
       "url": "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/22-23/tata-capital-limited-annual-report-fy-2022-23.pdf",
       "via": "annual report",
-      "title": "FY23 annual report – notes to accounts",
+      "title": "FY23 annual report – standalone notes to accounts",
       "file": "TATACAP/FY23__annual__7b464722491c.txt",
       "id": "7b464722491c",
       "pages": 392,
-      "kept": 19,
-      "added": "2026-12-30T05:22:00.558Z"
+      "kept": 22,
+      "added": "2027-01-02T09:43:45.239Z"
     },
     {
       "key": "TATACAP",
@@ -3591,15 +3591,15 @@
       "filed": null,
       "url": "https://www.tatacapital.com/content/dam/tata-capital/pdf/investors-and-financial-reports/annual-reports/21-22/TATA%20Capital%20-%20Annual%20Report%20FY%202021-22.pdf",
       "via": "annual report",
-      "title": "FY22 annual report – notes to accounts",
+      "title": "FY22 annual report – standalone notes to accounts",
       "file": "TATACAP/FY22__annual__5f83b09cab58.txt",
       "id": "5f83b09cab58",
       "pages": 357,
-      "kept": 15,
-      "added": "2026-12-30T05:22:06.911Z"
+      "kept": 19,
+      "added": "2027-01-02T09:43:48.157Z"
     }
   ],
-  "generated_at": "2027-01-02T08:35:27.278Z",
+  "generated_at": "2027-01-02T09:47:38.892Z",
   "quarters": [
     "Q3 FY27",
     "Q2 FY27",

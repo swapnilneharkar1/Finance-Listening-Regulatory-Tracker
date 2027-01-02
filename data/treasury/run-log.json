@@ -1,5 +1,5 @@
 {
- "started": "2027-01-02T08:29:50.918Z",
+ "started": "2027-01-02T09:39:44.968Z",
  "companies": {
   "BFL": {
    "reports": [
@@ -434,11 +434,11 @@
  "quarterly": [
   "BFL: split from annual-report notes for FY26 borrowings (4 notes), FY26 investments, FY25 borrowings (4 notes), FY25 investments, FY24 borrowings (4 notes), FY24 investments, FY23 borrowings (4 notes), FY23 investments, FY22 borrowings (4 notes)",
   "BFL: quarter totals checked against the annual balance sheets: Q4 FY26 254333 -> 322818 (presentation); Q3 FY26 71037 -> 306915 (presentation); Q2 FY26 72731 dropped (no document figure near 299018); Q1 FY26 355331 -> 283222 (presentation); Q4 FY25 92841 -> 275218 (presentation)",
-  "MAHINDRA: split from annual-report notes for FY26 borrowings (4 notes), FY26 investments, FY25 borrowings (4 notes), FY22 borrowings (4 notes)",
+  "MAHINDRA: split from annual-report notes for FY26 borrowings (4 notes), FY25 borrowings (4 notes), FY22 borrowings (4 notes), FY22 investments",
   "SHRIRAM: split from annual-report notes for FY26 borrowings (4 notes), FY26 investments, FY25 borrowings (4 notes), FY25 investments, FY24 borrowings (4 notes), FY24 investments, FY23 borrowings (4 notes), FY23 investments, FY22 borrowings (4 notes), FY22 investments",
   "SHRIRAM: quarter totals checked against the annual balance sheets: Q1 FY27 1075 dropped (no document figure near 255103); Q3 FY26 168957 dropped (no document figure near 246567); Q1 FY26 164128 dropped (no document figure near 238320)",
   "CHOLA: split from annual-report notes for FY26 borrowings (3 notes), FY26 investments, FY25 borrowings (3 notes), FY25 investments, FY24 borrowings (3 notes), FY23 borrowings (2 notes), FY22 borrowings (3 notes)",
-  "HDB: split from annual-report notes for FY26 borrowings (3 notes), FY26 investments, FY25 borrowings (2 notes), FY25 investments, FY24 borrowings (3 notes), FY24 investments, FY23 borrowings (3 notes), FY23 investments, FY22 borrowings (3 notes), FY22 investments",
+  "HDB: split from annual-report notes for FY26 borrowings (3 notes), FY26 investments, FY25 borrowings (3 notes), FY25 investments, FY24 borrowings (3 notes), FY24 investments, FY23 borrowings (3 notes), FY23 investments, FY22 borrowings (3 notes), FY22 investments",
   "HDB: quarter totals checked against the annual balance sheets: Q1 FY26 40 dropped (no document figure near 90556)",
   "TATACAP: split from annual-report notes for FY26 borrowings (3 notes), FY23 borrowings (2 notes), FY22 borrowings (2 notes)",
   "TATACAP: quarter totals checked against the annual balance sheets: Q2 FY27 260846 dropped (no document figure near 169371)",
@@ -456,13 +456,13 @@
   "IIFL: quarter totals checked against the annual balance sheets: Q2 FY27 83794 -> 55027 (presentation); Q1 FY26 55027 dropped (no document figure near 28283); Q4 FY25 54718 dropped (no document figure near 24713)"
  ],
  "quarterly_consolidated": [
-  "BFL: split from annual-report notes for FY26 investments, FY25 borrowings (3 notes), FY25 investments, FY24 investments, FY23 borrowings (3 notes), FY22 borrowings (4 notes), FY22 investments",
+  "BFL: split from annual-report notes for FY26 investments, FY25 borrowings (3 notes), FY25 investments, FY24 investments, FY23 borrowings (4 notes), FY23 investments, FY22 borrowings (4 notes), FY22 investments",
   "BFL: quarter totals checked against the annual balance sheets: Q2 FY27 70479 dropped (no document figure near 479596); Q4 FY26 241981 dropped (no document figure near 435112); Q4 FY25 289846 dropped (no document figure near 361249)",
-  "MAHINDRA: split from annual-report notes for FY26 borrowings (4 notes), FY25 borrowings (3 notes), FY23 borrowings (4 notes), FY22 borrowings (4 notes)",
-  "SHRIRAM: split from annual-report notes for FY26 borrowings (4 notes), FY26 investments, FY25 borrowings (4 notes), FY25 investments, FY24 borrowings (4 notes), FY24 investments, FY23 borrowings (4 notes), FY23 investments, FY22 borrowings (4 notes), FY22 investments",
+  "MAHINDRA: split from annual-report notes for FY26 borrowings (4 notes), FY25 borrowings (3 notes), FY23 borrowings (4 notes), FY22 borrowings (4 notes), FY22 investments",
+  "SHRIRAM: split from annual-report notes for FY26 borrowings (4 notes), FY26 investments, FY25 borrowings (4 notes), FY25 investments, FY24 borrowings (4 notes), FY23 borrowings (4 notes), FY23 investments, FY22 borrowings (4 notes), FY22 investments",
   "SHRIRAM: quarter totals checked against the annual balance sheets: Q1 FY27 1075 dropped (no document figure near 255106); Q3 FY26 40095 dropped (no document figure near 246568); Q1 FY26 164128 dropped (no document figure near 238321)",
   "CHOLA: split from annual-report notes for FY26 borrowings (3 notes), FY26 investments, FY25 investments, FY24 borrowings (3 notes), FY24 investments, FY23 borrowings (3 notes), FY22 borrowings (3 notes), FY22 investments",
-  "HDB: split from annual-report notes for FY25 borrowings (2 notes), FY25 investments, FY24 borrowings (2 notes), FY24 investments, FY23 borrowings (3 notes), FY23 investments, FY22 borrowings (3 notes), FY22 investments",
+  "HDB: split from annual-report notes for FY25 borrowings (3 notes), FY25 investments, FY24 borrowings (3 notes), FY24 investments, FY23 borrowings (3 notes), FY23 investments, FY22 borrowings (3 notes), FY22 investments",
   "TATACAP: split from annual-report notes for FY26 borrowings (3 notes), FY26 investments",
   "MUTHOOT: split from annual-report notes for FY25 borrowings (4 notes), FY25 investments, FY24 investments, FY23 borrowings (4 notes), FY23 investments, FY22 borrowings (4 notes), FY22 investments",
   "MUTHOOT: quarter totals checked against the annual balance sheets: Q4 FY26 99369 -> 138517 (presentation)",
@@ -470,11 +470,11 @@
   "ABFL: split from annual-report notes for FY26 borrowings (3 notes), FY26 investments",
   "LTF: split from annual-report notes for FY26 borrowings (3 notes), FY26 investments, FY25 borrowings (3 notes), FY25 investments, FY24 borrowings (3 notes), FY22 borrowings (3 notes)",
   "LTF: quarter totals checked against the annual balance sheets: Q3 FY26 44587 -> 102551 (presentation); Q2 FY26 34719 dropped (no document figure near 101067)",
-  "POONAWALLA: split from annual-report notes for FY26 borrowings (2 notes), FY26 investments, FY25 borrowings (3 notes), FY24 borrowings (3 notes), FY23 borrowings (3 notes), FY23 investments, FY22 borrowings (3 notes)",
+  "POONAWALLA: split from annual-report notes for FY26 borrowings (3 notes), FY26 investments, FY25 borrowings (3 notes), FY25 investments, FY24 borrowings (3 notes), FY23 borrowings (3 notes), FY23 investments, FY22 borrowings (3 notes)",
   "POONAWALLA: quarter totals checked against the annual balance sheets: Q1 FY26 11283 dropped (no document figure near 31435)",
   "SUNDARAM: split from annual-report notes for FY26 borrowings (4 notes), FY26 investments, FY25 borrowings (4 notes), FY25 investments, FY24 borrowings (3 notes), FY23 borrowings (3 notes), FY22 borrowings (4 notes), FY22 investments",
   "SUNDARAM: quarter totals checked against the annual balance sheets: Q2 FY26 38018 dropped (no document figure near 65360)",
   "IIFL: split from annual-report notes for FY25 borrowings (2 notes), FY25 investments, FY24 borrowings (3 notes), FY24 investments, FY23 borrowings (1 note), FY23 investments"
  ],
- "finished": "2027-01-02T08:33:33.731Z"
+ "finished": "2027-01-02T09:45:30.167Z"
 }

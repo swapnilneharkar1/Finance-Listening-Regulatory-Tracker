@@ -25,11 +25,11 @@
  ],
  "quarterly_status": {
   "documents": 257,
-  "collected_at": "2027-01-02T06:05:22.036Z",
+  "collected_at": "2027-01-02T08:35:27.278Z",
   "extracted_at": "2027-01-02T06:57:50.582Z"
  },
- "generated_at": "2027-01-02T08:33:33.702Z",
- "fingerprint": "13b58c8e84b8c78b",
+ "generated_at": "2027-01-02T09:45:30.135Z",
+ "fingerprint": "5605a4b430c3edf0",
  "companies": [
   {
    "key": "BFL",
@@ -2949,195 +2949,51 @@
     ],
     "rows": [
      {
-      "label": "Units of mutual funds",
-      "category": "Mutual funds",
-      "values": {
-       "FY26": 83.24
-      },
-      "pages": {
-       "FY26": 190
-      },
-      "src": "annual-note",
-      "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
-      "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
-      }
-     },
-     {
-      "label": "Government securities",
-      "category": "Government securities",
-      "values": {
-       "FY26": 4072.29
-      },
-      "pages": {
-       "FY26": 189
-      },
-      "src": "annual-note",
-      "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
-      "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
-      }
-     },
-     {
-      "label": "Commercial Papers",
-      "category": "Commercial paper",
-      "values": {
-       "FY26": 748.8
-      },
-      "pages": {
-       "FY26": 189
-      },
-      "src": "annual-note",
-      "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
-      "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
-      }
-     },
-     {
-      "label": "Certificate of deposits",
-      "category": "Certificates of deposit",
-      "values": {
-       "FY26": 302.41
-      },
-      "pages": {
-       "FY26": 189
-      },
-      "src": "annual-note",
-      "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
-      "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
-      }
-     },
-     {
-      "label": "Investment in Bonds",
-      "category": "Bonds & NCDs",
-      "values": {
-       "FY26": 129.05
-      },
-      "pages": {
-       "FY26": 189
-      },
-      "src": "annual-note",
-      "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
-      "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
-      }
-     },
-     {
-      "label": "Non-Convertible Debentures of Jyoti Structures Limited (Assets acquired in satisfaction of debt)",
+      "label": "Associates -49% Ownership in Mahindra FinanceUSA, LLC (Joint venture entity with DeLage Landen Financial Services INC. inUnited States of America)",
       "category": "Subsidiaries, associates & JVs",
       "values": {
-       "FY26": 25.54
+       "FY22": 0.5
       },
       "pages": {
-       "FY26": 189
+       "FY22": 137
       },
       "src": "annual-note",
       "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip",
       "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
+       "FY22": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip"
       }
      },
      {
-      "label": "Equity investment in Smartshift Logistics Solutions Private Limited",
-      "category": "Subsidiaries, associates & JVs",
-      "values": {
-       "FY26": 0.1
-      },
-      "pages": {
-       "FY26": 189
-      },
-      "src": "annual-note",
-      "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
-      "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
-      }
-     },
-     {
-      "label": "Equity shares of Jyoti Structures Limited (Assets acquired in satisfaction of debt)",
-      "category": "Subsidiaries, associates & JVs",
-      "values": {
-       "FY26": 206.84
-      },
-      "pages": {
-       "FY26": 189
-      },
-      "src": "annual-note",
-      "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
-      "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
-      }
-     },
-     {
-      "label": "Mahindra Insurance Brokers Limited (1,03,09,280 equity shares of face value of each)",
-      "category": "Subsidiaries, associates & JVs",
-      "values": {
-       "FY26": 799.3
-      },
-      "pages": {
-       "FY26": 189
-      },
-      "src": "annual-note",
-      "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
-      "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
-      }
-     },
-     {
-      "label": "Mahindra Rural Housing Finance Limited (12,09,52,678 equity shares of face value of",
-      "category": "Subsidiaries, associates & JVs",
-      "values": {
-       "FY26": 210.55
-      },
-      "pages": {
-       "FY26": 189
-      },
-      "src": "annual-note",
-      "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
-      "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
-      }
-     },
-     {
-      "label": "New Democratic Electoral Trust",
+      "label": "Less : Allowance for Impairment loss (C)",
       "category": "Other investments",
       "values": {
-       "FY26": 77.97
+       "FY22": 1.61
       },
       "pages": {
-       "FY26": 189
+       "FY22": 137
       },
       "src": "annual-note",
       "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip",
       "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
+       "FY22": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip"
       }
      },
      {
-      "label": "Mahindra Finance CSR Foundation (1,000 equity shares of face value of",
-      "category": "Equity",
+      "label": "Total - Net D (A-C)",
+      "category": "Other investments",
       "values": {
-       "FY26": 78.12
+       "FY22": 8440.27
       },
       "pages": {
-       "FY26": 189
+       "FY22": 137
       },
       "src": "annual-note",
       "note": "8",
-      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip",
       "urls": {
-       "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29455_M&MFIN_2025_2026_A_14497256_25062026233609.pdf"
+       "FY22": "https://nsearchives.nseindia.com/annual_reports/AR_20324_M&MFIN_2021_2022_11072022203700_07112022210004.zip"
       }
      }
     ],
@@ -3151,145 +3007,43 @@
     },
     "mix": {
      "categories": [
-      "Government securities",
-      "Mutual funds",
-      "Certificates of deposit",
-      "Commercial paper",
-      "Bonds & NCDs",
       "Subsidiaries, associates & JVs",
-      "Equity",
       "Other investments"
      ],
      "amounts": {
-      "Government securities": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 4072.29
-      },
-      "Mutual funds": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 83.24
-      },
-      "Certificates of deposit": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 302.41
-      },
-      "Commercial paper": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 748.8
-      },
-      "Bonds & NCDs": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 129.05
-      },
       "Subsidiaries, associates & JVs": {
        "FY21": 0,
-       "FY22": 0,
+       "FY22": 0.5,
        "FY23": 0,
        "FY24": 0,
        "FY25": 0,
-       "FY26": 1242.33
-      },
-      "Equity": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 78.12
+       "FY26": 0
       },
       "Other investments": {
        "FY21": 0,
-       "FY22": 0,
+       "FY22": 8441.880000000001,
        "FY23": 0,
        "FY24": 0,
        "FY25": 0,
-       "FY26": 77.97
+       "FY26": 0
       }
      },
      "shares": {
-      "Government securities": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 0.5970775779026651
-      },
-      "Mutual funds": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 0.012204616465089137
-      },
-      "Certificates of deposit": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 0.04433923672762622
-      },
-      "Commercial paper": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 0.10978876512564567
-      },
-      "Bonds & NCDs": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 0.018921260870011454
-      },
       "Subsidiaries, associates & JVs": {
        "FY21": 0,
-       "FY22": 0,
+       "FY22": 0.000059239811048698674,
        "FY23": 0,
        "FY24": 0,
        "FY25": 0,
-       "FY26": 0.18214994201194362
-      },
-      "Equity": {
-       "FY21": 0,
-       "FY22": 0,
-       "FY23": 0,
-       "FY24": 0,
-       "FY25": 0,
-       "FY26": 0.011453924053973613
+       "FY26": 0
       },
       "Other investments": {
        "FY21": 0,
-       "FY22": 0,
+       "FY22": 1.000190752191577,
        "FY23": 0,
        "FY24": 0,
        "FY25": 0,
-       "FY26": 0.011431931112241712
+       "FY26": 0
       }
      }
     }
@@ -4906,7 +4660,7 @@
     },
     {
      "area": "Investment book",
-     "text": "Investment book of ₹6,820 cr in FY26; largest holding Government securities (59.7%).",
+     "text": "Investment book of ₹6,820 cr in FY26.",
      "key": "readout:MAHINDRA:Investment book"
     }
    ]
@@ -6334,6 +6088,25 @@
       }
      },
      {
+      "label": "Less : Allowance for impairment loss (C)",
+      "category": "Other investments",
+      "values": {
+       "FY25": 102.58,
+       "FY24": 76.45
+      },
+      "pages": {
+       "FY24": 222,
+       "FY25": 264
+      },
+      "src": "annual-note",
+      "note": "13",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_26597_SHRIRAMFIN_2024_2025_A_24062025170941.pdf",
+      "urls": {
+       "FY24": "https://nsearchives.nseindia.com/annual_reports/AR_24341_SHRIRAMFIN_2023_2024_06072024172245.pdf",
+       "FY25": "https://nsearchives.nseindia.com/annual_reports/AR_26597_SHRIRAMFIN_2024_2025_A_24062025170941.pdf"
+      }
+     },
+     {
       "label": "Venture Capital Fund",
       "category": "Other investments",
       "values": {
@@ -6478,8 +6251,8 @@
        "FY21": 0,
        "FY22": 1.53,
        "FY23": 1.53,
-       "FY24": 1.52,
-       "FY25": 1.52,
+       "FY24": 77.97,
+       "FY25": 104.1,
        "FY26": 0
       }
      },
@@ -6544,8 +6317,8 @@
        "FY21": 0,
        "FY22": 0.00022351559349964063,
        "FY23": 0.0001777864540666037,
-       "FY24": 0.0001426340760314696,
-       "FY25": 0.0000968073323911602,
+       "FY24": 0.007316565071166898,
+       "FY25": 0.006630028488105117,
        "FY26": 0
       }
      }
@@ -8265,11 +8038,11 @@
       }
      },
      {
-      "label": "Redeemable Non-Convertible Debentures",
+      "label": "Medium-Term - Secured",
       "category": "Secured NCDs",
       "section": "Debt Securities",
       "values": {
-       "FY23": 19682.41
+       "FY23": 15340.63
       },
       "pages": {
        "FY23": 170
@@ -8322,6 +8095,23 @@
       }
      },
      {
+      "label": "Medium-Term - Unsecured",
+      "category": "Unsecured NCDs",
+      "section": "Debt Securities",
+      "values": {
+       "FY23": 25
+      },
+      "pages": {
+       "FY23": 170
+      },
+      "src": "annual-note",
+      "note": "17",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_22274_CHOLAFIN_2022_2023_10072023223519_07112023070000.zip",
+      "urls": {
+       "FY23": "https://nsearchives.nseindia.com/annual_reports/AR_22274_CHOLAFIN_2022_2023_10072023223519_07112023070000.zip"
+      }
+     },
+     {
       "label": "Commercial Papers - Unsecured",
       "category": "Commercial paper",
       "section": "Debt Securities",
@@ -8329,10 +8119,12 @@
        "FY26": 10660.36,
        "FY25": 3971.74,
        "FY24": 3305.69,
+       "FY23": 4316.78,
        "FY22": 2766.15
       },
       "pages": {
        "FY22": 136,
+       "FY23": 170,
        "FY24": 172,
        "FY25": 170,
        "FY26": 190
@@ -8342,6 +8134,7 @@
       "url": "https://nsearchives.nseindia.com/annual_reports/AR_29596_CHOLAFIN_2025_2026_A_8171029_06072026201106.pdf",
       "urls": {
        "FY22": "https://nsearchives.nseindia.com/annual_reports/AR_20279_CHOLAFIN_2021_2022_07072022231803_07082022070003.zip",
+       "FY23": "https://nsearchives.nseindia.com/annual_reports/AR_22274_CHOLAFIN_2022_2023_10072023223519_07112023070000.zip",
        "FY24": "https://nsearchives.nseindia.com/annual_reports/AR_24313_CHOLAFIN_2023_2024_0407202423375.pdf",
        "FY25": "https://files.cholamandalam.com/Annual_Report_for_FY_2024_25_6829876a3e.pdf",
        "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29596_CHOLAFIN_2025_2026_A_8171029_06072026201106.pdf"
@@ -8767,7 +8560,7 @@
       "Secured NCDs": {
        "FY21": 9342.630000000001,
        "FY22": 10554.95,
-       "FY23": 19682.41,
+       "FY23": 15340.63,
        "FY24": 19435.62,
        "FY25": 24088.19,
        "FY26": 29322.12
@@ -8775,7 +8568,7 @@
       "Unsecured NCDs": {
        "FY21": 0,
        "FY22": 0,
-       "FY23": 0,
+       "FY23": 25,
        "FY24": 2071.45,
        "FY25": 2074.06,
        "FY26": 653.57
@@ -8783,7 +8576,7 @@
       "Commercial paper": {
        "FY21": 3015.04,
        "FY22": 2766.15,
-       "FY23": 0,
+       "FY23": 4316.78,
        "FY24": 3305.69,
        "FY25": 3971.74,
        "FY26": 10660.36
@@ -8841,7 +8634,7 @@
       "Secured NCDs": {
        "FY21": 0.14659707305775507,
        "FY22": 0.15258661192508693,
-       "FY23": 0.20216933594066971,
+       "FY23": 0.15757242024790236,
        "FY24": 0.144531141358771,
        "FY25": 0.13768920040577065,
        "FY26": 0.1390553343308678
@@ -8849,7 +8642,7 @@
       "Unsecured NCDs": {
        "FY21": 0,
        "FY22": 0,
-       "FY23": 0,
+       "FY23": 0.0002567893565125786,
        "FY24": 0.015404141095968443,
        "FY25": 0.011855422221162848,
        "FY26": 0.0030994482956425147
@@ -8857,7 +8650,7 @@
       "Commercial paper": {
        "FY21": 0.04730959474495445,
        "FY22": 0.03998857944154915,
-       "FY23": 0,
+       "FY23": 0.04434012633625477,
        "FY24": 0.024582449578571496,
        "FY25": 0.02270264826122741,
        "FY26": 0.0505550050230819
@@ -9961,26 +9754,6 @@
     ],
     "rows": [
      {
-      "label": "Privately placed redeemable Non Convertible Debenture",
-      "category": "Secured NCDs",
-      "values": {
-       "FY25": 36203.68
-      },
-      "pages": {
-       "FY25": 174
-      }
-     },
-     {
-      "label": "Commercial paper",
-      "category": "Commercial paper",
-      "values": {
-       "FY25": 3525
-      },
-      "pages": {
-       "FY25": 174
-      }
-     },
-     {
       "label": "Debt securities (balance sheet total)",
       "category": "Debt securities (not split)",
       "values": {
@@ -10056,10 +9829,12 @@
       "section": "Debt Securities",
       "values": {
        "FY26": 28876.68,
+       "FY25": 36203.68,
        "FY22": 25357.7
       },
       "pages": {
        "FY22": 122,
+       "FY25": 174,
        "FY26": 255
       },
       "src": "annual-note",
@@ -10067,6 +9842,7 @@
       "url": "https://nsearchives.nseindia.com/annual_reports/AR_29323_HDBFS_2025_2026_A_14173828_01062026192621.pdf",
       "urls": {
        "FY22": "https://www.hdbfs.com/sites/default/files/reports/HDB_Annual-Report-2021-22.pdf",
+       "FY25": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf",
        "FY26": "https://nsearchives.nseindia.com/annual_reports/AR_29323_HDBFS_2025_2026_A_14173828_01062026192621.pdf"
       }
      },
@@ -10163,16 +9939,22 @@
       "category": "ECB loans",
       "section": "Borrowings (other than debt securities)",
       "values": {
-       "FY24": 2085.13
+       "FY25": 8974.88,
+       "FY24": 2085.13,
+       "FY23": 1889.91
       },
       "pages": {
-       "FY24": 159
+       "FY23": 140,
+       "FY24": 159,
+       "FY25": 175
       },
       "src": "annual-note",
       "note": "18",
-      "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
+      "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf",
       "urls": {
-       "FY24": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf"
+       "FY23": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2022-23.pdf",
+       "FY24": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
+       "FY25": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf"
       }
      },
      {
@@ -10200,16 +9982,22 @@
       "category": "Bank term loans",
       "section": "Borrowings (other than debt securities)",
       "values": {
-       "FY24": 31661.03
+       "FY25": 32990.21,
+       "FY24": 31661.03,
+       "FY23": 21968
       },
       "pages": {
-       "FY24": 159
+       "FY23": 140,
+       "FY24": 159,
+       "FY25": 175
       },
       "src": "annual-note",
       "note": "18",
-      "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
+      "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf",
       "urls": {
-       "FY24": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf"
+       "FY23": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2022-23.pdf",
+       "FY24": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
+       "FY25": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf"
       }
      },
      {
@@ -10237,15 +10025,18 @@
       "category": "Securitisation",
       "section": "Borrowings (other than debt securities)",
       "values": {
-       "FY24": 85.22
+       "FY24": 85.22,
+       "FY23": 370.86
       },
       "pages": {
+       "FY23": 140,
        "FY24": 159
       },
       "src": "annual-note",
       "note": "18",
       "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
       "urls": {
+       "FY23": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2022-23.pdf",
        "FY24": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf"
       }
      },
@@ -10290,15 +10081,17 @@
       }
      },
      {
-      "label": "Unsecured",
+      "label": "(a) Privately placed subordinated (Tier II) redeemable bonds",
       "category": "Subordinated debt",
       "section": "Subordinated Liabilities",
       "values": {
-       "FY25": 6027,
-       "FY23": 3550
+       "FY25": 4527,
+       "FY24": 4670,
+       "FY23": 2900
       },
       "pages": {
        "FY23": 142,
+       "FY24": 160,
        "FY25": 176
       },
       "src": "annual-note",
@@ -10306,24 +10099,8 @@
       "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf",
       "urls": {
        "FY23": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2022-23.pdf",
+       "FY24": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
        "FY25": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf"
-      }
-     },
-     {
-      "label": "(a) Privately placed subordinated (Tier II) redeemable bonds",
-      "category": "Subordinated debt",
-      "section": "Subordinated Liabilities",
-      "values": {
-       "FY24": 4670
-      },
-      "pages": {
-       "FY24": 160
-      },
-      "src": "annual-note",
-      "note": "19",
-      "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
-      "urls": {
-       "FY24": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf"
       }
      },
      {
@@ -10331,35 +10108,38 @@
       "category": "Subordinated debt",
       "section": "Subordinated Liabilities",
       "values": {
-       "FY24": 1000
+       "FY25": 1500,
+       "FY24": 1000,
+       "FY23": 650
       },
       "pages": {
-       "FY24": 160
+       "FY23": 142,
+       "FY24": 160,
+       "FY25": 176
       },
       "src": "annual-note",
       "note": "19",
-      "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
-      "urls": {
-       "FY24": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf"
-      }
-     },
-     {
-      "label": "Secured",
-      "category": "Other borrowings",
-      "section": "Borrowings (other than debt securities)",
-      "values": {
-       "FY25": 41965.09,
-       "FY23": 24228.77
-      },
-      "pages": {
-       "FY23": 140,
-       "FY25": 175
-      },
-      "src": "annual-note",
-      "note": "18",
       "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf",
       "urls": {
        "FY23": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2022-23.pdf",
+       "FY24": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2023-24.pdf",
+       "FY25": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf"
+      }
+     },
+     {
+      "label": "Unsecured",
+      "category": "Unsecured NCDs",
+      "section": "Debt Securities",
+      "values": {
+       "FY25": 3525
+      },
+      "pages": {
+       "FY25": 174
+      },
+      "src": "annual-note",
+      "note": "17",
+      "url": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf",
+      "urls": {
        "FY25": "https://www.hdbfs.com/sites/default/files/reports/Annual-Report-2024-25.pdf"
       }
      }
@@ -10376,6 +10156,7 @@
     "mix": {
      "categories": [
       "Secured NCDs",
+      "Unsecured NCDs",
       "Commercial paper",
       "Bank term loans",
       "ECB loans",
@@ -10393,34 +10174,42 @@
        "FY25": 36203.68,
        "FY26": 28876.68
       },
+      "Unsecured NCDs": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 3525,
+       "FY26": 0
+      },
       "Commercial paper": {
        "FY21": 0,
        "FY22": 0,
        "FY23": 0,
        "FY24": 1175,
-       "FY25": 3525,
+       "FY25": 0,
        "FY26": 2025
       },
       "Bank term loans": {
        "FY21": 15614.53,
        "FY22": 14291.45,
-       "FY23": 0,
+       "FY23": 21968,
        "FY24": 31661.03,
-       "FY25": 0,
+       "FY25": 32990.21,
        "FY26": 44289.15
       },
       "ECB loans": {
        "FY21": 4849.83,
        "FY22": 4017,
-       "FY23": 0,
+       "FY23": 1889.91,
        "FY24": 2085.13,
-       "FY25": 0,
+       "FY25": 8974.88,
        "FY26": 12328.55
       },
       "Securitisation": {
        "FY21": 2036.41,
        "FY22": 1205.64,
-       "FY23": 0,
+       "FY23": 370.86,
        "FY24": 85.22,
        "FY25": 0,
        "FY26": 3108.26
@@ -10436,9 +10225,9 @@
       "Other borrowings": {
        "FY21": 97.2,
        "FY22": 0,
-       "FY23": 24228.77,
+       "FY23": 0,
        "FY24": 0,
-       "FY25": 41965.09,
+       "FY25": 0,
        "FY26": 0
       },
       "Debt securities (not split)": {
@@ -10459,34 +10248,42 @@
        "FY25": 0.4127150274672692,
        "FY26": 0.2915045818825831
       },
+      "Unsecured NCDs": {
+       "FY21": 0,
+       "FY22": 0,
+       "FY23": 0,
+       "FY24": 0,
+       "FY25": 0.040184325787381944,
+       "FY26": 0
+      },
       "Commercial paper": {
        "FY21": 0,
        "FY22": 0,
        "FY23": 0,
        "FY24": 0.0157563602727312,
-       "FY25": 0.040184325787381944,
+       "FY25": 0,
        "FY26": 0.02044198911759353
       },
       "Bank term loans": {
        "FY21": 0.30981185729217675,
        "FY22": 0.29168367471895895,
-       "FY23": 0,
+       "FY23": 0.3992363478088616,
        "FY24": 0.4245639108814899,
-       "FY25": 0,
+       "FY25": 0.3760820840947931,
        "FY26": 0.4470905295444284
       },
       "ECB loans": {
        "FY21": 0.09622670934388147,
        "FY22": 0.08198561526969328,
-       "FY23": 0,
+       "FY23": 0.0343463567956776,
        "FY24": 0.027960901698280857,
-       "FY25": 0,
+       "FY25": 0.10231191541068324,
        "FY26": 0.12445436293121367
       },
       "Securitisation": {
        "FY21": 0.04040492825005695,
        "FY22": 0.02460670579879338,
-       "FY23": 0,
+       "FY23": 0.006739839400418537,
        "FY24": 0.0011427719339933214,
        "FY25": 0,
        "FY26": 0.03137729239242038
@@ -10502,9 +10299,9 @@
       "Other borrowings": {
        "FY21": 0.0019285698979603985,
        "FY22": 0,
-       "FY23": 0.44032254400495774,
+       "FY23": 0,
        "FY24": 0,
-       "FY25": 0.47839399950547634,
+       "FY25": 0,
        "FY26": 0
       },
       "Debt securities (not split)": {
@@ -16683,22 +16480,6 @@
       }
      },
      {
-      "label": "Total Investment in Mutual Funds",
-      "category": "Mutual funds",
-      "values": {
-       "FY23": 14.01
-      },
-      "pages": {
-       "FY23": 389
-      },
-      "src": "annual-note",
-      "note": "7",
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22159_L&TFH_2022_2023_04072023122603_07042023130001.zip",
-      "urls": {
-       "FY23": "https://nsearchives.nseindia.in/annual_reports/AR_22159_L&TFH_2022_2023_04072023122603_07042023130001.zip"
-      }
-     },
-     {
       "label": "In security receipts",
       "category": "Other investments",
       "values": {
@@ -16799,7 +16580,7 @@
       "Mutual funds": {
        "FY21": 0,
        "FY22": 0,
-       "FY23": 14.01,
+       "FY23": 0,
        "FY24": 0,
        "FY25": 0,
        "FY26": 751.32
@@ -16857,7 +16638,7 @@
       "Mutual funds": {
        "FY21": 0,
        "FY22": 0,
-       "FY23": 0.0012298632929260474,
+       "FY23": 0,
        "FY24": 0,
        "FY25": 0,
        "FY26": 0.0706625246531628
@@ -19797,54 +19578,6 @@
       }
      },
      {
-      "label": "Investment in Experian Credit Information Company of India Private Ltd.*",
-      "category": "Subsidiaries, associates & JVs",
-      "values": {
-       "FY25": 11.2
-      },
-      "pages": {
-       "FY25": 187
-      },
-      "src": "annual-note",
-      "note": "37",
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_26630_SUNDARMFIN_2024_2025_A_27062025200019.pdf",
-      "urls": {
-       "FY25": "https://nsearchives.nseindia.in/annual_reports/AR_26630_SUNDARMFIN_2024_2025_A_27062025200019.pdf"
-      }
-     },
-     {
-      "label": "Northern Arc Capital Limited",
-      "category": "Subsidiaries, associates & JVs",
-      "values": {
-       "FY22": 72.28
-      },
-      "pages": {
-       "FY22": 103
-      },
-      "src": "annual-note",
-      "note": "D",
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
-      "urls": {
-       "FY22": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip"
-      }
-     },
-     {
-      "label": "Navi Finserv Private Limited",
-      "category": "Subsidiaries, associates & JVs",
-      "values": {
-       "FY22": 27.79
-      },
-      "pages": {
-       "FY22": 103
-      },
-      "src": "annual-note",
-      "note": "D",
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
-      "urls": {
-       "FY22": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip"
-      }
-     },
-     {
       "label": "Government Securities:",
       "category": "Government securities",
       "values": {
@@ -19932,6 +19665,38 @@
       "urls": {
        "FY23": "https://nsearchives.nseindia.in/annual_reports/AR_22100_SUNDARMFIN_2022_2023_28062023180515.zip"
       }
+     },
+     {
+      "label": "Northern Arc Capital Limited",
+      "category": "Subsidiaries, associates & JVs",
+      "values": {
+       "FY22": 72.28
+      },
+      "pages": {
+       "FY22": 103
+      },
+      "src": "annual-note",
+      "note": "D",
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
+      "urls": {
+       "FY22": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip"
+      }
+     },
+     {
+      "label": "Navi Finserv Private Limited",
+      "category": "Subsidiaries, associates & JVs",
+      "values": {
+       "FY22": 27.79
+      },
+      "pages": {
+       "FY22": 103
+      },
+      "src": "annual-note",
+      "note": "D",
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip",
+      "urls": {
+       "FY22": "https://nsearchives.nseindia.in/annual_reports/AR_20199_SUNDARMFIN_2021_2022_04072022191509_07042022200018.zip"
+      }
      }
     ],
     "total": {
@@ -20007,7 +19772,7 @@
        "FY22": 100.07,
        "FY23": 0,
        "FY24": 0,
-       "FY25": 11.2,
+       "FY25": 0,
        "FY26": 0
       },
       "Other investments": {
@@ -20073,7 +19838,7 @@
        "FY22": 0.10712183007375531,
        "FY23": 0,
        "FY24": 0,
-       "FY25": 0.010656618997326329,
+       "FY25": 0,
        "FY26": 0
       },
       "Other investments": {
@@ -22414,15 +22179,18 @@
       "label": "(i) Mutual funds/ Alternate investment fund / Others",
       "category": "Mutual funds",
       "values": {
-       "FY25": 17.24
+       "FY25": 17.24,
+       "FY23": 971.24
       },
       "pages": {
+       "FY23": 340,
        "FY25": 396
       },
       "src": "annual-note",
       "note": "38E.1",
       "url": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf",
       "urls": {
+       "FY23": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
        "FY25": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf"
       }
      },
@@ -22430,15 +22198,18 @@
       "label": "(ii) Security receipts (Net)",
       "category": "Other investments",
       "values": {
-       "FY25": 2937.53
+       "FY25": 2937.53,
+       "FY23": 719.33
       },
       "pages": {
+       "FY23": 340,
        "FY25": 396
       },
       "src": "annual-note",
       "note": "38E.1",
       "url": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf",
       "urls": {
+       "FY23": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
        "FY25": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf"
       }
      },
@@ -22446,47 +22217,37 @@
       "label": "(iv) Govt. Securities",
       "category": "Other investments",
       "values": {
-       "FY25": 5.09
+       "FY25": 5.09,
+       "FY23": 5.04
       },
       "pages": {
+       "FY23": 340,
        "FY25": 396
       },
       "src": "annual-note",
       "note": "38E.1",
       "url": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf",
       "urls": {
+       "FY23": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
        "FY25": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf"
-      }
-     },
-     {
-      "label": "Investments",
-      "category": "Other investments",
-      "values": {
-       "FY23": 1871.87
-      },
-      "pages": {
-       "FY23": 340
-      },
-      "src": "annual-note",
-      "note": "37E.1",
-      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
-      "urls": {
-       "FY23": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip"
       }
      },
      {
       "label": "(iii) Debt securities",
       "category": "Bonds & NCDs",
       "values": {
-       "FY25": 145.71
+       "FY25": 145.71,
+       "FY23": 138.09
       },
       "pages": {
+       "FY23": 340,
        "FY25": 396
       },
       "src": "annual-note",
       "note": "38E.1",
       "url": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf",
       "urls": {
+       "FY23": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
        "FY25": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf"
       }
      },
@@ -22504,6 +22265,22 @@
       "url": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf",
       "urls": {
        "FY25": "https://nsearchives.nseindia.in/annual_reports/AR_26603_IIFL_2024_2025_A_24062025212628.pdf"
+      }
+     },
+     {
+      "label": "(v) Preference shares",
+      "category": "Equity",
+      "values": {
+       "FY23": 38.17
+      },
+      "pages": {
+       "FY23": 340
+      },
+      "src": "annual-note",
+      "note": "37E.1",
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip",
+      "urls": {
+       "FY23": "https://nsearchives.nseindia.in/annual_reports/AR_22237_IIFL_2022_2023_07072023194155_07072023200003.zip"
       }
      }
     ],
@@ -22533,14 +22310,14 @@
       },
       "Mutual funds": {
        "FY22": 0,
-       "FY23": 0,
+       "FY23": 971.24,
        "FY24": 0,
        "FY25": 17.24,
        "FY26": 0
       },
       "Bonds & NCDs": {
        "FY22": 0,
-       "FY23": 0,
+       "FY23": 138.09,
        "FY24": 54.72,
        "FY25": 145.71,
        "FY26": 1032.22
@@ -22554,14 +22331,14 @@
       },
       "Equity": {
        "FY22": 0,
-       "FY23": 0,
+       "FY23": 38.17,
        "FY24": 40.16,
        "FY25": 0,
        "FY26": 0
       },
       "Other investments": {
        "FY22": 0,
-       "FY23": 1871.87,
+       "FY23": 724.37,
        "FY24": 2955.9300000000003,
        "FY25": 2942.6200000000003,
        "FY26": 2973.2
@@ -22577,14 +22354,14 @@
       },
       "Mutual funds": {
        "FY22": 0,
-       "FY23": 0,
+       "FY23": 0.518860818326059,
        "FY24": 0,
        "FY25": 0.005227917808883821,
        "FY26": 0
       },
       "Bonds & NCDs": {
        "FY22": 0,
-       "FY23": 0,
+       "FY23": 0.0737711486374588,
        "FY24": 0.010611684488556369,
        "FY25": 0.044185609276824925,
        "FY26": 0.17661663025010224
@@ -22598,14 +22375,14 @@
       },
       "Equity": {
        "FY22": 0,
-       "FY23": 0,
+       "FY23": 0.020391373332549804,
        "FY24": 0.0077881076217182705,
        "FY25": 0,
        "FY26": 0
       },
       "Other investments": {
        "FY22": 0,
-       "FY23": 1,
+       "FY23": 0.38697665970393247,
        "FY24": 0.5732345857137872,
        "FY25": 0.8923303655903546,
        "FY26": 0.5087254316517835
@@ -23221,17 +22998,17 @@
     {
      "metric": "Government securities",
      "bfl": 0.5999560859444293,
-     "peer": 0.36440713014585857,
-     "gap": 0.2355489557985707,
-     "remark": "BFL has a larger share in Government securities than peers: 60.0% of investments vs 36.4% peer average (+23.6 pp).",
+     "peer": 0.3046993723555921,
+     "gap": 0.2952567135888372,
+     "remark": "BFL has a larger share in Government securities than peers: 60.0% of investments vs 30.5% peer average (+29.5 pp).",
      "key": "remark:investments:Government securities"
     },
     {
      "metric": "Subsidiaries, associates & JVs",
      "bfl": 0.28852532556677885,
-     "peer": 0.06766253578062567,
-     "gap": 0.22086278978615317,
-     "remark": "BFL has a larger share in Subsidiaries, associates & JVs than peers: 28.9% of investments vs 6.8% peer average (+22.1 pp).",
+     "peer": 0.04944754157943131,
+     "gap": 0.23907778398734753,
+     "remark": "BFL has a larger share in Subsidiaries, associates & JVs than peers: 28.9% of investments vs 4.9% peer average (+23.9 pp).",
      "key": "remark:investments:Subsidiaries, associates & JVs"
     },
     {
@@ -23245,26 +23022,34 @@
     {
      "metric": "Other investments",
      "bfl": 0,
-     "peer": 0.11563326971518903,
-     "gap": -0.11563326971518903,
-     "remark": "BFL has a smaller share in Other investments than peers: 0.0% of investments vs 11.6% peer average (−11.6 pp); highest is IIFL at 50.9%.",
+     "peer": 0.11449007660396489,
+     "gap": -0.11449007660396489,
+     "remark": "BFL has a smaller share in Other investments than peers: 0.0% of investments vs 11.4% peer average (−11.4 pp); highest is IIFL at 50.9%.",
      "key": "remark:investments:Other investments"
     },
     {
      "metric": "Bonds & NCDs",
      "bfl": 0,
-     "peer": 0.07362798426740283,
-     "gap": -0.07362798426740283,
-     "remark": "BFL has a smaller share in Bonds & NCDs than peers: 0.0% of investments vs 7.4% peer average (−7.4 pp); highest is ABFL at 52.3%.",
+     "peer": 0.0717358581804017,
+     "gap": -0.0717358581804017,
+     "remark": "BFL has a smaller share in Bonds & NCDs than peers: 0.0% of investments vs 7.2% peer average (−7.2 pp); highest is ABFL at 52.3%.",
      "key": "remark:investments:Bonds & NCDs"
     },
     {
      "metric": "Certificates of deposit",
      "bfl": 0.05080714401840398,
-     "peer": 0.01400855463794532,
-     "gap": 0.03679858938045866,
-     "remark": "BFL has a larger share in Certificates of deposit than peers: 5.1% of investments vs 1.4% peer average (+3.7 pp).",
+     "peer": 0.009574630965182698,
+     "gap": 0.04123251305322128,
+     "remark": "BFL has a larger share in Certificates of deposit than peers: 5.1% of investments vs 1.0% peer average (+4.1 pp).",
      "key": "remark:investments:Certificates of deposit"
+    },
+    {
+     "metric": "Commercial paper",
+     "bfl": 0.03621543836444306,
+     "peer": 0,
+     "gap": 0.03621543836444306,
+     "remark": "BFL has a larger share in Commercial paper than peers: 3.6% of investments vs 0.0% peer average (+3.6 pp).",
+     "key": "remark:investments:Commercial paper"
     },
     {
      "metric": "PTCs",
@@ -23275,19 +23060,11 @@
      "key": "remark:investments:PTCs"
     },
     {
-     "metric": "Commercial paper",
-     "bfl": 0.03621543836444306,
-     "peer": 0.010978876512564567,
-     "gap": 0.025236561851878496,
-     "remark": "BFL has a larger share in Commercial paper than peers: 3.6% of investments vs 1.1% peer average (+2.5 pp).",
-     "key": "remark:investments:Commercial paper"
-    },
-    {
      "metric": "Equity",
      "bfl": 0.0195443811676989,
-     "peer": 0.0029934316077984318,
-     "gap": 0.01655094955990047,
-     "remark": "BFL has a larger share in Equity than peers: 2.0% of investments vs 0.3% peer average (+1.7 pp).",
+     "peer": 0.0018480392024010702,
+     "gap": 0.01769634196529783,
+     "remark": "BFL has a larger share in Equity than peers: 2.0% of investments vs 0.2% peer average (+1.8 pp).",
      "key": "remark:investments:Equity"
     },
     {
@@ -23301,9 +23078,9 @@
     {
      "metric": "Mutual funds",
      "bfl": 0.010997424251537189,
-     "peer": 0.008755331369315843,
-     "gap": 0.0022420928822213457,
-     "remark": "BFL is broadly in line with peers on Mutual funds: 1.1% of investments vs 0.9% peer average.",
+     "peer": 0.007534869722806929,
+     "gap": 0.0034625545287302597,
+     "remark": "BFL is broadly in line with peers on Mutual funds: 1.1% of investments vs 0.8% peer average.",
      "key": "remark:investments:Mutual funds"
     }
    ]
