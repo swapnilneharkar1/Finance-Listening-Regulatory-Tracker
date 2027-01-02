@@ -167,7 +167,7 @@ function applyAnnualNotes(c, qc, cats, mixFn) {
         let cat = catOf(l.label, B_RULES, 'Other borrowings');
         if (sec === 'deposits') cat = 'Deposits'; else if (sec === 'subordinated') cat = 'Subordinated debt';
         else if (sec === 'debt_securities' && !/NCDs|Commercial paper|ECB bonds/.test(cat)) cat = /unsecured/i.test(l.label) ? 'Unsecured NCDs' : 'Secured NCDs';
-        b.rows.push({ label: l.label, category: cat, section: SECTION_NAME[sec], values: { [fy]: l.amount.v }, pages: { [fy]: l.amount.page }, src: 'annual-note', note: l.note, url });
+        b.rows.push({ label: l.label, category: cat, section: SECTION_NAME[sec], values: { [fy]: l.amount.v }, pages: { [fy]: l.amount.page }, src: 'annual-note', note: l.note, url, urls: { [fy]: url } });
       }
       if (b.total[fy] == null) b.total[fy] = secs.reduce((a, k) => a + st[k].v, 0);
       if (!b.years.includes(fy)) b.years = [...b.years, fy].sort((x, y) => periodKey(x) - periodKey(y));
@@ -180,7 +180,7 @@ function applyAnnualNotes(c, qc, cats, mixFn) {
       let book = c.investments;
       if (!book) book = c.investments = { years: [], rows: [], total: {}, mix: null };
       book.rows = book.rows.map(r => { if (r.values[fy] == null) return r; const v = { ...r.values }; delete v[fy]; return { ...r, values: v }; }).filter(r => Object.keys(r.values).length);
-      for (const l of inv) book.rows.push({ label: l.label, category: catOf(l.label, I_RULES, 'Other investments'), values: { [fy]: l.amount.v }, pages: { [fy]: l.amount.page }, src: 'annual-note', note: l.note, url });
+      for (const l of inv) book.rows.push({ label: l.label, category: catOf(l.label, I_RULES, 'Other investments'), values: { [fy]: l.amount.v }, pages: { [fy]: l.amount.page }, src: 'annual-note', note: l.note, url, urls: { [fy]: url } });
       book.total[fy] = st.investments.v;
       if (!book.years.includes(fy)) book.years = [...book.years, fy].sort((x, y) => periodKey(x) - periodKey(y));
       book.mix = mixFn(book.rows, book.years, book.total, [...new Set([...cats.investments, 'Other investments'])]);
@@ -188,7 +188,42 @@ function applyAnnualNotes(c, qc, cats, mixFn) {
     }
     if (done.length) c.sources[fy] = { ...(c.sources[fy] || {}), notes_url: url };
   }
+  if (done.length) {
+    mergeYearRows(c.borrowing);
+    if (c.investments) mergeYearRows(c.investments);
+  }
   return done;
+}
+
+/* Each year's note arrives as its own rows; put the same line of different years on one row
+   (same section, category and wording, ignoring case, punctuation, '*' and plurals). */
+function mergeYearRows(book) {
+  if (!book || !Array.isArray(book.rows)) return;
+  const norm = t => String(t || '').toLowerCase().replace(/developement/g, 'development').replace(/[^a-z0-9]+/g, ' ')
+    .split(' ').filter(Boolean).map(w => w.length > 3 ? w.replace(/s$/, '') : w).join(' ');
+  const out = [], groups = new Map();
+  // latest year first, so the row keeps the latest wording and order
+  const yr = r => Math.max(...Object.keys(r.values).map(periodKey));
+  const rows = book.rows.map((r, i) => ({ r, i })).sort((a, b) => (yr(b.r) - yr(a.r)) || (a.i - b.i)).map(x => x.r);
+  for (const r of rows) {
+    if (r.src !== 'annual-note') { out.push(r); continue; }
+    const k = [r.section || '', r.category || '', norm(r.label)].join('|');
+    const list = groups.get(k) || [];
+    const g = list.find(g => Object.keys(r.values).every(y => g.values[y] == null));
+    if (g) {
+      Object.assign(g.values, r.values); g.pages = { ...(r.pages || {}), ...(g.pages || {}) };
+      g.urls = { ...(r.urls || {}), ...(g.urls || {}) };
+    } else {
+      const n = { ...r, values: { ...r.values }, pages: { ...(r.pages || {}) }, urls: { ...(r.urls || {}) } };
+      list.push(n); groups.set(k, list); out.push(n);
+    }
+  }
+  // balance-sheet totals and other rows first (as before), then note lines in the latest year's order
+  const notes = out.filter(r => r.src === 'annual-note'), first = {};
+  notes.forEach((r, i) => { const k = (r.section || '') + '|' + r.category; if (first[k] == null) first[k] = i; });
+  const pos = new Map(notes.map((r, i) => [r, i]));
+  notes.sort((a, b) => first[(a.section || '') + '|' + a.category] - first[(b.section || '') + '|' + b.category] || pos.get(a) - pos.get(b));
+  book.rows = [...out.filter(r => r.src !== 'annual-note'), ...notes];
 }
 
 /* Treasury corrections: { KEY: { period: { "borrowing:<category>"|"borrowing:total"|"investments:<category>"|
@@ -343,4 +378,4 @@ function applyValidated(companies, config, wb, cats, mixFn) {
   return notes;
 }
 
-module.exports = { applyQuarterly, applyValidated, applyAnnualNotes, periodKey, buildQuarterly, settle };
+module.exports = { mergeYearRows, applyQuarterly, applyValidated, applyAnnualNotes, periodKey, buildQuarterly, settle };
