@@ -216,20 +216,38 @@ function pickLines(all, t) {
    (same section, category and wording, ignoring case, punctuation, '*' and plurals). */
 function mergeYearRows(book) {
   if (!book || !Array.isArray(book.rows)) return;
-  const norm = t => String(t || '').toLowerCase().replace(/developement/g, 'development').replace(/[^a-z0-9]+/g, ' ')
-    .split(' ').filter(Boolean).map(w => w.length > 3 ? w.replace(/s$/, '') : w).join(' ');
+  // wording that changes from year to year without changing the line: numbering ("(i)", "a."),
+  // cross-references ("(Refer Note 19.1 and 19.2)", "refer notes below"), brackets, '*', plurals
+  const norm = t => {
+    let x = String(t || '').toLowerCase().replace(/developement/g, 'development').replace(/\*/g, ' ');
+    x = x.replace(/^[^()]{0,40}?\((?:[ivx]{1,4}|[a-h])\)\s+/, ' ');   // "Term loan (ii) From others" -> "From others"
+    for (let i = 0; i < 4 && /\([^()]*\)/.test(x); i++) x = x.replace(/\([^()]*\)/g, ' ');
+    x = x.replace(/\([^)]*$/, ' ');   // a bracket the label was cut off in
+    x = x.replace(/principle/g, 'principal').replace(/convertable/g, 'convertible').replace(/reedemable/g, 'redeemable');
+    x = x.replace(/\brefer(?:red)?\s+(?:to\s+)?notes?\b[^-–;]*/g, ' ').replace(/\b\d+(?:\.\d+)+\b/g, ' ').replace(/^\s*(?:[ivx]+|[a-h]|\d{1,2})[.)]\s+/, ' ');
+    return x.replace(/[^a-z0-9]+/g, ' ').split(' ').filter(Boolean).map(w => w.length > 3 ? w.replace(/s$/, '') : w).join(' ');
+  };
   const out = [], groups = new Map();
   // latest year first, so the row keeps the latest wording and order
   const yr = r => Math.max(...Object.keys(r.values).map(periodKey));
   const rows = book.rows.map((r, i) => ({ r, i })).sort((a, b) => (yr(b.r) - yr(a.r)) || (a.i - b.i)).map(x => x.r);
+  // a line read automatically from an older report (no note reader then) joins the same note line
+  const mergeable = r => r.src === 'annual-note' || (r.category && !/balance sheet total|not split/i.test(r.label || ''));
+  const secOf = r => {
+    const x = String(r.section || '').toLowerCase();
+    if (/borrow|other\s+than/.test(x)) return 'B'; if (/debt\s*secur/.test(x)) return 'D'; if (/deposit/.test(x)) return 'P'; if (/subordinat/.test(x)) return 'S';
+    const k = r.category || '';
+    return /NCDs|Commercial paper|ECB bonds|Debt securities/.test(k) ? 'D' : k === 'Deposits' ? 'P' : k === 'Subordinated debt' ? 'S' : 'B';
+  };
   for (const r of rows) {
-    if (r.src !== 'annual-note') { out.push(r); continue; }
-    const k = [r.section || '', r.category || '', norm(r.label)].join('|');
+    if (!mergeable(r)) { out.push(r); continue; }
+    const k = [secOf(r), r.category || '', norm(r.label)].join('|');
     const list = groups.get(k) || [];
     const g = list.find(g => Object.keys(r.values).every(y => g.values[y] == null));
     if (g) {
       Object.assign(g.values, r.values); g.pages = { ...(r.pages || {}), ...(g.pages || {}) };
       g.urls = { ...(r.urls || {}), ...(g.urls || {}) };
+      if (r.src === 'annual-note' && g.src !== 'annual-note') Object.assign(g, { src: 'annual-note', section: r.section, note: r.note, label: r.label, url: r.url });
     } else {
       const n = { ...r, values: { ...r.values }, pages: { ...(r.pages || {}) }, urls: { ...(r.urls || {}) } };
       list.push(n); groups.set(k, list); out.push(n);
