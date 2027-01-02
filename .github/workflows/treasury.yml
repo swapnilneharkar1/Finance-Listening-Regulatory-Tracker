@@ -48,6 +48,8 @@ jobs:
             libstdc++6 libx11-6 libx11-xcb1 libxcb1 libxcomposite1 libxcursor1 libxdamage1 \
             libxext6 libxfixes3 libxi6 libxrandr2 libxrender1 libxss1 libxtst6 \
             lsb-release wget xdg-utils || true
+          # pdftoppm: saves investor-presentation slides as images (borrowing-mix charts) for the VM reader
+          sudo apt-get install -y --no-install-recommends poppler-utils || true
       - name: Install dependencies
         working-directory: scraper
         run: |
